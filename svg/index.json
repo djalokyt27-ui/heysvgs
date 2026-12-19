@@ -1,18 +1,18 @@
 {
   "name": "HeySVGs",
   "version": "3.6.0",
-  "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,399 animated/editable SVGs, 150 UI themes, 30 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
+  "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,405 animated/editable SVGs, 150 UI themes, 30 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
   "generator": "node tools/build.mjs",
   "usage": "See README.md, AGENTS.md, docs/MCP.md and llms.txt. SVGs are themed with CSS custom properties (--svg-* / --hp-*); UI themes with --k-*; 3D models are GLB files; agents can use the MCP server (runtime/mcp-server.mjs or POST /mcp).",
   "counts": {
-    "svgs": 3399,
+    "svgs": 3405,
     "uiThemes": 150,
     "models3d": 22,
     "fonts": 19,
     "guides": 16,
     "blocks": 18,
     "categories": 16,
-    "totalResources": 3606,
+    "totalResources": 3612,
     "webFonts": 3643,
     "webFontSources": 5825
   },
@@ -21,7 +21,7 @@
       "id": "heysvgs",
       "name": "HeySVGs",
       "description": "Original CSS-animated SVGs themed with --svg-* tokens.",
-      "count": 2952
+      "count": 2958
     },
     {
       "id": "hackpack",
@@ -283,7 +283,7 @@
       "short": "UI",
       "collection": "heysvgs",
       "description": "Cards, forms, toggles, tabs, modals, toasts and ready-made interface pieces.",
-      "count": 197
+      "count": 203
     },
     {
       "slug": "icons",
@@ -11790,7 +11790,7 @@
       "briefFile": "docs/styles/hyperlight.md"
     }
   ],
-  "total": 3399,
+  "total": 3405,
   "items": [
     {
       "id": "hp-anim-gen-motion-10",
@@ -60146,6 +60146,35 @@
       "viewBox": "0 0 420 180"
     },
     {
+      "id": "ui-bottom-sheet",
+      "category": "ui",
+      "file": "ui/ui-bottom-sheet.svg",
+      "name": "Bottom Sheet",
+      "title": "Bottom Sheet",
+      "desc": "Mobile share sheet with grabber, four icon actions (copy, download, save, delete) and a cancel button that slides up on load.",
+      "tags": [
+        "bottom-sheet",
+        "mobile",
+        "actions",
+        "share",
+        "modal",
+        "ui",
+        "component"
+      ],
+      "tokens": [],
+      "animated": true,
+      "w": 380,
+      "h": 370,
+      "quality": 40,
+      "featured": false,
+      "collection": "heysvgs",
+      "motion": "css",
+      "hpTokens": [],
+      "usesColor": false,
+      "layers": [],
+      "viewBox": "0 0 380 370"
+    },
+    {
       "id": "ui-card-glass",
       "category": "ui",
       "file": "ui/ui-card-glass.svg",
@@ -60299,6 +60328,35 @@
       "viewBox": "0 0 420 320"
     },
     {
+      "id": "ui-diff-view",
+      "category": "ui",
+      "file": "ui/ui-diff-view.svg",
+      "name": "Diff View",
+      "title": "Diff View",
+      "desc": "Dark code diff panel with file header, added/removed line highlights and a blinking caret.",
+      "tags": [
+        "diff",
+        "code",
+        "developer",
+        "git",
+        "dark",
+        "ui",
+        "component"
+      ],
+      "tokens": [],
+      "animated": true,
+      "w": 460,
+      "h": 264,
+      "quality": 40,
+      "featured": false,
+      "collection": "heysvgs",
+      "motion": "css",
+      "hpTokens": [],
+      "usesColor": false,
+      "layers": [],
+      "viewBox": "0 0 460 264"
+    },
+    {
       "id": "ui-fab-menu",
       "category": "ui",
       "file": "ui/ui-fab-menu.svg",
@@ -60328,6 +60386,64 @@
       "usesColor": false,
       "layers": [],
       "viewBox": "0 0 132 112"
+    },
+    {
+      "id": "ui-json-viewer",
+      "category": "ui",
+      "file": "ui/ui-json-viewer.svg",
+      "name": "JSON Viewer",
+      "title": "JSON Viewer",
+      "desc": "Dark JSON tree panel with coloured keys, strings, numbers and booleans plus a blinking collapse toggle.",
+      "tags": [
+        "json",
+        "code",
+        "developer",
+        "tree",
+        "dark",
+        "ui",
+        "component"
+      ],
+      "tokens": [],
+      "animated": true,
+      "w": 420,
+      "h": 244,
+      "quality": 40,
+      "featured": false,
+      "collection": "heysvgs",
+      "motion": "css",
+      "hpTokens": [],
+      "usesColor": false,
+      "layers": [],
+      "viewBox": "0 0 420 244"
+    },
+    {
+      "id": "ui-live-cursors",
+      "category": "ui",
+      "file": "ui/ui-live-cursors.svg",
+      "name": "Live Cursors",
+      "title": "Live Cursors",
+      "desc": "Collaborative canvas with two floating named cursors and a dashed selection box on a dotted grid.",
+      "tags": [
+        "collaboration",
+        "cursor",
+        "live",
+        "multiplayer",
+        "canvas",
+        "ui",
+        "component"
+      ],
+      "tokens": [],
+      "animated": true,
+      "w": 440,
+      "h": 260,
+      "quality": 40,
+      "featured": false,
+      "collection": "heysvgs",
+      "motion": "css",
+      "hpTokens": [],
+      "usesColor": false,
+      "layers": [],
+      "viewBox": "0 0 440 260"
     },
     {
       "id": "ui-pagination-u4",
@@ -60388,6 +60504,35 @@
       "usesColor": false,
       "layers": [],
       "viewBox": "0 0 340 360"
+    },
+    {
+      "id": "ui-segment-control",
+      "category": "ui",
+      "file": "ui/ui-segment-control.svg",
+      "name": "Segmented Control",
+      "title": "Segmented Control",
+      "desc": "Pill segmented control with four options and a softly pulsing active segment.",
+      "tags": [
+        "segmented",
+        "tabs",
+        "control",
+        "filter",
+        "form",
+        "ui",
+        "component"
+      ],
+      "tokens": [],
+      "animated": true,
+      "w": 713,
+      "h": 120,
+      "quality": 40,
+      "featured": false,
+      "collection": "heysvgs",
+      "motion": "css",
+      "hpTokens": [],
+      "usesColor": false,
+      "layers": [],
+      "viewBox": "0 0 713 120"
     },
     {
       "id": "ui-sidebar",
@@ -60629,6 +60774,36 @@
       "usesColor": false,
       "layers": [],
       "viewBox": "0 0 330 92"
+    },
+    {
+      "id": "ui-voice-recorder",
+      "category": "ui",
+      "file": "ui/ui-voice-recorder.svg",
+      "name": "Voice Recorder",
+      "title": "Voice Recorder",
+      "desc": "Dark voice-recording pill with a pulsing mic orb, animated waveform bars, timer and a stop button.",
+      "tags": [
+        "voice",
+        "recorder",
+        "audio",
+        "mic",
+        "player",
+        "dark",
+        "ui",
+        "component"
+      ],
+      "tokens": [],
+      "animated": true,
+      "w": 360,
+      "h": 92,
+      "quality": 40,
+      "featured": false,
+      "collection": "heysvgs",
+      "motion": "css",
+      "hpTokens": [],
+      "usesColor": false,
+      "layers": [],
+      "viewBox": "0 0 360 92"
     },
     {
       "id": "decor-aurora-ribbon",
@@ -124264,14 +124439,14 @@
   ],
   "zip": {
     "file": "heysvgs-pack.zip",
-    "bytes": 8814579,
-    "files": 4203
+    "bytes": 8835262,
+    "files": 4210
   },
   "resourceTypes": [
     {
       "id": "svgs",
       "name": "SVGs",
-      "count": 3399,
+      "count": 3405,
       "description": "Animated and editable SVG files in 15 categories across two collections (HeySVGs CSS-animated + Hackpack SMIL/editable). Themeable with --svg-* or --hp-* CSS variables.",
       "browse": "/#library"
     },

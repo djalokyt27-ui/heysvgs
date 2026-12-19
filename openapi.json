@@ -4,7 +4,7 @@
     "title": "HeySVGs Unified API",
     "version": "3.6.0",
     "summary": "One catalog for SVGs, UI themes, Stitch Studio full-page designs, 3D models, fonts, guides and tools — plus an MCP endpoint for AI agents.",
-    "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,399 animated/editable SVGs, 150 UI themes, 30 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
+    "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,405 animated/editable SVGs, 150 UI themes, 30 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
     "license": {
       "name": "MIT",
       "url": "https://opensource.org/licenses/MIT"

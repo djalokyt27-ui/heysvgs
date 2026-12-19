@@ -1340,6 +1340,7 @@ Rules:
           const brief = s.brief || `docs/styles/${s.slug}.md`;
           const fonts = s.fonts || {};
           const tokens = Object.entries(s.tokens || {}).map(([k, val]) => `  ${k}: ${val};`).join('\n');
+          const stitchRef = studioDesigns.find((d) => d.categoryId === s.category);
           const lines = [
             `Build a complete website in the "${s.name}" UI style from HeySVGs.`,
             '',
@@ -1349,6 +1350,7 @@ Rules:
             `- Agent brief: ${base}${brief}`,
             `- Shared component kit: ${base}styles/kit.css and ${base}styles/kit.js`,
             `- Bundled fonts: ${base}assets/fonts/pack-fonts.css`,
+            stitchRef ? `- Reference full-page Stitch design in the same category: ${base}studio/${stitchRef.slug}/index.html` : null,
             '',
             `Style signature: ${s.designLabel || 'Classic Split'} layout · ${fonts.display || 'Bricolage Grotesque'} display type · ${s.btn || 'solid'} buttons · ${s.pattern || 'none'} surface.`,
             s.tagline ? `Tagline: ${s.tagline}` : null,

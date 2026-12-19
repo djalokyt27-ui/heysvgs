@@ -7,6 +7,7 @@ import { buildUiCards } from './ui-cards.mjs';
 import { buildUiCards2 } from './ui-cards2.mjs';
 import { buildUiFeedback } from './ui-feedback.mjs';
 import { buildUiWidgets } from './ui-widgets.mjs';
+import { buildUiExtra } from './ui-extra.mjs';
 import { buildIcons } from './icons.mjs';
 import { buildIllustrations } from './illustrations.mjs';
 import { buildDecor } from './decor.mjs';
@@ -144,7 +145,7 @@ export const CATEGORIES = [
 export function buildAll() {
   const builders = [
     buildCharacters, buildButtons, buildLoaders,
-    buildUiControls, buildUiCards, buildUiCards2, buildUiFeedback, buildUiWidgets,
+    buildUiControls, buildUiCards, buildUiCards2, buildUiFeedback, buildUiWidgets, buildUiExtra,
     buildIcons, buildIllustrations, buildDecor, buildDecor2, buildBadges, buildLogos,
     buildExtra, buildExtra2, buildExtra3, buildExtra4, buildUnique, buildUnique2, buildUnique4, buildUnique7, buildUnique8, buildUnique16, buildUnique19, buildUnique22, buildUnique25, buildUnique26, buildUnique27, buildUnique31, buildUnique32, buildUnique33, buildUnique34, buildUnique35, buildUnique36, buildUnique37, buildUnique38, buildUnique39, buildUnique40, buildUnique41, buildUnique42, buildUnique43, buildUnique44, buildUnique45, buildUnique46, buildUnique47, buildUnique48, buildUnique49, buildUnique50, buildUnique51, buildUnique52, buildUnique53, buildUnique54, buildUnique55, buildUnique56, buildUnique57, buildUnique59, buildUnique60, buildUnique61, buildUnique62, buildUnique63, buildUnique64, buildUnique65, buildUnique66, buildUnique67, buildUnique68, buildUnique69, buildUnique70, buildUnique71, buildUnique72, buildUnique73, buildUnique74, buildUnique75, buildUnique76, buildUnique77, buildUnique78, buildUnique79, buildUnique80, buildUnique81, buildUnique82, buildUnique83, buildUnique84, buildUnique85, buildUnique86, buildUnique87, buildUnique88, buildUnique89, buildUnique90, buildUnique91, buildUnique92, buildUnique93, buildUnique94, buildUnique95, buildUnique96, buildUnique97, buildUnique98, buildUnique99, buildUnique100, buildUnique101, buildUnique102, buildUnique103, buildUnique104, buildUnique105, buildUnique106, buildUnique107, buildUnique108, buildUnique109, buildUnique110, buildUnique111, buildUnique112, buildUnique113, buildUnique114, buildUnique117, buildUnique118, buildVectorArt, buildVectorArt2, buildVectorArt3, buildVectorArt4, buildVectorArt5, buildVectorArt6, buildVectorArt7, buildVectorArt8, buildVectorArt9, buildDevices,
     buildHackpack,
