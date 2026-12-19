@@ -1,0 +1,508 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KABOOM — Taste the Boom</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .comic-shadow-xs { box-shadow: 2px 2px 0px #111111; }
+    .comic-shadow-sm { box-shadow: 4px 4px 0px #111111; }
+    .comic-shadow-sm-hover:hover { box-shadow: 2px 2px 0px #111111; transform: translate(2px, 2px); }
+    .comic-shadow-sm-active:active { box-shadow: 0px 0px 0px #111111; transform: translate(4px, 4px); }
+    .comic-shadow-lg { box-shadow: 8px 8px 0px #111111; }
+    .comic-shadow-lg-hover:hover { box-shadow: 4px 4px 0px #111111; transform: translate(4px, 4px); }
+    .halftone-dark {
+      background-image: radial-gradient(rgba(17, 17, 17, 0.16) 2px, transparent 2px);
+      background-size: 16px 16px;
+    }
+    .halftone-light {
+      background-image: radial-gradient(rgba(255, 253, 245, 0.22) 2px, transparent 2px);
+      background-size: 16px 16px;
+    }
+    .comic-burst-bg {
+      clip-path: polygon(
+        50% 0%, 61% 14%, 79% 4%, 78% 23%, 98% 23%, 86% 40%,
+        100% 53%, 84% 64%, 93% 83%, 74% 81%, 70% 100%, 54% 87%,
+        38% 100%, 34% 81%, 14% 86%, 20% 67%, 2% 58%, 16% 43%,
+        4% 25%, 23% 24%, 21% 5%, 39% 15%
+      );
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-cream text-ink font-body antialiased selection:bg-lemon selection:text-ink">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-cream border-b-4 border-ink">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm group">
+          <span class="inline-flex items-center justify-center bg-lemon text-ink border-4 border-ink rounded-full px-gutter-md py-gutter-xs font-headline text-headline-md comic-shadow-xs -rotate-2 group-hover:rotate-0 transition-transform duration-state-change ease-state-change">
+            <span data-design-text-token="headline-md">KABOOM!</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#flavors" class="font-body text-label-lg uppercase tracking-wide text-ink hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Flavors</span>
+          </a>
+          <a href="#no-junk" class="font-body text-label-lg uppercase tracking-wide text-ink hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Ingredients</span>
+          </a>
+          <a href="#nutrition" class="font-body text-label-lg uppercase tracking-wide text-ink hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Nutrition</span>
+          </a>
+          <a href="#merch" class="font-body text-label-lg uppercase tracking-wide text-ink hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Merch</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="relative inline-flex">
+            <!-- COMPONENT: button-icon -->
+            <button id="cart-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open cart" class="inline-flex items-center justify-center w-12 h-12 bg-cream text-ink border-4 border-ink rounded-full comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined">shopping_bag</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span id="cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-live="polite" class="absolute -top-2 -right-2 inline-flex items-center justify-center min-w-7 h-7 px-gutter-sm bg-lemon text-ink border-2 border-ink rounded-full font-label text-label-sm comic-shadow-xs tabular-nums">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="#flavors" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-lemon text-ink border-4 border-ink rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg uppercase tracking-wide comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Shop Soda</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. HERO SECTION -->
+      <section class="relative bg-bubblegum halftone-dark border-b-4 border-ink overflow-hidden">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Hero Copy -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg z-10">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-lemon text-ink border-2 border-ink rounded-full font-label text-label-sm uppercase comic-shadow-xs -rotate-2">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">bolt</span>
+              <span data-design-text-token="label-sm">CRAFT FIZZ · ZERO SUGAR</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-headline text-display-xl-mobile lg:text-display-xl text-ink text-balance">
+              Taste the boom
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink max-w-prose text-pretty bg-cream border-4 border-ink rounded-lg p-gutter-md comic-shadow-sm">
+              Loud craft soda bursting with real crushed fruit, crisp mountain carbonation, and zero fake junk. Crack open a can and feel the pop.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#flavors" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-lemon text-ink border-4 border-ink rounded-full px-gutter-xl py-gutter-md font-body text-label-lg uppercase tracking-wide comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Shop All Flavors</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#nutrition" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-electric-blue text-cream border-4 border-ink rounded-full px-gutter-xl py-gutter-md font-body text-label-lg uppercase tracking-wide comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">See Nutrition</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Explosive Pop-Art Composition -->
+          <div class="lg:col-span-6 relative flex items-center justify-center">
+            <!-- Comic Burst Backdrop -->
+            <div class="relative w-full max-w-lg aspect-square flex items-center justify-center">
+              <div class="absolute inset-0 bg-lemon comic-burst-bg border-4 border-ink scale-105"></div>
+              <div class="relative w-5/6 aspect-square rounded-xl border-4 border-ink bg-cream overflow-hidden comic-shadow-lg rotate-2">
+                <img src="./assets/img-1.png" alt="KABOOM craft soda can bursting through cherry, mango, and lime fruit splashes in a comic burst" class="w-full h-full object-cover">
+              </div>
+              <!-- Floating Comic Callout Stickers -->
+              <div class="absolute -top-2 right-4 bg-electric-blue text-cream border-4 border-ink rounded-full px-gutter-md py-gutter-xs font-headline text-headline-md comic-shadow-sm rotate-6">
+                <span data-design-text-token="headline-md">FIZZ!</span>
+              </div>
+              <div class="absolute bottom-4 -left-2 bg-tangerine text-ink border-4 border-ink rounded-full px-gutter-md py-gutter-xs font-headline text-headline-md comic-shadow-sm -rotate-6">
+                <span data-design-text-token="headline-md">POW!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 'NO JUNK' INGREDIENT PROMISE STRIP -->
+      <section id="no-junk" class="bg-lemon border-b-4 border-ink py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md items-center">
+            <div class="flex items-center justify-center gap-gutter-sm bg-cream border-4 border-ink rounded-full px-gutter-md py-gutter-sm comic-shadow-xs">
+              <span class="material-symbols-outlined text-ink" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">NO JUNK EVER</span>
+            </div>
+            <div class="flex items-center justify-center gap-gutter-sm bg-cream border-4 border-ink rounded-full px-gutter-md py-gutter-sm comic-shadow-xs">
+              <span class="material-symbols-outlined text-ink" aria-hidden="true">eco</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">REAL FRUIT JUICE</span>
+            </div>
+            <div class="flex items-center justify-center gap-gutter-sm bg-cream border-4 border-ink rounded-full px-gutter-md py-gutter-sm comic-shadow-xs">
+              <span class="material-symbols-outlined text-ink" aria-hidden="true">water_drop</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">ZERO FAKE DYES</span>
+            </div>
+            <div class="flex items-center justify-center gap-gutter-sm bg-cream border-4 border-ink rounded-full px-gutter-md py-gutter-sm comic-shadow-xs">
+              <span class="material-symbols-outlined text-ink" aria-hidden="true">bolt</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">PLANT-POWERED POP</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FLAVOR LINEUP -->
+      <section id="flavors" class="bg-cream py-section border-b-4 border-ink">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary tracking-wider">THE LINEUP</span>
+              <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-ink text-balance">
+                Pick Your Boom
+              </h2>
+            </div>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-md text-pretty">
+              Three explosive flavors brewed in small batches. Grab a 12-pack of your favorite or mix the trio.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Cherry Bomb -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-bubblegum text-ink border-4 border-ink rounded-xl p-gutter-lg comic-shadow-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-md py-gutter-xs bg-lemon text-ink border-2 border-ink rounded-full font-label text-label-sm uppercase comic-shadow-xs">
+                    BESTSELLER
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-ink tabular-nums">12 OZ</span>
+                </div>
+
+                <div class="w-full aspect-[3/4] bg-cream border-4 border-ink rounded-lg overflow-hidden">
+                  <img src="./assets/img-2.png" alt="KABOOM Cherry Bomb bubblegum pink craft soda can with cherries" class="w-full h-full object-cover">
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Cherry Bomb</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink">
+                    Tart Montmorency cherry collides with creamy vanilla bean for a nostalgic soda-fountain punch.
+                  </p>
+                </header>
+              </div>
+
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-pack="Cherry Bomb" class="add-pack-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-lemon text-ink border-4 border-ink rounded-full px-gutter-lg py-gutter-md font-body text-label-lg uppercase comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add 12-Pack · $28</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Mango Mayhem -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-tangerine text-ink border-4 border-ink rounded-xl p-gutter-lg comic-shadow-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-md py-gutter-xs bg-cream text-ink border-2 border-ink rounded-full font-label text-label-sm uppercase comic-shadow-xs">
+                    TROPICAL HEAT
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-ink tabular-nums">12 OZ</span>
+                </div>
+
+                <div class="w-full aspect-[3/4] bg-cream border-4 border-ink rounded-lg overflow-hidden">
+                  <img src="./assets/img-3.png" alt="KABOOM Mango Mayhem tangerine orange craft soda can with mango slices" class="w-full h-full object-cover">
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Mango Mayhem</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink">
+                    Juicy Alphonso mango puree spiked with a bright chili-lime sparkle that wakes up your taste buds.
+                  </p>
+                </header>
+              </div>
+
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-pack="Mango Mayhem" class="add-pack-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-lemon text-ink border-4 border-ink rounded-full px-gutter-lg py-gutter-md font-body text-label-lg uppercase comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add 12-Pack · $28</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Lime Lightning -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-lemon text-ink border-4 border-ink rounded-xl p-gutter-lg comic-shadow-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-md py-gutter-xs bg-electric-blue text-cream border-2 border-ink rounded-full font-label text-label-sm uppercase comic-shadow-xs">
+                    HIGH VOLTAGE
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-ink tabular-nums">12 OZ</span>
+                </div>
+
+                <div class="w-full aspect-[3/4] bg-cream border-4 border-ink rounded-lg overflow-hidden">
+                  <img src="./assets/img-4.png" alt="KABOOM Lime Lightning lemon and electric blue craft soda can with lime wedges" class="w-full h-full object-cover">
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Lime Lightning</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-ink">
+                    Zesty cold-pressed key lime meets crisp ginger root for an ice-cold citrus bolt.
+                  </p>
+                </header>
+              </div>
+
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-pack="Lime Lightning" class="add-pack-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-electric-blue text-cream border-4 border-ink rounded-full px-gutter-lg py-gutter-md font-body text-label-lg uppercase comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add 12-Pack · $28</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. NUTRITION CALLOUT WITH BIG NUMBERS -->
+      <section id="nutrition" class="bg-electric-blue halftone-light border-b-4 border-ink py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex px-gutter-md py-gutter-xs bg-lemon text-ink border-2 border-ink rounded-full font-label text-label-sm uppercase comic-shadow-xs">
+              THE GOOD STUFF
+            </span>
+            <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-cream text-balance">
+              All Fizz. Zero Crash.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- 0 Sugar -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-lemon text-ink border-4 border-ink rounded-xl p-gutter-xl comic-shadow-lg flex flex-col items-center text-center justify-center gap-gutter-sm">
+              <span data-design-text-token="display-xl" class="font-headline text-display-xl-mobile lg:text-display-xl text-ink tabular-nums">0g</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Sugar</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink">
+                Zero cane sugar, zero corn syrup, and zero artificial aftertaste.
+              </p>
+            </article>
+
+            <!-- 12 Calories -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-bubblegum text-ink border-4 border-ink rounded-xl p-gutter-xl comic-shadow-lg flex flex-col items-center text-center justify-center gap-gutter-sm">
+              <span data-design-text-token="display-xl" class="font-headline text-display-xl-mobile lg:text-display-xl text-ink tabular-nums">12</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Calories</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink">
+                Light, crisp, and sessionable per 12oz can from noon to midnight.
+              </p>
+            </article>
+
+            <!-- 100% Real Fruit -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-cream text-ink border-4 border-ink rounded-xl p-gutter-xl comic-shadow-lg flex flex-col items-center text-center justify-center gap-gutter-sm">
+              <span data-design-text-token="display-xl" class="font-headline text-display-xl-mobile lg:text-display-xl text-ink tabular-nums">100%</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink">Real Fizz</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink">
+                Cold-pressed fruit extracts, organic botanicals, and spring water.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FUN MASCOT STICKER ROW -->
+      <section class="bg-cream py-section border-b-4 border-ink">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-wider">FIZZ CREW COLLECTIBLES</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ink">
+                Free Stickers in Every Box
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              Slap them on your laptop, cooler, or skateboard. Every 12-pack ships with a die-cut mascot sheet.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <div class="bg-bubblegum border-4 border-ink rounded-xl p-gutter-md comic-shadow-lg -rotate-2 flex flex-col items-center gap-gutter-sm">
+              <div class="w-full aspect-square bg-cream border-4 border-ink rounded-lg overflow-hidden">
+                <img src="./assets/img-inline.png" alt="Captain Fizz soda can mascot sticker" class="w-full h-full object-cover">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">CAPTAIN FIZZ</span>
+            </div>
+
+            <div class="bg-lemon border-4 border-ink rounded-xl p-gutter-md comic-shadow-lg rotate-2 flex flex-col items-center gap-gutter-sm">
+              <div class="w-full aspect-square bg-cream border-4 border-ink rounded-lg overflow-hidden">
+                <img src="./assets/img-5.png" alt="Cherry Twins mascot sticker with star sunglasses" class="w-full h-full object-cover">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">CHERRY TWINS</span>
+            </div>
+
+            <div class="bg-tangerine border-4 border-ink rounded-xl p-gutter-md comic-shadow-lg -rotate-1 flex flex-col items-center gap-gutter-sm">
+              <div class="w-full aspect-square bg-cream border-4 border-ink rounded-lg overflow-hidden">
+                <img src="./assets/img-6.png" alt="Zesty Bolt citrus mascot sticker" class="w-full h-full object-cover">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink">ZESTY BOLT</span>
+            </div>
+
+            <div class="bg-electric-blue text-cream border-4 border-ink rounded-xl p-gutter-lg comic-shadow-lg rotate-1 flex flex-col items-center justify-center text-center gap-gutter-md">
+              <span class="material-symbols-outlined text-display-lg text-lemon" aria-hidden="true">auto_awesome</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-cream">Collect All 6</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-cream">
+                Limited-run holographic foils drop monthly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. MERCH TEASER -->
+      <section id="merch" class="bg-tangerine halftone-dark py-section border-b-4 border-ink">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-cream text-ink border-2 border-ink rounded-full font-label text-label-sm uppercase comic-shadow-xs">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">checkroom</span>
+              <span data-design-text-token="label-sm">CAPSULE 04 · IN STOCK</span>
+            </span>
+
+            <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-ink text-balance">
+              Wear the Boom
+            </h2>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink max-w-prose text-pretty">
+              Heavyweight 280gsm screen-printed tees, embroidered trucker caps, and insulated koozies built for loud weekends.
+            </p>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#flavors" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-electric-blue text-cream border-4 border-ink rounded-full px-gutter-xl py-gutter-md font-body text-label-lg uppercase tracking-wide comic-shadow-sm comic-shadow-sm-hover comic-shadow-sm-active transition-transform duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-lg">Shop Merch Drop</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-6">
+            <!-- COMPONENT: card-interactive -->
+            <a href="#merch" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="block bg-cream text-ink border-4 border-ink rounded-xl p-gutter-md comic-shadow-lg comic-shadow-lg-hover transition-transform duration-state-change ease-state-change">
+              <div class="w-full aspect-[4/3] rounded-lg border-4 border-ink overflow-hidden mb-gutter-md">
+                <img src="./assets/img-7.png" alt="KABOOM cream graphic t-shirt and electric blue cap merch bundle" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-md px-gutter-xs">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-ink">Boom Box Tee &amp; Cap</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">HEAVYWEIGHT COTTON</p>
+                </div>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-ink tabular-nums">$48</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-ink text-cream py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <span class="inline-flex self-start bg-lemon text-ink border-4 border-cream rounded-full px-gutter-lg py-gutter-xs font-headline text-headline-md">
+              <span data-design-text-token="headline-md">KABOOM!</span>
+            </span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-cream max-w-sm">
+              Bold craft soda made with real fruit, big fizz, and zero junk. Brewed in small batches in Portland, OR.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-lemon">EXPLORE</span>
+            <a href="#flavors" class="font-body text-body-md text-cream hover:text-lemon transition-colors">Flavor Lineup</a>
+            <a href="#no-junk" class="font-body text-body-md text-cream hover:text-lemon transition-colors">No Junk Promise</a>
+            <a href="#nutrition" class="font-body text-body-md text-cream hover:text-lemon transition-colors">Nutrition Facts</a>
+            <a href="#merch" class="font-body text-body-md text-cream hover:text-lemon transition-colors">Merch Drop</a>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-lemon">JOIN THE FIZZ CLUB</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-cream">
+              First dibs on secret flavors and sticker drops.
+            </p>
+            <form id="newsletter-form" class="flex items-center gap-gutter-sm">
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input id="newsletter-email" type="email" required placeholder="you@kaboomsoda.com" class="flex-1 min-w-0 bg-cream text-ink border-4 border-cream rounded-full px-gutter-md py-gutter-sm font-body text-body-md placeholder:text-light-on-surface-variant focus:outline-none focus:ring-2 focus:ring-lemon">
+              <button type="submit" class="inline-flex items-center justify-center bg-lemon text-ink border-4 border-lemon rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg uppercase cursor-pointer hover:bg-bubblegum hover:border-bubblegum transition-colors">
+                <span data-design-text-token="label-lg">Join</span>
+              </button>
+            </form>
+            <p id="newsletter-thanks" hidden class="font-label text-label-sm text-lemon uppercase">
+              BOOM! YOU ARE ON THE LIST.
+            </p>
+          </div>
+        </div>
+
+        <div class="border-t-2 border-light-on-surface-variant pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cream">© 2026 KABOOM BEVERAGE CO. ALL RIGHTS RESERVED.</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-lemon">0G SUGAR · 12 CALORIES · 100% BOOM</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var cartCount = 0;
+      var cartBadge = document.getElementById('cart-count');
+      var addButtons = document.querySelectorAll('.add-pack-btn');
+
+      addButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          cartCount += 1;
+          if (cartBadge) {
+            cartBadge.querySelector('span').textContent = String(cartCount);
+          }
+          var labelSpan = btn.querySelector('span[data-design-text-token="label-lg"]');
+          if (labelSpan) {
+            var original = labelSpan.textContent;
+            labelSpan.textContent = 'Added!';
+            setTimeout(function () {
+              labelSpan.textContent = original;
+            }, 900);
+          }
+        });
+      });
+
+      var form = document.getElementById('newsletter-form');
+      var thanks = document.getElementById('newsletter-thanks');
+      if (form && thanks) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          thanks.hidden = false;
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

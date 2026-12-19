@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORGE &amp; FLAME — Modern Blacksmith &amp; Metal Design Studio</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .forged-texture {
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(242, 100, 17, 0.08), transparent 45%),
+        repeating-linear-gradient(
+          90deg,
+          rgba(230, 226, 222, 0.015) 0px,
+          rgba(230, 226, 222, 0.015) 1px,
+          transparent 1px,
+          transparent 4px
+        );
+    }
+    .molten-accent {
+      box-shadow: 0 0 28px rgba(242, 100, 17, 0.28);
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-ember selection:text-on-ember forged-texture min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-surface/95 border-b border-dark-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <a href="#" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember rounded-sm">
+        <span class="material-symbols-outlined text-ember text-headline-md" aria-hidden="true">local_fire_department</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface tracking-widest uppercase">FORGE &amp; FLAME</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#work" class="font-label text-label-md text-steel-gray uppercase tracking-wider hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Work</span>
+        </a>
+        <a href="#process" class="font-label text-label-md text-steel-gray uppercase tracking-wider hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Process</span>
+        </a>
+        <a href="#story" class="font-label text-label-md text-steel-gray uppercase tracking-wider hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Workshop</span>
+        </a>
+        <a href="#materials" class="font-label text-label-md text-steel-gray uppercase tracking-wider hover:text-dark-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Materials</span>
+        </a>
+      </nav>
+
+      <a href="#commission" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant px-gutter-md py-gutter-sm rounded-sm font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:border-ember hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember">
+        <span data-design-text-token="label-md">Commission</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative border-b border-dark-outline-variant overflow-hidden">
+      <div class="relative min-h-[560px] md:min-h-[640px] flex items-center">
+        <img src="./assets/img-1.png" alt="Glowing red-hot steel bar being forged on an iron anvil with flying orange sparks" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/35" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-transparent to-dark-surface/40" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-[1200px] w-full mx-auto px-gutter-md md:px-page-margin py-section">
+          <div class="max-w-xl flex flex-col items-start gap-gutter-lg">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-molten-glow uppercase tracking-widest">
+              Portland Metal Design Studio
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+              Made in fire
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose">
+              Architectural ironwork, hand-forged culinary blades, and custom lighting shaped over coal and anvil.
+            </p>
+
+            <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="#commission" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-ember text-on-ember px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-molten-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-molten-glow molten-accent">
+                <span data-design-text-token="label-lg">Commission a piece</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section id="work" class="py-section border-b border-dark-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-widest">Selected Works</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface">
+              Forged pieces
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-steel-gray max-w-md">
+            Each commission is drawn, punched, and finished by hand for residential and architectural spaces.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Portfolio 1: Railings -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full bg-dark-surface-container-high overflow-hidden">
+              <img src="./assets/img-2.png" alt="Custom hand-forged blackened wrought iron staircase railings with bronze collar joints" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Hawthorne Balustrade</h3>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase">Railings</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Hot-punched wrought iron bars joined with hand-peened bronze collars and sealed in hot beeswax.
+              </p>
+            </div>
+          </article>
+
+          <!-- Portfolio 2: Knives -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full bg-dark-surface-container-high overflow-hidden">
+              <img src="./assets/img-3.png" alt="Hand-forged high-carbon chef knife resting on dark slate and oiled oak" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">210mm Hearth Gyuto</h3>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase">Knives</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Clay-tempered 1095 high-carbon blade with raw kurouchi forge scale and charred white oak grip.
+              </p>
+            </div>
+          </article>
+
+          <!-- Portfolio 3: Light Fixtures -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full bg-dark-surface-container-high overflow-hidden">
+              <img src="./assets/img-4.png" alt="Bespoke forged blackened steel and brushed bronze pendant light fixture" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Foundry Pendant No. 04</h3>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase">Light Fixtures</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Hammer-dished steel shade paired with a turned architectural bronze socket and warm filament glow.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Strip -->
+    <section id="process" class="py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-widest">Craft Discipline</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">
+            Four stages from bar stock to finish
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-ember text-headline-md" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-steel-gray">2,100°F</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Forge</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Soaking raw iron and carbon steel in our coal hearth until incandescent orange.
+              </p>
+            </div>
+          </div>
+
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-ember text-headline-md" aria-hidden="true">hardware</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-steel-gray">350 LB ANVIL</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Hammer</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Drawing tapers, punching tenons, and shaping curves with cross-peen and power hammers.
+              </p>
+            </div>
+          </div>
+
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-ember text-headline-md" aria-hidden="true">thermostat</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-steel-gray">61 HRC</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Temper</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Controlled oil quenching and dual thermal cycles to lock in fine grain and resilience.
+              </p>
+            </div>
+          </div>
+
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-ember text-headline-md" aria-hidden="true">auto_fix_high</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-steel-gray">BEESWAX</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Finish</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                Wire-brushed scale, hot oil blackening, and hand-rubbed bronze patinas built to age.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshop Story with Portrait -->
+    <section id="story" class="py-section border-b border-dark-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5">
+          <figure class="bg-dark-surface-container border border-dark-outline-variant rounded-sm overflow-hidden">
+            <div class="aspect-[3/4] w-full bg-dark-surface-container-high overflow-hidden">
+              <img src="./assets/img-5.png" alt="Master blacksmith Elias Vance standing beside a glowing coal forge in a dark canvas apron" class="w-full h-full object-cover object-top">
+            </div>
+            <figcaption class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Elias Vance — Master Smith</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-steel-gray">EST. 2016</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-widest">The Workshop</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface text-balance">
+              Built to outlast the building
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md max-w-prose">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+              Founded in a former machine shop on Portland&#39;s industrial eastside, FORGE &amp; FLAME pairs traditional mortise-and-tenon blacksmithing with clean architectural geometry. We work directly with architects, chefs, and homeowners who value weight, honesty, and visible hammer marks.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-steel-gray text-pretty">
+              Every railing, sconce, and blade leaves our shop stamped with the year it was forged. No hollow tubing, no synthetic coatings—only solid bar stock shaped by heat and hand.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">10 yrs</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-steel-gray uppercase">In the foundry</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">340+</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-steel-gray uppercase">Custom pieces</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">3</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-steel-gray uppercase">Core alloys</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials List -->
+    <section id="materials" class="py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-widest">Raw Stock</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">
+              Materials we work
+            </h2>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-steel-gray uppercase">Solid bar &amp; plate only</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Iron</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-ember uppercase">Wrought &amp; A36</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Fibrous reclaimed wrought iron and hot-rolled mild bar for gates, railings, and heavy brackets. Takes a deep matte graphite patina.
+            </p>
+          </div>
+
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Bronze</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-ember uppercase">Alloy C38500</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Warm architectural bronze forged and turned for collar joints, door pulls, and light fixtures that deepen to rich umber over time.
+            </p>
+          </div>
+
+          <div class="h-full bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Steel</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-ember uppercase">1095 High-Carbon</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-balance">
+              Fine-grained tool and blade steel differentially clay-tempered for keen edge retention, spring tension, and organic hamon lines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commission Form Card -->
+    <section id="commission" class="py-section">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-widest">Custom Orders</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface text-balance">
+            Commission a piece
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose">
+            Tell us what you are building, approximate dimensions, and preferred alloy. We review shop drawings and reply within two business days.
+          </p>
+          <div class="pt-gutter-sm flex flex-col gap-gutter-xs border-t border-dark-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Current shop lead time: 6–8 weeks</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-steel-gray">Architectural site measurements available in the Pacific Northwest.</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-container border border-dark-outline-variant rounded-sm p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+            <form id="commission-form" class="flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant uppercase tracking-wider">Full name</span>
+                  <input type="text" name="name" required placeholder="e.g. Clara Vance" class="w-full bg-dark-surface-container-lowest text-dark-on-surface placeholder-steel-gray border border-dark-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md transition-colors duration-state-change focus:border-ember focus:ring-1 focus:ring-ember focus:outline-none">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant uppercase tracking-wider">Email address</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-steel-gray absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+                    <input type="email" name="email" required placeholder="clara@studio-arch.com" inputmode="email" class="w-full bg-dark-surface-container-lowest text-dark-on-surface placeholder-steel-gray border border-dark-outline-variant rounded-sm pl-10 pr-gutter-md py-gutter-sm font-body text-body-md transition-colors duration-state-change focus:border-ember focus:ring-1 focus:ring-ember focus:outline-none">
+                  </div>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant uppercase tracking-wider">Piece category</span>
+                <select name="category" class="w-full bg-dark-surface-container-lowest text-dark-on-surface border border-dark-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md transition-colors duration-state-change focus:border-ember focus:ring-1 focus:ring-ember focus:outline-none">
+                  <option value="railings">Architectural Railings &amp; Gates</option>
+                  <option value="knives">Hand-Forged Culinary Knives</option>
+                  <option value="lighting">Custom Light Fixtures</option>
+                  <option value="hardware">Bronze &amp; Iron Hardware</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant uppercase tracking-wider">Dimensions &amp; project notes</span>
+                <textarea name="notes" rows="4" placeholder="Share rough dimensions, preferred metal (iron, bronze, steel), and target completion window." class="w-full bg-dark-surface-container-lowest text-dark-on-surface placeholder-steel-gray border border-dark-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md transition-colors duration-state-change focus:border-ember focus:ring-1 focus:ring-ember focus:outline-none"></textarea>
+              </label>
+
+              <footer class="pt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md border-t border-dark-outline-variant">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm bg-ember text-on-ember px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-molten-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-molten-glow">
+                  <span data-design-text-token="label-lg">Send commission inquiry</span>
+                </button>
+                <span id="commission-status" data-design-text-token="label-sm" class="font-label text-label-sm text-molten-glow" hidden>
+                  Inquiry logged — Elias will reply within 2 shop days.
+                </span>
+              </footer>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Visiting Hours -->
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant py-section">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-ember" aria-hidden="true">local_fire_department</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface tracking-widest uppercase">FORGE &amp; FLAME</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-steel-gray">
+          418 SE Water Ave, Bay 3<br>
+          Portland, OR 97214
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-wider">Visiting Hours</span>
+        <dl class="flex flex-col gap-gutter-xs font-label text-label-md text-dark-on-surface-variant tabular-nums">
+          <div class="flex justify-between max-w-xs">
+            <dt>Tue – Fri</dt>
+            <dd>10:00 – 17:00</dd>
+          </div>
+          <div class="flex justify-between max-w-xs">
+            <dt>Saturday</dt>
+            <dd>11:00 – 15:00</dd>
+          </div>
+          <div class="flex justify-between max-w-xs text-steel-gray">
+            <dt>Sun – Mon</dt>
+            <dd>By appointment</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-ember uppercase tracking-wider">Shop Desk</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+          studio@forgeandflame.co<br>
+          (503) 555-0194
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('commission-form');
+      var status = document.getElementById('commission-status');
+      if (form && status) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          status.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

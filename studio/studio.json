@@ -778,6 +778,46 @@
       "thumb": "studio/wildgrain/thumb.jpg",
       "url": "studio/wildgrain/index.html",
       "categoryId": "nature"
+    },
+    {
+      "slug": "forge-flame",
+      "name": "Forge & Flame",
+      "product": "FORGE & FLAME",
+      "category": "Craft & Tactile",
+      "designFamily": "Paper & Craft",
+      "tagline": "Blacksmith and metal design studio — molten anvil hero, forged portfolio grid, process strip and a commission form in charcoal and ember.",
+      "fonts": "Zilla Slab · Varta · Spline Sans Mono",
+      "palette": [
+        "#FDF8F5",
+        "#9F3D00",
+        "#944A26",
+        "#FE9E73",
+        "#1C1B19",
+        "#005CAD"
+      ],
+      "thumb": "studio/forge-flame/thumb.jpg",
+      "url": "studio/forge-flame/index.html",
+      "categoryId": "craft"
+    },
+    {
+      "slug": "kaboom",
+      "name": "Kaboom Soda",
+      "product": "KABOOM",
+      "category": "Bold & Graphic",
+      "designFamily": "Bold Poster",
+      "tagline": "Craft soda pop-art homepage — bursting can hero, flavour lineup, a no-junk promise and big nutrition numbers in pink, tangerine and electric blue.",
+      "fonts": "Kavoon · Truculenta · Reddit Mono",
+      "palette": [
+        "#FFFDF5",
+        "#B40066",
+        "#0057FF",
+        "#FF7A00",
+        "#1C1B1F",
+        "#FF4FA3"
+      ],
+      "thumb": "studio/kaboom/thumb.jpg",
+      "url": "studio/kaboom/index.html",
+      "categoryId": "bold"
     }
   ]
 }
