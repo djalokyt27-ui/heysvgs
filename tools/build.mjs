@@ -382,7 +382,7 @@ const openapi = {
     '/blocks/blocks.css': { get: { operationId: 'getBlocksCss', summary: 'Blocks stylesheet (theme-aware via --k-* tokens, data-btn, data-pattern, data-type)', responses: { '200': { description: 'CSS', content: { 'text/css': {} } } } } },
     '/docs/HACKATHON-KIT.md': { get: { operationId: 'getHackathonKit', summary: 'Hackathon playbook (markdown): 10-step path, judging rubric map, copy formulas, timeline, templates', responses: { '200': { description: 'Markdown', content: { 'text/markdown': {} } } } } },
     '/models3d/{id}.glb': { get: { operationId: 'getModel3dFile', summary: 'glTF 2.0 binary 3D model', parameters: [{ name: 'id', in: 'path', required: true, schema: { type: 'string' } }], responses: { '200': { description: 'GLB', content: { 'model/gltf-binary': {} } } } } },
-    '/heysvgs-pack.zip': { get: { operationId: 'downloadPack', summary: 'Complete downloadable pack (SVGs, themes, 3D models, docs, fonts, runtime, gallery)', responses: { '200': { description: 'ZIP archive', content: { 'application/zip': {} } } } } },
+    '/heysvgs-pack.zip': { get: { operationId: 'downloadPack', summary: 'Complete downloadable pack (SVGs, themes, 3D models, docs, fonts, runtime, gallery) - served directly by tools/serve.mjs, redirected to the GitHub release asset on the deployed Worker', responses: { '200': { description: 'ZIP archive', content: { 'application/zip': {} } }, '302': { description: 'Redirect to the GitHub release asset' } } } },
   },
   components: {
     schemas: {

@@ -3,8 +3,12 @@
 //   • GET  /api, /api.json  → unified catalog (CORS enabled, cached)
 //   • POST /mcp             → MCP server (JSON-RPC 2.0 over HTTP, CORS enabled)
 //   • GET  /mcp             → MCP endpoint info
+//   • GET  /heysvgs-pack.zip → 302 redirect to the GitHub release asset (keeps the
+//                             Worker asset bundle small; the pack is hosted on the repo)
 // Deploy: wrangler deploy   (see wrangler.jsonc — assets directory ./dist)
 import { createMcpHandler } from '../runtime/mcp-core.mjs';
+
+const PACK_RELEASE_URL = 'https://github.com/djalokyt27-ui/heysvgs/releases/latest/download/heysvgs-pack.zip';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -82,6 +86,9 @@ export default {
     const pathname = url.pathname;
 
     if (pathname === '/mcp' || pathname === '/mcp/') return handleMcp(request, env, url);
+
+    // The toolkit pack lives on the GitHub release, not in the Worker assets.
+    if (pathname === '/heysvgs-pack.zip') return Response.redirect(PACK_RELEASE_URL, 302);
 
     if (pathname === '/api' || pathname === '/api.json') {
       if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });

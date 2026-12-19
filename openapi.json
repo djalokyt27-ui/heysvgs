@@ -368,13 +368,16 @@
     "/heysvgs-pack.zip": {
       "get": {
         "operationId": "downloadPack",
-        "summary": "Complete downloadable pack (SVGs, themes, 3D models, docs, fonts, runtime, gallery)",
+        "summary": "Complete downloadable pack (SVGs, themes, 3D models, docs, fonts, runtime, gallery) - served directly by tools/serve.mjs, redirected to the GitHub release asset on the deployed Worker",
         "responses": {
           "200": {
             "description": "ZIP archive",
             "content": {
               "application/zip": {}
             }
+          },
+          "302": {
+            "description": "Redirect to the GitHub release asset"
           }
         }
       }

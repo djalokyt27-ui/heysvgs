@@ -10,7 +10,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const ITEMS = [
   'index.html', 'site.css', 'site.js', 'catalog.js', 'fonts.html', 'fonts.css', 'fonts.js', 'svgs.html', 'ui-components.html', 'ui-components', 'fonts', 'favicon.svg', 'svg', 'preview', 'styles', 'themes', 'studio', 'blocks', 'models3d', 'docs', 'assets', 'runtime',
-  'api.json', 'ui-components.json', 'ui-themes.json', 'models-3d.json', 'openapi.json', 'heysvgs-pack.zip', 'mcp.example.json',
+  'api.json', 'ui-components.json', 'ui-themes.json', 'models-3d.json', 'openapi.json', 'mcp.example.json',
+  // heysvgs-pack.zip is intentionally NOT staged: the deployed Worker redirects
+  // /heysvgs-pack.zip to the GitHub release asset instead of serving the bytes.
   'robots.txt', 'sitemap.xml', '404.html',
   'README.md', 'AGENTS.md', 'llms.txt', 'LICENSE',
 ];
