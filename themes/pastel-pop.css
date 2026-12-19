@@ -1,0 +1,33 @@
+/* Pastel pop — pastel-pop (HeySVGs UI theme)
+   Live demo: styles/pastel-pop.html · Agent brief: docs/styles/pastel-pop.md
+   Signature: Bricolage Grotesque / Fredoka / Space Mono · buttons: sticker · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pastel-pop" data-btn="sticker" data-pattern="stripes" data-type="bricolage-grotesque" on <body>. */
+[data-style="pastel-pop"] {
+  --k-bg: #FFF6FB;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B1240;
+  --k-accent: #EC4899;
+  --k-accent-2: #8B5CF6;
+  --k-radius: 20px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #75527C;
+  --k-accent-3: #22D3EE;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3B1240;
+  --k-field-bg: #fffcfe;
+  --k-line: #e0d2dd;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(236,72,153,0.13);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EC489959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

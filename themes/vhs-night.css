@@ -1,0 +1,33 @@
+/* VHS Night — vhs-night (HeySVGs UI theme)
+   Live demo: styles/vhs-night.html · Agent brief: docs/styles/vhs-night.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="vhs-night" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="vhs-night"] {
+  --k-bg: #140B22;
+  --k-surface: #201233;
+  --k-ink: #FFF3FB;
+  --k-accent: #FF4FD8;
+  --k-accent-2: #22D3EE;
+  --k-radius: 10px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #afa4b1;
+  --k-accent-3: #FDE047;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #201233;
+  --k-card-fg: #FFF3FB;
+  --k-field-bg: #302341;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF4FD859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

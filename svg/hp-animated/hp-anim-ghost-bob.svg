@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-ghost-bob-title hp-anim-ghost-bob-desc" data-hackpack="2.0.0" data-asset="animated/ghost-bob" data-svg="hp-anim-ghost-bob" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-ghost-bob-title">Ghost bob — Hackpack animated SVG</title>
+  <desc id="hp-anim-ghost-bob-desc">A friendly white ghost floating up and down, waving its arms, with twinkling stars around it. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-ghost-bob-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-lilac, #CFC5FF)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="hp-anim-ghost-bob-ghost" data-layer="ghost">
+        <animateTransform attributeName="transform" type="translate" values="0 4;0 -12;0 4" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+        <g id="hp-anim-ghost-bob-arms" data-layer="arms">
+          <path d="M56 112c-18-4-26-16-24-28" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="22" stroke-linecap="round"/>
+          <path d="M56 112c-18-4-26-16-24-28" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="13" stroke-linecap="round"/>
+          <g><animateTransform attributeName="transform" type="rotate" values="-6 144 112;10 144 112;-6 144 112" dur="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+            <path d="M144 112c18-4 26-16 24-28" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="22" stroke-linecap="round"/>
+            <path d="M144 112c18-4 26-16 24-28" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="13" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g id="hp-anim-ghost-bob-body" data-layer="body">
+          <path d="M100 42c34 0 56 24 56 60v60l-14-10-14 10-14-10-14 10-14-10-14 10-14-10-14 10v-60c0-36 22-60 56-60Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M62 68c8-10 20-16 34-16" fill="none" stroke="var(--hp-lilac, #CFC5FF)" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+        </g>
+        <g id="hp-anim-ghost-bob-face" data-layer="face">
+          <g><g><ellipse cx="82" cy="104" rx="8" ry="9.2" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.82;0.86;0.9;1" dur="4.6s" repeatCount="indefinite"/></ellipse><circle cx="84.72" cy="101.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g></g><g><g><ellipse cx="118" cy="104" rx="8" ry="9.2" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.82;0.86;0.9;1" dur="4.6s" repeatCount="indefinite"/></ellipse><circle cx="120.72" cy="101.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g></g>
+          <ellipse cx="64" cy="122" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="136" cy="122" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+          <path d="M88 124c6 13 18 13 24 0Z" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M94 131c4 5 10 5 14 0" fill="var(--hp-pink, #FF9ECF)"/>
+        </g>
+      </g>
+      <g id="hp-anim-ghost-bob-sparkles" data-layer="sparkles">
+        <path d="M0 -9 L2.34 -2.34 L9 0 L2.34 2.34 L0 9 L-2.34 2.34 L-9 0 L-2.34 -2.34 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(164 52) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/>
+        <path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(36 66) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin=".5s" repeatCount="indefinite"/>
+        <path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(168 150) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin=".9s" repeatCount="indefinite"/>
+      </g>
+</svg>

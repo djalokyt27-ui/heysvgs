@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-upload-title hp-icon-upload-desc" data-hackpack="2.0.0" data-asset="icons/upload" data-svg="hp-icon-upload" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-upload-title">Upload — Hackpack icon</title>
+  <desc id="hp-icon-upload-desc">An upward arrow leaving a tray for uploads and submissions. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-upload-arrow" data-layer="arrow"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/></g>
+      <g id="hp-icon-upload-tray" data-layer="tray"><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></g>
+</svg>

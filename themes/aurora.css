@@ -1,0 +1,15 @@
+/* Aurora dark SaaS — aurora (HeySVGs UI theme)
+   Live demo: styles/aurora.html · Agent brief: docs/styles/aurora.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: bevel · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="aurora" data-btn="bevel" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="aurora"] {
+  --k-bg: #070912;
+  --k-surface: #0E1322;
+  --k-ink: #E8ECFF;
+  --k-accent: #7C5CFF;
+  --k-accent-2: #22D3EE;
+  --k-radius: 16px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

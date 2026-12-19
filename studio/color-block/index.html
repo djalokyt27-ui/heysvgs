@@ -1,0 +1,379 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COLOR BLOCK — Independent Graphic Design &amp; Branding Studio</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes cb-spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes cb-marquee {
+      from { transform: translateX(0%); }
+      to { transform: translateX(-50%); }
+    }
+    .cb-star-spin {
+      animation: cb-spin 12s linear infinite;
+    }
+    .cb-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: cb-marquee 18s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cb-star-spin, .cb-marquee-track {
+        animation: none;
+      }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-off-white text-ink-black antialiased selection:bg-sunflower-yellow selection:text-ink-black">
+  <div class="min-h-[1024px] w-full bg-off-white text-ink-black border-x-4 border-ink-black" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- TOP NAVIGATION BAR -->
+    <header class="w-full border-b-4 border-ink-black bg-off-white grid grid-cols-12 items-stretch">
+      <a href="#top" class="col-span-6 lg:col-span-4 px-gutter-lg py-gutter-sm border-r-4 border-ink-black flex items-center gap-gutter-sm bg-ink-black text-on-ink-black hover:bg-cobalt-blue hover:text-on-cobalt-blue transition-colors duration-state-change ease-state-change">
+        <span class="inline-block w-4 h-4 bg-signal-red border-2 border-off-white shrink-0" aria-hidden="true"></span>
+        <span class="font-display text-title-lg uppercase tracking-tight" data-design-text-token="title-lg">COLOR BLOCK</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:grid lg:col-span-6 grid-cols-4 border-r-4 border-ink-black">
+        <a href="#work" class="px-gutter-md py-gutter-sm border-r-4 border-ink-black flex items-center justify-center font-label text-label-lg uppercase hover:bg-sunflower-yellow hover:text-on-sunflower-yellow transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">WORK</span>
+        </a>
+        <a href="#disciplines" class="px-gutter-md py-gutter-sm border-r-4 border-ink-black flex items-center justify-center font-label text-label-lg uppercase hover:bg-signal-red hover:text-on-signal-red transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">DISCIPLINES</span>
+        </a>
+        <a href="#studio" class="px-gutter-md py-gutter-sm border-r-4 border-ink-black flex items-center justify-center font-label text-label-lg uppercase hover:bg-cobalt-blue hover:text-on-cobalt-blue transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">STUDIO</span>
+        </a>
+        <a href="#contact" class="px-gutter-md py-gutter-sm flex items-center justify-center font-label text-label-lg uppercase hover:bg-ink-black hover:text-on-ink-black transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">CONTACT</span>
+        </a>
+      </nav>
+
+      <div class="col-span-6 lg:col-span-2 flex items-stretch">
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full h-full inline-flex items-center justify-center bg-sunflower-yellow text-on-sunflower-yellow rounded-none px-gutter-md py-gutter-sm uppercase transition-colors duration-state-change ease-state-change hover:bg-cobalt-blue hover:text-on-cobalt-blue focus-visible:outline focus-visible:outline-4 focus-visible:outline-ink-black">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">NEW BRIEF</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO: STACKED 140PX GROTESQUE POSTER HEADLINE ACROSS COLOR-BLOCKED COLUMNS -->
+      <section aria-label="Studio Statement" class="w-full border-b-4 border-ink-black">
+        <!-- ROW 1: WE MAKE + ROTATING ASTERISK -->
+        <div class="grid grid-cols-12 border-b-4 border-ink-black">
+          <div class="col-span-12 lg:col-span-9 bg-off-white text-on-off-white px-gutter-lg py-gutter-md border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex items-center">
+            <h1 class="font-display text-display-poster-mobile lg:text-display-poster uppercase" data-design-text-token="display-poster">
+              WE MAKE
+            </h1>
+          </div>
+          <div class="col-span-12 lg:col-span-3 bg-sunflower-yellow text-on-sunflower-yellow p-gutter-lg flex flex-col justify-between items-start lg:items-center gap-gutter-sm">
+            <div class="w-full flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">IND. STUDIO</span>
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">EST. 2019</span>
+            </div>
+            <svg class="w-28 h-28 cb-star-spin" viewBox="0 0 120 120" fill="none" aria-label="Rotating studio asterisk mark">
+              <g style="transform-box: fill-box; transform-origin: center;">
+                <rect x="52" y="4" width="16" height="112" fill="#111111"></rect>
+                <rect x="4" y="52" width="112" height="16" fill="#111111"></rect>
+                <rect x="52" y="4" width="16" height="112" transform="rotate(45 60 60)" fill="#111111"></rect>
+                <rect x="52" y="4" width="16" height="112" transform="rotate(-45 60 60)" fill="#111111"></rect>
+              </g>
+            </svg>
+            <span class="font-label text-label-sm uppercase self-end" data-design-text-token="label-sm">00 / MANIFESTO</span>
+          </div>
+        </div>
+
+        <!-- ROW 2: BRANDS IN SIGNAL RED + STUDIO META IN COBALT BLUE -->
+        <div class="grid grid-cols-12 border-b-4 border-ink-black">
+          <div class="col-span-12 lg:col-span-4 bg-cobalt-blue text-on-cobalt-blue p-gutter-lg border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex flex-col justify-between gap-gutter-md">
+            <span class="font-label text-label-lg uppercase border-2 border-off-white px-gutter-xs py-1 self-start" data-design-text-token="label-lg">ZÜRICH — NYC — TYO</span>
+            <p class="font-body text-body-lg text-pretty max-w-prose" data-design-text-token="body-lg">
+              Independent graphic design and branding practice building loud, unmistakable visual systems for culture and commerce.
+            </p>
+          </div>
+          <div class="col-span-12 lg:col-span-8 bg-signal-red text-on-signal-red px-gutter-lg py-gutter-md flex items-center justify-end">
+            <span class="font-display text-display-poster-mobile lg:text-display-poster uppercase" data-design-text-token="display-poster">
+              BRANDS
+            </span>
+          </div>
+        </div>
+
+        <!-- ROW 3: IMPOSSIBLE IN COBALT BLUE + INDEX BLOCK IN INK BLACK -->
+        <div class="grid grid-cols-12 border-b-4 border-ink-black">
+          <div class="col-span-12 lg:col-span-10 bg-cobalt-blue text-on-cobalt-blue px-gutter-lg py-gutter-md border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex items-center">
+            <span class="font-display text-display-poster-mobile lg:text-display-poster uppercase" data-design-text-token="display-poster">
+              IMPOSSIBLE
+            </span>
+          </div>
+          <div class="col-span-12 lg:col-span-2 bg-ink-black text-on-ink-black p-gutter-lg flex flex-col justify-between items-start">
+            <span class="font-label text-label-sm uppercase text-sunflower-yellow" data-design-text-token="label-sm">ACTIVE ARCHIVE</span>
+            <span class="font-display text-display-index-mobile lg:text-display-index tabular-nums" data-design-text-token="display-index">48</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">LAUNCHED SYSTEMS</span>
+          </div>
+        </div>
+
+        <!-- ROW 4: TO IGNORE IN SUNFLOWER YELLOW + OVERSIZED OUTLINED CTA -->
+        <div class="grid grid-cols-12">
+          <div class="col-span-12 lg:col-span-8 bg-sunflower-yellow text-on-sunflower-yellow px-gutter-lg py-gutter-md border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex items-center">
+            <span class="font-display text-display-poster-mobile lg:text-display-poster uppercase" data-design-text-token="display-poster">
+              TO IGNORE
+            </span>
+          </div>
+          <div class="col-span-12 lg:col-span-4 bg-off-white text-on-off-white p-gutter-lg flex flex-col justify-center gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Q1 / Q2 BOOKINGS OPEN</span>
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-between gap-gutter-md bg-off-white text-ink-black border-4 border-ink-black rounded-none px-gutter-lg py-gutter-md uppercase transition-colors duration-state-change ease-state-change hover:bg-ink-black hover:text-sunflower-yellow focus-visible:outline focus-visible:outline-4 focus-visible:outline-ink-black">
+              <span class="font-headline text-title-lg uppercase" data-design-text-token="title-lg">START A PROJECT</span>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE STRIP -->
+      <section aria-label="Studio Disciplines Marquee" class="w-full bg-ink-black text-sunflower-yellow border-b-4 border-ink-black py-gutter-sm overflow-hidden">
+        <div class="cb-marquee-track">
+          <div class="flex items-center gap-gutter-lg pr-gutter-lg whitespace-nowrap">
+            <span class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">STRATEGY / IDENTITY / PACKAGING / TYPE</span>
+            <span class="font-headline text-headline-md text-signal-red" aria-hidden="true">*</span>
+            <span class="font-headline text-headline-md uppercase text-off-white" data-design-text-token="headline-md">STRATEGY / IDENTITY / PACKAGING / TYPE</span>
+            <span class="font-headline text-headline-md text-cobalt-blue" aria-hidden="true">*</span>
+            <span class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">STRATEGY / IDENTITY / PACKAGING / TYPE</span>
+            <span class="font-headline text-headline-md text-signal-red" aria-hidden="true">*</span>
+          </div>
+          <div class="flex items-center gap-gutter-lg pr-gutter-lg whitespace-nowrap" aria-hidden="true">
+            <span class="font-headline text-headline-md uppercase">STRATEGY / IDENTITY / PACKAGING / TYPE</span>
+            <span class="font-headline text-headline-md text-signal-red">*</span>
+            <span class="font-headline text-headline-md uppercase text-off-white">STRATEGY / IDENTITY / PACKAGING / TYPE</span>
+            <span class="font-headline text-headline-md text-cobalt-blue">*</span>
+            <span class="font-headline text-headline-md uppercase">STRATEGY / IDENTITY / PACKAGING / TYPE</span>
+            <span class="font-headline text-headline-md text-signal-red">*</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODULAR BENTO PROJECT GRID -->
+      <section id="work" class="w-full border-b-4 border-ink-black">
+        <!-- SECTION HEADER BAR -->
+        <div class="grid grid-cols-12 border-b-4 border-ink-black bg-off-white">
+          <div class="col-span-12 lg:col-span-8 px-gutter-lg py-gutter-md border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex items-center justify-between">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase" data-design-text-token="headline-lg">SELECTED WORK</h2>
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">2024—2026</span>
+          </div>
+          <div class="col-span-12 lg:col-span-4 px-gutter-lg py-gutter-md bg-signal-red text-on-signal-red flex items-center justify-between">
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">04 FEATURED SYSTEMS</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">south_east</span>
+          </div>
+        </div>
+
+        <!-- BENTO ROW 1: 01 KINETIC PRESS (7 COLS) + 02 MONOLITH ROASTERS (5 COLS) -->
+        <div class="grid grid-cols-12 border-b-4 border-ink-black items-stretch">
+          <!-- TILE 01: COBALT BLUE -->
+          <div class="col-span-12 lg:col-span-7 border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="filled" class="w-full bg-cobalt-blue text-on-cobalt-blue rounded-none p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-display text-display-index-mobile lg:text-display-index leading-none tabular-nums" data-design-text-token="display-index">01</span>
+                <span class="font-label text-label-sm uppercase border-2 border-off-white px-gutter-xs py-1" data-design-text-token="label-sm">IDENTITY / EDITORIAL</span>
+              </header>
+
+              <!-- FLAT GEOMETRIC POSTER GRAPHIC -->
+              <div class="w-full border-4 border-ink-black bg-off-white p-gutter-lg flex items-center justify-between gap-gutter-md">
+                <svg class="w-36 h-36 shrink-0" viewBox="0 0 144 144" fill="none" aria-hidden="true">
+                  <rect width="144" height="144" fill="#111111"></rect>
+                  <rect x="12" y="12" width="56" height="56" fill="#FF3D2E"></rect>
+                  <rect x="76" y="12" width="56" height="120" fill="#FFC93C"></rect>
+                  <polygon points="12,132 12,76 68,132" fill="#1F3BFF"></polygon>
+                </svg>
+                <div class="flex flex-col gap-gutter-xs text-ink-black">
+                  <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">MONOGRAPH SERIES</span>
+                  <span class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">12 VOLUMES</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Swiss grid architecture &amp; custom display cut.</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase" data-design-text-token="headline-lg">KINETIC PRESS</h3>
+                <p class="font-body text-body-lg max-w-prose" data-design-text-token="body-lg">
+                  Complete visual identity, rigid book-jacket system, and exhibition poster series for an independent architecture publisher.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- TILE 02: SUNFLOWER YELLOW -->
+          <div class="col-span-12 lg:col-span-5 flex">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-sunflower-yellow text-on-sunflower-yellow rounded-none flex flex-col justify-between">
+              <header class="p-gutter-xl flex items-start justify-between gap-gutter-sm">
+                <span class="font-display text-display-index-mobile lg:text-display-index leading-none tabular-nums" data-design-text-token="display-index">02</span>
+                <span class="font-label text-label-sm uppercase bg-ink-black text-on-ink-black px-gutter-xs py-1" data-design-text-token="label-sm">PACKAGING</span>
+              </header>
+
+              <div class="px-gutter-xl pb-gutter-lg flex flex-col gap-gutter-md">
+                <svg class="w-full h-32 border-4 border-ink-black bg-ink-black" viewBox="0 0 400 128" fill="none" aria-hidden="true">
+                  <rect x="0" y="0" width="133" height="128" fill="#FF3D2E"></rect>
+                  <rect x="133" y="0" width="134" height="128" fill="#F6F1E6"></rect>
+                  <rect x="267" y="0" width="133" height="128" fill="#1F3BFF"></rect>
+                  <circle cx="200" cy="64" r="36" fill="#111111"></circle>
+                </svg>
+                <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase" data-design-text-token="headline-lg">MONOLITH ROASTERS</h3>
+                <p class="font-body text-body-lg" data-design-text-token="body-lg">
+                  Primary-ink steel canisters and modular stencil typography built to dominate crowded retail shelves.
+                </p>
+              </div>
+
+              <footer class="border-t-4 border-ink-black px-gutter-xl py-gutter-md flex items-center justify-between bg-off-white text-ink-black hover:bg-ink-black hover:text-sunflower-yellow transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">VIEW CASE STUDY</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+
+        <!-- BENTO ROW 2: 03 SUBWAY AUDIO (5 COLS) + 04 TYPE FOUNDRY 09 (7 COLS) -->
+        <div class="grid grid-cols-12 items-stretch">
+          <!-- TILE 03: SIGNAL RED -->
+          <div class="col-span-12 lg:col-span-5 border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black flex">
+            <!-- COMPONENT: card-interactive -->
+            <a href="#work-03" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full bg-signal-red text-on-signal-red rounded-none p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-ink-black hover:text-sunflower-yellow focus-visible:outline focus-visible:outline-4 focus-visible:outline-ink-black">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-display text-display-index-mobile lg:text-display-index leading-none tabular-nums" data-design-text-token="display-index">03</span>
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">north_east</span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md">
+                <svg class="w-full h-28 border-4 border-ink-black bg-off-white" viewBox="0 0 360 112" fill="none" aria-hidden="true">
+                  <rect x="20" y="20" width="24" height="72" fill="#111111"></rect>
+                  <rect x="56" y="36" width="24" height="56" fill="#1F3BFF"></rect>
+                  <rect x="92" y="12" width="24" height="80" fill="#111111"></rect>
+                  <rect x="128" y="48" width="24" height="44" fill="#FFC93C"></rect>
+                  <rect x="164" y="24" width="24" height="68" fill="#111111"></rect>
+                  <rect x="200" y="16" width="24" height="76" fill="#FF3D2E"></rect>
+                  <rect x="236" y="40" width="24" height="52" fill="#111111"></rect>
+                  <rect x="272" y="20" width="24" height="72" fill="#1F3BFF"></rect>
+                  <rect x="308" y="32" width="24" height="60" fill="#111111"></rect>
+                </svg>
+                <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase" data-design-text-token="headline-lg">SUBWAY AUDIO</h3>
+                <p class="font-body text-body-lg" data-design-text-token="body-lg">
+                  Loud sonic identity, street-level poster blitz, and industrial colorway system for modular synthesizers.
+                </p>
+              </div>
+            </a>
+          </div>
+
+          <!-- TILE 04: OFF-WHITE WITH HEAVY BLACK POSTER SPECIMEN -->
+          <div class="col-span-12 lg:col-span-7 flex">
+            <a href="#work-04" data-component-id="card-specimen" data-component-type="card" data-component-variant="interactive" class="w-full bg-off-white text-on-off-white rounded-none p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-cobalt-blue hover:text-on-cobalt-blue focus-visible:outline focus-visible:outline-4 focus-visible:outline-ink-black">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-display text-display-index-mobile lg:text-display-index leading-none tabular-nums" data-design-text-token="display-index">04</span>
+                <span class="font-label text-label-sm uppercase border-2 border-ink-black bg-sunflower-yellow text-ink-black px-gutter-xs py-1" data-design-text-token="label-sm">TYPE DESIGN</span>
+              </header>
+
+              <div class="border-4 border-ink-black bg-ink-black text-on-ink-black p-gutter-lg grid grid-cols-3 gap-gutter-sm items-center">
+                <span class="font-display text-headline-lg uppercase text-sunflower-yellow" data-design-text-token="headline-lg">Aa</span>
+                <span class="font-display text-headline-lg uppercase text-signal-red" data-design-text-token="headline-lg">Gg</span>
+                <span class="font-display text-headline-lg uppercase bg-cobalt-blue text-on-cobalt-blue px-gutter-sm py-gutter-xs text-center" data-design-text-token="headline-lg">09</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase" data-design-text-token="headline-lg">FOUNDRY 09 SPECIMEN</h3>
+                <p class="font-body text-body-lg max-w-prose" data-design-text-token="body-lg">
+                  Bespoke brutalist grotesque typeface and interactive specimen broadsheet engineered for headline impact.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- DISCIPLINES BENTO MATRIX -->
+      <section id="disciplines" class="w-full border-b-4 border-ink-black">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 items-stretch">
+          <div class="p-gutter-lg border-b-4 lg:border-b-0 md:border-r-4 border-ink-black bg-off-white flex flex-col justify-between gap-gutter-md">
+            <span class="font-label text-label-lg uppercase text-cobalt-blue" data-design-text-token="label-lg">01 / STRATEGY</span>
+            <h3 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">BRAND POSITIONING</h3>
+            <p class="font-body text-body-md" data-design-text-token="body-md">Sharp market territory, naming architecture, and verbal manifesto systems.</p>
+          </div>
+          <div class="p-gutter-lg border-b-4 lg:border-b-0 lg:border-r-4 border-ink-black bg-sunflower-yellow text-on-sunflower-yellow flex flex-col justify-between gap-gutter-md">
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">02 / IDENTITY</span>
+            <h3 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">VISUAL SYSTEMS</h3>
+            <p class="font-body text-body-md" data-design-text-token="body-md">Wordmarks, grid laws, color palettes, and comprehensive brand books.</p>
+          </div>
+          <div class="p-gutter-lg border-b-4 md:border-b-0 md:border-r-4 border-ink-black bg-signal-red text-on-signal-red flex flex-col justify-between gap-gutter-md">
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">03 / PACKAGING</span>
+            <h3 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">PHYSICAL OBJECTS</h3>
+            <p class="font-body text-body-md" data-design-text-token="body-md">Tactile print, rigid boxes, vinyl sleeves, and retail display structures.</p>
+          </div>
+          <div class="p-gutter-lg bg-cobalt-blue text-on-cobalt-blue flex flex-col justify-between gap-gutter-md">
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">04 / TYPE</span>
+            <h3 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">CUSTOM LETTERING</h3>
+            <p class="font-body text-body-md text-balance" data-design-text-token="body-md">Proprietary display cuts, stencil systems, and kinetic typographic rules.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- OVERSIZED CTA CONVERSION BAND -->
+      <section id="studio" class="w-full border-b-4 border-ink-black bg-sunflower-yellow text-on-sunflower-yellow p-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-lg items-center">
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-lg uppercase bg-ink-black text-on-ink-black px-gutter-xs py-1 self-start" data-design-text-token="label-lg">READY WHEN YOU ARE</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-balance" data-design-text-token="headline-lg">
+              NO SAFE CHOICES. LET&#39;S BUILD SOMETHING LOUD.
+            </h2>
+          </div>
+          <div class="col-span-12 lg:col-span-5 flex lg:justify-end">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full lg:w-auto inline-flex items-center justify-between gap-gutter-xl bg-off-white text-ink-black border-4 border-ink-black rounded-none px-gutter-xl py-gutter-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-ink-black hover:text-sunflower-yellow focus-visible:outline focus-visible:outline-4 focus-visible:outline-ink-black">
+              <span class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">BOOK A STUDIO SPRINT</span>
+              <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="w-full bg-ink-black text-on-ink-black grid grid-cols-12">
+      <div class="col-span-12 lg:col-span-5 p-gutter-xl border-b-4 lg:border-b-0 lg:border-r-4 border-off-white flex flex-col justify-between gap-gutter-md">
+        <span class="font-display text-headline-lg-mobile lg:text-headline-lg uppercase text-sunflower-yellow" data-design-text-token="headline-lg">COLOR BLOCK</span>
+        <p class="font-label text-label-sm uppercase text-off-white" data-design-text-token="label-sm">© 2026 COLOR BLOCK STUDIO. ALL RIGHTS RESERVED.</p>
+      </div>
+      <div class="col-span-12 lg:col-span-4 p-gutter-xl border-b-4 lg:border-b-0 lg:border-r-4 border-off-white flex flex-col justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-signal-red" data-design-text-token="label-sm">NEW BUSINESS</span>
+        <a href="mailto:hello@colorblock.studio" class="font-headline text-title-lg uppercase hover:text-sunflower-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="title-lg">HELLO@COLORBLOCK.STUDIO</a>
+        <span class="font-body text-body-md" data-design-text-token="body-md">Hardturmstrasse 161, 8005 Zürich</span>
+      </div>
+      <div class="col-span-12 lg:col-span-3 p-gutter-xl flex flex-col justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase bg-cobalt-blue text-on-cobalt-blue px-gutter-xs py-1 self-start" data-design-text-token="label-sm">CHANNELS</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="#instagram" class="font-label text-label-lg uppercase hover:text-sunflower-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">INSTAGRAM ↗</a>
+          <a href="#arena" class="font-label text-label-lg uppercase hover:text-sunflower-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">ARE.NA ↗</a>
+          <a href="#type-archive" class="font-label text-label-lg uppercase hover:text-sunflower-yellow transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">TYPE ARCHIVE ↗</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

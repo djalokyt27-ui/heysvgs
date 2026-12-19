@@ -1,0 +1,33 @@
+/* Analytics Grid — analytics-grid (HeySVGs UI theme)
+   Live demo: styles/analytics-grid.html · Agent brief: docs/styles/analytics-grid.md
+   Signature: Space Grotesk / Libre Franklin / JetBrains Mono · buttons: pill · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="analytics-grid" data-btn="pill" data-pattern="none" data-type="space-grotesk" on <body>. */
+[data-style="analytics-grid"] {
+  --k-bg: #0B1220;
+  --k-surface: #131C2E;
+  --k-ink: #E6F1FF;
+  --k-accent: #00E5A8;
+  --k-accent-2: #6C8CFF;
+  --k-radius: 10px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ca5b3;
+  --k-accent-3: #FFB547;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #131C2E;
+  --k-card-fg: #E6F1FF;
+  --k-field-bg: #242c3d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #00E5A859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

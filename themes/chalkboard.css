@@ -1,0 +1,33 @@
+/* Chalkboard — chalkboard (HeySVGs UI theme)
+   Live demo: styles/chalkboard.html · Agent brief: docs/styles/chalkboard.md
+   Signature: DM Serif Display / Libre Baskerville / JetBrains Mono · buttons: underline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="chalkboard" data-btn="underline" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="chalkboard"] {
+  --k-bg: #1F3B2C;
+  --k-surface: #274A36;
+  --k-ink: #F8FAF0;
+  --k-accent: #F5E6A8;
+  --k-accent-2: #FCA5A5;
+  --k-radius: 10px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #BDD3C2;
+  --k-accent-3: #93C5FD;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #274A36;
+  --k-card-fg: #F8FAF0;
+  --k-field-bg: #365744;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 30px rgba(0,0,0,0.30);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #F5E6A859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

@@ -1,0 +1,133 @@
+# HeySVGs
+
+> HeySVGs v3.6 (Hackathon Kit + Web Font Library) is a unified, agent-ready design library and hackathon toolkit: **3,221 SVGs**, **180 UI styles** (**150 token-driven theme labs** + **30 full-page Stitch Studio designs** crafted in Google Stitch), **18 theme-aware copy-paste page blocks** (incl. starter landing), **22 ComfyUI-generated textured 3D models (GLB)**, **19 bundled OFL fonts** + a **Web Font Library of 3,643 unique free font families** aggregated from Google Fonts, Fontsource, Fontshare and Font Library (real webfont previews streamed from official catalogs, metadata only — no binaries re-hosted), the **Hackathon Kit** playbook + 7 templates, and five in-browser generators (Theme Studio, palette/contrast checker, favicon, OG card, device mockup) — exposed through one JSON API and a Model Context Protocol (MCP) server. Zero dependencies, MIT licensed.
+>
+> Live deployment (Cloudflare Workers): https://ui.djalokyt27.workers.dev — main site `/` (Hackpack-designed gallery with sections `#library` SVGs, `#models` 3D, `#styles` UI styles + `#studio` Stitch Studio, `#blocks` Blocks studio, `#fonts` bundled fonts, `#hackathon` Hackathon Kit, `#tools` Toolkit, `#agents` API + MCP, `#edit`; ⌘K command palette), **Font Library page `/fonts.html`** (preview 3,643 real fonts on your words, 13 page roles, full web page previews, CSS snippets + agent hand-off prompts), API `/api`, MCP `https://ui.djalokyt27.workers.dev/mcp`. A dark workbench gallery also lives at `/preview/`.
+>
+> **Installing the MCP server?** Copy the master prompt in `docs/INSTALL-MCP.md` (https://ui.djalokyt27.workers.dev/docs/INSTALL-MCP.md) into your AI agent, or run `node tools/install-mcp.mjs --check`.
+
+## Resource groups
+
+| Group | Count | Where | Notes |
+| --- | ---: | --- | --- |
+| SVGs (`svgs`) | 3,221 | `svg/<category>/<id>.svg` · manifest `/svg/index.json` | 16 categories, 2 collections: HeySVGs (753 CSS-animated, `--svg-*` tokens) + Hackpack (447 editable, named `data-layer` groups, SMIL motion, `--hp-*` tokens, `currentColor` icons). |
+| UI Themes (`ui-themes`) | 150 (+ 30 Stitch Studio = 180 UI styles) | `styles/<slug>.html` · `themes/<slug>.css` · `docs/styles/<slug>.md` · index `/ui-themes.json` | Complete token-driven component labs on one shared kit (`styles/kit.css`, `kit.js`, `site.css`, `designs.css`, `signatures.css`); every lab has its own layout (14 families × 3 structural variants), typography pairing (19 bundled fonts via `--k-display`/`--k-body`/`--k-mono`), button treatment (`data-btn`, 17 options) and surface pattern (`data-pattern`, 12 options). Tokens `--k-bg`, `--k-surface`, `--k-ink`, `--k-accent`, `--k-accent-2`, `--k-radius` + typography vars. 12 categories (`styleCategories`): OS & Device, SaaS & Dashboard, Editorial & Print, Luxury & Fashion, Playful & Cute, Dark & Neon, Minimal & Calm, Retro & Nostalgia, Nature & Organic, Craft & Tactile, Bold & Graphic, Futurist & 3D. OS/device styles include ios-glass, ios-classic, ios-midnight, iphone-pro, iphone-mini, iphone-se, android-material, material-dark, pixel-bubbles, one-ui-soft, macos-finder, macos-dark, windows-fluent, watch-os, console-ui, carplay-dash. |
+| Studio (`studio`) | 10 | `studio/<slug>/index.html` · `studio/studio.json` · MCP `get_studio_design` | Full-page designs crafted in Google Stitch and converted to self-contained static pages (compiled CSS + local images + self-hosted fonts/font subsets, zero runtime CDN): `broadsheet`, `obsidian-neon`, `noir-gold`, `gummy-bears`, `liquid-glass`, `pottery-studio`, `color-block`, `quiet-white`, `eight-bit`, `forest-mist`. Each has `thumb.jpg`, palette, design family and fonts; top-level `studio` array in `/api`. |
+| Blocks (`blocks`) | 18 | `blocks/index.json` · `blocks/blocks.css` · MCP `get_block` | Theme-aware copy-paste hackathon page blocks in `blocks/blocks.mjs`: `navbar`, `hero`, `features`, `stats`, `pricing`, `testimonials`, `faq`, `cta`, `footer`, `contact`, `login`, `signup`, `dashboard`, `settings`, `chat-ai`, `404`, `empty-state`, `starter-landing`. Wrap in `<div class="bk-scope" data-style="<slug>" data-btn="…" data-pattern="…" data-type="…">` + `blocks/blocks.css` + fonts; re-themes for all 150 UI styles. |
+| Web Fonts (`web-fonts`) | 3,643 unique families (5,825 source entries) | `/fonts.html` · `/fonts/index.json` · MCP `search_fonts` + `get_font` | Every family from **Google Fonts** (1,961), **Fontsource** (2,379), **Font Library** (1,381; unknown/proprietary excluded) and **Fontshare** (100), deduped by family name. Metadata only — live previews stream the real webfont from each catalog's official CSS endpoint (Google Fonts CSS2, Fontsource/jsDelivr weight CSS, Fontshare CSS API, Font Library face CSS). Page: type/paste text, 13 roles (hero, heading, body, button, nav, card, quote, logo, code, poster, article, pricing, landing), weight/size/tracking/theme, filters + favorites, full web page preview, CSS/embed snippets + agent hand-off prompt. Docs: `docs/FONT-LIBRARY.md`. |
+| 3D Models (`models-3d`) | 22 | `models3d/<id>.glb` · index `/models-3d.json` | Textured glTF 2.0 binary (Y-up, embedded 768–1024px PNG base-colour texture, UVs), generated locally in ComfyUI (Qwen-Image 2.1 turnaround sheet → Pixal3D multi-view + TRELLIS.2): `model-folder`, `model-rocket`, `model-cart`, `model-envelope`, `model-shield`, `model-lightbulb`, `model-bell`, `model-trophy`, `model-chat`, `model-gift`, `model-coffee`, `model-cloud`, `model-smartphone`, `model-laptop`, `model-headphones`, `model-gamepad`, `model-camera`, `model-smartwatch`, `model-creditcard`, `model-padlock`, `model-globe`, `model-crown` (categories: productivity, commerce, communication, lifestyle, devices, finance, symbols). Pipeline: `tools/comfy/`. |
+| More (`more`) | 19 fonts + 16 guides + 8 hackathon docs | `assets/fonts/` · `docs/` · `docs/hackathon/` · `tools/` · `runtime/` | 19 OFL fonts (Bricolage Grotesque, DM Sans, JetBrains Mono + 16 pack fonts in `assets/fonts/pack-fonts.css`, metadata + stacks in `api.fonts`); 16 guides (README, AGENTS, llms.txt, MCP, INSTALL-MCP, AGENT-UI-GUIDE, UI-STYLES, docs README + Hackathon Kit `docs/HACKATHON-KIT.md` and 7 templates under `docs/hackathon/`); CLI; MCP; installer (`tools/install-mcp.mjs`); zip. |
+
+## Unified API (CORS enabled)
+
+- `GET /api` or `/api.json` — unified catalog: `counts` (`svgs` 1200, `uiThemes` 150, `models3d` 22, `fonts` 19, `guides` 16, `blocks` 18, `webFonts` 3643, `webFontSources` 5825, `totalResources` 1407), `resourceTypes` (incl. `web-fonts`), `endpoints`, `tokens`, `hpTokens`, `themeTokens`, `palettes`, `categories`, `items` (SVGs with `svg` source), `uiThemes` (alias `styles`), `studio`, `blocks` (HTML), `hackathon` (markdown), `webFonts` summary (sources/categories/licenseGroups/endpoint/page), `models3d`, `modelCategories`, `fonts` (19 bundled, with files/urls/stacks), `guides`, `downloads`, `mcp`, `zip`.
+- `GET /svg/index.json` (SVG metadata), `/ui-themes.json`, `/models-3d.json`, `/blocks/index.json`, `/fonts/index.json` (3,643 web-font records), `/openapi.json` (OpenAPI 3.1).
+- Raw files: `/svg/<category>/<id>.svg`, `/styles/<slug>.html`, `/themes/<slug>.css`, `/themes/all-themes.css`, `/studio/<slug>/index.html`, `/studio/studio.json`, `/fonts.html`, `/blocks/blocks.css`, `/docs/HACKATHON-KIT.md`, `/docs/hackathon/<file>`, `/docs/FONT-LIBRARY.md`, `/models3d/<id>.glb`, `/heysvgs-pack.zip` (toolkit pack: SVGs, themes, Studio, blocks, fonts catalog, docs, bundled fonts, runtime, tools — the 22 GLBs download individually from `/models3d/<id>.glb`; web fonts stream from their official sources).
+- `POST /mcp` — MCP JSON-RPC 2.0 over HTTP (Streamable HTTP compatible; `GET /mcp` = info; CORS; batches; 202 for notifications).
+- Browser toolkit on the main site: Blocks studio (18 blocks × 150 styles → HTML+CSS / JSX / Tailwind / `.html`), Theme Studio (tokens/radius/fonts/button/pattern/light-dark + live preview → CSS / Tailwind v4 `@theme` / Tailwind v3 config / JSON / starter HTML), palette & WCAG contrast checker, favicon generator (PNG 64/180/512 + SVG), OG 1200×630 card generator, device screenshot mockup composer, SVG export formats (JSX, Vue SFC, data URI, CSS mask, `<img>`, minified SVG, PNG), icon sprite sheet download, ⌘K command palette.
+
+## MCP server
+
+- Local stdio: `node runtime/mcp-server.mjs` (config in `mcp.example.json`; env `HEYSVGS_ROOT`, or `HEYSVGS_API=https://…/api` to proxy a remote deployment).
+- Remote HTTP: `POST https://<deployment>/mcp` (Cloudflare Worker, Vercel function, `tools/serve.mjs`).
+- Tools (12): `list_resources`, `search_assets({ query?, type?: all|svgs|ui-themes|studio|blocks|3d-models|fonts|guides, category?, collection?, tags?, limit? })`, `get_svg({ id })`, `customize_svg({ id, tokens?, palette?, speed?, includeSource? })`, `get_ui_theme({ slug })`, `get_studio_design({ slug, includeHtml? })`, `get_block({ id, style?, includeCss? })`, `get_3d_model({ id, includeData? })`, `search_fonts({ query?, source?: all|google|fontsource|fontshare|fontlibrary, category?, license?, variable?, sort?, limit?, offset? })`, `get_font({ id, context?, text?, weight?, size?, track?, theme?, includePrompt? })`, `list_palettes()`, `get_guide({ id | theme-<slug> })` — guide ids include the 8 Hackathon Kit docs (`hackathon-kit`, `hackathon-readme`, `hackathon-pitch`, `hackathon-demo`, `hackathon-submission`, `hackathon-timeline`, `hackathon-qa`, `hackathon-agents`).
+- Resources (209 listed + templates): `heysvgs://catalog`, `heysvgs://svg/{id}`, `heysvgs://theme/{slug}`, `heysvgs://studio/{slug}`, `heysvgs://font/{id}` (template → `get_font` JSON incl. prompt), `heysvgs://model/{id}` (base64 GLB blob), `heysvgs://guide/{id}`.
+- Prompts (3): `use-svg({ need })`, `build-ui-theme({ slug })`, `use-3d-model({ id })`.
+- Protocol versions: 2025-06-18, 2025-03-26, 2024-11-05. Self-test: 28 checks. Docs: `docs/MCP.md`, `docs/FONT-LIBRARY.md`. Master install prompt: `docs/INSTALL-MCP.md` (12 tools, 229 resources).
+- Client config (Cursor/Claude Code/Windsurf): `{ "mcpServers": { "heysvgs": { "type": "http", "url": "https://ui.djalokyt27.workers.dev/mcp" } } }`; VS Code: `servers`; OpenCode: `mcp.heysvgs = { "type": "remote", "url": … }`; Codex: `[mcp_servers.heysvgs] url = "…"`.
+
+## Using an SVG
+
+- Find by id in `svg/index.json` (or `search_assets`), read `svg/<item.file>` (or `get_svg`).
+- `<img src="svg/…">` for default colours (CSS + SMIL motion play); inline the `<svg>` to apply tokens.
+- HeySVGs tokens (`item.tokens`): `--svg-primary`, `--svg-secondary`, `--svg-accent`, `--svg-ink`, `--svg-surface`, plus `--svg-speed` (duration multiplier; CSS motion only).
+- Hackpack tokens (`item.hpTokens`): `--hp-accent`, `--hp-accent-2`, `--hp-accent-3`, `--hp-ink`, `--hp-surface`, `--hp-sky`, `--hp-pink`, `--hp-yellow`, `--hp-mint`, `--hp-lilac`; icons use stroke `currentColor` → set CSS `color`.
+- Example: `<svg style="--hp-accent:#1D6BFF; --hp-accent-2:#00B8A9; color:#E11D48" viewBox="0 0 320 220">…</svg>`
+- Examples: `get char-astro-coral --tokens primary=#0EA5E9 --speed .8`; `get hp-ill-launch-day --palette ocean`; `get hp-icon-alien --tokens color=#E11D48`.
+- Rule: never edit `svg/` by hand (generated). Keep `viewBox`, `<title>`, `<desc>`, ids, `data-layer` when editing.
+- Exports on the main site: inspect any asset → copy JSX component, Vue SFC, data URI, CSS mask, `<img>` tag, minified SVG, or download PNG. Icon categories expose an SVG symbol sprite sheet (`#download-sprite`, `#copy-sprite-usage`). Search understands icon synonyms (`trash` → delete/bin, `gear` → settings, `magnifier` → search, etc.).
+
+## Using blocks
+
+- `search_assets({ type: "blocks" })` / `GET /blocks/index.json` lists all 18 blocks; `get_block({ id: "hero", style: "glass" })` returns `html`, `css` (shared blocks.css), `tokensCss`, `attributes`, `style` metadata and usage.
+- Minimal HTML: `<link rel="stylesheet" href="/assets/fonts/pack-fonts.css"><link rel="stylesheet" href="/blocks/blocks.css"><style>[data-style="glass"] { /* style tokens from get_ui_theme/get_block */ }</style><div class="bk-scope" data-style="glass" data-btn="glass" data-pattern="aurora" data-type="space-grotesk">…block.html…</div>`.
+- Blocks studio exports HTML+CSS snippet, React JSX component, Tailwind v4 `@theme` + v3 config, and a full downloadable `.html` (starter landing included).
+- Sources: `blocks/blocks.mjs` (edit blocks) and `blocks/blocks.css`; build with `node tools/build.mjs` to refresh `blocks/index.json`, `api.json`, `catalog.js`.
+
+## Using a UI theme
+
+- `get_ui_theme({ slug })` → tokens, fonts, radius, page `/styles/<slug>.html`, CSS `/themes/<slug>.css`, brief markdown.
+- Link `styles/kit.css` + `styles/kit.js`; set `--k-*` on `<body data-style="<slug>">` or import `themes/<slug>.css`; use `.k-*` classes. Include `styles/signatures.css` + `assets/fonts/pack-fonts.css` and set `data-btn`, `data-pattern`, `data-type` for the full visual signature.
+- 150 slugs in 12 categories; `get_ui_theme({ slug })` returns `category`, `categoryLabel`, `design`, `designLabel`, `designVariant`, `fonts`, `btn`, `pattern`, tokens and brief. Highlights: iOS & device (`ios-glass`, `iphone-pro`, `android-material`, `macos-finder`, `windows-fluent`, `watch-os`, `console-ui`), SaaS (`linear-clean`, `stripe-flow`, `dashboard-pro`), dark (`obsidian-neon`, `synth-night`), editorial (`broadsheet`, `fashion-mag`), luxury (`noir-gold`, `champagne`), playful (`gummy-bears`, `bubblegum-pop`), minimal (`quiet-white`, `hairline`), retro (`vhs-night`, `diner-50s`, `eight-bit`), nature (`forest-mist`, `ocean-breeze`), craft (`pottery-studio`, `letterpress`), bold (`color-block`, `poster-bold`), futurist (`liquid-glass`, `chrome-y3k`).
+- Guides: `docs/AGENT-UI-GUIDE.md`, `docs/UI-STYLES.md`, `docs/styles/<slug>.md`. Tailwind export: `@theme` v4 tokens / v3 config available from every style dialog and Theme Studio.
+- Device mockups are SVG assets in category `devices` (`device-iphone-light`, `device-iphone-dark`, `device-iphone-pro`, `device-android`, `device-laptop`, `device-desktop`, `device-browser`, `device-tablet`, `device-smartwatch`, `device-tv`, `device-foldable`, `device-handheld`).
+
+## Using a 3D model
+
+- `get_3d_model({ id, includeData: true })` → metadata + `base64` + `dataUri` (`data:model/gltf-binary;base64,…`), or `GET /models3d/<id>.glb`.
+- three.js: `new GLTFLoader().load('/models3d/model-folder.glb', g => scene.add(g.scene))` · or `<model-viewer src="/models3d/model-folder.glb" camera-controls auto-rotate></model-viewer>`.
+- Models are Y-up, ~1 unit across, textured (baked base-colour texture + UVs, `doubleSided`). Viewer for previews: `preview/viewer3d.js` (`HeyViewer3D.create(canvas, urlOrBase64, { autoRotate, drag })` → `ctrl.ready`).
+
+## Hackathon Kit
+
+- Playbook: `docs/HACKATHON-KIT.md` (10-step path from idea to submission, judging-rubric map, landing-page copy formulas, pre-flight rules).
+- Templates in `docs/hackathon/`: `README-TEMPLATE.md`, `PITCH-60S.md`, `DEMO-VIDEO.md`, `SUBMISSION-CHECKLIST.md`, `BUILD-TIMELINE.md`, `QA-CHECKLIST.md`, `AGENTS-STARTER.md`.
+- MCP: `get_guide({ id: "hackathon-kit" | "hackathon-readme" | "hackathon-pitch" | "hackathon-demo" | "hackathon-submission" | "hackathon-timeline" | "hackathon-qa" | "hackathon-agents" })`; main site `#hackathon` cards copy markdown in one click.
+
+## Fonts & type pairings
+
+- 19 bundled web fonts in `assets/fonts/` + `assets/fonts/pack-fonts.css`: Bricolage Grotesque, DM Sans, JetBrains Mono (core) + Manrope, Space Grotesk, Libre Franklin, Playfair Display, Cormorant Garamond, Fraunces, DM Serif Display, Libre Baskerville, Anton, Archivo Black, Bebas Neue, Orbitron, Baloo 2, Fredoka, Press Start 2P, Space Mono (pack).
+- `api.fonts[]` entries carry `id`, `name`, `role`, `weight`, `files[]`, `urls[]`, `stack`, `group`, `license`; `catalog.fonts` powers `#fonts` (19 specimens + 6 curated pairings). Copy any stack or load it into Theme Studio.
+- In UI themes: `--k-display`, `--k-body`, `--k-mono` use these families; `data-type` matches the display font slug.
+
+## Web Font Library (3,643 families — real previews, metadata only)
+
+- Page: `/fonts.html` (nav **Fonts**); catalog `/fonts/index.json`; docs `docs/FONT-LIBRARY.md`; refresh `node tools/fonts/build-font-catalog.mjs`.
+- Sources: **Google Fonts** 1,961, **Fontsource** 2,379, **Font Library** 1,381 (unknown/proprietary excluded), **Fontshare** 100 → 5,825 source entries merged into 3,643 unique families. No font binaries are stored here; previews load the real webfont from each source's official CSS endpoint.
+- `search_fonts({ query?, source?, category?, license?, variable?, sort?, limit? 1-100, offset? })` → compact records incl. `previewCssUrl`. `get_font({ id, context?, text?, weight?, size?, track?, theme? })` → full metadata, source links, resolved stack/weight, `previewCssUrls`, copy-ready `embed` HTML/CSS, `testerUrl` (`/fonts.html?font=<id>`) and `agentPrompt` tailored to the role/text/settings.
+- Page features: 13 roles (hero, heading, body, button, nav, card, quote, logo, code, poster, article, pricing, landing), live text updates, weight/size/tracking, light/dark, search/filter/sort/favorites, lazy-loaded real fonts, full web page preview iframe (light/dark, desktop/mobile, role switch, open standalone page), copy CSS or agent prompt, copy master MCP install prompt, shareable URL params.
+- Roles for `get_font`: `hero`, `heading`, `body`, `button`, `nav`, `card`, `quote`, `logo`, `code`, `poster`, `article`, `pricing`, `landing`.
+
+## CLI (Node 18+, zero dependencies)
+
+    node tools/cli.mjs list
+    node tools/cli.mjs search <query> [--type svgs|themes|models|all] [--category <slug>] [--collection heysvgs|hackpack] [--limit n] [--json]
+    node tools/cli.mjs info <id>
+    node tools/cli.mjs get <id> [--tokens primary=#10B981,accent=#FDE047] [--palette <name>] [--speed 0.8] [--out file.svg] [--json]
+    node tools/cli.mjs themes | theme <slug> [--json]
+    node tools/cli.mjs models | model <id> [--out file.glb] [--data-uri] [--json]
+    node tools/cli.mjs palettes | api [--json] | mcp [--selftest|--list-tools|--help]
+    node tools/install-mcp.mjs --check | --client <claude-code|cursor|vscode|opencode|codex|windsurf|claude-desktop|all> [--dir .] [--local] [--dry-run] [--write]
+
+Palettes (14): indigo, coral, mint, sun, sky, grape, lime, slate, rose, ocean, candy, forest, midnight, fire.
+
+## Deploy & tools
+
+    node tools/build.mjs         # rebuild + validate everything (SVGs, themes CSS, blocks, hackathon/font metadata, indexes, catalog, zip)
+    node tools/serve.mjs         # local server: main site + /preview/ workbench + /api + /mcp (http://localhost:4173/)
+    node tools/stage-site.mjs    # copy deployable site to dist/
+    npx wrangler deploy          # Cloudflare Workers (wrangler.jsonc → cloudflare/worker.mjs)
+    npx vercel deploy --prod     # Vercel (vercel.json → api/mcp.mjs for /mcp)
+    node tools/comfy/sheets.mjs  # ComfyUI: Qwen-Image 2.1 turnaround sheets (needs ComfyUI on 127.0.0.1:8188)
+    node tools/comfy/build3d.mjs # ComfyUI: Pixal3D + TRELLIS.2 textured GLB per object → models3d/
+    npm test                     # offline verification suite (tools/test/verify-local.mjs)
+    npm run test:live            # live deployment smoke test
+
+Runtime helper: `runtime/customize.mjs` → `customizeSvg(svg, tokens)`, `tokensToStyle`, `detectSystem`, `svgToDataUri` (auto-detects `--svg-*`, `--hp-*`, `currentColor`).
+
+## Key files
+
+- `README.md` — overview, usage, tokens, API, deployment
+- `AGENTS.md` — operating manual for AI agents
+- `docs/MCP.md` — MCP + unified API reference · `docs/INSTALL-MCP.md` — master install prompt · `openapi.json`
+- `docs/HACKATHON-KIT.md` + `docs/hackathon/*.md` — hackathon playbook and templates
+- `api.json` — unified catalog with SVG source, blocks, hackathon docs, fonts, studio
+- `svg/index.json` · `ui-themes.json` · `models-3d.json` · `blocks/index.json` · `svg/tokens.json`
+- `index.html` + `site.css` + `site.js` + `catalog.js` — main site (Hackpack-designed gallery: `#library`, `#models`, `#styles` + `#studio`, `#blocks`, `#fonts`, `#hackathon`, `#tools`, `#agents`, `#edit`, ⌘K palette, export dialog)
+- `fonts.html` + `fonts.css` + `fonts.js` — Font Library page · `fonts/index.json` catalog · `tools/fonts/build-font-catalog.mjs` refresh script · `docs/FONT-LIBRARY.md`
+- `blocks/blocks.mjs` + `blocks/blocks.css` — 18 theme-aware page blocks + shared stylesheet
+- `studio/studio.json` + `studio/<slug>/index.html` — Stitch Studio full-page designs (Google Stitch, self-contained) · `tools/studio/{convert-stitch,localize-fonts,make-thumb}.mjs`
+- `styles/signatures.css` + `assets/fonts/pack-fonts.css` — per-style typography/button/pattern signatures + 19-family offline font pack
+- `tools/test/{verify-local,live}.mjs` — `npm test` (offline artifacts + MCP selftest) and `npm run test:live` (live smoke test)
+- `preview/index.html` — secondary dark workbench (`#library`, `#themes`, `#models`, `#more`) · `heysvgs-pack.zip`
+- Sources: `tools/gen/*.mjs` (incl. `extra.mjs`, `extra2.mjs`, `extra3.mjs`, `devices.mjs`), `tools/comfy/*` (3D pipeline), `hackpack-full/` (upstream Hackpack + `scripts/lib/styles-extra.mjs`, `styles-pack.mjs`, `styles-polish.mjs`, `style-categories.mjs`, `style-signatures.mjs`).

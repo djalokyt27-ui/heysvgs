@@ -1,0 +1,33 @@
+/* iOS Classic — ios-classic (HeySVGs UI theme)
+   Live demo: styles/ios-classic.html · Agent brief: docs/styles/ios-classic.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: glass · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ios-classic" data-btn="glass" data-pattern="dots" data-type="space-grotesk" on <body>. */
+[data-style="ios-classic"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F2F2F7;
+  --k-ink: #1C1C1E;
+  --k-accent: #007AFF;
+  --k-accent-2: #5856D6;
+  --k-radius: 14px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #727274;
+  --k-accent-3: #FF3B30;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F2F2F7;
+  --k-card-fg: #1C1C1E;
+  --k-field-bg: #f7f7fa;
+  --k-line: #dbdbdb;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d2d2d233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #007AFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

@@ -1,0 +1,33 @@
+/* Botanical — botanical (HeySVGs UI theme)
+   Live demo: styles/botanical.html · Agent brief: docs/styles/botanical.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: organic · pattern: organic
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="botanical" data-btn="organic" data-pattern="organic" data-type="fraunces" on <body>. */
+[data-style="botanical"] {
+  --k-bg: #F2F0E6;
+  --k-surface: #FBF9F2;
+  --k-ink: #1F2A22;
+  --k-accent: #3F7A4F;
+  --k-accent-2: #C97B3C;
+  --k-radius: 20px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6B7A6F;
+  --k-accent-3: #8BB8A8;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF9F2;
+  --k-card-fg: #1F2A22;
+  --k-field-bg: #f8f6ee;
+  --k-line: #d0d0c7;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 8px 24px rgba(31,42,34,0.08);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #3F7A4F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

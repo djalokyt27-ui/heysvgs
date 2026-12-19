@@ -1,0 +1,33 @@
+/* Material Dark — material-dark (HeySVGs UI theme)
+   Live demo: styles/material-dark.html · Agent brief: docs/styles/material-dark.md
+   Signature: Bricolage Grotesque / DM Sans / JetBrains Mono · buttons: soft · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="material-dark" data-btn="soft" data-pattern="none" data-type="bricolage-grotesque" on <body>. */
+[data-style="material-dark"] {
+  --k-bg: #141218;
+  --k-surface: #211F26;
+  --k-ink: #E6E0E9;
+  --k-accent: #D0BCFF;
+  --k-accent-2: #F2B8B5;
+  --k-radius: 24px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9f9aa2;
+  --k-accent-3: #A8D08D;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #211F26;
+  --k-card-fg: #E6E0E9;
+  --k-field-bg: #312f35;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D0BCFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

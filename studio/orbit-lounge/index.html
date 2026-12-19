@@ -1,0 +1,551 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbit Lounge — Cocktails at the Edge of the Atmosphere</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .paper-texture {
+      background-image:
+        radial-gradient(rgba(11, 19, 43, 0.045) 1px, transparent 0),
+        radial-gradient(rgba(217, 93, 36, 0.03) 1px, transparent 0);
+      background-size: 24px 24px, 16px 16px;
+      background-position: 0 0, 8px 12px;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface paper-texture antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b-2 border-space-navy">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm group">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+            <path d="M16 1L18.2 13.8L31 16L18.2 18.2L16 31L13.8 18.2L1 16L13.8 13.8L16 1Z" fill="#D95D24" stroke="#0B132B" stroke-width="1.5"></path>
+            <circle cx="16" cy="16" r="3" fill="#0B132B"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface uppercase tracking-widest" data-design-text-token="title-lg">Orbit Lounge</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#cocktails" class="font-headline text-label-lg text-light-on-surface hover:text-light-secondary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">Cocktails</a>
+          <a href="#lineup" class="font-headline text-label-lg text-light-on-surface hover:text-light-secondary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">Tonight&#39;s Lineup</a>
+          <a href="#gallery" class="font-headline text-label-lg text-light-on-surface hover:text-light-secondary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">The Room</a>
+          <a href="#martini-feature" class="font-headline text-label-lg text-light-on-surface hover:text-light-secondary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">Monthly Martini</a>
+        </nav>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#reserve" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary border-2 border-space-navy shadow-[3px_3px_0px_#0B132B] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[2px_2px_0px_#0B132B] transition-transform duration-state-change ease-state-change uppercase tracking-wider shrink-0">
+          <span class="font-headline text-label-lg" data-design-text-token="label-lg">Reserve a Booth</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden border-b-2 border-space-navy py-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Copy & Tags -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-space-navy text-on-space-navy border-2 border-space-navy font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">
+                Est. 1962
+              </span>
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider tabular-nums" data-design-text-token="label-md">
+                Open Nightly • 5:00 PM – 2:00 AM
+              </span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Cocktails at the edge of the atmosphere</h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Step beneath the glowing orb chandeliers for ice-cold gin martinis, all-vinyl exotica spinning until last call, and curved velvet booths built for midnight orbit.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#reserve" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-secondary text-light-on-secondary border-2 border-space-navy shadow-[3px_3px_0px_#0B132B] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[2px_2px_0px_#0B132B] transition-transform duration-state-change ease-state-change uppercase tracking-wider">
+                <span class="font-headline text-label-lg" data-design-text-token="label-lg">Reserve a Booth</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#cocktails" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-space-navy shadow-[3px_3px_0px_#0B132B] hover:bg-light-surface-container transition-colors duration-state-change ease-state-change uppercase tracking-wider">
+                <span class="font-headline text-label-lg" data-design-text-token="label-lg">Explore the Menu</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Atomic Starburst + Martini Glass Illustration -->
+          <div class="lg:col-span-5 flex items-center justify-center">
+            <div class="relative w-full max-w-md aspect-square rounded-full bg-space-navy border-2 border-space-navy shadow-[8px_8px_0px_#D95D24] flex items-center justify-center p-gutter-lg">
+              <svg viewBox="0 0 360 360" class="w-full h-full" role="img" aria-label="Mid-century atomic starburst illustration with a martini glass and orbiting rings">
+                <!-- Outer Orbit Rings -->
+                <ellipse cx="180" cy="180" rx="154" ry="62" transform="rotate(-28 180 180)" stroke="#F7EFE0" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity="0.65"></ellipse>
+                <ellipse cx="180" cy="180" rx="154" ry="62" transform="rotate(28 180 180)" stroke="#D95D24" stroke-width="2.5" fill="none"></ellipse>
+
+                <!-- Boomerang Accent -->
+                <path d="M56 108 C88 68, 134 52, 160 66 C126 74, 92 94, 72 128 Z" fill="#D95D24"></path>
+                <path d="M304 252 C272 292, 226 308, 200 294 C234 286, 268 266, 288 232 Z" fill="#F7EFE0" opacity="0.9"></path>
+
+                <!-- Atomic Starburst Rays -->
+                <g stroke="#EB6A30" stroke-width="2.5" stroke-linecap="round">
+                  <line x1="180" y1="22" x2="180" y2="54"></line>
+                  <line x1="180" y1="306" x2="180" y2="338"></line>
+                  <line x1="22" y1="180" x2="54" y2="180"></line>
+                  <line x1="306" y1="180" x2="338" y2="180"></line>
+                  <line x1="68" y1="68" x2="92" y2="92"></line>
+                  <line x1="268" y1="268" x2="292" y2="292"></line>
+                  <line x1="292" y1="68" x2="268" y2="92"></line>
+                  <line x1="92" y1="268" x2="68" y2="292"></line>
+                </g>
+
+                <!-- Small Stars & Orbiting Spheres -->
+                <circle cx="82" cy="212" r="7" fill="#D95D24"></circle>
+                <circle cx="282" cy="142" r="6" fill="#F7EFE0"></circle>
+                <path d="M268 62 L272 74 L284 78 L272 82 L268 94 L264 82 L252 78 L264 74 Z" fill="#F7EFE0"></path>
+                <path d="M88 264 L91 273 L100 276 L91 279 L88 288 L85 279 L76 276 L85 273 Z" fill="#EB6A30"></path>
+
+                <!-- Martini Glass Centerpiece -->
+                <g transform="translate(0, 6)">
+                  <!-- Glass Bowl -->
+                  <polygon points="108,108 252,108 180,192" fill="#F7EFE0" stroke="#0B132B" stroke-width="3" stroke-linejoin="round"></polygon>
+                  <!-- Cocktail Liquid -->
+                  <polygon points="126,124 234,124 180,186" fill="#D95D24"></polygon>
+                  <!-- Stem & Base -->
+                  <line x1="180" y1="192" x2="180" y2="266" stroke="#F7EFE0" stroke-width="5" stroke-linecap="round"></line>
+                  <ellipse cx="180" cy="268" rx="44" ry="8" fill="#F7EFE0" stroke="#0B132B" stroke-width="2"></ellipse>
+                  <!-- Cocktail Pick & Olive -->
+                  <line x1="154" y1="146" x2="216" y2="84" stroke="#0B132B" stroke-width="3" stroke-linecap="round"></line>
+                  <circle cx="176" cy="124" r="11" fill="#F7EFE0" stroke="#0B132B" stroke-width="2.5"></circle>
+                  <circle cx="173" cy="122" r="3.5" fill="#D95D24"></circle>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Signature Cocktails Menu Section -->
+      <section id="cocktails" class="py-section border-b-2 border-space-navy">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-space-navy pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest" data-design-text-token="label-sm">House Libations • Shaken &amp; Stirred</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-wide" data-design-text-token="headline-lg">
+                Signature Cocktails
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+              Crafted with small-batch spirits, house-pressed citrus, and hand-carved crystal ice.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Cocktail 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-lg shadow-[4px_4px_0px_#0B132B] flex items-start gap-gutter-md">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true" class="shrink-0 mt-1">
+                <circle cx="28" cy="28" r="26" fill="#EFE4CE" stroke="#0B132B" stroke-width="1.5"></circle>
+                <polygon points="15,18 41,18 28,33" fill="#D95D24" stroke="#0B132B" stroke-width="1.5"></polygon>
+                <line x1="28" y1="33" x2="28" y2="44" stroke="#0B132B" stroke-width="2"></line>
+                <line x1="20" y1="44" x2="36" y2="44" stroke="#0B132B" stroke-width="2" stroke-linecap="round"></line>
+                <circle cx="28" cy="22" r="3" fill="#F7EFE0" stroke="#0B132B" stroke-width="1"></circle>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">Sputnik Martini</h3>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">$18</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">London dry gin, dry vermouth rinse, saffron bitters, and a charred blood orange twist.</p>
+              </div>
+            </article>
+
+            <!-- Cocktail 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-lg shadow-[4px_4px_0px_#0B132B] flex items-start gap-gutter-md">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true" class="shrink-0 mt-1">
+                <circle cx="28" cy="28" r="26" fill="#EFE4CE" stroke="#0B132B" stroke-width="1.5"></circle>
+                <rect x="19" y="14" width="18" height="28" rx="2" fill="#F7EFE0" stroke="#0B132B" stroke-width="1.5"></rect>
+                <rect x="20" y="22" width="16" height="19" fill="#D95D24"></rect>
+                <line x1="33" y1="10" x2="29" y2="22" stroke="#0B132B" stroke-width="1.5" stroke-linecap="round"></line>
+                <circle cx="25" cy="18" r="1.5" fill="#0B132B"></circle>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">Apollo 62 Highball</h3>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">$16</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Japanese whisky, yuzu cordial, spiced ginger beer, and sparkling club soda.</p>
+              </div>
+            </article>
+
+            <!-- Cocktail 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-lg shadow-[4px_4px_0px_#0B132B] flex items-start gap-gutter-md">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true" class="shrink-0 mt-1">
+                <circle cx="28" cy="28" r="26" fill="#EFE4CE" stroke="#0B132B" stroke-width="1.5"></circle>
+                <rect x="17" y="20" width="22" height="22" rx="2" fill="#0B132B"></rect>
+                <rect x="19" y="27" width="18" height="13" fill="#D95D24"></rect>
+                <rect x="23" y="24" width="10" height="10" fill="#F7EFE0" opacity="0.85"></rect>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">Cape Canaveral Negroni</h3>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">$19</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Smoked bourbon, Campari, sweet vermouth, and torched rosemary over a single sphere.</p>
+              </div>
+            </article>
+
+            <!-- Cocktail 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-lg shadow-[4px_4px_0px_#0B132B] flex items-start gap-gutter-md">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true" class="shrink-0 mt-1">
+                <circle cx="28" cy="28" r="26" fill="#EFE4CE" stroke="#0B132B" stroke-width="1.5"></circle>
+                <path d="M16 18 C16 28, 40 28, 40 18 Z" fill="#D95D24" stroke="#0B132B" stroke-width="1.5"></path>
+                <line x1="28" y1="26" x2="28" y2="43" stroke="#0B132B" stroke-width="2"></line>
+                <line x1="20" y1="43" x2="36" y2="43" stroke="#0B132B" stroke-width="2" stroke-linecap="round"></line>
+                <circle cx="38" cy="17" r="4" fill="#F7EFE0" stroke="#0B132B" stroke-width="1.5"></circle>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">Telstar Daiquiri</h3>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">$17</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Aged Cuban-style rum, fresh key lime, maraschino liqueur, and grapefruit oil.</p>
+              </div>
+            </article>
+
+            <!-- Cocktail 5 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-lg shadow-[4px_4px_0px_#0B132B] flex items-start gap-gutter-md">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true" class="shrink-0 mt-1">
+                <circle cx="28" cy="28" r="26" fill="#EFE4CE" stroke="#0B132B" stroke-width="1.5"></circle>
+                <path d="M18 16 H38 L34 29 C33 32, 23 32, 22 29 Z" fill="#0B132B" stroke="#0B132B" stroke-width="1.5"></path>
+                <line x1="28" y1="31" x2="28" y2="43" stroke="#0B132B" stroke-width="2"></line>
+                <line x1="21" y1="43" x2="35" y2="43" stroke="#0B132B" stroke-width="2" stroke-linecap="round"></line>
+                <circle cx="28" cy="22" r="3" fill="#D95D24"></circle>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">Lunar Eclipse Sour</h3>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">$18</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Rye whiskey, fresh lemon, raw demerara, and a velvet float of dark Syrah.</p>
+              </div>
+            </article>
+
+            <!-- Cocktail 6 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-lg shadow-[4px_4px_0px_#0B132B] flex items-start gap-gutter-md">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true" class="shrink-0 mt-1">
+                <circle cx="28" cy="28" r="26" fill="#EFE4CE" stroke="#0B132B" stroke-width="1.5"></circle>
+                <polygon points="17,17 39,17 28,31" fill="#F7EFE0" stroke="#0B132B" stroke-width="1.5"></polygon>
+                <polygon points="20,20 36,20 28,29" fill="#D95D24"></polygon>
+                <line x1="28" y1="31" x2="28" y2="43" stroke="#0B132B" stroke-width="2"></line>
+                <line x1="21" y1="43" x2="35" y2="43" stroke="#0B132B" stroke-width="2" stroke-linecap="round"></line>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">Gemini Gimlet</h3>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">$16</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Botanical vodka, house lime-leaf cordial, elderflower mist, and cucumber ribbon.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Tonight's Lineup (Vinyl DJ Sets) -->
+      <section id="lineup" class="bg-space-navy text-on-space-navy py-section border-b-2 border-space-navy">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-burnt-orange-bright uppercase tracking-widest" data-design-text-token="label-sm">Live in the Hi-Fi Alcove • Analog Only</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-space-navy uppercase tracking-wide" data-design-text-token="headline-lg">
+                Tonight&#39;s Vinyl Lineup
+              </h2>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="14" fill="#0B132B" stroke="#EB6A30" stroke-width="2"></circle>
+                <circle cx="16" cy="16" r="9" stroke="#F7EFE0" stroke-width="1" stroke-dasharray="3 2" opacity="0.5"></circle>
+                <circle cx="16" cy="16" r="4" fill="#EB6A30"></circle>
+                <circle cx="16" cy="16" r="1.5" fill="#0B132B"></circle>
+              </svg>
+              <span class="font-label text-label-md text-on-space-navy uppercase" data-design-text-token="label-md">Friday • Dual Turntables</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- DJ Set 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-primary-container text-on-space-navy border-2 border-burnt-orange p-gutter-lg shadow-[4px_4px_0px_#D95D24] flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-center justify-between gap-gutter-md">
+                  <span class="font-label text-label-sm text-burnt-orange-bright uppercase" data-design-text-token="label-sm">EARLY ORBIT • 45 RPM</span>
+                  <span class="font-label text-label-md text-on-space-navy tabular-nums" data-design-text-token="label-md">8:00 PM – 10:30 PM</span>
+                </header>
+                <h3 class="font-headline text-headline-md text-on-space-navy uppercase" data-design-text-token="headline-md">DJ Astro &amp; The Lunar Hi-Fi</h3>
+                <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+                  Sun-drenched exotica, Martin Denny vibes, and smoky Brazilian bossa nova pressed on original 1960s wax.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline flex items-center justify-between">
+                <span class="font-label text-label-sm text-burnt-orange-bright uppercase" data-design-text-token="label-sm">No Cover With Reservation</span>
+                <span class="material-symbols-outlined text-burnt-orange-bright text-title-md" aria-hidden="true">album</span>
+              </footer>
+            </article>
+
+            <!-- DJ Set 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-primary-container text-on-space-navy border-2 border-burnt-orange p-gutter-lg shadow-[4px_4px_0px_#D95D24] flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-center justify-between gap-gutter-md">
+                  <span class="font-label text-label-sm text-burnt-orange-bright uppercase" data-design-text-token="label-sm">LATE RE-ENTRY • ALL VINYL</span>
+                  <span class="font-label text-label-md text-on-space-navy tabular-nums" data-design-text-token="label-md">10:30 PM – 1:30 AM</span>
+                </header>
+                <h3 class="font-headline text-headline-md text-on-space-navy uppercase" data-design-text-token="headline-md">The Velvet Satellites</h3>
+                <p class="font-body text-body-md text-light-on-primary-container text-balance" data-design-text-token="body-md">
+                  Space-age soul, French yé-yé 45s, and late-night mod organ grooves until last call.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline flex items-center justify-between">
+                <span class="font-label text-label-sm text-burnt-orange-bright uppercase" data-design-text-token="label-sm">Vinyl Requests at the Booth</span>
+                <span class="material-symbols-outlined text-burnt-orange-bright text-title-md" aria-hidden="true">graphic_eq</span>
+              </footer>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Martini of the Month Feature -->
+      <section id="martini-feature" class="py-section border-b-2 border-space-navy bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-md border-2 border-space-navy shadow-[6px_6px_0px_#0B132B] overflow-hidden bg-space-navy">
+              <img src="./assets/img-1.png" alt="Chilled crystal martini glass with a twisted blood orange peel on a navy and burnt orange coaster" class="w-full h-80 md:h-96 object-cover">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary border-2 border-space-navy">
+              <span class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">Martini of the Month • December</span>
+            </div>
+
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              The Crimson Comet
+            </h2>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Sub-zero botanical gin stirred with Sicilian blood orange aperitivo, dry Alpine vermouth, and a whisper of star-anise oil. Served in a frosted coupe with a flamed citrus coin.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm border-t border-light-outline-variant w-full">
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-outline uppercase" data-design-text-token="label-sm">Pour Price</span>
+                <span class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">$20</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-outline uppercase" data-design-text-token="label-sm">Garnish</span>
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Charred Blood Orange &amp; Castelvetrano</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery of the Room (Curved Arches & Orb Lamps) -->
+      <section id="gallery" class="py-section border-b-2 border-space-navy">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest" data-design-text-token="label-sm">Architecture &amp; Atmosphere</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-wide" data-design-text-token="headline-lg">
+                Inside Orbit Lounge
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+              Sculpted plaster arches, amber glass orb pendants, and deep navy velvet banquettes designed for lingering conversations.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Arch 1 -->
+            <figure class="flex flex-col gap-gutter-md">
+              <div class="rounded-t-full rounded-b-sm border-2 border-space-navy shadow-[4px_4px_0px_#0B132B] overflow-hidden bg-space-navy aspect-[3/4]">
+                <img src="./assets/img-2.png" alt="Curved cream plaster arches with glowing amber orb lamps and navy velvet booths" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">The Crescent Arches</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Curved velvet booths tucked beneath suspended amber orb lamps.</p>
+              </figcaption>
+            </figure>
+
+            <!-- Arch 2 -->
+            <figure class="flex flex-col gap-gutter-md">
+              <div class="rounded-t-full rounded-b-sm border-2 border-space-navy shadow-[4px_4px_0px_#0B132B] overflow-hidden bg-space-navy aspect-[3/4]">
+                <img src="./assets/img-3.png" alt="Terrazzo cocktail bar counter with brass stools and glowing orb pendants" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">The Terrazzo Bar</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Fourteen brass barstools facing our backlit mid-century bottle library.</p>
+              </figcaption>
+            </figure>
+
+            <!-- Arch 3 -->
+            <figure class="flex flex-col gap-gutter-md">
+              <div class="rounded-t-full rounded-b-sm border-2 border-space-navy shadow-[4px_4px_0px_#0B132B] overflow-hidden bg-space-navy aspect-[3/4]">
+                <img src="./assets/img-4.png" alt="Walnut wood lounge corner with vintage turntable and burnt orange banquette" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-light-on-surface uppercase" data-design-text-token="title-lg">The Hi-Fi Alcove</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Walnut acoustic paneling and twin turntables spinning analog wax.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Booth Reservation Form -->
+      <section id="reserve" class="py-section bg-light-surface-container">
+        <div class="max-w-3xl mx-auto px-gutter-lg md:px-page-margin">
+          <div class="rounded-md bg-light-surface-container-low border-2 border-space-navy p-gutter-xl shadow-[6px_6px_0px_#0B132B] flex flex-col gap-gutter-lg">
+
+            <div class="flex flex-col gap-gutter-xs border-b-2 border-space-navy pb-gutter-md">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest" data-design-text-token="label-sm">Host Stand • Evening Seating</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase" data-design-text-token="headline-lg">
+                Reserve a Velvet Booth
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Walk-ins are always welcome at the terrazzo bar. Reservations hold your booth for 15 minutes.
+              </p>
+            </div>
+
+            <form id="reservation-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface uppercase" data-design-text-token="label-md">Guest Name</span>
+                <input id="guest-name" type="text" required placeholder="e.g. Betty Draper" class="w-full rounded-sm bg-light-surface-container-lowest border-2 border-space-navy px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-0">
+              </label>
+
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface uppercase" data-design-text-token="label-md">Email</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3 text-light-outline text-title-md pointer-events-none" aria-hidden="true">mail</span>
+                  <input id="guest-email" type="email" required placeholder="betty@orbitlounge.com" inputmode="email" class="w-full rounded-sm bg-light-surface-container-lowest border-2 border-space-navy pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-0">
+                </div>
+              </label>
+
+              <label class="w-full flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface uppercase" data-design-text-token="label-md">Evening Date</span>
+                <input id="reserve-date" type="date" required value="2026-12-18" class="w-full rounded-sm bg-light-surface-container-lowest border-2 border-space-navy px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-0">
+              </label>
+
+              <label class="w-full flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface uppercase" data-design-text-token="label-md">Booth &amp; Party Size</span>
+                <select id="party-size" class="w-full rounded-sm bg-light-surface-container-lowest border-2 border-space-navy px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-0">
+                  <option value="2 Guests — Crescent Booth">2 Guests — Crescent Booth</option>
+                  <option value="4 Guests — Orbit Banquette">4 Guests — Orbit Banquette</option>
+                  <option value="6 Guests — Hi-Fi Alcove">6 Guests — Hi-Fi Alcove</option>
+                </select>
+              </label>
+
+              <div class="md:col-span-2 flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Seating from 5:00 PM to 12:30 AM</span>
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-space-navy text-on-space-navy border-2 border-space-navy shadow-[3px_3px_0px_#D95D24] hover:translate-x-[1px] hover:translate-y-[1px] transition-transform duration-state-change ease-state-change uppercase tracking-wider">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_bar</span>
+                  <span class="font-headline text-label-lg" data-design-text-token="label-lg">Confirm Booth</span>
+                </button>
+              </div>
+            </form>
+
+            <div id="reservation-confirmation" hidden class="rounded-sm bg-space-navy text-on-space-navy border-2 border-burnt-orange p-gutter-md flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-burnt-orange-bright text-headline-md" aria-hidden="true">check_circle</span>
+              <p id="confirmation-message" class="font-body text-body-md text-on-space-navy" data-design-text-token="body-md"></p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Address -->
+    <footer class="bg-space-navy text-on-space-navy border-t-2 border-burnt-orange py-section">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 1L18.2 13.8L31 16L18.2 18.2L16 31L13.8 18.2L1 16L13.8 13.8L16 1Z" fill="#EB6A30"></path>
+            </svg>
+            <span class="font-display text-display-md-mobile text-on-space-navy" data-design-text-token="display-md-mobile">Orbit Lounge</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+            Cocktails at the edge of the atmosphere since 1962. Proper evening attire encouraged.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-burnt-orange-bright uppercase tracking-widest" data-design-text-token="label-sm">Launch Coordinates</span>
+          <address class="not-italic font-body text-body-md text-on-space-navy" data-design-text-token="body-md">
+            1962 Observatory Way, Suite 4B<br>
+            Palm Springs, CA 92262
+          </address>
+          <span class="font-label text-label-md text-light-on-primary-container tabular-nums pt-gutter-xs" data-design-text-token="label-md">(760) 555-1962</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-burnt-orange-bright uppercase tracking-widest" data-design-text-token="label-sm">Evening Hours</span>
+          <p class="font-label text-label-md text-on-space-navy tabular-nums" data-design-text-token="label-md">Tuesday – Sunday</p>
+          <p class="font-label text-label-md text-light-on-primary-container tabular-nums" data-design-text-token="label-md">5:00 PM – 2:00 AM</p>
+          <p class="font-label text-label-sm text-light-on-primary-container pt-gutter-sm" data-design-text-token="label-sm">© 1962–2026 Orbit Lounge</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('reservation-form');
+      var confirmation = document.getElementById('reservation-confirmation');
+      var message = document.getElementById('confirmation-message');
+      if (!form || !confirmation || !message) return;
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var guest = document.getElementById('guest-name').value.trim() || 'Guest';
+        var party = document.getElementById('party-size').value;
+        var date = document.getElementById('reserve-date').value;
+        message.textContent = 'Confirmed for ' + guest + ' — ' + party + ' on ' + date + '. See you under the orb lamps.';
+        confirmation.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

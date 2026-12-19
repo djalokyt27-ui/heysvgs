@@ -1,0 +1,33 @@
+/* Alpine Ice — alpine-ice (HeySVGs UI theme)
+   Live demo: styles/alpine-ice.html · Agent brief: docs/styles/alpine-ice.md
+   Signature: Libre Baskerville / DM Sans / Space Mono · buttons: soft · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="alpine-ice" data-btn="soft" data-pattern="mesh" data-type="libre-baskerville" on <body>. */
+[data-style="alpine-ice"] {
+  --k-bg: #F0F7FC;
+  --k-surface: #FFFFFF;
+  --k-ink: #102A43;
+  --k-accent: #2C7A9E;
+  --k-accent-2: #62B6CB;
+  --k-radius: 14px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #657889;
+  --k-accent-3: #D97706;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #102A43;
+  --k-field-bg: #fafcfe;
+  --k-line: #ccd6de;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c3ced733;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2C7A9E59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

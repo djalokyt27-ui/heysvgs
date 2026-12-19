@@ -1,0 +1,33 @@
+/* Retro 70s — retro70s (HeySVGs UI theme)
+   Live demo: styles/retro70s.html · Agent brief: docs/styles/retro70s.md
+   Signature: Anton / DM Sans / JetBrains Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="retro70s" data-btn="pill" data-pattern="dots" data-type="anton" on <body>. */
+[data-style="retro70s"] {
+  --k-bg: #F5E6D3;
+  --k-surface: #FFF8F0;
+  --k-ink: #3B2414;
+  --k-accent: #E86A2A;
+  --k-accent-2: #7B4B2A;
+  --k-radius: 24px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7A5A3A;
+  --k-accent-3: #F2C14E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFF8F0;
+  --k-card-fg: #3B2414;
+  --k-field-bg: #fcf2e6;
+  --k-line: #d7c7b4;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 8px 0 rgba(59,36,20,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E86A2A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

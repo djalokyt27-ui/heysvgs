@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fern &amp; Fog — Pacific Northwest Botanical Skincare</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .organic-blob-hero {
+      border-radius: 58% 42% 48% 52% / 44% 56% 44% 56%;
+    }
+    .organic-blob-soft {
+      border-radius: 46% 54% 62% 38% / 52% 42% 58% 48%;
+    }
+    .organic-blob-portrait {
+      border-radius: 48% 52% 42% 58% / 56% 44% 56% 44%;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <!-- Delicate Botanical Fern Mark -->
+          <svg class="w-7 h-7 text-light-primary shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 28C16 20 16 11 22 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M16 22C12 21 9.5 18.5 8 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+            <path d="M16 17C19.5 16.5 22.5 14.5 24.5 11.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+            <path d="M16.5 13C13 12 11 9.5 10 6.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+            <path d="M18 9C20.5 8.5 22.5 7 24 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-wide text-light-on-surface">FERN &amp; FOG</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#best-sellers" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Shop</span>
+          </a>
+          <a href="#glossary" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Botanicals</span>
+          </a>
+          <a href="#ritual" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Ritual</span>
+          </a>
+          <a href="#founder-letter" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Our Story</span>
+          </a>
+          <a href="#journal" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-sm">Journal</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-icon -->
+          <button id="bag-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="bag-count" data-design-text-token="label-sm" class="hidden absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Hero Section: Soft Sage-Green Stage -->
+      <section class="relative overflow-hidden bg-sage-stage border-b border-light-outline-variant">
+        <!-- Organic background blobs & delicate botanical line art -->
+        <div class="pointer-events-none absolute -top-24 -left-20 w-96 h-96 bg-sage-mist organic-blob-soft opacity-80" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -bottom-28 right-12 w-80 h-80 bg-oatmeal-tint organic-blob-hero opacity-70" aria-hidden="true"></div>
+
+        <svg class="pointer-events-none hidden lg:block absolute right-8 top-8 w-44 h-44 text-light-primary opacity-20" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+          <path d="M90 165C88 115 96 65 135 20" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+          <path d="M91 130C68 122 52 104 42 82" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path>
+          <path d="M93 102C115 98 134 86 148 68" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path>
+          <path d="M98 76C78 68 65 54 58 36" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path>
+          <path d="M110 52C126 48 140 40 150 28" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path>
+        </svg>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Hero Copy -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">
+              Pacific Northwest Botanicals
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Skincare that grows with you</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Small-batch, cold-infused botanicals harvested from coastal valleys to keep your skin calm, supple, and resilient through every changing season.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#best-sellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Shop formulations</span>
+              </a>
+
+              <a href="#ritual" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-primary-container px-gutter-md py-gutter-md transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore the 3-step ritual</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual: Product Bottle Nestled Among Ferns -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-lg">
+              <div class="bg-sage-mist p-gutter-md md:p-gutter-lg organic-blob-hero border border-light-outline-variant">
+                <img src="./assets/img-1.png" alt="Fern &amp; Fog frosted glass botanical serum bottle nestled among fresh Pacific Northwest sword ferns" class="w-full aspect-[4/3] object-cover organic-blob-hero">
+              </div>
+              <!-- Floating subtle apothecary note -->
+              <div class="hidden sm:flex items-center gap-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-lg py-gutter-sm absolute -bottom-3 left-6">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">eco</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Harvested in Bellingham, WA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Best-Sellers Product Grid -->
+      <section id="best-sellers" class="py-section-lg max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-section-sm">
+          <div class="flex flex-col gap-gutter-xs max-w-xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Daily Essentials</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Best-selling formulations
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-sm">
+            Three foundational vessels designed to cleanse, drench, and seal moisture without synthetic fillers.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Product 1: Jar -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md bg-oatmeal-tint overflow-hidden">
+                <img src="./assets/img-2.png" alt="Cedar and Calendula Barrier Cream in a frosted matte glass jar" class="w-full aspect-square object-cover">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Cedar &amp; Calendula Cream</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">50 ml · Rich barrier jar</p>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">$58</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Whipped oat lipid and whole-calendula cream that cushions wind-chapped skin with a soft matte finish.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm">
+              <button type="button" data-add-to-bag="Cedar &amp; Calendula Cream" class="add-to-bag-btn w-full inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-lg py-gutter-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2: Serum -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md bg-sage-mist overflow-hidden">
+                <img src="./assets/img-3.png" alt="Snow Mushroom Dew Serum in a frosted sage-tinted dropper bottle" class="w-full aspect-square object-cover">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Snow Mushroom Dew Serum</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">30 ml · Glass dropper</p>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">$64</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Silky tremella mushroom and sea kelp humectant serum that draws deep hydration into thirsty skin.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm">
+              <button type="button" data-add-to-bag="Snow Mushroom Dew Serum" class="add-to-bag-btn w-full inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-lg py-gutter-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3: Balm -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md bg-oatmeal-tint overflow-hidden">
+                <img src="./assets/img-4.png" alt="Rainforest Moss Cleansing Balm in an amber glass apothecary pot" class="w-full aspect-square object-cover">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md">
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Moss &amp; Meadow Balm</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">60 ml · Amber apothecary pot</p>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">$46</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Botanical oil-to-milk balm with wild forest moss and cold-pressed meadowfoam to dissolve daily buildup.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm">
+              <button type="button" data-add-to-bag="Moss &amp; Meadow Balm" class="add-to-bag-btn w-full inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-lg py-gutter-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Ingredient Glossary Strip with Delicate Botanical Line Illustrations -->
+      <section id="glossary" class="bg-sage-mist border-y border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-section-sm">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Botanical Glossary</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Rooted in Pacific Northwest flora
+              </h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+              Whole-plant macerations · Cold-pressed
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+            <!-- Botanical 1: Calendula -->
+            <div class="flex items-start gap-gutter-lg bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg">
+              <div class="w-16 h-16 shrink-0 rounded-full bg-oatmeal-tint flex items-center justify-center text-light-tertiary">
+                <!-- Delicate Calendula Line Illustration -->
+                <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="18" r="4" stroke="currentColor" stroke-width="1.3"></circle>
+                  <path d="M24 6V12M24 24V42M12 18H18M30 18H36M15.5 9.5L19.8 13.8M28.2 22.2L32.5 26.5M32.5 9.5L28.2 13.8M19.8 22.2L15.5 26.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                  <path d="M24 34C20 33 17.5 30.5 17 28" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                  <path d="M24 37C28 36 30.5 33.5 31 31" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Calendula</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-tertiary italic">Calendula officinalis</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Sun-dried Willamette Valley blossoms steeped for six weeks to calm visible redness and soften dry patches.
+                </p>
+              </div>
+            </div>
+
+            <!-- Botanical 2: Snow Mushroom -->
+            <div class="flex items-start gap-gutter-lg bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg">
+              <div class="w-16 h-16 shrink-0 rounded-full bg-sage-stage flex items-center justify-center text-light-primary">
+                <!-- Delicate Snow Mushroom Line Illustration -->
+                <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M12 28C10 21 15 13 24 13C33 13 38 21 36 28C34 31 29 30 24 30C19 30 14 31 12 28Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"></path>
+                  <path d="M17 23C19 19 22 18 24 21C26 18 29 19 31 23" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                  <path d="M24 30V40M20 40H28" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
+                  <path d="M15 28C17 26 20 26 22 28M26 28C28 26 31 26 33 28" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Snow Mushroom</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary italic">Tremella fuciformis</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Translucent forest fungus rich in natural polysaccharides that bind moisture deep within the skin barrier.
+                </p>
+              </div>
+            </div>
+
+            <!-- Botanical 3: Moss -->
+            <div class="flex items-start gap-gutter-lg bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg">
+              <div class="w-16 h-16 shrink-0 rounded-full bg-sage-stage flex items-center justify-center text-light-primary">
+                <!-- Delicate Moss Line Illustration -->
+                <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M10 38C15 35 33 35 38 38" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
+                  <path d="M16 36C16 28 14 22 12 16M16 28C19 25 21 22 22 19M15 23C12 21 10 19 9 17" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                  <path d="M24 35C24 25 25 17 24 10M24 25C27 22 29 19 30 16M24 19C21 17 19 15 18 13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                  <path d="M32 36C32 29 34 24 36 18M32 27C29 25 27 23 26 20" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Forest Moss</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary italic">Selaginella oregana</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Sustainably gathered coastal bryophyte extract that shields skin against dry indoor air and urban stress.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Ritual Guide 3-Step Section -->
+      <section id="ritual" class="py-section-lg max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+        <div class="text-center max-w-2xl mx-auto mb-section-sm flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">The Daily Ritual</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            Three unhurried steps, morning and dusk
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Step 1 -->
+          <div class="h-full rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-14 h-14 bg-oatmeal-tint organic-blob-soft flex items-center justify-center text-light-tertiary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">water_drop</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Step One · Soften</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Melt away the day</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Warm a pea-sized scoop of Moss &amp; Meadow Balm between dry palms, massage gently, and rinse with a damp linen cloth.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="h-full rounded-xl bg-sage-mist border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-14 h-14 bg-sage-stage organic-blob-hero flex items-center justify-center text-light-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">spa</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">Step Two · Drench</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Press in forest dew</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              While skin is still misty, press four drops of Snow Mushroom Dew Serum across cheeks and forehead for instant bounce.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="h-full rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-14 h-14 bg-oatmeal-tint organic-blob-portrait flex items-center justify-center text-light-tertiary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shield_moon</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Step Three · Seal</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Lock in botanical lipids</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Smooth Cedar &amp; Calendula Cream over damp skin to create a breathable veil that protects against coastal wind.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Founder Letter with Portrait -->
+      <section id="founder-letter" class="py-section-sm md:py-section-lg max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-start gap-gutter-md">
+            <div class="w-full max-w-sm bg-sage-stage p-gutter-md organic-blob-portrait border border-light-outline-variant">
+              <img src="./assets/img-5.png" alt="Clara Vance, founder of Fern &amp; Fog, in her sunlit Pacific Northwest botanical studio" class="w-full aspect-[3/4] object-cover organic-blob-portrait">
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+              Clara Vance · Founder &amp; Formulator, Bellingham WA
+            </span>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">A Note from the Greenhouse</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Formulated at the pace of coastal rain
+            </h2>
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                “When I began infusing calendula and wild moss in my Bellingham shed six winters ago, I wanted skincare that felt like stepping out onto a cedar porch after morning fog—restorative, quiet, and completely honest.”
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Every batch of Fern &amp; Fog is still cold-pressed in small quantities, bottled in infinitely recyclable glass, and dated by hand. We never rush an infusion, and we never ask your skin to adapt to harsh actives it doesn’t need.
+              </p>
+            </div>
+            <div class="pt-gutter-sm flex items-center gap-gutter-md">
+              <span data-design-text-token="headline-sm" class="font-headline italic text-headline-sm text-light-primary">Clara Vance</span>
+              <span class="h-px w-16 bg-light-outline-variant" aria-hidden="true"></span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Est. 2020</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Sustainability Panel with Stats -->
+      <section class="py-section-sm max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+        <div class="relative overflow-hidden rounded-xl bg-light-primary text-light-on-primary p-gutter-xl md:p-section-sm">
+          <div class="pointer-events-none absolute -right-16 -top-16 w-72 h-72 bg-light-primary-container organic-blob-hero opacity-60" aria-hidden="true"></div>
+
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-primary-container">Stewardship &amp; Sourcing</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance">
+                Light on the forest floor
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+                We partner directly with regenerative growers across Washington and Oregon, returning composted botanicals to local soil after every pressing.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs border-t border-light-on-primary-container/30 pt-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">100%</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Refillable apothecary glass</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs border-t border-light-on-primary-container/30 pt-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">42 mi</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Average botanical harvest radius</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs border-t border-light-on-primary-container/30 pt-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">18</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Native regional flora extracts</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs border-t border-light-on-primary-container/30 pt-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">0</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Synthetic scents or silicones</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Journal Teaser with 2 Article Cards -->
+      <section id="journal" class="py-section-lg max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-section-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">The Field Journal</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Stories from the misty coast
+            </h2>
+          </div>
+          <a href="#journal" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-primary-container">
+            <span data-design-text-token="label-lg">Read all dispatches</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          <!-- Article 1 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#journal-hoh-valley" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="rounded-md overflow-hidden bg-sage-stage">
+              <img src="./assets/img-6.png" alt="Misty Pacific Northwest rainforest floor with lush moss and sword ferns" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]">
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Field Notes · 5 min read</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary text-balance">
+                Foraging in the Hoh River Valley Without Leaving a Trace
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              How our botanical partners gather fallen clubmoss and fern fronds in alignment with seasonal forest cycles.
+            </p>
+          </a>
+
+          <!-- Article 2 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#journal-calendula" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="rounded-md overflow-hidden bg-oatmeal-tint">
+              <img src="./assets/img-7.png" alt="Dried calendula petals and ceramic mortar and pestle on warm oatmeal linen" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]">
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Formulation · 4 min read</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary text-balance">
+                Why Whole-Plant Calendula Infusions Take Six Weeks of Patience
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Inside our slow solar-maceration process that preserves delicate carotenoids and calming fatty acids.
+            </p>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Footer with Newsletter Card -->
+    <footer class="bg-light-surface-container border-t border-light-outline-variant pt-section-sm pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-section-sm">
+
+        <!-- Newsletter Card -->
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">Seasonal Dispatch</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Receive the monthly greenhouse letter
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Early access to small-batch harvests, foraging essays, and seasonal ritual notes—never more than once a month.
+            </p>
+          </div>
+
+          <form id="newsletter-form" class="lg:col-span-6 flex flex-col sm:flex-row items-stretch sm:items-end gap-gutter-md">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email address</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-4 text-title-md text-light-on-surface-variant pointer-events-none">mail</span>
+                <input id="newsletter-email" type="email" required placeholder="you@domain.com" inputmode="email" class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-lowest pl-11 pr-gutter-lg py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+              <span data-design-text-token="label-lg">Join the letter</span>
+            </button>
+          </form>
+
+          <p id="newsletter-confirmation" hidden data-design-text-token="body-sm" class="lg:col-span-12 font-body text-body-sm text-light-primary">
+            Thank you—your address is noted for our next seasonal harvest letter.
+          </p>
+        </div>
+
+        <!-- Footer Links & Brand Mark -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pt-gutter-md border-t border-light-outline-variant">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">FERN &amp; FOG</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-xs">
+              Botanical skincare formulated and bottled by hand in Bellingham, Washington.
+            </p>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Apothecary</span>
+              <a href="#best-sellers" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Best Sellers</span></a>
+              <a href="#glossary" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Botanical Glossary</span></a>
+              <a href="#ritual" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Ritual Guide</span></a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Studio</span>
+              <a href="#founder-letter" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Founder Letter</span></a>
+              <a href="#journal" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-sm">Field Journal</span></a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Visit</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">114 Holly Street</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bellingham, WA 98225</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-light-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 Fern &amp; Fog Botanicals. All rights reserved.</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">48.7519° N, 122.4787° W</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var bagCount = 0;
+      var bagBadge = document.getElementById('bag-count');
+      var addButtons = document.querySelectorAll('.add-to-bag-btn');
+
+      addButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          if (bagBadge) {
+            bagBadge.textContent = String(bagCount);
+            bagBadge.classList.remove('hidden');
+          }
+          var labelSpan = btn.querySelector('[data-design-text-token]');
+          if (labelSpan) {
+            var original = labelSpan.textContent;
+            labelSpan.textContent = 'Added to bag';
+            setTimeout(function () {
+              labelSpan.textContent = original;
+            }, 1200);
+          }
+        });
+      });
+
+      var form = document.getElementById('newsletter-form');
+      var emailInput = document.getElementById('newsletter-email');
+      var confirmation = document.getElementById('newsletter-confirmation');
+      if (form && emailInput && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (emailInput.value.trim()) {
+            confirmation.hidden = false;
+            emailInput.value = '';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,33 @@
+/* Calm Sage — calm-sage (HeySVGs UI theme)
+   Live demo: styles/calm-sage.html · Agent brief: docs/styles/calm-sage.md
+   Signature: Fraunces / Manrope / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="calm-sage" data-btn="soft" data-pattern="dots" data-type="fraunces" on <body>. */
+[data-style="calm-sage"] {
+  --k-bg: #F3F6F2;
+  --k-surface: #FFFFFF;
+  --k-ink: #24302A;
+  --k-accent: #4F7A5F;
+  --k-accent-2: #8A9A5B;
+  --k-radius: 16px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #737b76;
+  --k-accent-3: #C97B5A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #24302A;
+  --k-field-bg: #fbfcfa;
+  --k-line: #d2d6d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #caceca33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #4F7A5F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

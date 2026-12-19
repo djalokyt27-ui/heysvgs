@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-monitor-title hp-icon-monitor-desc" data-hackpack="2.0.0" data-asset="icons/monitor" data-svg="hp-icon-monitor" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-monitor-title">Monitor — Hackpack icon</title>
+  <desc id="hp-icon-monitor-desc">A desktop monitor with a wide screen, short stand, and base. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-monitor-screen" data-layer="screen"><rect x="2.5" y="4" width="19" height="12.5" rx="2.5"/></g><g id="hp-icon-monitor-stand" data-layer="stand"><path d="M12 16.5v4M8.5 20.5h7"/></g>
+</svg>

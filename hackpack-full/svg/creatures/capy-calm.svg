@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="capy-calm-title capy-calm-desc" data-hackpack="2.0.0" data-asset="creatures/capy-calm">
+  <title id="capy-calm-title">Capy calm — Hackpack creature</title>
+  <desc id="capy-calm-desc">A relaxed capybara loaf with tiny ears, a calm face, and a little yuzu fruit balanced on its head. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="capy-calm-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-accent-2, #FF7A45)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="capy-calm-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="capy-calm-yuzu" data-layer="yuzu">
+        <circle cx="120" cy="58" r="17" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <path d="M120 42c0-8 6-12 12-12-2 8-6 12-12 12Z" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linejoin="round"/>
+        <path d="M112 56c4 4 12 4 16 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <g id="capy-calm-ears" data-layer="ears">
+        <ellipse cx="76" cy="88" rx="14" ry="12" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="164" cy="88" rx="14" ry="12" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="76" cy="88" rx="6" ry="5" fill="var(--hp-lilac, #CFC5FF)"/>
+        <ellipse cx="164" cy="88" rx="6" ry="5" fill="var(--hp-lilac, #CFC5FF)"/>
+      </g>
+      <g id="capy-calm-body" data-layer="body">
+        <path d="M52 132c0-32 30-52 68-52s68 20 68 52v34c0 22-22 34-68 34s-68-12-68-34Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M84 204c0-8 7-12 14-12s14 4 14 12M130 204c0-8 7-12 14-12s14 4 14 12" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="capy-calm-face" data-layer="face">
+        <ellipse cx="120" cy="138" rx="42" ry="30" fill="var(--hp-yellow, #FFD84D)" opacity=".85"/>
+        <ellipse cx="108" cy="112" rx="6" ry="7" fill="var(--hp-ink, #1A1724)"/><ellipse cx="132" cy="112" rx="6" ry="7" fill="var(--hp-ink, #1A1724)"/>
+        <ellipse cx="120" cy="128" rx="10" ry="7" fill="var(--hp-ink, #1A1724)"/>
+        <path d="M120 135v6M120 141c0 6-6 8-11 6M120 141c0 6 6 8 11 6" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.8" stroke-linecap="round"/>
+        <ellipse cx="78" cy="134" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="162" cy="134" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+      </g>
+      <g id="capy-calm-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(198 96) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(42 112) rotate(12)"/></g>
+</svg>

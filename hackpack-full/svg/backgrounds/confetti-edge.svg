@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="confetti-edge-title confetti-edge-desc" data-hackpack="2.0.0" data-asset="backgrounds/confetti-edge">
+  <title id="confetti-edge-title">Confetti edge — Hackpack background</title>
+  <desc id="confetti-edge-desc">A bright off-white party backdrop with confetti, stars, ribbons, and rings scattered around the edges, leaving the center open. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs>
+      <radialGradient id="confetti-edge-wash-a" cx=".08" cy=".06" r=".62">
+        <stop offset="0" stop-color="var(--hp-yellow, #FFD84D)" stop-opacity=".55"/><stop offset="1" stop-color="var(--hp-yellow, #FFD84D)" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="confetti-edge-wash-b" cx=".94" cy=".95" r=".6">
+        <stop offset="0" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity=".25"/><stop offset="1" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity="0"/>
+      </radialGradient></defs>
+  <g id="confetti-edge-base" data-layer="base">
+        <rect width="1200" height="800" fill="var(--hp-surface, #FFFDF7)"/>
+        <rect width="1200" height="800" fill="url(#confetti-edge-wash-a)"/>
+        <rect width="1200" height="800" fill="url(#confetti-edge-wash-b)"/>
+      </g>
+      <g id="confetti-edge-corner-arcs" data-layer="corner-arcs" fill="none" stroke-linecap="round">
+        <path d="M-30 300 C40 250 116 232 160 160 C196 102 206 40 190 -20" stroke="var(--hp-accent, #6C4DFF)" stroke-width="5" stroke-dasharray="4 16" opacity=".65"/>
+        <path d="M1200 430 C1140 460 1100 520 1084 600 C1070 668 1090 740 1140 810" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="5" stroke-dasharray="4 16" opacity=".65"/>
+        <path d="M560 -20 C600 40 680 68 760 52 C820 40 870 10 890 -20" stroke="var(--hp-ink, #1A1724)" stroke-width="3" opacity=".2"/>
+      </g>
+      <g id="confetti-edge-top-confetti" data-layer="top-confetti">
+        <circle cx="78" cy="94" r="17" fill="var(--hp-accent, #6C4DFF)"/>
+        <circle cx="78" cy="94" r="7" fill="var(--hp-surface, #FFFDF7)" opacity=".55"/>
+        <rect x="136" y="44" width="22" height="40" rx="7" fill="var(--hp-yellow, #FFD84D)" transform="rotate(24 147 64)"/>
+        <path d="M196 122 C210 94 236 98 238 120 C240 140 212 148 228 172" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M322.3 41.4 L325.2 59.1 L342.8 62.5 L326.8 70.7 L329 88.5 L316.3 75.8 L300 83.4 L308.1 67.4 L295.9 54.3 L313.6 57 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linejoin="round"/>
+        <circle cx="386" cy="124" r="13" fill="none" stroke="var(--hp-pink, #FF9ECF)" stroke-width="8"/>
+        <rect x="438" y="42" width="34" height="16" rx="8" fill="var(--hp-sky, #8FD3FF)" transform="rotate(-22 455 50)"/>
+        <path d="M520 86 C540 56 566 62 560 88 C556 108 590 106 604 84" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M664 23 L669.7 36.3 L683 42 L669.7 47.7 L664 61 L658.3 47.7 L645 42 L658.3 36.3 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="748" cy="104" r="11" fill="var(--hp-accent-2, #FF7A45)"/>
+        <rect x="792" y="42" width="42" height="16" rx="8" fill="var(--hp-accent, #6C4DFF)" transform="rotate(28 813 50)"/>
+        <path d="M890 62 l24 38 -20 6 z" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round" transform="rotate(16 902 84)"/>
+        <circle cx="974" cy="114" r="15" fill="none" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="7"/>
+        <path d="M1020 44 C1038 70 1062 66 1062 46 C1062 30 1080 30 1090 48" fill="none" stroke="var(--hp-pink, #FF9ECF)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M1122 119 L1126.1 130.3 L1138.2 130.7 L1128.7 138.2 L1132 149.8 L1122 143 L1112 149.8 L1115.3 138.2 L1105.8 130.7 L1117.9 130.3 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="56" cy="206" r="9" fill="var(--hp-pink, #FF9ECF)"/>
+        <rect x="270" y="176" width="18" height="18" rx="5" fill="var(--hp-ink, #1A1724)" transform="rotate(32 279 185)"/>
+        <path d="M704 156 l30 10 -14 26 z" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round" transform="rotate(-12 719 172)"/>
+        <circle cx="1084" cy="226" r="9" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+        <path d="M1168 196v26M1155 209h26" stroke="var(--hp-accent, #6C4DFF)" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g id="confetti-edge-bottom-confetti" data-layer="bottom-confetti">
+        <path d="M109 647.2 L118 665.6 L138.5 664.2 L123.7 678.5 L131.4 697.6 L113.3 687.9 L97.5 701.1 L101 680.9 L83.6 670 L104 667.1 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M196 744 C208 720 236 720 236 744 C236 760 210 766 202 742" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="286" cy="690" r="14" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+        <circle cx="286" cy="690" r="5" fill="var(--hp-surface, #FFFDF7)" opacity=".7"/>
+        <rect x="340" y="722" width="44" height="18" rx="9" fill="var(--hp-pink, #FF9ECF)" transform="rotate(-18 362 731)"/>
+        <path d="M448 743 L452.9 755.1 L465 760 L452.9 764.9 L448 777 L443.1 764.9 L431 760 L443.1 755.1 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="532" cy="708" r="12" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="7"/>
+        <path d="M586 760 C596 732 624 736 620 758 C616 780 650 778 662 752" fill="none" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="8" stroke-linecap="round"/>
+        <rect x="706" y="744" width="36" height="16" rx="8" fill="var(--hp-accent-2, #FF7A45)" transform="rotate(18 724 752)"/>
+        <path d="M806 708 L812.4 723.6 L828 730 L812.4 736.4 L806 752 L799.6 736.4 L784 730 L799.6 723.6 Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="892" cy="750" r="13" fill="var(--hp-accent, #6C4DFF)"/>
+        <path d="M948 730 l30 26 -30 26 z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round" transform="rotate(-10 963 756)"/>
+        <circle cx="1044" cy="696" r="16" fill="none" stroke="var(--hp-sky, #8FD3FF)" stroke-width="8"/>
+        <path d="M1122.6 733.6 L1124.1 746.9 L1137 750.7 L1124.8 756.2 L1125.1 769.6 L1116.1 759.8 L1103.4 764.2 L1110 752.6 L1101.9 741.9 L1115 744.6 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="1160" cy="674" r="8" fill="var(--hp-accent-2, #FF7A45)"/>
+        <path d="M420 654v22M409 665h22" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="792" cy="678" r="8" fill="var(--hp-mint, #9AF0C3)"/>
+      </g>
+      <g id="confetti-edge-side-confetti" data-layer="side-confetti">
+        <circle cx="58" cy="404" r="14" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="7"/>
+        <path d="M48 478 C62 462 78 464 86 478 C94 492 108 490 116 474" fill="none" stroke="var(--hp-yellow, #FFD84D)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M64 551 L67.8 560.8 L78.3 561.4 L70.1 568 L72.8 578.1 L64 572.4 L55.2 578.1 L57.9 568 L49.7 561.4 L60.2 560.8 Z" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="M1144 324 L1149.9 338.1 L1164 344 L1149.9 349.9 L1144 364 L1138.1 349.9 L1124 344 L1138.1 338.1 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="1140" cy="474" r="10" fill="var(--hp-accent, #6C4DFF)"/>
+        <path d="M1120 538 C1132 522 1152 524 1158 540 C1164 556 1176 558 1186 544" fill="none" stroke="var(--hp-pink, #FF9ECF)" stroke-width="8" stroke-linecap="round"/>
+        <rect x="1136" y="578" width="18" height="34" rx="6" fill="var(--hp-accent-2, #FF7A45)" transform="rotate(26 1145 595)"/>
+      </g>
+</svg>

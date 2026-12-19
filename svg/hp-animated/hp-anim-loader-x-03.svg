@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-loader-x-03-title hp-anim-loader-x-03-desc" data-hackpack="2.0.0" data-asset="animated/loader-x-03" data-svg="hp-anim-loader-x-03" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-loader-x-03-title">Bars wave — Hackpack animated SVG</title>
+  <desc id="hp-anim-loader-x-03-desc">An animated bars wave loader that loops forever without JavaScript. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-loader-x-03-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-accent-3, #D7FF3F)" opacity=".22"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      <g id="hp-anim-loader-x-03-bars" data-layer="bars">
+        <rect x="44" y="80" width="14" height="60" rx="7" fill="var(--hp-accent, #6C4DFF)"><animate attributeName="height" values="60;20;60" dur="1s" repeatCount="indefinite" begin="0s"/><animate attributeName="y" values="80;100;80" dur="1s" repeatCount="indefinite" begin="0s"/></rect>
+        <rect x="72" y="80" width="14" height="60" rx="7" fill="var(--hp-accent-2, #FF7A45)"><animate attributeName="height" values="60;20;60" dur="1s" repeatCount="indefinite" begin="0.1s"/><animate attributeName="y" values="80;100;80" dur="1s" repeatCount="indefinite" begin="0.1s"/></rect>
+        <rect x="100" y="80" width="14" height="60" rx="7" fill="var(--hp-accent-3, #D7FF3F)"><animate attributeName="height" values="60;20;60" dur="1s" repeatCount="indefinite" begin="0.2s"/><animate attributeName="y" values="80;100;80" dur="1s" repeatCount="indefinite" begin="0.2s"/></rect>
+        <rect x="128" y="80" width="14" height="60" rx="7" fill="var(--hp-pink, #FF9ECF)"><animate attributeName="height" values="60;20;60" dur="1s" repeatCount="indefinite" begin="0.3s"/><animate attributeName="y" values="80;100;80" dur="1s" repeatCount="indefinite" begin="0.3s"/></rect>
+        <rect x="156" y="80" width="14" height="60" rx="7" fill="var(--hp-yellow, #FFD84D)"><animate attributeName="height" values="60;20;60" dur="1s" repeatCount="indefinite" begin="0.4s"/><animate attributeName="y" values="80;100;80" dur="1s" repeatCount="indefinite" begin="0.4s"/></rect>
+      </g>
+</svg>

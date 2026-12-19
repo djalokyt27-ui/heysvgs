@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="night-owl-title night-owl-desc" data-hackpack="2.0.0" data-asset="badges/night-owl">
+  <title id="night-owl-title">Night owl — Hackpack badge</title>
+  <desc id="night-owl-desc">A dark round badge with a wide-eyed owl face, tiny stars, and lime NIGHT OWL lettering for the 3 AM club. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Text stays editable.</desc>
+  <g id="night-owl-badge" data-layer="badge">
+        <circle id="night-owl-shadow" data-layer="shadow" cx="80" cy="83" r="70" fill="var(--hp-ink, #1A1724)"/>
+        <g id="night-owl-medallion" data-layer="medallion">
+          <circle cx="80" cy="77" r="70" fill="#211A3F" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+          <circle cx="80" cy="77" r="61" fill="none" stroke="var(--hp-lilac, #CFC5FF)" stroke-width="2" stroke-dasharray="3 7" opacity=".55"/>
+        </g>
+        <g id="night-owl-stars" data-layer="stars">
+          <circle cx="34" cy="44" r="2.4" fill="var(--hp-surface, #FFFDF7)"/>
+          <circle cx="132" cy="40" r="2.2" fill="var(--hp-surface, #FFFDF7)"/>
+          <circle cx="142" cy="92" r="2" fill="var(--hp-yellow, #FFD84D)"/>
+          <path d="M126 18 L127.6 22.4 L132 24 L127.6 25.6 L126 30 L124.4 25.6 L120 24 L124.4 22.4 Z" fill="var(--hp-yellow, #FFD84D)"/>
+          <path d="M30 88 L31.6 92.4 L36 94 L31.6 95.6 L30 100 L28.4 95.6 L24 94 L28.4 92.4 Z" fill="var(--hp-accent-3, #D7FF3F)"/>
+        </g>
+        <g id="night-owl-owl-face" data-layer="owl-face">
+          <g id="night-owl-tufts" data-layer="tufts">
+            <path d="M49 45 C43 36 39 27 39 19 C50 23 60 29 67 37 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M111 45 C117 36 121 27 121 19 C110 23 100 29 93 37 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+          </g>
+          <circle cx="66" cy="58" r="21" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <circle cx="94" cy="58" r="21" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <circle cx="68" cy="59" r="10.5" fill="var(--hp-ink, #1A1724)"/>
+          <circle cx="92" cy="59" r="10.5" fill="var(--hp-ink, #1A1724)"/>
+          <circle cx="71.5" cy="55" r="3.6" fill="var(--hp-surface, #FFFDF7)"/>
+          <circle cx="95.5" cy="55" r="3.6" fill="var(--hp-surface, #FFFDF7)"/>
+          <path d="M74 73 H86 L80 84 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g id="night-owl-label" data-layer="label">
+          <text x="80" y="116" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="19" font-weight="800" letter-spacing="0.5" fill="var(--hp-accent-3, #D7FF3F)">NIGHT OWL</text>
+          <text x="80" y="131" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="9.4" font-weight="600" letter-spacing="2.2" fill="var(--hp-surface, #FFFDF7)">3 AM CLUB</text>
+        </g>
+      </g>
+</svg>

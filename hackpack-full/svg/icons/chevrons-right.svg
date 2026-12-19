@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="chevrons-right-title chevrons-right-desc" data-hackpack="2.0.0" data-asset="icons/chevrons-right">
+  <title id="chevrons-right-title">Chevrons right — Hackpack icon</title>
+  <desc id="chevrons-right-desc">Two right-pointing chevrons for fast-forward and expand hints. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="chevrons-right-chevrons" data-layer="chevrons"><path d="m6 6 6 6-6 6M13 6l6 6-6 6"/></g>
+</svg>

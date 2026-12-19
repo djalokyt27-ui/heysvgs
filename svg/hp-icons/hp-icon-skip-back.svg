@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-skip-back-title hp-icon-skip-back-desc" data-hackpack="2.0.0" data-asset="icons/skip-back" data-svg="hp-icon-skip-back" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-skip-back-title">Skip back — Hackpack icon</title>
+  <desc id="hp-icon-skip-back-desc">A left-pointing triangle with a bar for going to the previous track. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-skip-back-skip" data-layer="skip"><path d="M18 5v14L8 12l10-7ZM5 5v14"/></g>
+</svg>

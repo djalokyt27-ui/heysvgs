@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HeySVGs — SVG Library (3,200+ unique animated SVGs)</title>
+<link rel="stylesheet" href="site.css" />
+<link rel="stylesheet" href="fonts.css" />
+<style>
+  body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:#F7F5EE; color:#111; }
+  .svgs-hero { padding: 40px 24px 24px; max-width: 1280px; margin:0 auto; }
+  .svgs-hero h1 { font-size: 40px; margin:0 0 8px; font-family:'Bricolage Grotesque',system-ui,sans-serif; }
+  .svgs-hero p { color:#444; max-width:640px; }
+  .svgs-toolbar { display:flex; gap:12px; flex-wrap:wrap; padding: 0 24px 16px; max-width:1280px; margin:0 auto; align-items:center; }
+  .svgs-toolbar input { flex:1; min-width:240px; padding:10px 14px; border:2px solid #111; border-radius:8px; font-size:14px; background:#fff; }
+  .svgs-toolbar select { padding:10px 14px; border:2px solid #111; border-radius:8px; font-size:14px; background:#fff; }
+  .svgs-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(140px,1fr)); gap:12px; padding: 0 24px 40px; max-width:1280px; margin:0 auto; }
+  .svg-card { background:#fff; border:2px solid #111; border-radius:10px; padding:12px; display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .svg-card .stage { width:100%; aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; background:#F7F5EE; border-radius:6px; overflow:hidden; }
+  .svg-card .stage svg { max-width:90%; max-height:90%; }
+  .svg-card .name { font-size:12px; font-weight:600; text-align:center; word-break:break-word; }
+  .svg-card .meta { font-size:10px; color:#666; }
+  .svgs-pagination { display:flex; gap:8px; justify-content:center; padding: 0 24px 40px; }
+  .svgs-pagination button { padding:8px 14px; border:2px solid #111; border-radius:8px; background:#fff; cursor:pointer; font-weight:600; }
+  .svgs-pagination button:disabled { opacity:.4; cursor:not-allowed; }
+  .svgs-count { padding: 0 24px 12px; max-width:1280px; margin:0 auto; font-size:13px; color:#444; }
+  .color-row { display:flex; gap:6px; flex-wrap:wrap; justify-content:center; }
+  .color-row input[type=color] { width:28px; height:28px; border:2px solid #111; border-radius:6px; padding:0; cursor:pointer; }
+  .svg-modal { border:none; border-radius:16px; padding:0; width:min(92vw,880px); max-height:90vh; overflow:auto; box-shadow:0 30px 80px rgba(0,0,0,.25); }
+  .svg-modal::backdrop { background:rgba(17,17,17,.55); backdrop-filter:blur(4px); }
+  .svg-modal-shell { padding:24px; display:grid; gap:16px; }
+  .svg-modal-head { display:flex; justify-content:space-between; gap:12px; align-items:start; }
+  .svg-modal-head h2 { margin:0; font-size:24px; font-family:'Bricolage Grotesque',system-ui,sans-serif; }
+  .svg-modal-head p { margin:4px 0 0; color:#444; font-size:13px; }
+  .svg-modal-close { border:2px solid #111; background:#fff; border-radius:8px; width:36px; height:36px; font-size:20px; cursor:pointer; }
+  .svg-modal-stage { width:100%; min-height:320px; display:flex; align-items:center; justify-content:center; background:#F7F5EE; border:2px solid #111; border-radius:12px; padding:24px; box-sizing:border-box; }
+  .svg-modal-stage svg { max-width:100%; max-height:420px; width:auto; height:auto; }
+  .svg-modal-meta { font-size:12px; color:#555; text-align:center; }
+  .svg-modal-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .svg-modal-actions button { padding:10px 14px; border:2px solid #111; border-radius:8px; background:#fff; cursor:pointer; font-weight:600; }
+  .svg-modal-actions button.primary { background:#111; color:#fff; }
+  .back-home { display:inline-flex; align-items:center; gap:8px; margin:0 0 16px; padding:8px 14px; border:2px solid #111; border-radius:8px; background:#fff; color:#111; text-decoration:none; font-weight:700; width:fit-content; }
+  .back-home:hover { background:#111; color:#fff; }
+</style>
+</head>
+<body>
+<header class="svgs-hero">
+  <a class="back-home" href="index.html">← Back to home</a>
+  <h1>SVG Library</h1>
+  <p>A dedicated page for all HeySVGs SVGs — 3,200+ unique, animated, token-themed assets. Search, filter by category, click any card for a large preview, and customise colours live. Each SVG uses CSS variables (--svg-* / --hp-*) so you can recolour it without editing the file.</p>
+</header>
+<div class="svgs-toolbar">
+  <input id="q" type="search" placeholder="Search by name, tag, id…" />
+  <select id="cat"><option value="">All categories</option></select>
+  <select id="col"><option value="">All collections</option><option value="heysvgs">HeySVGs</option><option value="hackpack">Hackpack</option></select>
+</div>
+<div class="svgs-count" id="count"></div>
+<div class="svgs-grid" id="grid"></div>
+<div class="svgs-pagination">
+  <button id="prev">Prev</button>
+  <span id="pageinfo" style="align-self:center;font-size:13px;"></span>
+  <button id="next">Next</button>
+</div>
+
+<dialog id="modal" class="svg-modal">
+  <div class="svg-modal-shell">
+    <div class="svg-modal-head">
+      <div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+      </div>
+      <button id="modal-close" class="svg-modal-close" type="button" aria-label="Close preview">×</button>
+    </div>
+    <div id="modal-stage" class="svg-modal-stage"></div>
+    <div id="modal-meta" class="svg-modal-meta"></div>
+    <div id="modal-tokens" class="color-row"></div>
+    <div class="svg-modal-actions">
+      <button id="modal-copy" class="primary" type="button">Copy SVG</button>
+      <button id="modal-download" type="button">Download .svg</button>
+      <a id="modal-home" class="back-home" href="index.html">← Back to home</a>
+    </div>
+  </div>
+</dialog>
+<script>
+const PAGE = 80;
+let all = [];
+let filtered = [];
+let page = 0;
+const grid = document.getElementById('grid');
+const countEl = document.getElementById('count');
+const pageInfo = document.getElementById('pageinfo');
+const q = document.getElementById('q');
+const catSel = document.getElementById('cat');
+const colSel = document.getElementById('col');
+const modal = document.getElementById('modal');
+const modalTitle = document.getElementById('modal-title');
+const modalDesc = document.getElementById('modal-desc');
+const modalStage = document.getElementById('modal-stage');
+const modalMeta = document.getElementById('modal-meta');
+const modalTokens = document.getElementById('modal-tokens');
+let currentItem = null;
+
+function serializedSvg() {
+  const svg = modalStage.querySelector('svg');
+  return svg ? svg.outerHTML : (currentItem ? currentItem.svg : '');
+}
+
+function openModal(it) {
+  currentItem = it;
+  modalTitle.textContent = it.name;
+  modalDesc.textContent = it.desc || '';
+  modalStage.innerHTML = it.svg;
+  const svgEl = modalStage.querySelector('svg');
+  if (svgEl) { svgEl.style.width = '100%'; svgEl.style.height = '100%'; }
+  modalMeta.textContent = it.id + ' · ' + (it.w || 0) + '×' + (it.h || 0) + ((it.tokens || it.hpTokens || []).length ? ' · ' + (it.tokens || it.hpTokens || []).length + ' colour tokens' : '');
+  modalTokens.innerHTML = '';
+  (it.tokens || it.hpTokens || []).forEach((tok) => {
+    const inp = document.createElement('input');
+    inp.type = 'color';
+    inp.value = '#6366F1';
+    inp.title = tok;
+    inp.addEventListener('input', (e) => {
+      const v = e.target.value;
+      if (svgEl) {
+        const prop = it.collection === 'hackpack' ? '--hp-' + tok : '--svg-' + tok;
+        svgEl.style.setProperty(prop, v);
+      }
+    });
+    modalTokens.appendChild(inp);
+  });
+  if (typeof modal.showModal === 'function') modal.showModal();
+  else modal.setAttribute('open', '');
+}
+
+document.getElementById('modal-close').addEventListener('click', () => modal.close());
+modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+document.getElementById('modal-copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(serializedSvg());
+    document.getElementById('modal-copy').textContent = 'Copied';
+    setTimeout(() => { document.getElementById('modal-copy').textContent = 'Copy SVG'; }, 1200);
+  } catch (_) {}
+});
+document.getElementById('modal-download').addEventListener('click', () => {
+  const blob = new Blob([serializedSvg()], { type: 'image/svg+xml' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = (currentItem ? currentItem.id : 'svg') + '.svg';
+  a.click();
+  URL.revokeObjectURL(url);
+});
+fetch('/svg/index.json').then(r=>r.json()).then(manifest => {
+  // manifest.items has metadata; we need svg source. Use /api for source.
+  fetch('/api').then(r=>r.json()).then(api => {
+    all = api.items || [];
+    // populate categories
+    const cats = [...new Set(all.map(i=>i.category))].sort();
+    cats.forEach(c => { const o=document.createElement('option'); o.value=c; o.textContent=c; catSel.appendChild(o); });
+    apply();
+  });
+});
+
+function apply() {
+  const term = q.value.trim().toLowerCase();
+  const cat = catSel.value;
+  const col = colSel.value;
+  filtered = all.filter(it => {
+    if (cat && it.category !== cat) return false;
+    if (col && (it.collection||'heysvgs') !== col) return false;
+    if (term) {
+      const hay = (it.id+' '+it.name+' '+(it.desc||'')+' '+(it.tags||[]).join(' ')).toLowerCase();
+      if (!hay.includes(term)) return false;
+    }
+    return true;
+  });
+  page = 0;
+  render();
+}
+
+function render() {
+  const start = page * PAGE;
+  const slice = filtered.slice(start, start + PAGE);
+  grid.innerHTML = '';
+  slice.forEach(it => {
+    const card = document.createElement('div');
+    card.className = 'svg-card';
+    const stage = document.createElement('div');
+    stage.className = 'stage';
+    stage.innerHTML = it.svg;
+    const svgEl = stage.querySelector('svg');
+    if (svgEl) { svgEl.style.width='100%'; svgEl.style.height='100%'; }
+    card.appendChild(stage);
+    const name = document.createElement('div');
+    name.className = 'name';
+    name.textContent = it.name;
+    card.appendChild(name);
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.textContent = it.id + ' · ' + (it.w||0) + '×' + (it.h||0);
+    card.appendChild(meta);
+    // color pickers for tokens
+    const tokens = it.tokens || it.hpTokens || [];
+    if (tokens.length) {
+      const row = document.createElement('div');
+      row.className = 'color-row';
+      tokens.forEach(tok => {
+        const inp = document.createElement('input');
+        inp.type = 'color';
+        inp.value = '#6366F1';
+        inp.title = tok;
+        inp.addEventListener('input', e => {
+          const v = e.target.value;
+          if (svgEl) {
+            if (it.collection === 'hackpack') svgEl.style.setProperty('--hp-'+tok, v);
+            else svgEl.style.setProperty('--svg-'+tok, v);
+          }
+        });
+        row.appendChild(inp);
+      });
+      card.appendChild(row);
+    }
+    card.style.cursor = 'pointer';
+  card.addEventListener('click', (e) => {
+    if (e.target.closest('input')) return;
+    openModal(it);
+  });
+  grid.appendChild(card);
+  });
+  countEl.textContent = filtered.length + ' of ' + all.length + ' SVGs';
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE));
+  pageInfo.textContent = 'Page ' + (page+1) + ' / ' + totalPages;
+  document.getElementById('prev').disabled = page === 0;
+  document.getElementById('next').disabled = page >= totalPages - 1;
+}
+
+q.addEventListener('input', apply);
+catSel.addEventListener('change', apply);
+colSel.addEventListener('change', apply);
+document.getElementById('prev').addEventListener('click', () => { if (page>0){page--;render();} });
+document.getElementById('next').addEventListener('click', () => { const tp=Math.ceil(filtered.length/PAGE); if (page<tp-1){page++;render();} });
+</script>
+</body>
+</html>

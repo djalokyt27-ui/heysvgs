@@ -1,0 +1,730 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRAILHEAD — National Park Trip Guide</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .organic-arch {
+      border-radius: 140px 140px 16px 16px;
+    }
+    .organic-pebble {
+      border-radius: 56% 44% 38% 62% / 44% 52% 48% 56%;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+        <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terrain</span>
+        </span>
+        <span class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-title text-title-lg tracking-tight leading-none">TRAILHEAD</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant leading-none mt-0.5">NATL PARK FIELD GUIDE</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#featured-parks" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Featured Parks</span>
+        </a>
+        <a href="#trail-finder" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Trail Finder</span>
+        </a>
+        <a href="#field-prep" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Field Notes</span>
+        </a>
+        <a href="#stargazing" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Stargazing</span>
+        </a>
+        <a href="#park-pass" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Park Pass</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <a href="#trail-finder" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">Plan a Trip</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-light-primary text-light-on-primary">
+      <img src="./assets/img-1.png" alt="Layered mountain ridges receding into golden morning mist above a pine valley" class="absolute inset-0 w-full h-full object-cover object-center">
+      <!-- Scrim for readable foreground text -->
+      <div class="absolute inset-0 bg-gradient-to-r from-night-sky/85 via-night-sky/60 to-night-sky/25" aria-hidden="true"></div>
+
+      <!-- Subtle Topographic Contour Overlay -->
+      <svg aria-hidden="true" class="absolute right-0 bottom-0 w-1/2 h-full opacity-15 pointer-events-none text-on-night-sky" viewBox="0 0 600 500" fill="none">
+        <path d="M120 480C180 410 210 320 310 290C410 260 490 190 580 120" stroke="currentColor" stroke-width="1.2"></path>
+        <path d="M160 490C220 430 250 350 340 325C430 300 510 235 595 170" stroke="currentColor" stroke-width="1.2"></path>
+        <path d="M210 495C265 445 295 380 375 360C455 340 530 280 600 225" stroke="currentColor" stroke-width="1.2"></path>
+        <path d="M270 500C315 460 345 410 415 395C485 380 550 330 605 285" stroke="currentColor" stroke-width="1.2"></path>
+      </svg>
+
+      <div class="relative max-w-[1240px] mx-auto px-gutter-xl py-24 lg:py-32">
+        <div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+          <!-- Season Badge -->
+          <!-- COMPONENT: chip-with-icon -->
+          <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm uppercase">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">eco</span>
+            <span data-design-text-token="mono-sm">AUTUMN WINDOW · OCT – NOV</span>
+          </div>
+
+          <!-- Serif Headline -->
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-night-sky text-balance">Go where the map ends</h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-night-sky max-w-prose text-pretty opacity-95">Field-tested trail guides, live ranger conditions, and backcountry checklists across all 63 U.S. national parks.</p>
+
+          <!-- Search Bar for Parks -->
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="hero-park-search" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="w-full max-w-xl flex items-center gap-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant p-1.5 pl-gutter-lg focus-within:border-light-primary">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0" aria-hidden="true">search</span>
+            <input id="hero-search-input" type="search" aria-label="Search national parks" placeholder="Search parks, trails, or states (e.g. Zion, Olympic)..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Search parks" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+              <span data-design-text-token="label-lg">Search Parks</span>
+            </button>
+          </form>
+
+          <p id="hero-search-feedback" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-night-sky-muted uppercase" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Parks Section -->
+    <section id="featured-parks" class="relative py-section border-b border-light-outline-variant overflow-hidden">
+      <!-- Subtle Topographic Contour Line Texture -->
+      <svg aria-hidden="true" class="absolute -left-24 top-8 w-96 h-96 opacity-[0.06] pointer-events-none text-light-primary" viewBox="0 0 400 400" fill="none">
+        <circle cx="180" cy="200" r="60" stroke="currentColor" stroke-width="1.5"></circle>
+        <ellipse cx="180" cy="200" rx="105" ry="85" transform="rotate(-12 180 200)" stroke="currentColor" stroke-width="1.5"></ellipse>
+        <ellipse cx="180" cy="200" rx="150" ry="120" transform="rotate(-18 180 200)" stroke="currentColor" stroke-width="1.5"></ellipse>
+        <ellipse cx="180" cy="200" rx="190" ry="155" transform="rotate(-22 180 200)" stroke="currentColor" stroke-width="1.5"></ellipse>
+      </svg>
+
+      <div class="relative max-w-[1240px] mx-auto px-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">REGIONAL DISPATCH · FALL SEASON</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Featured parks</h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Four high-clarity routes selected for crisp October air, open ridge passes, and lighter trailhead traffic.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Park Card 1: Zion -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#trail-finder" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="h-72 w-full organic-arch overflow-hidden bg-light-surface-container-high shrink-0">
+              <img src="./assets/img-2.png" alt="Red sandstone canyon walls and golden cottonwoods in Zion National Park" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter ease-surface-enter">
+            </div>
+            <div class="flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">UTAH · RED ROCK CANYON</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Zion Canyon</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Navajo sandstone narrows and cottonwood river benches.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">14 TRAILS</span>
+              <div class="flex items-center gap-gutter-xs" aria-label="Difficulty 3 of 4">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface ml-1">HARD</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Park Card 2: Olympic -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#trail-finder" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="h-72 w-full organic-arch overflow-hidden bg-light-surface-container-high shrink-0">
+              <img src="./assets/img-3.png" alt="Moss-draped Sitka spruce trees in Olympic National Park" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter ease-surface-enter">
+            </div>
+            <div class="flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">WASHINGTON · TEMPERATE FOREST</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Olympic Peninsula</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Old-growth Sitka spruce valleys and coastal sea stacks.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">19 TRAILS</span>
+              <div class="flex items-center gap-gutter-xs" aria-label="Difficulty 2 of 4">
+                <span class="w-2 h-2 rounded-full bg-light-primary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-primary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface ml-1">MOD</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Park Card 3: Acadia -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#trail-finder" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="h-72 w-full organic-arch overflow-hidden bg-light-surface-container-high shrink-0">
+              <img src="./assets/img-4.png" alt="Granite cliffs and pine trees overlooking the Atlantic in Acadia National Park" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter ease-surface-enter">
+            </div>
+            <div class="flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">MAINE · GRANITE COAST</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Acadia Headlands</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Pink granite carriage roads and tide-swept pine coves.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">11 TRAILS</span>
+              <div class="flex items-center gap-gutter-xs" aria-label="Difficulty 1 of 4">
+                <span class="w-2 h-2 rounded-full bg-light-tertiary-container" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface ml-1">EASY</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Park Card 4: Grand Teton -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#trail-finder" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="h-72 w-full organic-arch overflow-hidden bg-light-surface-container-high shrink-0">
+              <img src="./assets/img-5.png" alt="Jagged alpine peaks of Grand Teton reflected in a calm glacial lake" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-surface-enter ease-surface-enter">
+            </div>
+            <div class="flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">WYOMING · ALPINE BASIN</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Grand Teton</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Glacial moraine lakes beneath sheer granite spires.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">16 TRAILS</span>
+              <div class="flex items-center gap-gutter-xs" aria-label="Difficulty 3 of 4">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface ml-1">HARD</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trail Finder Section -->
+    <section id="trail-finder" class="py-section bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary">ROUTE INDEX · TOPO VERIFIED</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Trail finder</h2>
+          </div>
+          <span id="trail-count" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Showing 6 of 6 trails</span>
+        </div>
+
+        <!-- Interactive Filter Controls -->
+        <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg mb-gutter-xl grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg">
+          <!-- Distance Filter -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant">DISTANCE</span>
+            <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Filter by distance">
+              <button type="button" data-filter-group="distance" data-filter-value="all" aria-pressed="true" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Any</span>
+              </button>
+              <button type="button" data-filter-group="distance" data-filter-value="short" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Under 5 mi</span>
+              </button>
+              <button type="button" data-filter-group="distance" data-filter-value="medium" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">5–10 mi</span>
+              </button>
+              <button type="button" data-filter-group="distance" data-filter-value="long" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">10+ mi</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Elevation Filter -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant">ELEVATION GAIN</span>
+            <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Filter by elevation gain">
+              <button type="button" data-filter-group="elevation" data-filter-value="all" aria-pressed="true" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Any</span>
+              </button>
+              <button type="button" data-filter-group="elevation" data-filter-value="low" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">&lt; 1,000 ft</span>
+              </button>
+              <button type="button" data-filter-group="elevation" data-filter-value="moderate" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">1,000–2,500 ft</span>
+              </button>
+              <button type="button" data-filter-group="elevation" data-filter-value="steep" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">2,500+ ft</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dogs Filter -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant">DOG POLICY</span>
+            <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Filter by dog policy">
+              <button type="button" data-filter-group="dogs" data-filter-value="all" aria-pressed="true" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">All trails</span>
+              </button>
+              <button type="button" data-filter-group="dogs" data-filter-value="yes" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">pets</span>
+                <span data-design-text-token="label-md">Dogs allowed</span>
+              </button>
+              <button type="button" data-filter-group="dogs" data-filter-value="no" aria-pressed="false" class="trail-filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">No dogs</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trail Results Grid -->
+        <div id="trail-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-distance="short" data-elevation="low" data-dogs="yes" class="trail-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">ACADIA · MAINE</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">DOGS ON LEASH</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Jordan Pond Perimeter Loop</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Crushed granite and cedar boardwalks skirting glacially carved water.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">3.3 MI · +180 FT</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">EASY</span>
+            </div>
+          </article>
+
+          <article data-distance="medium" data-elevation="moderate" data-dogs="no" class="trail-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">ZION · UTAH</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant">NO DOGS</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">West Rim to Scout Lookout</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Walter&#39;s Wiggles switchbacks rising above Refrigerator Canyon.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">5.4 MI · +1,488 FT</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MOD</span>
+            </div>
+          </article>
+
+          <article data-distance="long" data-elevation="steep" data-dogs="no" class="trail-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">GRAND TETON · WYOMING</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant">NO DOGS</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Cascade Canyon to Lake Solitude</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Glacial creek climb into a high-altitude cirque beneath the Cathedral Group.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">14.4 MI · +2,860 FT</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">HARD</span>
+            </div>
+          </article>
+
+          <article data-distance="medium" data-elevation="low" data-dogs="no" class="trail-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">OLYMPIC · WASHINGTON</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant">NO DOGS</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Hoh River to Five Mile Island</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Level mossy corridor beside milky glacial meltwater and elk meadows.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">10.0 MI · +350 FT</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">EASY</span>
+            </div>
+          </article>
+
+          <article data-distance="short" data-elevation="low" data-dogs="yes" class="trail-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">OLYMPIC · WASHINGTON</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">DOGS ON LEASH</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Rialto Beach to Hole-in-the-Wall</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Driftwood-lined cobble shore to a natural sea-carved basalt arch.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">3.4 MI · +110 FT</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">EASY</span>
+            </div>
+          </article>
+
+          <article data-distance="medium" data-elevation="moderate" data-dogs="yes" class="trail-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">ACADIA · MAINE</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">DOGS ON LEASH</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Gorham Mountain &amp; Ocean Path</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Exposed pink granite slabs overlooking Sand Beach and Thunder Hole.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">5.2 MI · +1,120 FT</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MOD</span>
+            </div>
+          </article>
+        </div>
+
+        <div id="trail-empty" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl text-center" hidden>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-md">No trails match that exact combination of distance, elevation, and dog policy.</p>
+          <button id="reset-trail-filters" type="button" class="px-gutter-lg py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container">
+            <span data-design-text-token="label-lg">Reset Trail Filters</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packing Checklist Card + Ranger Field Notes Column -->
+    <section id="field-prep" class="py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Packing Checklist Card (5 cols) -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md pb-gutter-sm border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">PACKING CHECKLIST · SHOULDER SEASON</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Daypack essentials</h2>
+            </div>
+            <span id="pack-progress" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">3 / 6</span>
+          </header>
+
+          <ul class="flex flex-col gap-gutter-sm" id="packing-list">
+            <li>
+              <label class="flex items-center gap-gutter-md p-2 rounded-md hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                <input type="checkbox" checked class="pack-item w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">2L insulated water + electrolyte tabs</span>
+              </label>
+            </li>
+            <li>
+              <label class="flex items-center gap-gutter-md p-2 rounded-md hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                <input type="checkbox" checked class="pack-item w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Paper USGS topo map &amp; baseplate compass</span>
+              </label>
+            </li>
+            <li>
+              <label class="flex items-center gap-gutter-md p-2 rounded-md hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                <input type="checkbox" checked class="pack-item w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Merino mid-layer &amp; packable wind shell</span>
+              </label>
+            </li>
+            <li>
+              <label class="flex items-center gap-gutter-md p-2 rounded-md hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                <input type="checkbox" class="pack-item w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Headlamp with spare lithium cells</span>
+              </label>
+            </li>
+            <li>
+              <label class="flex items-center gap-gutter-md p-2 rounded-md hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                <input type="checkbox" class="pack-item w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Microspikes for shaded north-aspect ice</span>
+              </label>
+            </li>
+            <li>
+              <label class="flex items-center gap-gutter-md p-2 rounded-md hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                <input type="checkbox" class="pack-item w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">First-aid kit, blister tape &amp; emergency bivy</span>
+              </label>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Right: Ranger Field Notes Column (7 cols) -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-tertiary-container">DISPATCHES FROM THE BACKCOUNTRY</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Ranger field notes</h2>
+          </div>
+
+          <div class="flex flex-col divide-y divide-light-outline-variant border-t border-b border-light-outline-variant">
+            <article class="py-gutter-lg flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">ZION · KOLOB CANYONS STATION</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">OCT 14 · 07:15 MDT</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Virgin River flow dropping to clear autumn levels</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Discharge is down to 44 cfs at the Narrows gauge. Drysuit rentals are still advised after 3 PM as canyon shade drops water temps below 52°F. — Ranger M. Alvarez
+              </p>
+            </article>
+
+            <article class="py-gutter-lg flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">GRAND TETON · JENNY LAKE</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">OCT 11 · 16:40 MDT</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Early rime frost above 9,000 feet on Paintbrush Divide</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Shaded switchbacks above Holly Lake hold morning verglas until 10:30 AM. Carry traction and expect sub-freezing gusts on the saddle. — Ranger K. Lindqvist
+              </p>
+            </article>
+
+            <article class="py-gutter-lg flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">OLYMPIC · HOH RANGER STATION</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">OCT 08 · 09:00 PDT</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Roosevelt elk herds active on river gravel bars</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Give bull elk at least 50 yards of clearance along the Hoh River Trail between mile 2 and mile 4. Rain-slicked cedar puncheons require careful footing. — Ranger D. Cho
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stargazing Section (Dark Sky Band) -->
+    <section id="stargazing" class="py-section bg-night-sky text-on-night-sky">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-sandstone-gold">INTERNATIONAL DARK SKY PARKS</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-night-sky text-balance">
+            After sunset, the second half of the park begins
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-night-sky-muted text-pretty">
+            Low-humidity desert basins and high alpine plateaus offer Bortle Class 1–2 skies. Check moonrise tables and red-light trailhead etiquette before heading out.
+          </p>
+
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+            <div class="rounded-md border border-night-sky-muted/25 p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-sandstone-gold uppercase">NATURAL BRIDGES, UT</span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-night-sky tabular-nums">Bortle Class 1</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-night-sky-muted">Owachomo Bridge overlook</span>
+            </div>
+            <div class="rounded-md border border-night-sky-muted/25 p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-sandstone-gold uppercase">BIG BEND, TX</span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-night-sky tabular-nums">Bortle Class 1</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-night-sky-muted">Sotol Vista pullout</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="rounded-xl overflow-hidden border border-night-sky-muted/20">
+            <img src="./assets/img-6.png" alt="Milky Way galaxy arching over dark desert sandstone spires and pine silhouettes" class="w-full h-80 lg:h-[420px] object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Park Pass Pricing Card Section -->
+    <section id="park-pass" class="py-section bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">INTERAGENCY ACCESS</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            One pass for every trailhead gate
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Skip single-park entrance booths across the country. Eighty percent of every pass fee stays directly inside the parks for trail crew maintenance and ranger programs.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-secondary">ALL 63 NATIONAL PARKS</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">America the Beautiful Pass</h3>
+              </div>
+              <div class="text-right shrink-0">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">$80</span>
+                <span data-design-text-token="mono-sm" class="block font-mono text-mono-sm text-light-on-surface-variant uppercase">PER YEAR</span>
+              </div>
+            </header>
+
+            <ul class="flex flex-col gap-gutter-sm border-t border-b border-light-outline-variant py-gutter-md">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Covers 1 private vehicle + up to 4 adult passengers</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Valid at 2,000+ federal recreation sites &amp; monuments</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Includes offline topo pack &amp; digital hangtag</span>
+              </li>
+            </ul>
+
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant uppercase">SENIOR &amp; ACCESS PASSES AVAILABLE</span>
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                <span data-design-text-token="label-lg">Get Annual Pass</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface-container-high text-light-on-surface py-section">
+    <div class="max-w-[1240px] mx-auto px-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">terrain</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg">TRAILHEAD</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-sm text-pretty">
+            An independent national park trip guide built with Leave No Trace principles and verified USGS elevation data.
+          </p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant">EXPLORE</span>
+          <a href="#featured-parks" class="font-body text-body-sm text-light-on-surface hover:text-light-primary"><span data-design-text-token="body-sm">Featured Parks</span></a>
+          <a href="#trail-finder" class="font-body text-body-sm text-light-on-surface hover:text-light-primary"><span data-design-text-token="body-sm">Trail Finder</span></a>
+          <a href="#stargazing" class="font-body text-body-sm text-light-on-surface hover:text-light-primary"><span data-design-text-token="body-sm">Dark Sky Guide</span></a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant">FIELD PREP</span>
+          <a href="#field-prep" class="font-body text-body-sm text-light-on-surface hover:text-light-primary"><span data-design-text-token="body-sm">Packing Checklist</span></a>
+          <a href="#field-prep" class="font-body text-body-sm text-light-on-surface hover:text-light-primary"><span data-design-text-token="body-sm">Ranger Notes</span></a>
+          <a href="#park-pass" class="font-body text-body-sm text-light-on-surface hover:text-light-primary"><span data-design-text-token="body-sm">Annual Pass</span></a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant">STEWARDSHIP</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pack it in, pack it out. Stay on durable surfaces and respect wildlife closures.</p>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant uppercase">© 2026 TRAILHEAD FIELD GUIDE</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant uppercase tabular-nums">DATUM WGS84 · 63 PARKS INDEXED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Hero search scroll & feedback
+      var searchForm = document.getElementById('hero-park-search');
+      var searchInput = document.getElementById('hero-search-input');
+      var searchFeedback = document.getElementById('hero-search-feedback');
+      if (searchForm && searchInput && searchFeedback) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = searchInput.value.trim();
+          searchFeedback.hidden = false;
+          searchFeedback.textContent = q
+            ? 'JUMPING TO TRAILS MATCHING "' + q.toUpperCase() + '"'
+            : 'SHOWING ALL FEATURED PARKS & TRAILS';
+          var target = document.getElementById('trail-finder');
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      // Trail Finder filter chips
+      var state = { distance: 'all', elevation: 'all', dogs: 'all' };
+      var chips = document.querySelectorAll('.trail-filter-chip');
+      var cards = document.querySelectorAll('.trail-card');
+      var countEl = document.getElementById('trail-count');
+      var emptyEl = document.getElementById('trail-empty');
+      var resetBtn = document.getElementById('reset-trail-filters');
+
+      function applyFilters() {
+        var visible = 0;
+        cards.forEach(function (card) {
+          var matchDist = state.distance === 'all' || card.dataset.distance === state.distance;
+          var matchElev = state.elevation === 'all' || card.dataset.elevation === state.elevation;
+          var matchDogs = state.dogs === 'all' || card.dataset.dogs === state.dogs;
+          var show = matchDist && matchElev && matchDogs;
+          card.hidden = !show;
+          if (show) visible += 1;
+        });
+        if (countEl) countEl.textContent = 'Showing ' + visible + ' of ' + cards.length + ' trails';
+        if (emptyEl) emptyEl.hidden = visible > 0;
+      }
+
+      function syncChipStyles() {
+        chips.forEach(function (chip) {
+          var group = chip.dataset.filterGroup;
+          var val = chip.dataset.filterValue;
+          var active = state[group] === val;
+          chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+          if (active) {
+            chip.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            chip.classList.add('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+          } else {
+            chip.classList.remove('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+            chip.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          }
+        });
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          state[chip.dataset.filterGroup] = chip.dataset.filterValue;
+          syncChipStyles();
+          applyFilters();
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          state.distance = 'all';
+          state.elevation = 'all';
+          state.dogs = 'all';
+          syncChipStyles();
+          applyFilters();
+        });
+      }
+
+      // Packing Checklist live counter
+      var packInputs = document.querySelectorAll('.pack-item');
+      var packProgress = document.getElementById('pack-progress');
+      function updatePackCount() {
+        var checked = 0;
+        packInputs.forEach(function (input) {
+          if (input.checked) checked += 1;
+        });
+        if (packProgress) packProgress.textContent = checked + ' / ' + packInputs.length;
+      }
+      packInputs.forEach(function (input) {
+        input.addEventListener('change', updatePackCount);
+      });
+    })();
+  </script>
+
+
+</body></html>

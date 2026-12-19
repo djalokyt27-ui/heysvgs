@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="loader-title loader-desc" data-hackpack="2.0.0" data-asset="icons/loader">
+  <title id="loader-title">Loader — Hackpack icon</title>
+  <desc id="loader-desc">Eight short rays around a center for loading states. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="loader-rays" data-layer="rays"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.9 2.9M15.5 15.5l2.9 2.9M18.4 5.6l-2.9 2.9M8.5 15.5l-2.9 2.9"/></g>
+</svg>

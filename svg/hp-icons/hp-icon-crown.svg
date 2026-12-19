@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-crown-title hp-icon-crown-desc" data-hackpack="2.0.0" data-asset="icons/crown" data-svg="hp-icon-crown" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-crown-title">Crown — Hackpack icon</title>
+  <desc id="hp-icon-crown-desc">A three-point crown with round tips and a thick base band. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-crown-crown" data-layer="crown"><path d="M4 17 3 7l5 4 4-6 4 6 5-4-1 10H4Z"/><path d="M6 20h12"/></g><g id="hp-icon-crown-jewels" data-layer="jewels"><circle cx="4.5" cy="6" r="1"/><circle cx="12" cy="4.4" r="1"/><circle cx="19.5" cy="6" r="1"/></g>
+</svg>

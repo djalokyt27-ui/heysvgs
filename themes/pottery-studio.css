@@ -1,0 +1,33 @@
+/* Pottery Studio — pottery-studio (HeySVGs UI theme)
+   Live demo: styles/pottery-studio.html · Agent brief: docs/styles/pottery-studio.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: stamp · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pottery-studio" data-btn="stamp" data-pattern="paper" data-type="fraunces" on <body>. */
+[data-style="pottery-studio"] {
+  --k-bg: #F6EFE6;
+  --k-surface: #FFFFFF;
+  --k-ink: #3A2A1E;
+  --k-accent: #B5562F;
+  --k-accent-2: #6B7F5A;
+  --k-radius: 20px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #81756a;
+  --k-accent-3: #D8A25E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3A2A1E;
+  --k-field-bg: #fcf9f6;
+  --k-line: #d8cfc6;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d0c8be33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B5562F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

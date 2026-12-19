@@ -1,0 +1,33 @@
+/* Bento Box — bento (HeySVGs UI theme)
+   Live demo: styles/bento.html · Agent brief: docs/styles/bento.md
+   Signature: Manrope / Manrope / Space Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="bento" data-btn="pill" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="bento"] {
+  --k-bg: #F6F5F2;
+  --k-surface: #FFFFFF;
+  --k-ink: #18181B;
+  --k-accent: #FF5C38;
+  --k-accent-2: #2F6BFF;
+  --k-radius: 22px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5B5B66;
+  --k-accent-3: #2F6BFF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #18181B;
+  --k-field-bg: #fcfcfa;
+  --k-line: #d2d2d0;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 1px 0 #E7E4DC, 0 12px 28px rgba(24,24,27,0.06);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF5C3859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

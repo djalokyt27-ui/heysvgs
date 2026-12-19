@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-little-robot-title hp-creature-little-robot-desc" data-hackpack="2.0.0" data-asset="creatures/little-robot" data-svg="hp-creature-little-robot" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-little-robot-title">Little robot — Hackpack creature</title>
+  <desc id="hp-creature-little-robot-desc">A friendly mint robot with a visor face, an antenna bulb, waving hand, and a heart on its chest. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-little-robot-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-mint, #9AF0C3)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-little-robot-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-little-robot-antenna" data-layer="antenna">
+        <path d="M120 62V40" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="120" cy="32" r="11" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+      </g>
+      <g id="hp-creature-little-robot-arm-wave" data-layer="arm-wave">
+        <path d="M172 132c20-8 26-28 18-46" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="22" stroke-linecap="round"/>
+        <path d="M172 132c20-8 26-28 18-46" fill="none" stroke="var(--hp-mint, #9AF0C3)" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="190" cy="84" r="12" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-little-robot-arm" data-layer="arm">
+        <path d="M68 132c-18 8-24 22-20 36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="22" stroke-linecap="round"/>
+        <path d="M68 132c-18 8-24 22-20 36" fill="none" stroke="var(--hp-mint, #9AF0C3)" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="48" cy="172" r="12" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-little-robot-head" data-layer="head">
+        <rect x="54" y="60" width="132" height="82" rx="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <rect x="70" y="80" width="100" height="44" rx="18" fill="var(--hp-ink, #1A1724)"/>
+        <circle cx="98" cy="102" r="9" fill="var(--hp-accent-3, #D7FF3F)"/>
+        <circle cx="142" cy="102" r="9" fill="var(--hp-accent-3, #D7FF3F)"/>
+        <path d="M112 112c5 5 11 5 16 0" fill="none" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="54" cy="100" r="9" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <circle cx="186" cy="100" r="9" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-little-robot-torso" data-layer="torso">
+        <rect x="76" y="142" width="88" height="64" rx="22" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M120 184c-8-10-24-16-24-28 0-12 16-14 24-2 8-12 24-10 24 2 0 12-16 18-24 28Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+        <rect x="92" y="204" width="22" height="12" rx="5" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <rect x="126" y="204" width="22" height="12" rx="5" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-little-robot-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(200 56) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(42 72) rotate(12)"/></g>
+</svg>

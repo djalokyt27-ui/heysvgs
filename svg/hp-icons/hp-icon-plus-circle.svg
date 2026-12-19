@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-plus-circle-title hp-icon-plus-circle-desc" data-hackpack="2.0.0" data-asset="icons/plus-circle" data-svg="hp-icon-plus-circle" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-plus-circle-title">Plus circle — Hackpack icon</title>
+  <desc id="hp-icon-plus-circle-desc">A circled plus for add buttons and quick-create actions. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-plus-circle-plus" data-layer="plus"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></g>
+</svg>

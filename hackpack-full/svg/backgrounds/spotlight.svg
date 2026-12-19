@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="spotlight-title spotlight-desc" data-hackpack="2.0.0" data-asset="backgrounds/spotlight">
+  <title id="spotlight-title">Spotlight — Hackpack background</title>
+  <desc id="spotlight-desc">A dark stage lit by crossing color beams, concentric orbit rings, a glowing center pad, and scattered stars. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs>
+      <linearGradient id="spotlight-beam-left" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity=".62"/><stop offset="1" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="spotlight-beam-right" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="var(--hp-accent-2, #FF7A45)" stop-opacity=".6"/><stop offset="1" stop-color="var(--hp-accent-2, #FF7A45)" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="spotlight-beam-fine" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="var(--hp-accent-3, #D7FF3F)" stop-opacity=".5"/><stop offset="1" stop-color="var(--hp-accent-3, #D7FF3F)" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="spotlight-pad" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity=".65"/><stop offset="1" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="spotlight-top-glow" cx=".5" cy="0" r=".9">
+        <stop offset="0" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity=".35"/><stop offset="1" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity="0"/>
+      </radialGradient>
+      <pattern id="spotlight-star-dust" width="72" height="72" patternUnits="userSpaceOnUse">
+        <circle cx="16" cy="20" r="1.6" fill="var(--hp-surface, #FFFDF7)" opacity=".35"/>
+        <circle cx="54" cy="48" r="1.2" fill="var(--hp-surface, #FFFDF7)" opacity=".28"/>
+        <circle cx="34" cy="64" r="1" fill="var(--hp-surface, #FFFDF7)" opacity=".2"/>
+      </pattern></defs>
+  <g id="spotlight-base" data-layer="base">
+        <rect width="1200" height="800" fill="#120F1D"/>
+        <rect width="1200" height="800" fill="url(#spotlight-star-dust)"/>
+        <rect width="1200" height="800" fill="url(#spotlight-top-glow)"/>
+      </g>
+      <g id="spotlight-beams" data-layer="beams">
+        <path d="M80 0 H300 L690 700 H520 Z" fill="url(#spotlight-beam-left)"/>
+        <path d="M1120 0 H900 L510 700 H680 Z" fill="url(#spotlight-beam-right)"/>
+        <path d="M470 0 H530 L640 700 H560 Z" fill="url(#spotlight-beam-fine)" opacity=".7"/>
+        <path d="M610 0 H650 L610 700 H586 Z" fill="url(#spotlight-beam-fine)" opacity=".45"/>
+        <path d="M0 40 H120 L560 700 H470 Z" fill="url(#spotlight-beam-left)" opacity=".45"/>
+        <path d="M1200 40 H1080 L640 700 H730 Z" fill="url(#spotlight-beam-right)" opacity=".45"/>
+      </g>
+      <g id="spotlight-stage-glow" data-layer="stage-glow">
+        <ellipse cx="600" cy="650" rx="330" ry="86" fill="url(#spotlight-pad)"/>
+        <ellipse cx="600" cy="650" rx="250" ry="36" fill="var(--hp-accent, #6C4DFF)" opacity=".45"/>
+        <ellipse cx="600" cy="650" rx="250" ry="36" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2" opacity=".35"/>
+        <ellipse cx="600" cy="650" rx="330" ry="56" fill="none" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="2.5" stroke-dasharray="4 16" opacity=".6"/>
+      </g>
+      <g id="spotlight-rings" data-layer="rings" fill="none">
+        <circle cx="600" cy="650" r="190" stroke="var(--hp-surface, #FFFDF7)" stroke-width="1.6" opacity=".14"/>
+        <circle cx="600" cy="650" r="286" stroke="var(--hp-surface, #FFFDF7)" stroke-width="1.8" opacity=".16"/>
+        <circle cx="600" cy="650" r="392" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="2" stroke-dasharray="4 18" opacity=".3"/>
+        <circle cx="600" cy="650" r="510" stroke="var(--hp-surface, #FFFDF7)" stroke-width="1.8" opacity=".13"/>
+        <circle cx="600" cy="650" r="640" stroke="var(--hp-surface, #FFFDF7)" stroke-width="1.8" opacity=".1"/>
+        <path d="M600 460 C748 460 852 560 890 710" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+        <path d="M600 840 C452 840 348 740 310 590" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+      </g>
+      <g id="spotlight-accents" data-layer="accents">
+        <circle cx="1050" cy="128" r="92" fill="none" stroke="var(--hp-yellow, #FFD84D)" stroke-width="2.5" opacity=".65"/>
+        <circle cx="1050" cy="128" r="64" fill="var(--hp-yellow, #FFD84D)" opacity=".14"/>
+        <circle cx="1050" cy="128" r="9" fill="var(--hp-yellow, #FFD84D)"/>
+        <circle cx="128" cy="132" r="56" fill="none" stroke="var(--hp-pink, #FF9ECF)" stroke-width="2.5" stroke-dasharray="4 12" opacity=".65"/>
+        <circle cx="128" cy="132" r="20" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/>
+        <g fill="none" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3.4" stroke-linecap="round" opacity=".85">
+          <path d="M186 248v34M169 265h34"/>
+          <path d="M978 356v26M965 369h26"/>
+        </g>
+        <g fill="var(--hp-surface, #FFFDF7)">
+          <circle cx="336" cy="152" r="2.8" opacity=".85"/><circle cx="860" cy="206" r="2.6" opacity=".75"/>
+          <circle cx="920" cy="88" r="2" opacity=".6"/><circle cx="284" cy="350" r="2" opacity=".55"/>
+          <circle cx="1090" cy="300" r="2.2" opacity=".6"/><circle cx="712" cy="316" r="2.4" opacity=".55"/>
+        </g>
+        <path d="M230 184 L232.8 193.2 L242 196 L232.8 198.8 L230 208 L227.2 198.8 L218 196 L227.2 193.2 Z" fill="var(--hp-yellow, #FFD84D)"/>
+        <path d="M950 236 L952.3 243.7 L960 246 L952.3 248.3 L950 256 L947.7 248.3 L940 246 L947.7 243.7 Z" fill="var(--hp-pink, #FF9ECF)"/>
+      </g>
+</svg>

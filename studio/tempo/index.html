@@ -1,0 +1,687 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEMPO — Your wrist, your coach</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-40 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-4 flex items-center justify-between gap-6">
+        <a href="#top" class="inline-flex items-center gap-2.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+          <span class="w-8 h-8 rounded-full border-2 border-primary flex items-center justify-center">
+            <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+          </span>
+          <span class="font-display text-headline-md tracking-tight text-on-surface uppercase" data-design-text-token="headline-md">TEMPO</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="#features" class="font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Features</a>
+          <a href="#live-activity" class="font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Live Sync</a>
+          <a href="#watch-faces" class="font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Watch Faces</a>
+          <a href="#training-plans" class="font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Training</a>
+          <a href="#community" class="font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Community</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#download" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label uppercase transition-transform duration-state-change ease-state-change hover:bg-primary-container active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Get TEMPO</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- HERO STAGE -->
+      <section id="download" class="relative bg-surface-dim border-b border-outline-variant overflow-hidden">
+        <!-- Subtle ambient stage lighting -->
+        <div class="pointer-events-none absolute -top-24 right-1/4 w-96 h-96 rounded-full bg-primary/10 blur-3xl" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -bottom-24 left-1/4 w-80 h-80 rounded-full bg-secondary/10 blur-3xl" aria-hidden="true"></div>
+
+        <div class="max-w-7xl mx-auto px-page-margin py-section lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 items-center gap-12 relative z-10">
+          <!-- Hero Copy & App Store CTAs -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-6">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-primary font-label uppercase">
+              <span class="w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">TEMPO OS 4.2 • SMARTWATCH COMPANION</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase tracking-tight text-balance">Your wrist, your coach.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">Turn every split, heart-rate shift, and recovery score into real-time guidance on your watch. Built for runners and hybrid athletes who train with precision.</p>
+
+            <!-- App Store Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-3 rounded-full bg-primary text-on-primary px-6 py-3.5 font-label uppercase transition-transform duration-state-change ease-state-change hover:bg-primary-container active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">phone_iphone</span>
+                <span data-design-text-token="label-lg">App Store</span>
+              </button>
+
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-3 rounded-full bg-surface-container-high/80 backdrop-blur-md text-on-surface border border-outline px-6 py-3.5 font-label uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-bright hover:border-primary active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">shop</span>
+                <span data-design-text-token="label-lg">Google Play</span>
+              </button>
+            </div>
+
+            <!-- Quick Hero Telemetry Strip -->
+            <div class="grid grid-cols-3 gap-6 pt-4 border-t border-outline-variant w-full max-w-lg">
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">0.4s</span>
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Live HR Sync</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">18 Days</span>
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Offline Cache</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">5 Zones</span>
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Auto Threshold</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Large Smartwatch Mockup Stage -->
+          <div class="lg:col-span-5 flex items-center justify-center">
+            <div class="relative flex flex-col items-center">
+              <!-- Top Watch Strap Lug -->
+              <div class="w-36 h-10 rounded-t-lg bg-surface-container-high border-x border-t border-outline-variant" aria-hidden="true"></div>
+
+              <!-- Smartwatch Outer Titanium Case -->
+              <div class="relative p-4 rounded-full bg-surface-container-highest border-2 border-outline shadow-2xl">
+                <!-- Side Digital Crown & Action Button -->
+                <div class="absolute -right-2.5 top-1/3 w-2.5 h-10 rounded-r-sm bg-outline border border-outline-variant" aria-hidden="true"></div>
+                <div class="absolute -right-2 bottom-1/4 w-2 h-6 rounded-r-sm bg-secondary" aria-hidden="true"></div>
+
+                <!-- Circular OLED Watch Display -->
+                <div class="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full bg-surface-dim border-4 border-surface-container-low flex items-center justify-center overflow-hidden">
+                  <!-- Concentric Activity Rings SVG -->
+                  <svg viewBox="0 0 260 260" class="w-full h-full -rotate-90" aria-label="Activity rings: Move 88%, Heart Zone 74%, Recovery 92%">
+                    <!-- Ring 1 Track (Outer - Move / Electric Lime) -->
+                    <circle cx="130" cy="130" r="114" fill="none" stroke="currentColor" stroke-width="10" class="text-surface-container-high"></circle>
+                    <circle cx="130" cy="130" r="114" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-dasharray="716" stroke-dashoffset="86" class="text-primary"></circle>
+
+                    <!-- Ring 2 Track (Middle - Heart Zone / Coral) -->
+                    <circle cx="130" cy="130" r="98" fill="none" stroke="currentColor" stroke-width="10" class="text-surface-container-high"></circle>
+                    <circle cx="130" cy="130" r="98" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-dasharray="615" stroke-dashoffset="160" class="text-secondary"></circle>
+
+                    <!-- Ring 3 Track (Inner - Recovery / Tertiary) -->
+                    <circle cx="130" cy="130" r="82" fill="none" stroke="currentColor" stroke-width="10" class="text-surface-container-high"></circle>
+                    <circle cx="130" cy="130" r="82" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-dasharray="515" stroke-dashoffset="41" class="text-tertiary"></circle>
+                  </svg>
+
+                  <!-- Running Dashboard Center Telemetry -->
+                  <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-10 gap-1.5">
+                    <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">TEMPO RUN • LIVE</span>
+
+                    <!-- Pace Readout -->
+                    <div class="flex flex-col items-center">
+                      <span class="font-mono text-mono-lg text-on-surface tabular-nums" data-design-text-token="mono-lg">4:18</span>
+                      <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">PACE / KM</span>
+                    </div>
+
+                    <!-- Heart Rate & Distance Split -->
+                    <div class="flex items-center justify-center gap-4 pt-1 border-t border-outline-variant w-36">
+                      <div class="flex items-center gap-1">
+                        <span class="material-symbols-outlined text-secondary text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                        <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">164</span>
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <span class="material-symbols-outlined text-tertiary text-body-md" aria-hidden="true">route</span>
+                        <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">7.4K</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Watch Strap Lug -->
+              <div class="w-36 h-10 rounded-b-lg bg-surface-container-high border-x border-b border-outline-variant" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURE GRID: SLEEP, RECOVERY, HEART ZONES, STREAKS -->
+      <section id="features" class="max-w-7xl mx-auto w-full px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">24/7 BIOMETRIC TELEMETRY</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">Every Signal, Decoded</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Four core engines turn overnight recovery and mid-run strain into clear daily readiness.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Card 1: Sleep -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 flex flex-col justify-between gap-5 transition-colors duration-surface-enter ease-surface-enter hover:border-outline">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md uppercase text-tertiary" data-design-text-token="label-md">Sleep Architecture</span>
+              <span class="material-symbols-outlined text-tertiary text-title-lg" aria-hidden="true">bedtime</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-mono-lg text-on-surface tabular-nums" data-design-text-token="mono-lg">7h 48m</span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">89% Sleep Efficiency</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="grid grid-cols-12 gap-1 h-2.5 rounded-full overflow-hidden bg-surface-container-highest">
+                <div class="col-span-3 bg-tertiary rounded-l-full"></div>
+                <div class="col-span-5 bg-primary"></div>
+                <div class="col-span-4 bg-surface-bright rounded-r-full"></div>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">2h 12m Deep • 1h 54m REM tracked automatically.</p>
+            </div>
+          </article>
+
+          <!-- Card 2: Recovery -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 flex flex-col justify-between gap-5 transition-colors duration-surface-enter ease-surface-enter hover:border-outline">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Recovery Readiness</span>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">bolt</span>
+            </header>
+            <div class="flex items-center gap-4">
+              <div class="relative w-16 h-16 shrink-0 flex items-center justify-center">
+                <svg viewBox="0 0 64 64" class="w-full h-full -rotate-90" aria-hidden="true">
+                  <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="6" class="text-surface-container-highest"></circle>
+                  <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-dasharray="163" stroke-dashoffset="10" class="text-primary"></circle>
+                </svg>
+                <span class="absolute font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">94%</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Peak Ready</span>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">HRV 78 ms</span>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Cleared for high-intensity threshold intervals today.</p>
+          </article>
+
+          <!-- Card 3: Heart Zones -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 flex flex-col justify-between gap-5 transition-colors duration-surface-enter ease-surface-enter hover:border-outline">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md uppercase text-secondary" data-design-text-token="label-md">Heart Zones</span>
+              <span class="material-symbols-outlined text-secondary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-mono-lg text-secondary tabular-nums" data-design-text-token="mono-lg">Zone 4</span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">158–171 BPM • Threshold</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="grid grid-cols-5 gap-1.5 h-2.5">
+                <span class="rounded-full bg-surface-bright"></span>
+                <span class="rounded-full bg-tertiary"></span>
+                <span class="rounded-full bg-primary"></span>
+                <span class="rounded-full bg-secondary"></span>
+                <span class="rounded-full bg-surface-container-highest"></span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Haptic wrist alerts keep you locked in target effort.</p>
+            </div>
+          </article>
+
+          <!-- Card 4: Streaks -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 flex flex-col justify-between gap-5 transition-colors duration-surface-enter ease-surface-enter hover:border-outline">
+            <header class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Active Streaks</span>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">local_fire_department</span>
+            </header>
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-mono-lg text-on-surface tabular-nums" data-design-text-token="mono-lg">24 Days</span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Personal Best • 45m/Day</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-1" aria-label="7 day streak completed">
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">M</span>
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">T</span>
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">W</span>
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">T</span>
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">F</span>
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">S</span>
+                <span class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label text-label-sm">S</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Zero-break consistency across runs and recovery walks.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- LIVE ACTIVITY CARD -->
+      <section id="live-activity" class="max-w-7xl mx-auto w-full px-page-margin pb-section">
+        <div class="rounded-xl bg-surface-container/85 backdrop-blur-md border border-outline-variant p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 items-center gap-8">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span data-component-id="badge-coral" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label uppercase">
+                <span class="w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Live Activity • Waterfront Loop</span>
+              </span>
+            </div>
+
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">Morning Tempo Run</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Mirror your watch session on your phone or lock screen with zero-lag pace splits, cadence coaching, and live zone guidance.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button id="live-toggle-btn" type="button" class="inline-flex items-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label uppercase transition-transform duration-state-change hover:bg-primary-container active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span id="live-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+                <span id="live-toggle-label" data-design-text-token="label-lg">Pause Session</span>
+              </button>
+              <span id="live-status-text" class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Streaming from Watch</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 rounded-lg bg-surface-dim border border-outline-variant p-6 flex flex-col gap-6">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Distance</span>
+                <span class="font-mono text-mono-lg text-on-surface tabular-nums" data-design-text-token="mono-lg">7.42<span class="text-label-md text-on-surface-variant"> km</span></span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Elapsed</span>
+                <span class="font-mono text-mono-lg text-on-surface tabular-nums" data-design-text-token="mono-lg">31:54</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Avg Pace</span>
+                <span class="font-mono text-mono-lg text-primary tabular-nums" data-design-text-token="mono-lg">4:18</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Heart Rate</span>
+                <span class="font-mono text-mono-lg text-secondary tabular-nums" data-design-text-token="mono-lg">164<span class="text-label-md"> BPM</span></span>
+              </div>
+            </div>
+
+            <!-- Pace & HR Telemetry Sparkline -->
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Split Pace Curve (km 1–7)</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">178 SPM Cadence</span>
+              </div>
+              <svg viewBox="0 0 560 72" class="w-full h-16 overflow-visible" aria-label="Split pace curve chart">
+                <polyline fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-primary" points="0,52 70,44 140,46 210,34 280,28 350,22 420,26 490,16 560,12"></polyline>
+                <polyline fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" class="text-secondary" points="0,58 70,54 140,48 210,42 280,38 350,32 420,30 490,26 560,24"></polyline>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WATCH FACE GALLERY (4 STYLES) -->
+      <section id="watch-faces" class="bg-surface-container-lowest border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-section">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">CUSTOMIZE YOUR DIAL</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">4 Signature Watch Faces</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Select a dial to preview how TEMPO adapts telemetry density to your session.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Face 1: Apex Chrono -->
+            <button type="button" data-watch-face="Apex Chrono" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="watch-face-card text-left h-full rounded-lg bg-surface-container/85 backdrop-blur-md border-2 border-primary p-6 flex flex-col items-center gap-5 transition-colors duration-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <div class="relative w-40 h-40 rounded-full bg-surface-dim border-4 border-surface-container-highest flex items-center justify-center">
+                <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90" aria-hidden="true">
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="6" class="text-surface-container-high"></circle>
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="75" class="text-primary"></circle>
+                  <circle cx="70" cy="70" r="48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="301" stroke-dashoffset="90" class="text-secondary"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">08:42</span>
+                  <span class="font-label text-label-sm uppercase text-primary tabular-nums" data-design-text-token="label-sm">4:18 /KM</span>
+                </div>
+              </div>
+              <div class="w-full flex flex-col gap-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Apex Chrono</span>
+                  <span class="face-status font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Active</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Split timer with dual lime and coral effort arcs.</p>
+              </div>
+            </button>
+
+            <!-- Face 2: Pulse Minimal -->
+            <button type="button" data-watch-face="Pulse Minimal" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="watch-face-card text-left h-full rounded-lg bg-surface-container/85 backdrop-blur-md border border-outline-variant p-6 flex flex-col items-center gap-5 transition-colors duration-state-change hover:bg-surface-container-high hover:border-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <div class="relative w-40 h-40 rounded-full bg-surface-dim border-4 border-surface-container-highest flex items-center justify-center">
+                <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90" aria-hidden="true">
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="4" class="text-surface-container-high"></circle>
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="110" class="text-secondary"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="material-symbols-outlined text-secondary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                  <span class="font-mono text-mono-lg text-on-surface tabular-nums" data-design-text-token="mono-lg">164</span>
+                  <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">ZONE 4</span>
+                </div>
+              </div>
+              <div class="w-full flex flex-col gap-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Pulse Minimal</span>
+                  <span class="face-status font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Select</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Distraction-free BPM focus for threshold intervals.</p>
+              </div>
+            </button>
+
+            <!-- Face 3: Trail Topo -->
+            <button type="button" data-watch-face="Trail Topo" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="watch-face-card text-left h-full rounded-lg bg-surface-container/85 backdrop-blur-md border border-outline-variant p-6 flex flex-col items-center gap-5 transition-colors duration-state-change hover:bg-surface-container-high hover:border-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <div class="relative w-40 h-40 rounded-full bg-surface-dim border-4 border-surface-container-highest flex items-center justify-center">
+                <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90" aria-hidden="true">
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="6 6" class="text-outline"></circle>
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="150" class="text-tertiary"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="font-label text-label-sm uppercase text-tertiary" data-design-text-token="label-sm">N 34° • ELEV</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">+420m</span>
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">12.8 KM</span>
+                </div>
+              </div>
+              <div class="w-full flex flex-col gap-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Trail Topo</span>
+                  <span class="face-status font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Select</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Compass ticks, elevation gain, and route distance.</p>
+              </div>
+            </button>
+
+            <!-- Face 4: Night Pacer -->
+            <button type="button" data-watch-face="Night Pacer" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="watch-face-card text-left h-full rounded-lg bg-surface-container/85 backdrop-blur-md border border-outline-variant p-6 flex flex-col items-center gap-5 transition-colors duration-state-change hover:bg-surface-container-high hover:border-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <div class="relative w-40 h-40 rounded-full bg-surface-dim border-4 border-surface-container-highest flex items-center justify-center">
+                <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90" aria-hidden="true">
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="8" class="text-surface-container-high"></circle>
+                  <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="45" class="text-primary"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">AHEAD</span>
+                  <span class="font-mono text-mono-lg text-primary tabular-nums" data-design-text-token="mono-lg">-0:06</span>
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">182 SPM</span>
+                </div>
+              </div>
+              <div class="w-full flex flex-col gap-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Night Pacer</span>
+                  <span class="face-status font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Select</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Target pace delta and cadence lock for night miles.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAINING PLAN CARDS -->
+      <section id="training-plans" class="max-w-7xl mx-auto w-full px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase text-secondary" data-design-text-token="label-md">ADAPTIVE COACHING</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">Plans That Adjust to Your Sleep</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Every workout recalibrates automatically based on your overnight HRV and weekly load.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Plan 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">6 Weeks • 4x / Week</span>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Speed</span>
+              </header>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sub-20 5K Build</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Track repeats, threshold tempos, and guided warm-ups pushed directly to your watch dial.</p>
+            </div>
+            <footer>
+              <button type="button" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-high text-on-surface border border-outline px-5 py-3 font-label uppercase transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Start 5K Plan</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Plan 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-primary/60 p-6 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md uppercase text-secondary" data-design-text-token="label-md">10 Weeks • 5x / Week</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">Popular</span>
+              </header>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Half Marathon Engine</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Progressive aerobic base blocks paired with Zone 2 heart-rate caps and race-pace simulations.</p>
+            </div>
+            <footer>
+              <button type="button" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-5 py-3 font-label uppercase transition-transform duration-state-change hover:bg-primary-container active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Start Half Plan</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Plan 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md uppercase text-tertiary" data-design-text-token="label-md">8 Weeks • 4x / Week</span>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Hybrid</span>
+              </header>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Hybrid Strength &amp; Run</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Balance heavy lower-body sessions with low-impact Zone 2 runs and mobility recovery.</p>
+            </div>
+            <footer>
+              <button type="button" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-high text-on-surface border border-outline px-5 py-3 font-label uppercase transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Start Hybrid Plan</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- COMMUNITY LEADERBOARD SNIPPET -->
+      <section id="community" class="max-w-7xl mx-auto w-full px-page-margin pb-section">
+        <div class="rounded-xl bg-surface-container/80 backdrop-blur-md border border-outline-variant p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">WEEKLY CLUB CHALLENGE</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">Chase Miles Together</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Join local run clubs and weekly distance boards. Every synced watch workout updates your standing automatically.
+            </p>
+            <div class="pt-1">
+              <button type="button" class="inline-flex items-center gap-2 rounded-full bg-surface-container-high text-on-surface border border-outline px-5 py-2.5 font-label uppercase transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Join Midnight 50K Club</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <!-- Row 1 -->
+            <div class="rounded-lg bg-surface-dim border border-primary/50 px-4 py-3 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary/15 text-primary border border-primary/40 font-label uppercase tabular-nums shrink-0">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">1</span>
+                </span>
+                <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary shrink-0">
+                  <img src="./assets/img-1.png" alt="Maya Lin" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Maya Lin</span>
+                  <span class="font-label text-label-sm uppercase text-primary tabular-nums" data-design-text-token="label-sm">29 Day Streak • 4:09 /km</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-primary tabular-nums shrink-0" data-design-text-token="mono-md">68.4 km</span>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="rounded-lg bg-surface-dim border border-outline-variant px-4 py-3 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-surface-container-high text-on-surface font-label uppercase tabular-nums shrink-0">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">2</span>
+                </span>
+                <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden border border-outline shrink-0">
+                  <img src="./assets/img-inline.png" alt="Marcus Vance" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Marcus Vance</span>
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">18 Day Streak • 4:24 /km</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">64.1 km</span>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="rounded-lg bg-surface-dim border border-outline-variant px-4 py-3 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-surface-container-high text-on-surface font-label uppercase tabular-nums shrink-0">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">3</span>
+                </span>
+                <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden border border-outline shrink-0">
+                  <img src="./assets/img-2.png" alt="Elena Cruz" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Elena Cruz</span>
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">14 Day Streak • 4:31 /km</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">59.8 km</span>
+            </div>
+
+            <!-- Row 4: You -->
+            <div class="rounded-lg bg-surface-container-high/60 border border-secondary/50 px-4 py-3 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container font-label uppercase tabular-nums shrink-0">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">4</span>
+                </span>
+                <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="Devon Kim" class="w-10 h-10 rounded-full bg-surface-container-highest border border-secondary text-on-surface flex items-center justify-center shrink-0 font-label uppercase">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">DK</span>
+                </div>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">You (Devon Kim)</span>
+                  <span class="font-label text-label-sm uppercase text-secondary tabular-nums" data-design-text-token="label-sm">24 Day Streak • +7.4K Today</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-secondary tabular-nums shrink-0" data-design-text-token="mono-md">52.3 km</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="inline-flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-full border-2 border-primary flex items-center justify-center">
+              <span class="w-2 h-2 rounded-full bg-secondary"></span>
+            </span>
+            <span class="font-display text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">TEMPO</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+            Precision smartwatch coaching, sleep recovery, and live telemetry built for athletes in motion.
+          </p>
+        </div>
+
+        <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-6">
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Product</span>
+            <a href="#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Telemetry</a>
+            <a href="#watch-faces" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Watch Faces</a>
+            <a href="#training-plans" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Training Plans</a>
+          </div>
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Compatibility</span>
+            <a href="#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">watchOS</a>
+            <a href="#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Wear OS</a>
+            <a href="#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Chest Straps</a>
+          </div>
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Community</span>
+            <a href="#community" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Run Clubs</a>
+            <a href="#community" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Leaderboards</a>
+            <a href="#top" class="font-body text-body-md text-on-surface-variant hover:text-on-surface" data-design-text-token="body-md">Privacy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">© 2026 TEMPO Athletics Inc. All rights reserved.</span>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">BUILT FOR NIGHT MILES</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Interactive Watch Face Gallery selection
+      const faceCards = document.querySelectorAll('.watch-face-card');
+      faceCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          faceCards.forEach((other) => {
+            other.classList.remove('border-2', 'border-primary');
+            other.classList.add('border', 'border-outline-variant');
+            const badge = other.querySelector('.face-status');
+            if (badge) {
+              badge.textContent = 'Select';
+              badge.classList.remove('text-primary');
+              badge.classList.add('text-on-surface-variant');
+            }
+          });
+          card.classList.remove('border', 'border-outline-variant');
+          card.classList.add('border-2', 'border-primary');
+          const activeBadge = card.querySelector('.face-status');
+          if (activeBadge) {
+            activeBadge.textContent = 'Active';
+            activeBadge.classList.remove('text-on-surface-variant');
+            activeBadge.classList.add('text-primary');
+          }
+        });
+      });
+
+      // Interactive Live Activity pause/resume toggle
+      const toggleBtn = document.getElementById('live-toggle-btn');
+      const toggleIcon = document.getElementById('live-toggle-icon');
+      const toggleLabel = document.getElementById('live-toggle-label');
+      const statusText = document.getElementById('live-status-text');
+      let isPaused = false;
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          isPaused = !isPaused;
+          if (isPaused) {
+            toggleIcon.textContent = 'play_arrow';
+            toggleLabel.textContent = 'Resume Session';
+            statusText.textContent = 'Session Paused';
+            statusText.classList.remove('text-primary');
+            statusText.classList.add('text-secondary');
+          } else {
+            toggleIcon.textContent = 'pause';
+            toggleLabel.textContent = 'Pause Session';
+            statusText.textContent = 'Streaming from Watch';
+            statusText.classList.remove('text-secondary');
+            statusText.classList.add('text-primary');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

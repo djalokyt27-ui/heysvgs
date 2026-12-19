@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="mic-title mic-desc" data-hackpack="2.0.0" data-asset="icons/mic">
+  <title id="mic-title">Microphone — Hackpack icon</title>
+  <desc id="mic-desc">A studio microphone on a stand for voice input and podcasts. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="mic-capsule" data-layer="capsule"><rect x="9" y="3" width="6" height="11" rx="3"/></g><g id="mic-stand" data-layer="stand"><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></g>
+</svg>

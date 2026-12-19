@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BROADSHEET — Digital Culture Magazine</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-newsprint-paper text-ink-black font-body antialiased">
+
+  <div class="min-h-[1024px] w-full mx-auto bg-newsprint-paper text-ink-black flex flex-col justify-between" style="max-width: 1440px;" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- TOP MASTHEAD & EDITION METADATA -->
+    <header class="px-gutter-lg lg:px-page-margin pt-gutter-lg">
+
+      <!-- Upper Metadata Rule Bar -->
+      <div class="border-t border-ink-black pt-gutter-xs">
+        <div class="border-t border-b border-ink-black py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-lg">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tabular-nums text-ink-black">VOL. XII · ISSUE NO. 049</span>
+            <span data-design-text-token="label-sm" class="hidden md:inline font-label text-label-sm uppercase text-ink-secondary">NEW YORK &amp; LONDON</span>
+          </div>
+
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tabular-nums text-ink-black">WEDNESDAY, DECEMBER 16, 2026</span>
+
+          <div class="flex items-center gap-gutter-md">
+            <a href="#archive" class="font-label text-label-lg uppercase text-ink-black hover:text-vermilion-deep transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Archive</span>
+            </a>
+            <span class="text-rule-hairline" aria-hidden="true">/</span>
+            <a href="#editions" class="font-label text-label-lg uppercase text-vermilion-deep hover:text-ink-black transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Subscribe</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 110px Condensed Serif Masthead -->
+      <div class="py-gutter-lg lg:py-gutter-xl text-center">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="masthead" class="font-masthead text-masthead-mobile lg:text-masthead uppercase text-ink-black tracking-tight">BROADSHEET</h1>
+      </div>
+
+      <!-- Lower Double Rule & Tagline -->
+      <div class="border-t border-ink-black pt-gutter-xs">
+        <div class="border-t border-b border-ink-black py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-secondary">A JOURNAL OF DIGITAL CULTURE, CRITICISM &amp; PRINT FORM</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-secondary tabular-nums">DIGITAL &amp; PRINT EDITION · NO TRACKING · PATRON SUPPORTED</span>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- ASYMMETRIC THREE-COLUMN NEWSPAPER GRID -->
+    <main class="px-gutter-lg lg:px-page-margin py-gutter-xl flex-1">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-0 border-b border-ink-black pb-section">
+
+        <!-- LEFT RAIL: SECTION INDEX & LATEST DISPATCHES -->
+        <aside class="lg:col-span-3 lg:pr-gutter-xl lg:border-r lg:border-ink-black flex flex-col gap-gutter-xl">
+
+          <!-- Section Index -->
+          <section aria-labelledby="section-index-heading">
+            <div class="flex items-center justify-between border-b border-ink-black pb-gutter-xs mb-gutter-md">
+              <h2 id="section-index-heading" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-ink-black">SECTION INDEX</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep tabular-nums">06</span>
+            </div>
+
+            <nav aria-label="Section index">
+              <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="divide-y divide-rule-hairline border-b border-ink-black">
+                <li>
+                  <a href="#front-page" aria-current="page" class="flex items-center justify-between py-gutter-sm text-vermilion-deep font-label text-label-lg uppercase">
+                    <span data-design-text-token="label-lg">01 / Front Page</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#criticism" class="flex items-center justify-between py-gutter-sm text-ink-black hover:text-vermilion-deep font-label text-label-lg uppercase transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">02 / Criticism</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-ink-muted">08</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#architecture" class="flex items-center justify-between py-gutter-sm text-ink-black hover:text-vermilion-deep font-label text-label-lg uppercase transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">03 / Architecture</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-ink-muted">05</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#print-type" class="flex items-center justify-between py-gutter-sm text-ink-black hover:text-vermilion-deep font-label text-label-lg uppercase transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">04 / Print &amp; Type</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-ink-muted">09</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#sound-film" class="flex items-center justify-between py-gutter-sm text-ink-black hover:text-vermilion-deep font-label text-label-lg uppercase transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">05 / Sound &amp; Film</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-ink-muted">07</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#almanac" class="flex items-center justify-between py-gutter-sm text-ink-black hover:text-vermilion-deep font-label text-label-lg uppercase transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">06 / Almanac</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-ink-muted">04</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </section>
+
+          <!-- Latest Dispatches -->
+          <section aria-labelledby="latest-dispatches-heading">
+            <div class="flex items-center justify-between border-b border-ink-black pb-gutter-xs mb-gutter-sm">
+              <h2 id="latest-dispatches-heading" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-ink-black">LATEST DISPATCHES</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">WIRE</span>
+            </div>
+
+            <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-rule-hairline">
+              <li class="py-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep tabular-nums">CRITICISM · 14M AGO</span>
+                <a href="#dispatch-1" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                  <span data-design-text-token="headline-sm">Why Every Independent Gallery Now Sounds Like an Airport Lounge</span>
+                </a>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">CLARA VANCE · 6 MIN READ</span>
+              </li>
+
+              <li class="py-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep tabular-nums">PRINT &amp; TYPE · 2H AGO</span>
+                <a href="#dispatch-2" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                  <span data-design-text-token="headline-sm">The Quiet Return of Risograph Pamphlets in East London</span>
+                </a>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">MARCUS CHEN · 4 MIN READ</span>
+              </li>
+
+              <li class="py-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep tabular-nums">CITY NOTES · 5H AGO</span>
+                <a href="#dispatch-3" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                  <span data-design-text-token="headline-sm">Remembering the 24-Hour Newsstand on Sixth Avenue</span>
+                </a>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">ELENA ROSTOVA · 8 MIN READ</span>
+              </li>
+
+              <li class="py-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep tabular-nums">ARCHIVE · 1D AGO</span>
+                <a href="#dispatch-4" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                  <span data-design-text-token="headline-sm">When Hyperlinks Were Supposed to Replace Footnotes</span>
+                </a>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">JULIAN GREER · 11 MIN READ</span>
+              </li>
+            </ul>
+          </section>
+
+        </aside>
+
+        <!-- WIDE CENTER COLUMN: LEAD FEATURE ESSAY -->
+        <article class="lg:col-span-6 lg:px-gutter-xl flex flex-col gap-gutter-lg">
+
+          <header class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-rule-hairline pb-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-vermilion-deep">COVER ESSAY · PUBLIC SPACE &amp; ATTENTION</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">14 MIN READ</span>
+            </div>
+
+            <h2 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-ink-black text-balance">
+              The Last Great Public Room
+            </h2>
+
+            <p data-design-text-token="title-lg" class="font-title text-title-lg text-ink-secondary text-pretty">
+              Before the algorithmic feed flattened every afternoon into a private corridor of targeted anxieties, cities maintained rooms whose entire purpose was to let strangers overhear one another.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs border-t border-rule-hairline">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-black">BY ARTHUR PENDELTON</span>
+              <span class="text-rule-hairline" aria-hidden="true">/</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">HALFTONE PLATE BY STUDIO KINETIC</span>
+            </div>
+          </header>
+
+          <!-- Duotone Halftone Illustration Panel -->
+          <figure class="border border-ink-black bg-newsprint-tint rounded-none">
+            <img src="./assets/img-1.jpg" alt="Duotone halftone illustration in vermilion red and ink black depicting a modernist reading room and newsstand" class="w-full aspect-video object-cover rounded-none border-b border-ink-black">
+            <figcaption class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-secondary">FIG. 01 — MUNICIPAL READING ROOM, VERMILION &amp; LAMPBLACK HALFTONE</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep tabular-nums shrink-0 whitespace-nowrap">PLATE I</span>
+            </figcaption>
+          </figure>
+
+          <!-- Drop-Cap Intro Paragraph & Second Paragraph -->
+          <div class="flex flex-col gap-gutter-md">
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink-black text-pretty">
+              <span class="float-left font-display text-display-lg text-vermilion-red pr-gutter-md pt-gutter-xs leading-none select-none" aria-hidden="true">T</span>he municipal reading room was never designed for efficiency. Its oak tables were too wide for private conversation, its brass lamps cast a pool of amber light only slightly larger than an open broadsheet, and its silence was punctuated by the dry rustle of rag paper turning at four in the afternoon. Yet in that deliberate friction lived a civic contract: you arrived to read your own paper, and stayed because the stranger across from you was marking up a different one.
+            </p>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink-black text-pretty">
+              Today, digital culture prides itself on zero-latency intimacy—a feed calibrated to a single nervous system, refreshed by the thumb, never once interrupted by an uninvited argument. What we lost in the bargain was not attention itself, which remains abundant, but shared context: the slow, stubborn work of inhabiting the same page at the same hour.
+            </p>
+          </div>
+
+          <!-- Pull Quote -->
+          <blockquote class="border-y border-ink-black py-gutter-lg my-gutter-xs pl-gutter-lg border-l-4 border-l-vermilion-red flex flex-col gap-gutter-sm">
+            <p data-design-text-token="headline-md" class="font-headline italic text-headline-md text-ink-black text-balance">
+              “A city without a common reading room is merely a dormitory with high-speed fiber.”
+            </p>
+            <footer data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">
+              — ARTHUR PENDELTON, FROM THE WINTER SYMPOSIUM ON CIVIC MEDIA
+            </footer>
+          </blockquote>
+
+          <!-- Feature Action -->
+          <div class="flex items-center justify-between pt-gutter-xs">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-sm bg-newsprint-paper text-ink-black border border-ink-black px-gutter-md py-gutter-sm uppercase rounded-none hover:bg-ink-black hover:text-newsprint-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-black transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue Reading Essay</span>
+            </button>
+
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">PAGES 04 — 11</span>
+          </div>
+
+        </article>
+
+        <!-- RIGHT COLUMN: VERTICAL 'MOST READ' NUMBERED LIST & PRINT EDITION -->
+        <aside class="lg:col-span-3 lg:pl-gutter-xl lg:border-l lg:border-ink-black flex flex-col gap-gutter-xl">
+
+          <section aria-labelledby="most-read-heading">
+            <div class="flex items-center justify-between border-b border-ink-black pb-gutter-xs mb-gutter-sm">
+              <h2 id="most-read-heading" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-ink-black">MOST READ</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep">THIS WEEK</span>
+            </div>
+
+            <ol class="divide-y divide-rule-hairline border-b border-ink-black">
+              <li class="py-gutter-md flex items-start gap-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-vermilion-red tabular-nums leading-none">01</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">ARCHITECTURE</span>
+                  <a href="#most-read-1" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                    <span data-design-text-token="headline-sm">Brutalism’s Second Act as Acoustic Sanctuary</span>
+                  </a>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">NADIA KOURI · 9 MIN</span>
+                </div>
+              </li>
+
+              <li class="py-gutter-md flex items-start gap-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink-black tabular-nums leading-none">02</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">TECHNOLOGY</span>
+                  <a href="#most-read-2" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                    <span data-design-text-token="headline-sm">The End of Infinite Scroll and the Return of the Page</span>
+                  </a>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">DEVON HALE · 7 MIN</span>
+                </div>
+              </li>
+
+              <li class="py-gutter-md flex items-start gap-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink-black tabular-nums leading-none">03</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">DESIGN</span>
+                  <a href="#most-read-3" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                    <span data-design-text-token="headline-sm">Why Every Serif Revival Begins in Uncertain Times</span>
+                  </a>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">SOPHIE LAURENT · 12 MIN</span>
+                </div>
+              </li>
+
+              <li class="py-gutter-md flex items-start gap-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink-black tabular-nums leading-none">04</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">CINEMA</span>
+                  <a href="#most-read-4" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                    <span data-design-text-token="headline-sm">Notes on the Revival of 35mm Midnight Screenings</span>
+                  </a>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">TOMASZ NOWAK · 6 MIN</span>
+                </div>
+              </li>
+
+              <li class="py-gutter-md flex items-start gap-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-ink-black tabular-nums leading-none">05</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted">LETTERS</span>
+                  <a href="#most-read-5" class="font-headline text-headline-sm text-ink-black hover:text-vermilion-deep transition-colors duration-state-change text-balance">
+                    <span data-design-text-token="headline-sm">In Defense of the Unedited Marginalia</span>
+                  </a>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-ink-muted tabular-nums">HANNAH PARK · 5 MIN</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <!-- Print Subscription Box -->
+          <section class="border border-ink-black bg-newsprint-tint p-gutter-lg rounded-none flex flex-col gap-gutter-md" aria-labelledby="print-edition-heading">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-vermilion-deep">PRINT SUBSCRIPTION</span>
+            <h3 id="print-edition-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-ink-black text-balance">
+              Receive Issue No. 049 on 90gsm Newsprint
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">
+              Monthly broadsheet dispatch. Sewn spine, two-color risograph inserts, and zero tracking pixels.
+            </p>
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center bg-ink-black text-newsprint-paper border border-ink-black px-gutter-lg py-gutter-sm uppercase rounded-none hover:bg-vermilion-deep hover:border-vermilion-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-black transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Subscribe to Print</span>
+            </button>
+          </section>
+
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- BOTTOM TICKER STRIP -->
+    <footer class="px-gutter-lg lg:px-page-margin pb-gutter-lg">
+      <div class="border border-ink-black bg-ink-black text-newsprint-paper flex items-center overflow-hidden">
+        <div class="bg-vermilion-deep text-on-vermilion px-gutter-md py-gutter-sm shrink-0 border-r border-ink-black">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">LATEST WIRE</span>
+        </div>
+        <div class="px-gutter-lg py-gutter-sm flex items-center gap-gutter-lg whitespace-nowrap overflow-hidden">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-newsprint-paper">VENICE BIENNALE ANNOUNCES PAPER-ONLY PAVILION</span>
+          <span class="text-vermilion-red font-label text-label-sm" aria-hidden="true">/</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-newsprint-paper">TOKYO’S LAST LINOTYPE PRESS TURNS SEVENTY</span>
+          <span class="text-vermilion-red font-label text-label-sm" aria-hidden="true">/</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-newsprint-paper">LETTERS CLOSE FRIDAY AT NOON EST</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

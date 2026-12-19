@@ -1,0 +1,33 @@
+/* Coral reef — coral-reef (HeySVGs UI theme)
+   Live demo: styles/coral-reef.html · Agent brief: docs/styles/coral-reef.md
+   Signature: Playfair Display / Manrope / Space Mono · buttons: organic · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="coral-reef" data-btn="organic" data-pattern="none" data-type="playfair-display" on <body>. */
+[data-style="coral-reef"] {
+  --k-bg: #FFF0EC;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B1216;
+  --k-accent: #E11D48;
+  --k-accent-2: #0EA5E9;
+  --k-radius: 22px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7A4A50;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B1216;
+  --k-field-bg: #fffaf8;
+  --k-line: #ddccca;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(225,29,72,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E11D4859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

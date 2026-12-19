@@ -1,0 +1,33 @@
+/* Y2K glossy — y2k (HeySVGs UI theme)
+   Live demo: styles/y2k.html · Agent brief: docs/styles/y2k.md
+   Signature: Bebas Neue / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="y2k" data-btn="brutal" data-pattern="stripes" data-type="bebas-neue" on <body>. */
+[data-style="y2k"] {
+  --k-bg: #F9F0FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #1A1030;
+  --k-accent: #FF4FBF;
+  --k-accent-2: #4FB3FF;
+  --k-radius: 24px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6B5A8A;
+  --k-accent-3: #FFE45E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1A1030;
+  --k-field-bg: #fdfaff;
+  --k-line: #d5ccde;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 8px 0 rgba(26,16,48,0.10), 0 18px 40px rgba(255,79,191,0.18);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF4FBF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

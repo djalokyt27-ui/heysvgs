@@ -1,0 +1,21 @@
+/* Self-hosted typefaces for Nimbus OS (latin woff2 subsets + icon subset, OFL). */
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/text-1.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/text-2.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('./fonts/text-3.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Source Code Pro'; src: url('./fonts/text-1.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Material Symbols Outlined'; src: url('./fonts/icons.woff2') format('woff2'); font-weight: 100 700; font-style: normal; font-display: block; }
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}

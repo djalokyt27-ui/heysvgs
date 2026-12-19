@@ -1,0 +1,495 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HELIX — Machines that learn in motion</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary/30 selection:text-on-surface">
+  <div class="relative min-h-[1024px] overflow-x-clip bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Ambient Iridescent Stage Glows -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+      <div class="absolute -top-40 left-1/4 w-[680px] h-[680px] rounded-full bg-primary-container/15 blur-3xl"></div>
+      <div class="absolute top-24 right-0 w-[560px] h-[560px] rounded-full bg-secondary-container/15 blur-3xl"></div>
+      <div class="absolute top-[900px] -left-32 w-[520px] h-[520px] rounded-full bg-tertiary-container/10 blur-3xl"></div>
+    </div>
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 border-b border-outline-variant/60 bg-surface/80 backdrop-blur-md">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="25" height="25" rx="6" class="stroke-primary/60" stroke-width="1.5"></rect>
+            <path d="M8 9C8 9 11 14 14 14C17 14 20 9 20 9" class="stroke-secondary" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M8 19C8 19 11 14 14 14C17 14 20 19 20 19" class="stroke-tertiary" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="14" cy="14" r="2.2" class="fill-primary"></circle>
+          </svg>
+          <span class="font-display text-headline-sm tracking-widest text-on-surface" data-design-text-token="headline-sm">HELIX</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#helix-arm" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Helix Arm</a>
+          <a href="#capabilities" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Capabilities</a>
+          <a href="#industries" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Industries</a>
+          <a href="#research" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Research</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-open-modal="demo-modal" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary hover:text-on-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Book a demo</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10">
+
+      <!-- 1. HERO STAGE -->
+      <section class="relative max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin pt-gutter-xl pb-section-md">
+        <div class="relative overflow-hidden rounded-xl border border-outline-variant/80 bg-surface-container-lowest">
+          <!-- Iridescent Gradient Stage Backdrop -->
+          <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-br from-primary-container/20 via-secondary-container/10 to-tertiary-container/20"></div>
+
+          <!-- Hero 3D Chrome Robot Arm Visual -->
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 items-center min-h-[540px] lg:min-h-[600px]">
+            <div class="lg:col-span-6 relative z-20 p-gutter-xl lg:p-page-margin flex flex-col items-start gap-gutter-lg">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container/80 backdrop-blur-md border border-outline-variant text-secondary font-mono text-mono-label uppercase">
+                <span class="w-2 h-2 rounded-full bg-tertiary" aria-hidden="true"></span>
+                <span data-design-text-token="mono-label">HX-4 EMBODIED FOUNDATION MODEL</span>
+              </span>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance">Machines that learn in motion</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">Autonomous 7-axis robotic arms trained on real-world contact dynamics—adapting to novel parts, tolerances, and environments without brittle reprogramming.</p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-open-modal="demo-modal" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary hover:text-on-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                  <span data-design-text-token="label-lg">Book a demo</span>
+                </button>
+
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" data-open-modal="film-modal" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-surface-container/70 backdrop-blur-md border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                  <span class="material-symbols-outlined text-headline-sm text-secondary" aria-hidden="true">play_circle</span>
+                  <span data-design-text-token="label-lg">Watch the film</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 relative h-[360px] lg:h-[600px] w-full">
+              <img src="./assets/img-1.png" alt="3D chrome HELIX robotic arm illuminated by iridescent violet, cyan, and teal lighting" class="w-full h-full object-cover object-center">
+              <!-- Smooth horizontal & bottom scrim for seamless integration into the dark stage -->
+              <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/40 to-transparent lg:block hidden"></div>
+              <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent lg:hidden"></div>
+
+              <!-- Subtle floating telemetry readout -->
+              <div class="absolute bottom-gutter-lg right-gutter-lg px-gutter-md py-gutter-sm rounded-md bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 flex items-center gap-gutter-md">
+                <span class="font-mono text-mono-label text-tertiary uppercase tabular-nums" data-design-text-token="mono-label">TORQUE LOOP: 4.2 MS</span>
+                <span class="font-mono text-mono-label text-on-surface-variant uppercase tabular-nums" data-design-text-token="mono-label">7-AXIS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. PRODUCT SHOWCASE OF THE HELIX ARM WITH SPECS -->
+      <section id="helix-arm" class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 relative overflow-hidden rounded-xl border border-outline-variant/80 bg-surface-container-low/70 backdrop-blur-md">
+            <img src="./assets/img-2.png" alt="HELIX Arm Mk.IV 7-axis chrome and carbon-fiber manipulator hardware profile" class="w-full aspect-[4/3] object-cover">
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-gutter-lg left-gutter-lg right-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest/85 backdrop-blur-md border border-outline-variant/60">
+              <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">HARDWARE // HELIX ARM MK.IV</span>
+              <span class="font-mono text-mono-label text-on-surface-variant uppercase" data-design-text-token="mono-label">IP67 SEALED ACTUATORS</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">01 // PRODUCT ARCHITECTURE</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Engineered for continuous contact</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Zero-backlash harmonic drives and integrated optical wrist force-torque sensors give the Helix Arm human-grade compliance at industrial speed.</p>
+            </div>
+
+            <!-- Hardware Specs: Payload, Reach, Precision -->
+            <div class="grid grid-cols-1 gap-gutter-md">
+              <div class="p-gutter-lg rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">PAYLOAD</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Continuous rated capacity</span>
+                </div>
+                <span class="font-display text-headline-lg-mobile lg:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">18.5 kg</span>
+              </div>
+
+              <div class="p-gutter-lg rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">REACH</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">7-axis spherical envelope</span>
+                </div>
+                <span class="font-display text-headline-lg-mobile lg:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">1,420 mm</span>
+              </div>
+
+              <div class="p-gutter-lg rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-label text-tertiary uppercase" data-design-text-token="mono-label">PRECISION</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Repeatability at full extension</span>
+                </div>
+                <span class="font-display text-headline-lg-mobile lg:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">±0.02 mm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CAPABILITY GRID (PERCEPTION, DEXTERITY, SAFETY, LEARNING) -->
+      <section id="capabilities" class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section-md">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl max-w-2xl">
+          <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">02 // CORE CAPABILITIES</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Intelligence fused into every joint</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Perception -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">CAPABILITY // 01</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Perception</h3>
+              </div>
+              <div class="w-10 h-10 rounded-md bg-surface-container border border-outline-variant/80 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">visibility</span>
+              </div>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Multi-view stereo depth and high-frequency tactile arrays resolve 6-DoF object pose in cluttered bins, reflective metals, and variable ambient lighting.</p>
+          </article>
+
+          <!-- Dexterity -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">CAPABILITY // 02</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Dexterity</h3>
+              </div>
+              <div class="w-10 h-10 rounded-md bg-surface-container border border-outline-variant/80 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">precision_manufacturing</span>
+              </div>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Closed-loop impedance control modulates grasp force down to 0.1 N, handling fragile optical glass, flexible harnesses, and tight-tolerance press fits.</p>
+          </article>
+
+          <!-- Safety -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-label text-tertiary uppercase" data-design-text-token="mono-label">CAPABILITY // 03</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Safety</h3>
+              </div>
+              <div class="w-10 h-10 rounded-md bg-surface-container border border-outline-variant/80 flex items-center justify-center text-tertiary">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shield</span>
+              </div>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Hardware-enforced torque envelopes and volumetric human-tracking zones enable fenceless collaboration compliant with ISO/TS 15066.</p>
+          </article>
+
+          <!-- Learning -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">CAPABILITY // 04</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Learning</h3>
+              </div>
+              <div class="w-10 h-10 rounded-md bg-surface-container border border-outline-variant/80 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">neurology</span>
+              </div>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Every recovery trajectory is distilled into fleet-wide visuomotor policies, cutting new-SKU cell commissioning from weeks to hours.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. INDUSTRIES STRIP (MANUFACTURING, LOGISTICS, LABS) -->
+      <section id="industries" class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section-md">
+        <div class="rounded-xl border border-outline-variant/80 bg-surface-container-low/70 backdrop-blur-md overflow-hidden">
+          <div class="px-gutter-xl py-gutter-lg border-b border-outline-variant/60 flex flex-wrap items-center justify-between gap-gutter-md bg-gradient-to-r from-primary-container/10 via-secondary-container/10 to-tertiary-container/10">
+            <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">03 // DEPLOYED SECTORS</span>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Built for high-consequence environments</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-outline-variant/60">
+            <div class="p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">SECTOR // 01</span>
+                <span class="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">factory</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Manufacturing</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">High-mix electronics assembly, torque-verified fastening, and adaptive surface finishing on live production lines.</p>
+            </div>
+
+            <div class="p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">SECTOR // 02</span>
+                <span class="material-symbols-outlined text-headline-sm text-secondary" aria-hidden="true">inventory_2</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Logistics</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Zero-training bin picking, deformable parcel singulation, and mixed-SKU palletizing at 1,100 picks per hour.</p>
+            </div>
+
+            <div class="p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-label text-tertiary uppercase" data-design-text-token="mono-label">SECTOR // 03</span>
+                <span class="material-symbols-outlined text-headline-sm text-tertiary" aria-hidden="true">biotech</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Labs</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Closed-loop wet-lab automation, sterile microplate transfers, and 24/7 materials synthesis workflows.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. RESEARCH LOG WITH 3 CARDS -->
+      <section id="research" class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section-md">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">04 // RESEARCH LOG</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Field notes from the motion lab</h2>
+          </div>
+          <span class="font-mono text-mono-label text-on-surface-variant uppercase" data-design-text-token="mono-label">PUBLICATIONS // 2026</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Research Card 1 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#research" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col justify-between rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 overflow-hidden transition-colors duration-state-change ease-state-change hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div>
+              <div class="overflow-hidden border-b border-outline-variant/60">
+                <img src="./assets/img-3.png" alt="Robotic fingertips gently holding a translucent optical prism" class="w-full aspect-video object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-label text-secondary uppercase tabular-nums" data-design-text-token="mono-label">LOG // 2026.11</span>
+                <h3 class="font-headline text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-state-change" data-design-text-token="headline-sm">Zero-Shot Contact Recovery</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Adapting grasp force in under 4 milliseconds when object compliance shifts mid-trajectory.</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg flex items-center justify-between">
+              <span class="font-mono text-mono-label text-on-surface-variant" data-design-text-token="mono-label">TACTILE CONTROL</span>
+              <span class="material-symbols-outlined text-headline-sm text-secondary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Research Card 2 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#research" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col justify-between rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <div>
+              <div class="overflow-hidden border-b border-outline-variant/60">
+                <img src="./assets/img-4.png" alt="3D robotic arm kinematic trajectory visualization in teal and violet" class="w-full aspect-video object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-label text-primary uppercase tabular-nums" data-design-text-token="mono-label">LOG // 2026.09</span>
+                <h3 class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-state-change" data-design-text-token="headline-sm">Sim-to-Real Friction Calibration</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Bridging contact-rich simulation and physical joint backlash using online residual dynamics.</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg flex items-center justify-between">
+              <span class="font-mono text-mono-label text-on-surface-variant" data-design-text-token="mono-label">POLICY LEARNING</span>
+              <span class="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Research Card 3 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#research" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col justify-between rounded-lg bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/80 overflow-hidden transition-colors duration-state-change ease-state-change hover:border-tertiary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+            <div>
+              <div class="overflow-hidden border-b border-outline-variant/60">
+                <img src="./assets/img-5.png" alt="Robotic vision sensor projecting structured cyan light over machined parts" class="w-full aspect-video object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-label text-tertiary uppercase tabular-nums" data-design-text-token="mono-label">LOG // 2026.07</span>
+                <h3 class="font-headline text-headline-sm text-on-surface group-hover:text-tertiary transition-colors duration-state-change" data-design-text-token="headline-sm">Specular Surface Depth Fusion</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Eliminating depth dropouts on machined chrome and glass assemblies at 120 Hz frame rates.</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg flex items-center justify-between">
+              <span class="font-mono text-mono-label text-on-surface-variant" data-design-text-token="mono-label">OPTICAL SENSING</span>
+              <span class="material-symbols-outlined text-headline-sm text-tertiary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 6. METRICS BAND (UPTIME 99.98%, DEPLOYMENTS) -->
+      <section class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section-md">
+        <div class="relative overflow-hidden rounded-xl border border-outline-variant/80 bg-gradient-to-r from-primary-container/15 via-surface-container-low/90 to-tertiary-container/15 backdrop-blur-md p-gutter-xl lg:p-page-margin">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-center">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-label text-tertiary uppercase" data-design-text-token="mono-label">FLEET UPTIME</span>
+              <span class="font-metric text-metric-xl-mobile lg:text-metric-xl text-on-surface tabular-nums" data-design-text-token="metric-xl">99.98%</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Verified across 24/7 production shifts</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs md:border-l md:border-outline-variant/60 md:pl-gutter-xl">
+              <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">ACTIVE DEPLOYMENTS</span>
+              <span class="font-metric text-metric-xl-mobile lg:text-metric-xl text-on-surface tabular-nums" data-design-text-token="metric-xl">1,240+</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Arms operating in factories and labs</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs md:border-l md:border-outline-variant/60 md:pl-gutter-xl">
+              <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">LEARNED TRAJECTORIES</span>
+              <span class="font-metric text-metric-xl-mobile lg:text-metric-xl text-on-surface tabular-nums" data-design-text-token="metric-xl">48.6M</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Autonomous contact hours logged</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. FOOTER WITH CAREERS CALL TO ACTION -->
+    <footer class="relative z-10 border-t border-outline-variant/60 bg-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section-md flex flex-col gap-section-md">
+
+        <!-- Careers Call to Action -->
+        <div class="rounded-xl border border-outline-variant/80 bg-surface-container-low/80 backdrop-blur-md p-gutter-xl lg:p-page-margin flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">CAREERS AT HELIX</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Build embodied intelligence with us</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">We are hiring robotics control engineers, mechatronics architects, and foundation model researchers in San Francisco and Zurich.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary hover:text-on-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Explore open roles</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Footer Bottom Row -->
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg pt-gutter-lg border-t border-outline-variant/40">
+          <div class="flex items-center gap-gutter-md">
+            <span class="font-display text-headline-sm tracking-widest text-on-surface" data-design-text-token="headline-sm">HELIX</span>
+            <span class="font-mono text-mono-label text-on-surface-variant" data-design-text-token="mono-label">© 2026 HELIX ROBOTICS INC.</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xl">
+            <a href="#helix-arm" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Hardware</a>
+            <a href="#capabilities" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Safety</a>
+            <a href="#research" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Research</a>
+            <a href="#industries" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Deployments</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Demo Booking Modal -->
+    <div id="demo-modal" hidden role="dialog" aria-modal="true" aria-labelledby="demo-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-scrim/80 backdrop-blur-sm">
+      <div class="w-full max-w-md rounded-xl border border-outline-variant bg-surface-container p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-label text-secondary uppercase" data-design-text-token="mono-label">LIVE TELEMETRY SESSION</span>
+            <h2 id="demo-modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Book a Helix Arm demo</h2>
+          </div>
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" data-close-modal="demo-modal" aria-label="Close demo dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant text-on-surface transition-colors duration-state-change hover:border-primary hover:text-primary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form id="demo-form" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="demo-email" class="font-mono text-mono-label text-on-surface-variant uppercase" data-design-text-token="mono-label">WORK EMAIL</label>
+            <input id="demo-email" type="email" required placeholder="engineer@company.com" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-outline focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="demo-sector" class="font-mono text-mono-label text-on-surface-variant uppercase" data-design-text-token="mono-label">DEPLOYMENT SECTOR</label>
+            <select id="demo-sector" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <option>Manufacturing</option>
+              <option>Logistics</option>
+              <option>Labs</option>
+            </select>
+          </div>
+          <button type="submit" class="mt-gutter-sm inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Request engineering session</span>
+          </button>
+          <p id="demo-confirm" hidden class="font-mono text-mono-label text-tertiary" data-design-text-token="mono-label">SESSION REQUEST LOGGED // TEAM WILL RESPOND WITHIN 24H</p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Interactive Film Modal -->
+    <div id="film-modal" hidden role="dialog" aria-modal="true" aria-labelledby="film-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-scrim/80 backdrop-blur-sm">
+      <div class="w-full max-w-2xl rounded-xl border border-outline-variant bg-surface-container p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-label text-primary uppercase" data-design-text-token="mono-label">KEYNOTE FILM // 02:45</span>
+            <h2 id="film-modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Machines that learn in motion</h2>
+          </div>
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" data-close-modal="film-modal" aria-label="Close film dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant text-on-surface transition-colors duration-state-change hover:border-primary hover:text-primary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="relative rounded-lg overflow-hidden border border-outline-variant/80 bg-surface-container-lowest">
+          <img src="./assets/img-1.png" alt="HELIX keynote film preview frame" class="w-full aspect-video object-cover opacity-80">
+          <div class="absolute inset-0 flex flex-col items-center justify-center gap-gutter-sm bg-surface-container-lowest/40">
+            <span class="material-symbols-outlined text-display-lg text-secondary" aria-hidden="true">play_circle</span>
+            <span class="font-mono text-mono-label text-on-surface uppercase" data-design-text-token="mono-label">HELIX MOTION LABS — 4K PREVIEW</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-open-modal');
+          var modal = document.getElementById(id);
+          if (modal) modal.hidden = false;
+        });
+      });
+      document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-close-modal');
+          var modal = document.getElementById(id);
+          if (modal) modal.hidden = true;
+        });
+      });
+      var demoForm = document.getElementById('demo-form');
+      if (demoForm) {
+        demoForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var confirmEl = document.getElementById('demo-confirm');
+          if (confirmEl) confirmEl.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

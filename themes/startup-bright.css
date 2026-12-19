@@ -1,0 +1,33 @@
+/* Startup Bright — startup-bright (HeySVGs UI theme)
+   Live demo: styles/startup-bright.html · Agent brief: docs/styles/startup-bright.md
+   Signature: Libre Franklin / Libre Franklin / JetBrains Mono · buttons: solid · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="startup-bright" data-btn="solid" data-pattern="mesh" data-type="libre-franklin" on <body>. */
+[data-style="startup-bright"] {
+  --k-bg: #FFFDF7;
+  --k-surface: #FFFFFF;
+  --k-ink: #1A1724;
+  --k-accent: #6C4DFF;
+  --k-accent-2: #FF7A45;
+  --k-radius: 18px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #716e74;
+  --k-accent-3: #FBBF24;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1A1724;
+  --k-field-bg: #fffefc;
+  --k-line: #dad8d5;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d1cfcd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #6C4DFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

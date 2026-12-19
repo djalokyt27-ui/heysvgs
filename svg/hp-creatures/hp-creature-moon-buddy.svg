@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-moon-buddy-title hp-creature-moon-buddy-desc" data-hackpack="2.0.0" data-asset="creatures/moon-buddy" data-svg="hp-creature-moon-buddy" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-moon-buddy-title">Moon buddy — Hackpack creature</title>
+  <desc id="hp-creature-moon-buddy-desc">A sleepy crescent moon in a nightcap, with closed eyes, a soft smile, and twinkling stars. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-moon-buddy-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-lilac, #CFC5FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-moon-buddy-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-moon-buddy-nightcap" data-layer="nightcap">
+        <path d="M96 56c18-26 60-32 88-14-18 2-34 12-42 26-12-8-30-12-46-12Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="186" cy="42" r="10" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-moon-buddy-moon" data-layer="moon">
+        <path d="M148 52c-50 2-90 40-90 86 0 42 34 68 72 68 30 0 56-14 70-36-44 10-82-18-82-62 0-24 12-44 30-56Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-moon-buddy-face" data-layer="face">
+        <path d="M80 128c6 8 16 8 22 0M114 128c6 8 16 8 22 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+        <ellipse cx="76" cy="146" rx="10" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="134" cy="146" rx="10" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M104 154c6 6 14 6 20 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-moon-buddy-stars" data-layer="stars">
+        <path d="M0 -10 L2.6 -2.6 L10 0 L2.6 2.6 L0 10 L-2.6 2.6 L-10 0 L-2.6 -2.6 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(190 116) rotate(8)"/><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-surface, #FFFDF7)" transform="translate(166 170) rotate(-10)"/><path d="M0 -5 L1.3 -1.3 L5 0 L1.3 1.3 L0 5 L-1.3 1.3 L-5 0 L-1.3 -1.3 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(206 156) rotate(0)"/>
+        <circle cx="176" cy="76" r="4" fill="var(--hp-surface, #FFFDF7)"/><circle cx="206" cy="96" r="3" fill="var(--hp-pink, #FF9ECF)"/>
+      </g>
+</svg>

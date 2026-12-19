@@ -1,0 +1,4959 @@
+/* HeySVGs UI Themes — all 150 token sets.
+   Apply one with <body data-style="<slug>"> and load styles/kit.css + styles/kit.js.
+   Each theme also has a live demo (styles/<slug>.html) and an agent brief (docs/styles/<slug>.md). */
+
+/* Neo-brutalist — neobrutalist (HeySVGs UI theme)
+   Live demo: styles/neobrutalist.html · Agent brief: docs/styles/neobrutalist.md
+   Signature: Archivo Black / Space Grotesk / Space Mono · buttons: brutal · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="neobrutalist" data-btn="brutal" data-pattern="grid" data-type="archivo-black" on <body>. */
+[data-style="neobrutalist"] {
+  --k-bg: #F5F1E2;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #C8FF2E;
+  --k-accent-2: #FF6B3D;
+  --k-radius: 6px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Glassmorphism — glass (HeySVGs UI theme)
+   Live demo: styles/glass.html · Agent brief: docs/styles/glass.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: glass · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="glass" data-btn="glass" data-pattern="mesh" data-type="manrope" on <body>. */
+[data-style="glass"] {
+  --k-bg: #0B1026;
+  --k-surface: rgba(255,255,255,0.08);
+  --k-ink: #F6F4FF;
+  --k-accent: #8B7BFF;
+  --k-accent-2: #4FD8FF;
+  --k-radius: 24px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Terminal — terminal (HeySVGs UI theme)
+   Live demo: styles/terminal.html · Agent brief: docs/styles/terminal.md
+   Signature: JetBrains Mono / JetBrains Mono / JetBrains Mono · buttons: neon · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="terminal" data-btn="neon" data-pattern="scan" data-type="jetbrains-mono" on <body>. */
+[data-style="terminal"] {
+  --k-bg: #06110B;
+  --k-surface: #0B1D13;
+  --k-ink: #B9FFD0;
+  --k-accent: #39FF88;
+  --k-accent-2: #FFD166;
+  --k-radius: 2px;
+  --k-display: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Kawaii pastel — kawaii (HeySVGs UI theme)
+   Live demo: styles/kawaii.html · Agent brief: docs/styles/kawaii.md
+   Signature: Baloo 2 / Fredoka / Space Mono · buttons: orb · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="kawaii" data-btn="orb" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="kawaii"] {
+  --k-bg: #FFF3F8;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B2A44;
+  --k-accent: #FF7EB6;
+  --k-accent-2: #A78BFA;
+  --k-radius: 28px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Editorial — editorial (HeySVGs UI theme)
+   Live demo: styles/editorial.html · Agent brief: docs/styles/editorial.md
+   Signature: DM Serif Display / Libre Baskerville / Space Mono · buttons: editorial · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="editorial" data-btn="editorial" data-pattern="paper" data-type="dm-serif-display" on <body>. */
+[data-style="editorial"] {
+  --k-bg: #FAF6EC;
+  --k-surface: #FFFDF8;
+  --k-ink: #16130E;
+  --k-accent: #C2402A;
+  --k-accent-2: #1E4D3B;
+  --k-radius: 0px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Claymorphism — clay (HeySVGs UI theme)
+   Live demo: styles/clay.html · Agent brief: docs/styles/clay.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: pill · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="clay" data-btn="pill" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="clay"] {
+  --k-bg: #E9E6FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #241E5C;
+  --k-accent: #FF6B4A;
+  --k-accent-2: #F59E0B;
+  --k-radius: 32px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Aurora dark SaaS — aurora (HeySVGs UI theme)
+   Live demo: styles/aurora.html · Agent brief: docs/styles/aurora.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: bevel · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="aurora" data-btn="bevel" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="aurora"] {
+  --k-bg: #070912;
+  --k-surface: #0E1322;
+  --k-ink: #E8ECFF;
+  --k-accent: #7C5CFF;
+  --k-accent-2: #22D3EE;
+  --k-radius: 16px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Retro arcade — arcade (HeySVGs UI theme)
+   Live demo: styles/arcade.html · Agent brief: docs/styles/arcade.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="arcade" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="arcade"] {
+  --k-bg: #160B2E;
+  --k-surface: #241046;
+  --k-ink: #FFF2D6;
+  --k-accent: #FFE45E;
+  --k-accent-2: #FF4FA3;
+  --k-radius: 0px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Paper craft — papercraft (HeySVGs UI theme)
+   Live demo: styles/papercraft.html · Agent brief: docs/styles/papercraft.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: stamp · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="papercraft" data-btn="stamp" data-pattern="paper" data-type="fraunces" on <body>. */
+[data-style="papercraft"] {
+  --k-bg: #F4EFE3;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B2418;
+  --k-accent: #E8743B;
+  --k-accent-2: #4F8A5B;
+  --k-radius: 14px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7A6F5C;
+  --k-accent-3: #D9B34A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B2418;
+  --k-field-bg: #fbf9f5;
+  --k-line: #d4cfc3;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 1px 0 rgba(43,36,24,0.06), 0 12px 24px rgba(43,36,24,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E8743B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Cyberpunk neon — cyberpunk (HeySVGs UI theme)
+   Live demo: styles/cyberpunk.html · Agent brief: docs/styles/cyberpunk.md
+   Signature: Orbitron / Manrope / Space Mono · buttons: glitch · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cyberpunk" data-btn="glitch" data-pattern="scan" data-type="orbitron" on <body>. */
+[data-style="cyberpunk"] {
+  --k-bg: #05060A;
+  --k-surface: #0B0E17;
+  --k-ink: #F2F5FF;
+  --k-accent: #FF2E88;
+  --k-accent-2: #00E5FF;
+  --k-radius: 8px;
+  --k-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #8B93B8;
+  --k-accent-3: #B6FF3B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0B0E17;
+  --k-card-fg: #F2F5FF;
+  --k-field-bg: #1c1f27;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 0 0 1px rgba(0,229,255,0.25), 0 20px 60px rgba(255,46,136,0.18);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF2E8859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Botanical — botanical (HeySVGs UI theme)
+   Live demo: styles/botanical.html · Agent brief: docs/styles/botanical.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: organic · pattern: organic
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="botanical" data-btn="organic" data-pattern="organic" data-type="fraunces" on <body>. */
+[data-style="botanical"] {
+  --k-bg: #F2F0E6;
+  --k-surface: #FBF9F2;
+  --k-ink: #1F2A22;
+  --k-accent: #3F7A4F;
+  --k-accent-2: #C97B3C;
+  --k-radius: 20px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6B7A6F;
+  --k-accent-3: #8BB8A8;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF9F2;
+  --k-card-fg: #1F2A22;
+  --k-field-bg: #f8f6ee;
+  --k-line: #d0d0c7;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 8px 24px rgba(31,42,34,0.08);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #3F7A4F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Luxury minimal — luxury (HeySVGs UI theme)
+   Live demo: styles/luxury.html · Agent brief: docs/styles/luxury.md
+   Signature: Cormorant Garamond / Manrope / Space Mono · buttons: lux · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="luxury" data-btn="lux" data-pattern="none" data-type="cormorant-garamond" on <body>. */
+[data-style="luxury"] {
+  --k-bg: #0A0A0A;
+  --k-surface: #141414;
+  --k-ink: #F5F1E8;
+  --k-accent: #C9A227;
+  --k-accent-2: #F5F1E8;
+  --k-radius: 0px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9A9488;
+  --k-accent-3: #7A6F5C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #141414;
+  --k-card-fg: #F5F1E8;
+  --k-field-bg: #242424;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #C9A22759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Y2K glossy — y2k (HeySVGs UI theme)
+   Live demo: styles/y2k.html · Agent brief: docs/styles/y2k.md
+   Signature: Bebas Neue / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="y2k" data-btn="brutal" data-pattern="stripes" data-type="bebas-neue" on <body>. */
+[data-style="y2k"] {
+  --k-bg: #F9F0FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #1A1030;
+  --k-accent: #FF4FBF;
+  --k-accent-2: #4FB3FF;
+  --k-radius: 24px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6B5A8A;
+  --k-accent-3: #FFE45E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1A1030;
+  --k-field-bg: #fdfaff;
+  --k-line: #d5ccde;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 8px 0 rgba(26,16,48,0.10), 0 18px 40px rgba(255,79,191,0.18);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF4FBF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Swiss minimal — swiss (HeySVGs UI theme)
+   Live demo: styles/swiss.html · Agent brief: docs/styles/swiss.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: underline · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="swiss" data-btn="underline" data-pattern="none" data-type="manrope" on <body>. */
+[data-style="swiss"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F7F7F5;
+  --k-ink: #111111;
+  --k-accent: #E10600;
+  --k-accent-2: #111111;
+  --k-radius: 0px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #666666;
+  --k-accent-3: #999999;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F7F5;
+  --k-card-fg: #111111;
+  --k-field-bg: #fafaf9;
+  --k-line: #d9d9d9;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E1060059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Memphis pop — memphis (HeySVGs UI theme)
+   Live demo: styles/memphis.html · Agent brief: docs/styles/memphis.md
+   Signature: Archivo Black / Space Grotesk / JetBrains Mono · buttons: sticker · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="memphis" data-btn="sticker" data-pattern="grid" data-type="archivo-black" on <body>. */
+[data-style="memphis"] {
+  --k-bg: #FFF7E6;
+  --k-surface: #FFFFFF;
+  --k-ink: #1A1A1A;
+  --k-accent: #FF5C5C;
+  --k-accent-2: #4F7CFF;
+  --k-radius: 12px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5A5A5A;
+  --k-accent-3: #FFD400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1A1A1A;
+  --k-field-bg: #fffcf6;
+  --k-line: #dad4c5;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 6px 6px 0 #1A1A1A;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF5C5C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Retro 70s — retro70s (HeySVGs UI theme)
+   Live demo: styles/retro70s.html · Agent brief: docs/styles/retro70s.md
+   Signature: Anton / DM Sans / JetBrains Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="retro70s" data-btn="pill" data-pattern="dots" data-type="anton" on <body>. */
+[data-style="retro70s"] {
+  --k-bg: #F5E6D3;
+  --k-surface: #FFF8F0;
+  --k-ink: #3B2414;
+  --k-accent: #E86A2A;
+  --k-accent-2: #7B4B2A;
+  --k-radius: 24px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7A5A3A;
+  --k-accent-3: #F2C14E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFF8F0;
+  --k-card-fg: #3B2414;
+  --k-field-bg: #fcf2e6;
+  --k-line: #d7c7b4;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 8px 0 rgba(59,36,20,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E86A2A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Frost minimal — frost (HeySVGs UI theme)
+   Live demo: styles/frost.html · Agent brief: docs/styles/frost.md
+   Signature: Libre Baskerville / Libre Franklin / Space Mono · buttons: editorial · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="frost" data-btn="editorial" data-pattern="rules" data-type="libre-baskerville" on <body>. */
+[data-style="frost"] {
+  --k-bg: #F2F7FD;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F172A;
+  --k-accent: #2563EB;
+  --k-accent-2: #06B6D4;
+  --k-radius: 16px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5B6B82;
+  --k-accent-3: #6366F1;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #fafcfe;
+  --k-line: #ced3db;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 34px rgba(37,99,235,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Midnight blue — midnight (HeySVGs UI theme)
+   Live demo: styles/midnight.html · Agent brief: docs/styles/midnight.md
+   Signature: Space Mono / Space Mono / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="midnight" data-btn="neon" data-pattern="grid" data-type="space-mono" on <body>. */
+[data-style="midnight"] {
+  --k-bg: #0A0F1F;
+  --k-surface: #121A33;
+  --k-ink: #F8FAFC;
+  --k-accent: #60A5FA;
+  --k-accent-2: #818CF8;
+  --k-radius: 16px;
+  --k-display: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #A7B4CC;
+  --k-accent-3: #34D399;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #121A33;
+  --k-card-fg: #F8FAFC;
+  --k-field-bg: #232a41;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 44px rgba(0,0,0,0.45);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #60A5FA59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Sunset glow — sunset-glow (HeySVGs UI theme)
+   Live demo: styles/sunset-glow.html · Agent brief: docs/styles/sunset-glow.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="sunset-glow" data-btn="pill" data-pattern="dots" data-type="cormorant-garamond" on <body>. */
+[data-style="sunset-glow"] {
+  --k-bg: #FFF1E6;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B1608;
+  --k-accent: #EA580C;
+  --k-accent-2: #F59E0B;
+  --k-radius: 22px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7C4A2D;
+  --k-accent-3: #EC4899;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B1608;
+  --k-field-bg: #fffaf6;
+  --k-line: #ddcec2;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(234,88,12,0.14);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EA580C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Forest green — forest (HeySVGs UI theme)
+   Live demo: styles/forest.html · Agent brief: docs/styles/forest.md
+   Signature: Libre Baskerville / DM Sans / Space Mono · buttons: soft · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="forest" data-btn="soft" data-pattern="mesh" data-type="libre-baskerville" on <body>. */
+[data-style="forest"] {
+  --k-bg: #ECF3EC;
+  --k-surface: #FFFFFF;
+  --k-ink: #13251A;
+  --k-accent: #15803D;
+  --k-accent-2: #65A30D;
+  --k-radius: 18px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4E6455;
+  --k-accent-3: #CA8A04;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #13251A;
+  --k-field-bg: #f8fbf8;
+  --k-line: #c9d2ca;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 32px rgba(19,37,26,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #15803D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Coral reef — coral-reef (HeySVGs UI theme)
+   Live demo: styles/coral-reef.html · Agent brief: docs/styles/coral-reef.md
+   Signature: Playfair Display / Manrope / Space Mono · buttons: organic · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="coral-reef" data-btn="organic" data-pattern="none" data-type="playfair-display" on <body>. */
+[data-style="coral-reef"] {
+  --k-bg: #FFF0EC;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B1216;
+  --k-accent: #E11D48;
+  --k-accent-2: #0EA5E9;
+  --k-radius: 22px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7A4A50;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B1216;
+  --k-field-bg: #fffaf8;
+  --k-line: #ddccca;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(225,29,72,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E11D4859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Lavender dream — lavender-dream (HeySVGs UI theme)
+   Live demo: styles/lavender-dream.html · Agent brief: docs/styles/lavender-dream.md
+   Signature: Fredoka / Baloo 2 / JetBrains Mono · buttons: pill · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="lavender-dream" data-btn="pill" data-pattern="confetti" data-type="fredoka" on <body>. */
+[data-style="lavender-dream"] {
+  --k-bg: #F5F0FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #261447;
+  --k-accent: #7C3AED;
+  --k-accent-2: #D946EF;
+  --k-radius: 24px;
+  --k-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-body: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #64548A;
+  --k-accent-3: #38BDF8;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #261447;
+  --k-field-bg: #fcfaff;
+  --k-line: #d4cde2;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 40px rgba(124,58,237,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7C3AED59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Monochrome — monochrome (HeySVGs UI theme)
+   Live demo: styles/monochrome.html · Agent brief: docs/styles/monochrome.md
+   Signature: Fraunces / Manrope / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="monochrome" data-btn="soft" data-pattern="dots" data-type="fraunces" on <body>. */
+[data-style="monochrome"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F6F6F6;
+  --k-ink: #0A0A0A;
+  --k-accent: #111111;
+  --k-accent-2: #525252;
+  --k-radius: 6px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #595959;
+  --k-accent-3: #A3A3A3;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F6F6F6;
+  --k-card-fg: #0A0A0A;
+  --k-field-bg: #f9f9f9;
+  --k-line: #d8d8d8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 12px 28px rgba(0,0,0,0.07);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #11111159;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* High contrast — high-contrast (HeySVGs UI theme)
+   Live demo: styles/high-contrast.html · Agent brief: docs/styles/high-contrast.md
+   Signature: Bebas Neue / Manrope / Space Mono · buttons: solid · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="high-contrast" data-btn="solid" data-pattern="dots" data-type="bebas-neue" on <body>. */
+[data-style="high-contrast"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F7F7F7;
+  --k-ink: #0A0A0A;
+  --k-accent: #0033CC;
+  --k-accent-2: #C2001B;
+  --k-radius: 4px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #3F3F46;
+  --k-accent-3: #0A0A0A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F7F7;
+  --k-card-fg: #0A0A0A;
+  --k-field-bg: #fafafa;
+  --k-line: #d8d8d8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #0A0A0A;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0033CC59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pastel pop — pastel-pop (HeySVGs UI theme)
+   Live demo: styles/pastel-pop.html · Agent brief: docs/styles/pastel-pop.md
+   Signature: Bricolage Grotesque / Fredoka / Space Mono · buttons: sticker · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pastel-pop" data-btn="sticker" data-pattern="stripes" data-type="bricolage-grotesque" on <body>. */
+[data-style="pastel-pop"] {
+  --k-bg: #FFF6FB;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B1240;
+  --k-accent: #EC4899;
+  --k-accent-2: #8B5CF6;
+  --k-radius: 20px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #75527C;
+  --k-accent-3: #22D3EE;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3B1240;
+  --k-field-bg: #fffcfe;
+  --k-line: #e0d2dd;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(236,72,153,0.13);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EC489959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Industrial — industrial (HeySVGs UI theme)
+   Live demo: styles/industrial.html · Agent brief: docs/styles/industrial.md
+   Signature: DM Serif Display / Manrope / JetBrains Mono · buttons: brutal · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="industrial" data-btn="brutal" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="industrial"] {
+  --k-bg: #E8ECF0;
+  --k-surface: #F7F8FA;
+  --k-ink: #0F172A;
+  --k-accent: #B45309;
+  --k-accent-2: #334155;
+  --k-radius: 4px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4B5A6B;
+  --k-accent-3: #0F766E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F8FA;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #f2f4f7;
+  --k-line: #c5cad0;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #94A3B8;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B4530959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Blueprint — blueprint (HeySVGs UI theme)
+   Live demo: styles/blueprint.html · Agent brief: docs/styles/blueprint.md
+   Signature: Libre Baskerville / Space Grotesk / Space Mono · buttons: organic · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="blueprint" data-btn="organic" data-pattern="grain" data-type="libre-baskerville" on <body>. */
+[data-style="blueprint"] {
+  --k-bg: #F0F6FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #0B2A5B;
+  --k-accent: #2563EB;
+  --k-accent-2: #0EA5E9;
+  --k-radius: 4px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #456690;
+  --k-accent-3: #F97316;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0B2A5B;
+  --k-field-bg: #fafcff;
+  --k-line: #cbd5e5;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 10px 26px rgba(37,99,235,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Chalkboard — chalkboard (HeySVGs UI theme)
+   Live demo: styles/chalkboard.html · Agent brief: docs/styles/chalkboard.md
+   Signature: DM Serif Display / Libre Baskerville / JetBrains Mono · buttons: underline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="chalkboard" data-btn="underline" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="chalkboard"] {
+  --k-bg: #1F3B2C;
+  --k-surface: #274A36;
+  --k-ink: #F8FAF0;
+  --k-accent: #F5E6A8;
+  --k-accent-2: #FCA5A5;
+  --k-radius: 10px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #BDD3C2;
+  --k-accent-3: #93C5FD;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #274A36;
+  --k-card-fg: #F8FAF0;
+  --k-field-bg: #365744;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 30px rgba(0,0,0,0.30);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #F5E6A859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Candy — candy (HeySVGs UI theme)
+   Live demo: styles/candy.html · Agent brief: docs/styles/candy.md
+   Signature: Baloo 2 / DM Sans / Space Mono · buttons: sticker · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="candy" data-btn="sticker" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="candy"] {
+  --k-bg: #FFF0F6;
+  --k-surface: #FFFFFF;
+  --k-ink: #471332;
+  --k-accent: #EC4899;
+  --k-accent-2: #F59E0B;
+  --k-radius: 24px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #83456A;
+  --k-accent-3: #38BDF8;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #471332;
+  --k-field-bg: #fffafc;
+  --k-line: #e2cdd7;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(236,72,153,0.16);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EC489959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Cosmic — cosmic (HeySVGs UI theme)
+   Live demo: styles/cosmic.html · Agent brief: docs/styles/cosmic.md
+   Signature: Manrope / Manrope / Space Mono · buttons: glitch · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cosmic" data-btn="glitch" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="cosmic"] {
+  --k-bg: #0B0A1F;
+  --k-surface: #15133A;
+  --k-ink: #F5F3FF;
+  --k-accent: #A78BFA;
+  --k-accent-2: #22D3EE;
+  --k-radius: 18px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #B4AEDB;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #15133A;
+  --k-card-fg: #F5F3FF;
+  --k-field-bg: #252448;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 20px 48px rgba(0,0,0,0.5);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #A78BFA59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Desert — desert (HeySVGs UI theme)
+   Live demo: styles/desert.html · Agent brief: docs/styles/desert.md
+   Signature: Fraunces / DM Sans / JetBrains Mono · buttons: orb · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="desert" data-btn="orb" data-pattern="grain" data-type="fraunces" on <body>. */
+[data-style="desert"] {
+  --k-bg: #F7EFE2;
+  --k-surface: #FFFBF5;
+  --k-ink: #33200F;
+  --k-accent: #C2410C;
+  --k-accent-2: #D97706;
+  --k-radius: 20px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #735A45;
+  --k-accent-3: #0F766E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFBF5;
+  --k-card-fg: #33200F;
+  --k-field-bg: #fcf7ee;
+  --k-line: #d8cec0;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(120,72,30,0.14);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #C2410C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Ocean depths — ocean-depths (HeySVGs UI theme)
+   Live demo: styles/ocean-depths.html · Agent brief: docs/styles/ocean-depths.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: organic · pattern: organic
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ocean-depths" data-btn="organic" data-pattern="organic" data-type="fraunces" on <body>. */
+[data-style="ocean-depths"] {
+  --k-bg: #071A2B;
+  --k-surface: #0E2A44;
+  --k-ink: #E6F6FF;
+  --k-accent: #38BDF8;
+  --k-accent-2: #2DD4BF;
+  --k-radius: 18px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9DC3DA;
+  --k-accent-3: #FBBF24;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0E2A44;
+  --k-card-fg: #E6F6FF;
+  --k-field-bg: #1f3951;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 44px rgba(0,10,25,0.5);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #38BDF859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Mint fresh — mint-fresh (HeySVGs UI theme)
+   Live demo: styles/mint-fresh.html · Agent brief: docs/styles/mint-fresh.md
+   Signature: Space Grotesk / Libre Franklin / Space Mono · buttons: underline · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="mint-fresh" data-btn="underline" data-pattern="none" data-type="space-grotesk" on <body>. */
+[data-style="mint-fresh"] {
+  --k-bg: #EAFBF4;
+  --k-surface: #FFFFFF;
+  --k-ink: #0C2B22;
+  --k-accent: #0D9488;
+  --k-accent-2: #22C55E;
+  --k-radius: 18px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4E756A;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0C2B22;
+  --k-field-bg: #f8fefb;
+  --k-line: #c6dad2;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 32px rgba(13,148,136,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0D948859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Rose gold — rose-gold (HeySVGs UI theme)
+   Live demo: styles/rose-gold.html · Agent brief: docs/styles/rose-gold.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: underline · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="rose-gold" data-btn="underline" data-pattern="paper" data-type="playfair-display" on <body>. */
+[data-style="rose-gold"] {
+  --k-bg: #FFF3F0;
+  --k-surface: #FFFFFF;
+  --k-ink: #341018;
+  --k-accent: #BE123C;
+  --k-accent-2: #C08A52;
+  --k-radius: 18px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7E4A55;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #341018;
+  --k-field-bg: #fffbfa;
+  --k-line: #dfcfcd;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(190,18,60,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #BE123C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Slate — slate (HeySVGs UI theme)
+   Live demo: styles/slate.html · Agent brief: docs/styles/slate.md
+   Signature: Space Grotesk / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="slate" data-btn="soft" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="slate"] {
+  --k-bg: #EEF2F6;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F172A;
+  --k-accent: #2563EB;
+  --k-accent-2: #0F766E;
+  --k-radius: 12px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #556579;
+  --k-accent-3: #64748B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #f9fafc;
+  --k-line: #cacfd5;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 12px 28px rgba(15,23,42,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Vibrant neon — vibrant-neon (HeySVGs UI theme)
+   Live demo: styles/vibrant-neon.html · Agent brief: docs/styles/vibrant-neon.md
+   Signature: JetBrains Mono / Space Grotesk / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="vibrant-neon" data-btn="neon" data-pattern="grid" data-type="jetbrains-mono" on <body>. */
+[data-style="vibrant-neon"] {
+  --k-bg: #0A0A0F;
+  --k-surface: #14141F;
+  --k-ink: #F8FAFC;
+  --k-accent: #22D3EE;
+  --k-accent-2: #A855F7;
+  --k-radius: 16px;
+  --k-display: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #A4A7BD;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #14141F;
+  --k-card-fg: #F8FAFC;
+  --k-field-bg: #24242f;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 0 0 1px rgba(168,85,247,0.16), 0 18px 42px rgba(34,211,238,0.16);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #22D3EE59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Bento Box — bento (HeySVGs UI theme)
+   Live demo: styles/bento.html · Agent brief: docs/styles/bento.md
+   Signature: Manrope / Manrope / Space Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="bento" data-btn="pill" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="bento"] {
+  --k-bg: #F6F5F2;
+  --k-surface: #FFFFFF;
+  --k-ink: #18181B;
+  --k-accent: #FF5C38;
+  --k-accent-2: #2F6BFF;
+  --k-radius: 22px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5B5B66;
+  --k-accent-3: #2F6BFF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #18181B;
+  --k-field-bg: #fcfcfa;
+  --k-line: #d2d2d0;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 1px 0 #E7E4DC, 0 12px 28px rgba(24,24,27,0.06);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF5C3859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Claymorphism — claymorphism (HeySVGs UI theme)
+   Live demo: styles/claymorphism.html · Agent brief: docs/styles/claymorphism.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: glass · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="claymorphism" data-btn="glass" data-pattern="grid" data-type="manrope" on <body>. */
+[data-style="claymorphism"] {
+  --k-bg: #EEF0FF;
+  --k-surface: #F7F8FF;
+  --k-ink: #2B2350;
+  --k-accent: #7C5CFF;
+  --k-accent-2: #FF7EB6;
+  --k-radius: 28px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #625A8C;
+  --k-accent-3: #38D6C4;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F8FF;
+  --k-card-fg: #2B2350;
+  --k-field-bg: #f4f5ff;
+  --k-line: #cfcfe3;
+  --k-border-w: 1px;
+  --k-radius-sm: 22px;
+  --k-radius-pill: 999px;
+  --k-shadow: 10px 10px 22px rgba(94,86,160,0.22), -8px -8px 20px rgba(255,255,255,0.9), inset 0 2px 2px rgba(255,255,255,0.75);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7C5CFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Vaporwave — vaporwave (HeySVGs UI theme)
+   Live demo: styles/vaporwave.html · Agent brief: docs/styles/vaporwave.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: bevel · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="vaporwave" data-btn="bevel" data-pattern="grid" data-type="playfair-display" on <body>. */
+[data-style="vaporwave"] {
+  --k-bg: #12082B;
+  --k-surface: #1C0F42;
+  --k-ink: #FDF4FF;
+  --k-accent: #FF4FD8;
+  --k-accent-2: #22D3EE;
+  --k-radius: 14px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #C4B5FD;
+  --k-accent-3: #FDE047;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C0F42;
+  --k-card-fg: #FDF4FF;
+  --k-field-bg: #2c204f;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 0 0 1px rgba(34,211,238,0.18), 0 18px 46px rgba(255,79,216,0.22);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF4FD859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Soft Tactile — tactile (HeySVGs UI theme)
+   Live demo: styles/tactile.html · Agent brief: docs/styles/tactile.md
+   Signature: Cormorant Garamond / Libre Franklin / Space Mono · buttons: editorial · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="tactile" data-btn="editorial" data-pattern="dots" data-type="cormorant-garamond" on <body>. */
+[data-style="tactile"] {
+  --k-bg: #EDE7DD;
+  --k-surface: #F7F2E9;
+  --k-ink: #2A241D;
+  --k-accent: #E2562B;
+  --k-accent-2: #2F6F5E;
+  --k-radius: 12px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6B6156;
+  --k-accent-3: #D9A441;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F2E9;
+  --k-card-fg: #2A241D;
+  --k-field-bg: #f4eee5;
+  --k-line: #cec8be;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 2px 0 #CFC4B4, 0 10px 22px rgba(42,36,29,0.14), inset 0 1px 0 rgba(255,255,255,0.8);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E2562B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Risograph — risograph (HeySVGs UI theme)
+   Live demo: styles/risograph.html · Agent brief: docs/styles/risograph.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: brutal · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="risograph" data-btn="brutal" data-pattern="none" data-type="fraunces" on <body>. */
+[data-style="risograph"] {
+  --k-bg: #F4EBDD;
+  --k-surface: #FBF4E8;
+  --k-ink: #1E1B4B;
+  --k-accent: #FF4D8D;
+  --k-accent-2: #2D5BFF;
+  --k-radius: 8px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #564E73;
+  --k-accent-3: #FFB629;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF4E8;
+  --k-card-fg: #1E1B4B;
+  --k-field-bg: #f9f1e4;
+  --k-line: #d2cac6;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #FF4D8D, 8px 8px 0 #2D5BFF;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF4D8D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Newspaper — newspaper (HeySVGs UI theme)
+   Live demo: styles/newspaper.html · Agent brief: docs/styles/newspaper.md
+   Signature: Playfair Display / Libre Baskerville / Space Mono · buttons: editorial · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="newspaper" data-btn="editorial" data-pattern="rules" data-type="playfair-display" on <body>. */
+[data-style="newspaper"] {
+  --k-bg: #F7F3EA;
+  --k-surface: #FBF8F1;
+  --k-ink: #141414;
+  --k-accent: #B91C1C;
+  --k-accent-2: #1F2937;
+  --k-radius: 2px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #57534E;
+  --k-accent-3: #A16207;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF8F1;
+  --k-card-fg: #141414;
+  --k-field-bg: #faf6ef;
+  --k-line: #d3cfc8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B91C1C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Zen Garden — zen (HeySVGs UI theme)
+   Live demo: styles/zen.html · Agent brief: docs/styles/zen.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: hairline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="zen" data-btn="hairline" data-pattern="grid" data-type="cormorant-garamond" on <body>. */
+[data-style="zen"] {
+  --k-bg: #F4F1EA;
+  --k-surface: #FAF8F2;
+  --k-ink: #2F332C;
+  --k-accent: #5F7F5A;
+  --k-accent-2: #B08968;
+  --k-radius: 10px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6E7468;
+  --k-accent-3: #8A9A8B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FAF8F2;
+  --k-card-fg: #2F332C;
+  --k-field-bg: #f8f6ef;
+  --k-line: #d4d3cc;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 1px 2px rgba(47,51,44,0.05);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #5F7F5A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Holo Chrome — holo (HeySVGs UI theme)
+   Live demo: styles/holo.html · Agent brief: docs/styles/holo.md
+   Signature: Archivo Black / Manrope / Space Mono · buttons: neon · pattern: glow
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="holo" data-btn="neon" data-pattern="glow" data-type="archivo-black" on <body>. */
+[data-style="holo"] {
+  --k-bg: #E9E6F7;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B1533;
+  --k-accent: #8B5CF6;
+  --k-accent-2: #2DD4BF;
+  --k-radius: 24px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5B537A;
+  --k-accent-3: #F0ABFC;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B1533;
+  --k-field-bg: #f7f6fc;
+  --k-line: #c8c5d8;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 48px rgba(98,74,180,0.18), inset 0 1px 0 rgba(255,255,255,0.85);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #8B5CF659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Steampunk — steampunk (HeySVGs UI theme)
+   Live demo: styles/steampunk.html · Agent brief: docs/styles/steampunk.md
+   Signature: Fraunces / Libre Franklin / JetBrains Mono · buttons: stamp · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="steampunk" data-btn="stamp" data-pattern="paper" data-type="fraunces" on <body>. */
+[data-style="steampunk"] {
+  --k-bg: #1B1512;
+  --k-surface: #251C17;
+  --k-ink: #F3E3C3;
+  --k-accent: #D4A24C;
+  --k-accent-2: #9B2C2C;
+  --k-radius: 8px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #BBA588;
+  --k-accent-3: #6E8B74;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #251C17;
+  --k-card-fg: #F3E3C3;
+  --k-field-bg: #342c27;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 10px 26px rgba(0,0,0,0.45), inset 0 1px 0 rgba(212,162,76,0.25);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D4A24C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pixel Arcade — pixel (HeySVGs UI theme)
+   Live demo: styles/pixel.html · Agent brief: docs/styles/pixel.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pixel" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="pixel"] {
+  --k-bg: #0B1020;
+  --k-surface: #121A33;
+  --k-ink: #E6FFF4;
+  --k-accent: #3DF08A;
+  --k-accent-2: #FFD23F;
+  --k-radius: 0px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #8FB8AE;
+  --k-accent-3: #FF5C8A;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #121A33;
+  --k-card-fg: #E6FFF4;
+  --k-field-bg: #232a41;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #0A3D2A, 0 0 22px rgba(61,240,138,0.22);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #3DF08A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Bauhaus — bauhaus (HeySVGs UI theme)
+   Live demo: styles/bauhaus.html · Agent brief: docs/styles/bauhaus.md
+   Signature: Bricolage Grotesque / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="bauhaus" data-btn="brutal" data-pattern="stripes" data-type="bricolage-grotesque" on <body>. */
+[data-style="bauhaus"] {
+  --k-bg: #F2EDE2;
+  --k-surface: #FBF7EE;
+  --k-ink: #141414;
+  --k-accent: #E63946;
+  --k-accent-2: #1D4ED8;
+  --k-radius: 999px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4B4740;
+  --k-accent-3: #F4B400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF7EE;
+  --k-card-fg: #141414;
+  --k-field-bg: #f8f4ea;
+  --k-line: #cecac1;
+  --k-border-w: 1px;
+  --k-radius-sm: 993px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E6394659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Art Deco — deco (HeySVGs UI theme)
+   Live demo: styles/deco.html · Agent brief: docs/styles/deco.md
+   Signature: DM Serif Display / Manrope / JetBrains Mono · buttons: editorial · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="deco" data-btn="editorial" data-pattern="grain" data-type="dm-serif-display" on <body>. */
+[data-style="deco"] {
+  --k-bg: #0E1A17;
+  --k-surface: #132420;
+  --k-ink: #F7EFD9;
+  --k-accent: #D9B45B;
+  --k-accent-2: #1F6F5C;
+  --k-radius: 4px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #BFB393;
+  --k-accent-3: #F3D9A4;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #132420;
+  --k-card-fg: #F7EFD9;
+  --k-field-bg: #243330;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 40px rgba(0,0,0,0.4);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D9B45B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* iOS Glass — ios-glass (HeySVGs UI theme)
+   Live demo: styles/ios-glass.html · Agent brief: docs/styles/ios-glass.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: glass · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ios-glass" data-btn="glass" data-pattern="mesh" data-type="manrope" on <body>. */
+[data-style="ios-glass"] {
+  --k-bg: #F2F2F7;
+  --k-surface: #FFFFFF;
+  --k-ink: #1C1C1E;
+  --k-accent: #007AFF;
+  --k-accent-2: #34C759;
+  --k-radius: 22px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6d6d70;
+  --k-accent-3: #FF9500;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1C1C1E;
+  --k-field-bg: #fafafc;
+  --k-line: #d0d0d4;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c7c7cc33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #007AFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* iOS Classic — ios-classic (HeySVGs UI theme)
+   Live demo: styles/ios-classic.html · Agent brief: docs/styles/ios-classic.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: glass · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ios-classic" data-btn="glass" data-pattern="dots" data-type="space-grotesk" on <body>. */
+[data-style="ios-classic"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F2F2F7;
+  --k-ink: #1C1C1E;
+  --k-accent: #007AFF;
+  --k-accent-2: #5856D6;
+  --k-radius: 14px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #727274;
+  --k-accent-3: #FF3B30;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F2F2F7;
+  --k-card-fg: #1C1C1E;
+  --k-field-bg: #f7f7fa;
+  --k-line: #dbdbdb;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d2d2d233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #007AFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* iOS Midnight — ios-midnight (HeySVGs UI theme)
+   Live demo: styles/ios-midnight.html · Agent brief: docs/styles/ios-midnight.md
+   Signature: Bricolage Grotesque / DM Sans / JetBrains Mono · buttons: soft · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ios-midnight" data-btn="soft" data-pattern="none" data-type="bricolage-grotesque" on <body>. */
+[data-style="ios-midnight"] {
+  --k-bg: #000000;
+  --k-surface: #1C1C1E;
+  --k-ink: #F5F5F7;
+  --k-accent: #0A84FF;
+  --k-accent-2: #5E5CE6;
+  --k-radius: 20px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a2a2a3;
+  --k-accent-3: #30D158;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C1C1E;
+  --k-card-fg: #F5F5F7;
+  --k-field-bg: #2c2c2e;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #0A84FF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* iPhone Pro — iphone-pro (HeySVGs UI theme)
+   Live demo: styles/iphone-pro.html · Agent brief: docs/styles/iphone-pro.md
+   Signature: Libre Franklin / Libre Franklin / Space Mono · buttons: pill · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="iphone-pro" data-btn="pill" data-pattern="grid" data-type="libre-franklin" on <body>. */
+[data-style="iphone-pro"] {
+  --k-bg: #161618;
+  --k-surface: #232326;
+  --k-ink: #F5F5F7;
+  --k-accent: #D4AF6A;
+  --k-accent-2: #A78BFA;
+  --k-radius: 18px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a9a9ab;
+  --k-accent-3: #30D158;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #232326;
+  --k-card-fg: #F5F5F7;
+  --k-field-bg: #323235;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D4AF6A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* iPhone Mini — iphone-mini (HeySVGs UI theme)
+   Live demo: styles/iphone-mini.html · Agent brief: docs/styles/iphone-mini.md
+   Signature: Manrope / DM Sans / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="iphone-mini" data-btn="soft" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="iphone-mini"] {
+  --k-bg: #FFF1F5;
+  --k-surface: #FFFFFF;
+  --k-ink: #3A1D2B;
+  --k-accent: #FF375F;
+  --k-accent-2: #FF9F0A;
+  --k-radius: 24px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #856e78;
+  --k-accent-3: #BF5AF2;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3A1D2B;
+  --k-field-bg: #fffafc;
+  --k-line: #dfcfd5;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d8c7cd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF375F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* iPhone SE — iphone-se (HeySVGs UI theme)
+   Live demo: styles/iphone-se.html · Agent brief: docs/styles/iphone-se.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: pill · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="iphone-se" data-btn="pill" data-pattern="mesh" data-type="manrope" on <body>. */
+[data-style="iphone-se"] {
+  --k-bg: #F7F7F7;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #FF3B30;
+  --k-accent-2: #007AFF;
+  --k-radius: 10px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #686868;
+  --k-accent-3: #34C759;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #111111;
+  --k-field-bg: #fcfcfc;
+  --k-line: #d2d2d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c9c9c933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF3B3059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Android Material — android-material (HeySVGs UI theme)
+   Live demo: styles/android-material.html · Agent brief: docs/styles/android-material.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: glass · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="android-material" data-btn="glass" data-pattern="dots" data-type="space-grotesk" on <body>. */
+[data-style="android-material"] {
+  --k-bg: #FEF7FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #1D1B20;
+  --k-accent: #6750A4;
+  --k-accent-2: #7D5260;
+  --k-radius: 24px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #736f75;
+  --k-accent-3: #386A20;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1D1B20;
+  --k-field-bg: #fffcff;
+  --k-line: #dad4db;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d1cbd233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #6750A459;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Material Dark — material-dark (HeySVGs UI theme)
+   Live demo: styles/material-dark.html · Agent brief: docs/styles/material-dark.md
+   Signature: Bricolage Grotesque / DM Sans / JetBrains Mono · buttons: soft · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="material-dark" data-btn="soft" data-pattern="none" data-type="bricolage-grotesque" on <body>. */
+[data-style="material-dark"] {
+  --k-bg: #141218;
+  --k-surface: #211F26;
+  --k-ink: #E6E0E9;
+  --k-accent: #D0BCFF;
+  --k-accent-2: #F2B8B5;
+  --k-radius: 24px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9f9aa2;
+  --k-accent-3: #A8D08D;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #211F26;
+  --k-card-fg: #E6E0E9;
+  --k-field-bg: #312f35;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D0BCFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pixel Bubbles — pixel-bubbles (HeySVGs UI theme)
+   Live demo: styles/pixel-bubbles.html · Agent brief: docs/styles/pixel-bubbles.md
+   Signature: Libre Franklin / Libre Franklin / Space Mono · buttons: pill · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pixel-bubbles" data-btn="pill" data-pattern="grid" data-type="libre-franklin" on <body>. */
+[data-style="pixel-bubbles"] {
+  --k-bg: #EEF7FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #0B1E33;
+  --k-accent: #1A73E8;
+  --k-accent-2: #34A853;
+  --k-radius: 26px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #617081;
+  --k-accent-3: #FBBC04;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0B1E33;
+  --k-field-bg: #f9fcff;
+  --k-line: #cad4de;
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c1ccd633;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #1A73E859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* One UI Soft — one-ui-soft (HeySVGs UI theme)
+   Live demo: styles/one-ui-soft.html · Agent brief: docs/styles/one-ui-soft.md
+   Signature: Manrope / DM Sans / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="one-ui-soft" data-btn="soft" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="one-ui-soft"] {
+  --k-bg: #F4F6FB;
+  --k-surface: #FFFFFF;
+  --k-ink: #101828;
+  --k-accent: #3D5AFE;
+  --k-accent-2: #00BFA5;
+  --k-radius: 26px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #676c78;
+  --k-accent-3: #FF6D00;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #101828;
+  --k-field-bg: #fbfcfe;
+  --k-line: #d0d2d9;
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c6cad133;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #3D5AFE59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* macOS Finder — macos-finder (HeySVGs UI theme)
+   Live demo: styles/macos-finder.html · Agent brief: docs/styles/macos-finder.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="macos-finder" data-btn="soft" data-pattern="grid" data-type="manrope" on <body>. */
+[data-style="macos-finder"] {
+  --k-bg: #ECECEE;
+  --k-surface: #FFFFFF;
+  --k-ink: #1D1D1F;
+  --k-accent: #0071E3;
+  --k-accent-2: #34C759;
+  --k-radius: 12px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6c6c6e;
+  --k-accent-3: #FF9F0A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1D1D1F;
+  --k-field-bg: #f8f8f9;
+  --k-line: #cbcbcd;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c3c3c533;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0071E359;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* macOS Dark — macos-dark (HeySVGs UI theme)
+   Live demo: styles/macos-dark.html · Agent brief: docs/styles/macos-dark.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: glass · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="macos-dark" data-btn="glass" data-pattern="dots" data-type="space-grotesk" on <body>. */
+[data-style="macos-dark"] {
+  --k-bg: #1E1E1E;
+  --k-surface: #2C2C2E;
+  --k-ink: #F5F5F7;
+  --k-accent: #0A84FF;
+  --k-accent-2: #FF9F0A;
+  --k-radius: 12px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #acacad;
+  --k-accent-3: #BF5AF2;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #2C2C2E;
+  --k-card-fg: #F5F5F7;
+  --k-field-bg: #3b3b3d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #0A84FF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Windows Fluent — windows-fluent (HeySVGs UI theme)
+   Live demo: styles/windows-fluent.html · Agent brief: docs/styles/windows-fluent.md
+   Signature: Bricolage Grotesque / DM Sans / JetBrains Mono · buttons: soft · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="windows-fluent" data-btn="soft" data-pattern="none" data-type="bricolage-grotesque" on <body>. */
+[data-style="windows-fluent"] {
+  --k-bg: #F3F3F3;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B1B1B;
+  --k-accent: #0067C0;
+  --k-accent-2: #4CC2FF;
+  --k-radius: 8px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6d6d6d;
+  --k-accent-3: #F7630C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B1B1B;
+  --k-field-bg: #fbfbfb;
+  --k-line: #d0d0d0;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c8c8c833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0067C059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Watch OS — watch-os (HeySVGs UI theme)
+   Live demo: styles/watch-os.html · Agent brief: docs/styles/watch-os.md
+   Signature: Libre Franklin / Libre Franklin / Space Mono · buttons: pill · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="watch-os" data-btn="pill" data-pattern="grid" data-type="libre-franklin" on <body>. */
+[data-style="watch-os"] {
+  --k-bg: #000000;
+  --k-surface: #1C1C1E;
+  --k-ink: #FFFFFF;
+  --k-accent: #FA114F;
+  --k-accent-2: #30D158;
+  --k-radius: 26px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a8a8a8;
+  --k-accent-3: #64D2FF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C1C1E;
+  --k-card-fg: #FFFFFF;
+  --k-field-bg: #2c2c2e;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FA114F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Console UI — console-ui (HeySVGs UI theme)
+   Live demo: styles/console-ui.html · Agent brief: docs/styles/console-ui.md
+   Signature: Manrope / DM Sans / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="console-ui" data-btn="soft" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="console-ui"] {
+  --k-bg: #0B0F1A;
+  --k-surface: #151B2E;
+  --k-ink: #F8FAFC;
+  --k-accent: #00C2FF;
+  --k-accent-2: #FF3D71;
+  --k-radius: 6px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a7aaaf;
+  --k-accent-3: #7CFF6B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #151B2E;
+  --k-card-fg: #F8FAFC;
+  --k-field-bg: #252b3d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #00C2FF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* CarPlay Dash — carplay-dash (HeySVGs UI theme)
+   Live demo: styles/carplay-dash.html · Agent brief: docs/styles/carplay-dash.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: pill · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="carplay-dash" data-btn="pill" data-pattern="mesh" data-type="manrope" on <body>. */
+[data-style="carplay-dash"] {
+  --k-bg: #0F141A;
+  --k-surface: #1A222C;
+  --k-ink: #F3F6FA;
+  --k-accent: #2F80ED;
+  --k-accent-2: #27AE60;
+  --k-radius: 20px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a5a9ae;
+  --k-accent-3: #F2994A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1A222C;
+  --k-card-fg: #F3F6FA;
+  --k-field-bg: #2a313b;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #2F80ED59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Data Dense — data-dense (HeySVGs UI theme)
+   Live demo: styles/data-dense.html · Agent brief: docs/styles/data-dense.md
+   Signature: Libre Franklin / Libre Franklin / JetBrains Mono · buttons: solid · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="data-dense" data-btn="solid" data-pattern="mesh" data-type="libre-franklin" on <body>. */
+[data-style="data-dense"] {
+  --k-bg: #F8FAFC;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F172A;
+  --k-accent: #2563EB;
+  --k-accent-2: #0EA5E9;
+  --k-radius: 10px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #686d7a;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #fdfdfe;
+  --k-line: #d3d6da;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c9cdd233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Linear Clean — linear-clean (HeySVGs UI theme)
+   Live demo: styles/linear-clean.html · Agent brief: docs/styles/linear-clean.md
+   Signature: Space Grotesk / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="linear-clean" data-btn="soft" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="linear-clean"] {
+  --k-bg: #F7F7F8;
+  --k-surface: #FFFFFF;
+  --k-ink: #16161A;
+  --k-accent: #5E6AD2;
+  --k-accent-2: #8B5CF6;
+  --k-radius: 12px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6c6c6e;
+  --k-accent-3: #10B981;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #16161A;
+  --k-field-bg: #fcfcfd;
+  --k-line: #d3d3d4;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cacacc33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #5E6AD259;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Stripe Flow — stripe-flow (HeySVGs UI theme)
+   Live demo: styles/stripe-flow.html · Agent brief: docs/styles/stripe-flow.md
+   Signature: Space Grotesk / Libre Franklin / JetBrains Mono · buttons: pill · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="stripe-flow" data-btn="pill" data-pattern="none" data-type="space-grotesk" on <body>. */
+[data-style="stripe-flow"] {
+  --k-bg: #F6F9FC;
+  --k-surface: #FFFFFF;
+  --k-ink: #0A2540;
+  --k-accent: #635BFF;
+  --k-accent-2: #00D4FF;
+  --k-radius: 14px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #647687;
+  --k-accent-3: #FF5A1F;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0A2540;
+  --k-field-bg: #fcfdfe;
+  --k-line: #d0d7de;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c7cfd633;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #635BFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Notion Calm — notion-calm (HeySVGs UI theme)
+   Live demo: styles/notion-calm.html · Agent brief: docs/styles/notion-calm.md
+   Signature: Space Grotesk / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="notion-calm" data-btn="soft" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="notion-calm"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F7F6F3;
+  --k-ink: #191919;
+  --k-accent: #2F3437;
+  --k-accent-2: #EB5757;
+  --k-radius: 6px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #707070;
+  --k-accent-3: #2F80ED;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F6F3;
+  --k-card-fg: #191919;
+  --k-field-bg: #faf9f7;
+  --k-line: #dadada;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d1d1d133;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2F343759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Dashboard Pro — dashboard-pro (HeySVGs UI theme)
+   Live demo: styles/dashboard-pro.html · Agent brief: docs/styles/dashboard-pro.md
+   Signature: Manrope / Manrope / Space Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="dashboard-pro" data-btn="pill" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="dashboard-pro"] {
+  --k-bg: #111827;
+  --k-surface: #1F2937;
+  --k-ink: #F9FAFB;
+  --k-accent: #38BDF8;
+  --k-accent-2: #A78BFA;
+  --k-radius: 12px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #aaadb3;
+  --k-accent-3: #34D399;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1F2937;
+  --k-card-fg: #F9FAFB;
+  --k-field-bg: #2f3845;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #38BDF859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Startup Bright — startup-bright (HeySVGs UI theme)
+   Live demo: styles/startup-bright.html · Agent brief: docs/styles/startup-bright.md
+   Signature: Libre Franklin / Libre Franklin / JetBrains Mono · buttons: solid · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="startup-bright" data-btn="solid" data-pattern="mesh" data-type="libre-franklin" on <body>. */
+[data-style="startup-bright"] {
+  --k-bg: #FFFDF7;
+  --k-surface: #FFFFFF;
+  --k-ink: #1A1724;
+  --k-accent: #6C4DFF;
+  --k-accent-2: #FF7A45;
+  --k-radius: 18px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #716e74;
+  --k-accent-3: #FBBF24;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1A1724;
+  --k-field-bg: #fffefc;
+  --k-line: #dad8d5;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d1cfcd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #6C4DFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Fintech Trust — fintech-trust (HeySVGs UI theme)
+   Live demo: styles/fintech-trust.html · Agent brief: docs/styles/fintech-trust.md
+   Signature: Bricolage Grotesque / DM Sans / Space Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="fintech-trust" data-btn="soft" data-pattern="grid" data-type="bricolage-grotesque" on <body>. */
+[data-style="fintech-trust"] {
+  --k-bg: #F0F7FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #0C2340;
+  --k-accent: #1565C0;
+  --k-accent-2: #00A896;
+  --k-radius: 14px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #637489;
+  --k-accent-3: #F4B400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0C2340;
+  --k-field-bg: #fafcff;
+  --k-line: #ccd5e0;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c2cdd933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #1565C059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Analytics Grid — analytics-grid (HeySVGs UI theme)
+   Live demo: styles/analytics-grid.html · Agent brief: docs/styles/analytics-grid.md
+   Signature: Space Grotesk / Libre Franklin / JetBrains Mono · buttons: pill · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="analytics-grid" data-btn="pill" data-pattern="none" data-type="space-grotesk" on <body>. */
+[data-style="analytics-grid"] {
+  --k-bg: #0B1220;
+  --k-surface: #131C2E;
+  --k-ink: #E6F1FF;
+  --k-accent: #00E5A8;
+  --k-accent-2: #6C8CFF;
+  --k-radius: 10px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ca5b3;
+  --k-accent-3: #FFB547;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #131C2E;
+  --k-card-fg: #E6F1FF;
+  --k-field-bg: #242c3d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #00E5A859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Helpdesk Cool — helpdesk-cool (HeySVGs UI theme)
+   Live demo: styles/helpdesk-cool.html · Agent brief: docs/styles/helpdesk-cool.md
+   Signature: Space Grotesk / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="helpdesk-cool" data-btn="soft" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="helpdesk-cool"] {
+  --k-bg: #F3F8FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #102A43;
+  --k-accent: #2B6CB0;
+  --k-accent-2: #38B2AC;
+  --k-radius: 16px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #66788a;
+  --k-accent-3: #ED8936;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #102A43;
+  --k-field-bg: #fbfdff;
+  --k-line: #cfd7e1;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c6cfd933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2B6CB059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Sales CRM — sales-crm (HeySVGs UI theme)
+   Live demo: styles/sales-crm.html · Agent brief: docs/styles/sales-crm.md
+   Signature: Manrope / Manrope / Space Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="sales-crm" data-btn="pill" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="sales-crm"] {
+  --k-bg: #FFF8F1;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B1B12;
+  --k-accent: #E65100;
+  --k-accent-2: #00897B;
+  --k-radius: 14px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7c6f67;
+  --k-accent-3: #5C6BC0;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B1B12;
+  --k-field-bg: #fffdfa;
+  --k-line: #ddd5cd;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d5ccc433;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E6510059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Project Board — project-board (HeySVGs UI theme)
+   Live demo: styles/project-board.html · Agent brief: docs/styles/project-board.md
+   Signature: Libre Franklin / Libre Franklin / JetBrains Mono · buttons: solid · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="project-board" data-btn="solid" data-pattern="mesh" data-type="libre-franklin" on <body>. */
+[data-style="project-board"] {
+  --k-bg: #F5F7FB;
+  --k-surface: #FFFFFF;
+  --k-ink: #172B4D;
+  --k-accent: #0052CC;
+  --k-accent-2: #00A3BF;
+  --k-radius: 12px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6b798f;
+  --k-accent-3: #FFAB00;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #172B4D;
+  --k-field-bg: #fcfcfe;
+  --k-line: #d1d6df;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c9ced833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0052CC59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Security Ops — security-ops (HeySVGs UI theme)
+   Live demo: styles/security-ops.html · Agent brief: docs/styles/security-ops.md
+   Signature: Bricolage Grotesque / DM Sans / Space Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="security-ops" data-btn="soft" data-pattern="grid" data-type="bricolage-grotesque" on <body>. */
+[data-style="security-ops"] {
+  --k-bg: #0A0F14;
+  --k-surface: #111A22;
+  --k-ink: #E6F5EF;
+  --k-accent: #2EE6A6;
+  --k-accent-2: #FF5C5C;
+  --k-radius: 8px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ba7a5;
+  --k-accent-3: #5CA8FF;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #111A22;
+  --k-card-fg: #E6F5EF;
+  --k-field-bg: #222a31;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #2EE6A659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Broadsheet — broadsheet (HeySVGs UI theme)
+   Live demo: styles/broadsheet.html · Agent brief: docs/styles/broadsheet.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: editorial · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="broadsheet" data-btn="editorial" data-pattern="paper" data-type="playfair-display" on <body>. */
+[data-style="broadsheet"] {
+  --k-bg: #F7F3EA;
+  --k-surface: #FBF8F1;
+  --k-ink: #141414;
+  --k-accent: #B91C1C;
+  --k-accent-2: #1F2937;
+  --k-radius: 2px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6a6965;
+  --k-accent-3: #A16207;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF8F1;
+  --k-card-fg: #141414;
+  --k-field-bg: #faf6ef;
+  --k-line: #d3cfc8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cac6bf33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B91C1C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Fashion Mag — fashion-mag (HeySVGs UI theme)
+   Live demo: styles/fashion-mag.html · Agent brief: docs/styles/fashion-mag.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: editorial · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="fashion-mag" data-btn="editorial" data-pattern="paper" data-type="playfair-display" on <body>. */
+[data-style="fashion-mag"] {
+  --k-bg: #FAF7F2;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #D11A5B;
+  --k-accent-2: #111111;
+  --k-radius: 0px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6a6867;
+  --k-accent-3: #C7A76C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #111111;
+  --k-field-bg: #fdfcfa;
+  --k-line: #d5d2ce;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cbc9c533;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #D11A5B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Art Catalog — art-catalog (HeySVGs UI theme)
+   Live demo: styles/art-catalog.html · Agent brief: docs/styles/art-catalog.md
+   Signature: DM Serif Display / Libre Baskerville / JetBrains Mono · buttons: underline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="art-catalog" data-btn="underline" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="art-catalog"] {
+  --k-bg: #F2EFE9;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B1B1B;
+  --k-accent: #2457D6;
+  --k-accent-2: #E4572E;
+  --k-radius: 4px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6d6c69;
+  --k-accent-3: #1D8A6B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B1B1B;
+  --k-field-bg: #faf9f7;
+  --k-line: #d0cdc8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c7c5c033;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2457D659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Zine Punk — zine-punk (HeySVGs UI theme)
+   Live demo: styles/zine-punk.html · Agent brief: docs/styles/zine-punk.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: brutal · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="zine-punk" data-btn="brutal" data-pattern="none" data-type="fraunces" on <body>. */
+[data-style="zine-punk"] {
+  --k-bg: #FFFDF2;
+  --k-surface: #FFFFFF;
+  --k-ink: #0D0D0D;
+  --k-accent: #FF2D55;
+  --k-accent-2: #111111;
+  --k-radius: 0px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #696864;
+  --k-accent-3: #FFD60A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0D0D0D;
+  --k-field-bg: #fffefa;
+  --k-line: #d8d7cd;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfcdc433;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF2D5559;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Literary Journal — lit-journal (HeySVGs UI theme)
+   Live demo: styles/lit-journal.html · Agent brief: docs/styles/lit-journal.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: editorial · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="lit-journal" data-btn="editorial" data-pattern="paper" data-type="cormorant-garamond" on <body>. */
+[data-style="lit-journal"] {
+  --k-bg: #F4EFE3;
+  --k-surface: #FAF6EC;
+  --k-ink: #2B2118;
+  --k-accent: #7A3E2B;
+  --k-accent-2: #3E5641;
+  --k-radius: 2px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #776f65;
+  --k-accent-3: #B08A4F;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FAF6EC;
+  --k-card-fg: #2B2118;
+  --k-field-bg: #f8f4e9;
+  --k-line: #d4cec3;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #ccc6ba33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7A3E2B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Tech Review — tech-review (HeySVGs UI theme)
+   Live demo: styles/tech-review.html · Agent brief: docs/styles/tech-review.md
+   Signature: Libre Baskerville / Space Grotesk / Space Mono · buttons: lux · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="tech-review" data-btn="lux" data-pattern="rules" data-type="libre-baskerville" on <body>. */
+[data-style="tech-review"] {
+  --k-bg: #F5F5F7;
+  --k-surface: #FFFFFF;
+  --k-ink: #0B0B0F;
+  --k-accent: #FF4D00;
+  --k-accent-2: #1F6FEB;
+  --k-radius: 8px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #646467;
+  --k-accent-3: #6E6E73;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0B0B0F;
+  --k-field-bg: #fcfcfc;
+  --k-line: #d0d0d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c6c6c933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF4D0059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Cookbook — cookbook (HeySVGs UI theme)
+   Live demo: styles/cookbook.html · Agent brief: docs/styles/cookbook.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: editorial · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cookbook" data-btn="editorial" data-pattern="paper" data-type="playfair-display" on <body>. */
+[data-style="cookbook"] {
+  --k-bg: #FFF8EE;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B2416;
+  --k-accent: #C2410C;
+  --k-accent-2: #15803D;
+  --k-radius: 14px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #857568;
+  --k-accent-3: #D97706;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3B2416;
+  --k-field-bg: #fffdf9;
+  --k-line: #e0d6cb;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d8cec333;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #C2410C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Travel Journal — travel-journal (HeySVGs UI theme)
+   Live demo: styles/travel-journal.html · Agent brief: docs/styles/travel-journal.md
+   Signature: DM Serif Display / Libre Baskerville / JetBrains Mono · buttons: underline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="travel-journal" data-btn="underline" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="travel-journal"] {
+  --k-bg: #F4FAF7;
+  --k-surface: #FFFFFF;
+  --k-ink: #12372A;
+  --k-accent: #0F766E;
+  --k-accent-2: #F59E0B;
+  --k-radius: 12px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #688178;
+  --k-accent-3: #2563EB;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #12372A;
+  --k-field-bg: #fbfdfc;
+  --k-line: #d0dbd6;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c7d3ce33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0F766E59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Noir Gold — noir-gold (HeySVGs UI theme)
+   Live demo: styles/noir-gold.html · Agent brief: docs/styles/noir-gold.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: lux · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="noir-gold" data-btn="lux" data-pattern="grain" data-type="cormorant-garamond" on <body>. */
+[data-style="noir-gold"] {
+  --k-bg: #0B0B0B;
+  --k-surface: #151515;
+  --k-ink: #F7EFD9;
+  --k-accent: #D4AF37;
+  --k-accent-2: #B08D57;
+  --k-radius: 4px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a7a193;
+  --k-accent-3: #E5C07B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #151515;
+  --k-card-fg: #F7EFD9;
+  --k-field-bg: #252525;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D4AF3759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Champagne — champagne (HeySVGs UI theme)
+   Live demo: styles/champagne.html · Agent brief: docs/styles/champagne.md
+   Signature: Fraunces / Libre Franklin / JetBrains Mono · buttons: lux · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="champagne" data-btn="lux" data-pattern="grain" data-type="fraunces" on <body>. */
+[data-style="champagne"] {
+  --k-bg: #FAF6EE;
+  --k-surface: #FFFFFF;
+  --k-ink: #2A2118;
+  --k-accent: #B08D3F;
+  --k-accent-2: #7C5C3A;
+  --k-radius: 6px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #797269;
+  --k-accent-3: #CDB380;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2A2118;
+  --k-field-bg: #fdfcf9;
+  --k-line: #d9d4cc;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d0cbc333;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B08D3F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Velvet Burgundy — velvet-burgundy (HeySVGs UI theme)
+   Live demo: styles/velvet-burgundy.html · Agent brief: docs/styles/velvet-burgundy.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: lux · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="velvet-burgundy" data-btn="lux" data-pattern="none" data-type="cormorant-garamond" on <body>. */
+[data-style="velvet-burgundy"] {
+  --k-bg: #1B0A10;
+  --k-surface: #2A1119;
+  --k-ink: #FCEBEF;
+  --k-accent: #C9A227;
+  --k-accent-2: #9F1239;
+  --k-radius: 10px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #b09fa3;
+  --k-accent-3: #F0ABFC;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #2A1119;
+  --k-card-fg: #FCEBEF;
+  --k-field-bg: #392229;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #C9A22759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Emerald Estate — emerald-estate (HeySVGs UI theme)
+   Live demo: styles/emerald-estate.html · Agent brief: docs/styles/emerald-estate.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: underline · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="emerald-estate" data-btn="underline" data-pattern="paper" data-type="playfair-display" on <body>. */
+[data-style="emerald-estate"] {
+  --k-bg: #0B1F1A;
+  --k-surface: #122B24;
+  --k-ink: #F1F5E8;
+  --k-accent: #C9A227;
+  --k-accent-2: #2E8B6E;
+  --k-radius: 6px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a3aca2;
+  --k-accent-3: #E5D3A1;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #122B24;
+  --k-card-fg: #F1F5E8;
+  --k-field-bg: #233a33;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #C9A22759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pearl Minimal — pearl-minimal (HeySVGs UI theme)
+   Live demo: styles/pearl-minimal.html · Agent brief: docs/styles/pearl-minimal.md
+   Signature: DM Serif Display / Manrope / JetBrains Mono · buttons: editorial · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pearl-minimal" data-btn="editorial" data-pattern="grain" data-type="dm-serif-display" on <body>. */
+[data-style="pearl-minimal"] {
+  --k-bg: #F7F5F2;
+  --k-surface: #FFFFFF;
+  --k-ink: #23201C;
+  --k-accent: #8C7B6B;
+  --k-accent-2: #3F3A34;
+  --k-radius: 18px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #74716d;
+  --k-accent-3: #C7A76C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #23201C;
+  --k-field-bg: #fcfcfa;
+  --k-line: #d5d3d0;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cdcac733;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #8C7B6B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Alabaster — alabaster (HeySVGs UI theme)
+   Live demo: styles/alabaster.html · Agent brief: docs/styles/alabaster.md
+   Signature: Libre Baskerville / Manrope / Space Mono · buttons: lux · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="alabaster" data-btn="lux" data-pattern="none" data-type="libre-baskerville" on <body>. */
+[data-style="alabaster"] {
+  --k-bg: #FBFBF9;
+  --k-surface: #FFFFFF;
+  --k-ink: #1E1E1E;
+  --k-accent: #B48A5A;
+  --k-accent-2: #2C2C2C;
+  --k-radius: 8px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #727271;
+  --k-accent-3: #D9C7B0;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1E1E1E;
+  --k-field-bg: #fefefd;
+  --k-line: #d8d8d6;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfcfcd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B48A5A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Royal Sapphire — royal-sapphire (HeySVGs UI theme)
+   Live demo: styles/royal-sapphire.html · Agent brief: docs/styles/royal-sapphire.md
+   Signature: Fraunces / Libre Franklin / JetBrains Mono · buttons: lux · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="royal-sapphire" data-btn="lux" data-pattern="grain" data-type="fraunces" on <body>. */
+[data-style="royal-sapphire"] {
+  --k-bg: #0A1633;
+  --k-surface: #12224A;
+  --k-ink: #F2F6FF;
+  --k-accent: #E3B341;
+  --k-accent-2: #4F8CFF;
+  --k-radius: 8px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a3aaba;
+  --k-accent-3: #9BB8FF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #12224A;
+  --k-card-fg: #F2F6FF;
+  --k-field-bg: #233157;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #E3B34159;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Boutique Rose — boutique-rose (HeySVGs UI theme)
+   Live demo: styles/boutique-rose.html · Agent brief: docs/styles/boutique-rose.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: lux · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="boutique-rose" data-btn="lux" data-pattern="none" data-type="cormorant-garamond" on <body>. */
+[data-style="boutique-rose"] {
+  --k-bg: #FFF5F5;
+  --k-surface: #FFFFFF;
+  --k-ink: #2D1418;
+  --k-accent: #B42B4B;
+  --k-accent-2: #C9A227;
+  --k-radius: 12px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7d6a6c;
+  --k-accent-3: #7A2E3E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2D1418;
+  --k-field-bg: #fffcfc;
+  --k-line: #ddd1d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d5c8c933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B42B4B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Gummy Bears — gummy-bears (HeySVGs UI theme)
+   Live demo: styles/gummy-bears.html · Agent brief: docs/styles/gummy-bears.md
+   Signature: Baloo 2 / Fredoka / Space Mono · buttons: sticker · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="gummy-bears" data-btn="sticker" data-pattern="confetti" data-type="baloo-2" on <body>. */
+[data-style="gummy-bears"] {
+  --k-bg: #FFF6D6;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B2A00;
+  --k-accent: #FF6B2C;
+  --k-accent-2: #FF3D8B;
+  --k-radius: 26px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #857851;
+  --k-accent-3: #6C4DFF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3B2A00;
+  --k-field-bg: #fffcf1;
+  --k-line: #e0d5b4;
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d8cdab33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF6B2C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Doodle Club — doodle-club (HeySVGs UI theme)
+   Live demo: styles/doodle-club.html · Agent brief: docs/styles/doodle-club.md
+   Signature: Baloo 2 / Fredoka / Space Mono · buttons: sticker · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="doodle-club" data-btn="sticker" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="doodle-club"] {
+  --k-bg: #FFFDF5;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B1B1B;
+  --k-accent: #FF5C38;
+  --k-accent-2: #2F6BFF;
+  --k-radius: 18px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #72716e;
+  --k-accent-3: #FFD23F;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B1B1B;
+  --k-field-bg: #fffefc;
+  --k-line: #dbd9d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d1d0c933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF5C3859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Bubblegum Pop — bubblegum-pop (HeySVGs UI theme)
+   Live demo: styles/bubblegum-pop.html · Agent brief: docs/styles/bubblegum-pop.md
+   Signature: Fredoka / Baloo 2 / JetBrains Mono · buttons: pill · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="bubblegum-pop" data-btn="pill" data-pattern="confetti" data-type="fredoka" on <body>. */
+[data-style="bubblegum-pop"] {
+  --k-bg: #FFEFF7;
+  --k-surface: #FFFFFF;
+  --k-ink: #451A3E;
+  --k-accent: #FF4FA3;
+  --k-accent-2: #8B5CF6;
+  --k-radius: 24px;
+  --k-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-body: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #8c6b84;
+  --k-accent-3: #38BDF8;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #451A3E;
+  --k-field-bg: #fff9fc;
+  --k-line: #e1cdd9;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #dac4d233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF4FA359;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Toybox — toybox (HeySVGs UI theme)
+   Live demo: styles/toybox.html · Agent brief: docs/styles/toybox.md
+   Signature: Bricolage Grotesque / Fredoka / Space Mono · buttons: sticker · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="toybox" data-btn="sticker" data-pattern="stripes" data-type="bricolage-grotesque" on <body>. */
+[data-style="toybox"] {
+  --k-bg: #F0F9FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #11243B;
+  --k-accent: #EF4444;
+  --k-accent-2: #F59E0B;
+  --k-radius: 20px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #667585;
+  --k-accent-3: #22C55E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #11243B;
+  --k-field-bg: #fafdff;
+  --k-line: #ccd7e0;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c3ced833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EF444459;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Sunny Playground — sunny-playground (HeySVGs UI theme)
+   Live demo: styles/sunny-playground.html · Agent brief: docs/styles/sunny-playground.md
+   Signature: Baloo 2 / DM Sans / Space Mono · buttons: sticker · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="sunny-playground" data-btn="sticker" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="sunny-playground"] {
+  --k-bg: #FFFBE6;
+  --k-surface: #FFFFFF;
+  --k-ink: #3D2C00;
+  --k-accent: #F59E0B;
+  --k-accent-2: #EF4444;
+  --k-radius: 22px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #877b57;
+  --k-accent-3: #10B981;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3D2C00;
+  --k-field-bg: #fffef6;
+  --k-line: #e0dac1;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d8d2b833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #F59E0B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Jellybean — jellybean (HeySVGs UI theme)
+   Live demo: styles/jellybean.html · Agent brief: docs/styles/jellybean.md
+   Signature: Fredoka / DM Sans / JetBrains Mono · buttons: orb · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="jellybean" data-btn="orb" data-pattern="confetti" data-type="fredoka" on <body>. */
+[data-style="jellybean"] {
+  --k-bg: #F5F0FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #2A1B4A;
+  --k-accent: #7C3AED;
+  --k-accent-2: #F472B6;
+  --k-radius: 28px;
+  --k-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #776c8f;
+  --k-accent-3: #34D399;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2A1B4A;
+  --k-field-bg: #fcfaff;
+  --k-line: #d5cee2;
+  --k-border-w: 1px;
+  --k-radius-sm: 22px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #ccc5db33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7C3AED59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Comic Burst — comic-burst (HeySVGs UI theme)
+   Live demo: styles/comic-burst.html · Agent brief: docs/styles/comic-burst.md
+   Signature: Baloo 2 / Fredoka / Space Mono · buttons: sticker · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="comic-burst" data-btn="sticker" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="comic-burst"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #FFFDF0;
+  --k-ink: #111111;
+  --k-accent: #FFD400;
+  --k-accent-2: #E60012;
+  --k-radius: 10px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6b6b6b;
+  --k-accent-3: #0066FF;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #FFFDF0;
+  --k-card-fg: #111111;
+  --k-field-bg: #fffef5;
+  --k-line: #d9d9d9;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfcfcf33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FFD40059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Plush Pastel — plush-pastel (HeySVGs UI theme)
+   Live demo: styles/plush-pastel.html · Agent brief: docs/styles/plush-pastel.md
+   Signature: Fredoka / Baloo 2 / JetBrains Mono · buttons: pill · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="plush-pastel" data-btn="pill" data-pattern="confetti" data-type="fredoka" on <body>. */
+[data-style="plush-pastel"] {
+  --k-bg: #FDF2F8;
+  --k-surface: #FFFFFF;
+  --k-ink: #3D2B3A;
+  --k-accent: #EC4899;
+  --k-accent-2: #A78BFA;
+  --k-radius: 24px;
+  --k-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-body: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #867782;
+  --k-accent-3: #6EE7B7;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3D2B3A;
+  --k-field-bg: #fefafd;
+  --k-line: #ded2da;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d7cad233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EC489959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Obsidian Neon — obsidian-neon (HeySVGs UI theme)
+   Live demo: styles/obsidian-neon.html · Agent brief: docs/styles/obsidian-neon.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="obsidian-neon" data-btn="neon" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="obsidian-neon"] {
+  --k-bg: #08090D;
+  --k-surface: #10131A;
+  --k-ink: #F8FAFC;
+  --k-accent: #22D3EE;
+  --k-accent-2: #A855F7;
+  --k-radius: 12px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a6a8ab;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #10131A;
+  --k-card-fg: #F8FAFC;
+  --k-field-bg: #21242a;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #22D3EE59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Matrix Code — matrix-code (HeySVGs UI theme)
+   Live demo: styles/matrix-code.html · Agent brief: docs/styles/matrix-code.md
+   Signature: Orbitron / Manrope / JetBrains Mono · buttons: brutal · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="matrix-code" data-btn="brutal" data-pattern="scan" data-type="orbitron" on <body>. */
+[data-style="matrix-code"] {
+  --k-bg: #030A05;
+  --k-surface: #06130A;
+  --k-ink: #D9FFE4;
+  --k-accent: #22C55E;
+  --k-accent-2: #86EFAC;
+  --k-radius: 6px;
+  --k-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #90ac98;
+  --k-accent-3: #FACC15;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #06130A;
+  --k-card-fg: #D9FFE4;
+  --k-field-bg: #17241b;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #22C55E59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Synth Night — synth-night (HeySVGs UI theme)
+   Live demo: styles/synth-night.html · Agent brief: docs/styles/synth-night.md
+   Signature: Space Mono / Space Mono / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="synth-night" data-btn="neon" data-pattern="grid" data-type="space-mono" on <body>. */
+[data-style="synth-night"] {
+  --k-bg: #120A2B;
+  --k-surface: #1C1040;
+  --k-ink: #FDF4FF;
+  --k-accent: #FF4FD8;
+  --k-accent-2: #22D3EE;
+  --k-radius: 14px;
+  --k-display: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #ada4b7;
+  --k-accent-3: #FDE047;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C1040;
+  --k-card-fg: #FDF4FF;
+  --k-field-bg: #2c214d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF4FD859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Quantum Dark — quantum-dark (HeySVGs UI theme)
+   Live demo: styles/quantum-dark.html · Agent brief: docs/styles/quantum-dark.md
+   Signature: Manrope / Manrope / Space Mono · buttons: glitch · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="quantum-dark" data-btn="glitch" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="quantum-dark"] {
+  --k-bg: #0B1020;
+  --k-surface: #131A33;
+  --k-ink: #E6FFF4;
+  --k-accent: #3DF08A;
+  --k-accent-2: #22D3EE;
+  --k-radius: 10px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9caeac;
+  --k-accent-3: #A78BFA;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #131A33;
+  --k-card-fg: #E6FFF4;
+  --k-field-bg: #242a41;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #3DF08A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Midnight’s Edge — midnights-edge (HeySVGs UI theme)
+   Live demo: styles/midnights-edge.html · Agent brief: docs/styles/midnights-edge.md
+   Signature: JetBrains Mono / Space Grotesk / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="midnights-edge" data-btn="neon" data-pattern="grid" data-type="jetbrains-mono" on <body>. */
+[data-style="midnights-edge"] {
+  --k-bg: #050A14;
+  --k-surface: #0D1626;
+  --k-ink: #EAF2FF;
+  --k-accent: #5B8CFF;
+  --k-accent-2: #FFB020;
+  --k-radius: 12px;
+  --k-display: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ca3af;
+  --k-accent-3: #2DD4BF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0D1626;
+  --k-card-fg: #EAF2FF;
+  --k-field-bg: #1e2635;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #5B8CFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Hacker Green — hacker-green (HeySVGs UI theme)
+   Live demo: styles/hacker-green.html · Agent brief: docs/styles/hacker-green.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: bevel · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="hacker-green" data-btn="bevel" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="hacker-green"] {
+  --k-bg: #060B08;
+  --k-surface: #0C1410;
+  --k-ink: #B8FFD0;
+  --k-accent: #00FF88;
+  --k-accent-2: #7CFFB2;
+  --k-radius: 4px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7bac8c;
+  --k-accent-3: #FFCC00;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #0C1410;
+  --k-card-fg: #B8FFD0;
+  --k-field-bg: #1d2421;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #00FF8859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Crypto Dashboard — crypto-dashboard (HeySVGs UI theme)
+   Live demo: styles/crypto-dashboard.html · Agent brief: docs/styles/crypto-dashboard.md
+   Signature: Orbitron / Manrope / JetBrains Mono · buttons: brutal · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="crypto-dashboard" data-btn="brutal" data-pattern="scan" data-type="orbitron" on <body>. */
+[data-style="crypto-dashboard"] {
+  --k-bg: #0D1117;
+  --k-surface: #161B22;
+  --k-ink: #E6EDF3;
+  --k-accent: #F7931A;
+  --k-accent-2: #58A6FF;
+  --k-radius: 12px;
+  --k-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ca2a8;
+  --k-accent-3: #3FB950;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #161B22;
+  --k-card-fg: #E6EDF3;
+  --k-field-bg: #262b31;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #F7931A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Arcade Neon — arcade-neon (HeySVGs UI theme)
+   Live demo: styles/arcade-neon.html · Agent brief: docs/styles/arcade-neon.md
+   Signature: Space Mono / Space Mono / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="arcade-neon" data-btn="neon" data-pattern="grid" data-type="space-mono" on <body>. */
+[data-style="arcade-neon"] {
+  --k-bg: #050510;
+  --k-surface: #0E0E24;
+  --k-ink: #F7F7FF;
+  --k-accent: #FF2E88;
+  --k-accent-2: #2EF2FF;
+  --k-radius: 10px;
+  --k-display: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a5a5ae;
+  --k-accent-3: #FFE66D;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0E0E24;
+  --k-card-fg: #F7F7FF;
+  --k-field-bg: #1f1f33;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF2E8859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Studio Dark — studio-dark (HeySVGs UI theme)
+   Live demo: styles/studio-dark.html · Agent brief: docs/styles/studio-dark.md
+   Signature: Manrope / Manrope / Space Mono · buttons: glitch · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="studio-dark" data-btn="glitch" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="studio-dark"] {
+  --k-bg: #121212;
+  --k-surface: #1C1C1C;
+  --k-ink: #F0F0F0;
+  --k-accent: #FF6B3D;
+  --k-accent-2: #FFD166;
+  --k-radius: 14px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a5a5a5;
+  --k-accent-3: #06D6A0;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C1C1C;
+  --k-card-fg: #F0F0F0;
+  --k-field-bg: #2c2c2c;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF6B3D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Deep Space — deep-space (HeySVGs UI theme)
+   Live demo: styles/deep-space.html · Agent brief: docs/styles/deep-space.md
+   Signature: JetBrains Mono / Space Grotesk / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="deep-space" data-btn="neon" data-pattern="grid" data-type="jetbrains-mono" on <body>. */
+[data-style="deep-space"] {
+  --k-bg: #03051A;
+  --k-surface: #0A0F2E;
+  --k-ink: #EAF0FF;
+  --k-accent: #7C6CFF;
+  --k-accent-2: #2EE6FF;
+  --k-radius: 16px;
+  --k-display: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ba0b1;
+  --k-accent-3: #FF6BD6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0A0F2E;
+  --k-card-fg: #EAF0FF;
+  --k-field-bg: #1b203d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #7C6CFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Quiet White — quiet-white (HeySVGs UI theme)
+   Live demo: styles/quiet-white.html · Agent brief: docs/styles/quiet-white.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: underline · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="quiet-white" data-btn="underline" data-pattern="none" data-type="manrope" on <body>. */
+[data-style="quiet-white"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #FAFAFA;
+  --k-ink: #111111;
+  --k-accent: #111111;
+  --k-accent-2: #555555;
+  --k-radius: 12px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6b6b6b;
+  --k-accent-3: #2563EB;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FAFAFA;
+  --k-card-fg: #111111;
+  --k-field-bg: #fcfcfc;
+  --k-line: #d9d9d9;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfcfcf33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #11111159;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Warm Linen — warm-linen (HeySVGs UI theme)
+   Live demo: styles/warm-linen.html · Agent brief: docs/styles/warm-linen.md
+   Signature: Libre Baskerville / Libre Franklin / Space Mono · buttons: editorial · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="warm-linen" data-btn="editorial" data-pattern="rules" data-type="libre-baskerville" on <body>. */
+[data-style="warm-linen"] {
+  --k-bg: #F7F4EE;
+  --k-surface: #FFFFFF;
+  --k-ink: #2A2620;
+  --k-accent: #8A6F4D;
+  --k-accent-2: #2A2620;
+  --k-radius: 14px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #78746e;
+  --k-accent-3: #4B6B54;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2A2620;
+  --k-field-bg: #fcfbf9;
+  --k-line: #d6d3cd;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cecbc533;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #8A6F4D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Nordic Fog — nordic-fog (HeySVGs UI theme)
+   Live demo: styles/nordic-fog.html · Agent brief: docs/styles/nordic-fog.md
+   Signature: Fraunces / Manrope / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="nordic-fog" data-btn="soft" data-pattern="dots" data-type="fraunces" on <body>. */
+[data-style="nordic-fog"] {
+  --k-bg: #F2F4F5;
+  --k-surface: #FFFFFF;
+  --k-ink: #1C252C;
+  --k-accent: #3B6E8F;
+  --k-accent-2: #7C9A92;
+  --k-radius: 12px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6d7478;
+  --k-accent-3: #D9B36C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1C252C;
+  --k-field-bg: #fafbfc;
+  --k-line: #d0d3d5;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c7cbcd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #3B6E8F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pure Mono — pure-mono (HeySVGs UI theme)
+   Live demo: styles/pure-mono.html · Agent brief: docs/styles/pure-mono.md
+   Signature: Space Grotesk / Libre Franklin / Space Mono · buttons: underline · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pure-mono" data-btn="underline" data-pattern="none" data-type="space-grotesk" on <body>. */
+[data-style="pure-mono"] {
+  --k-bg: #0A0A0A;
+  --k-surface: #141414;
+  --k-ink: #FAFAFA;
+  --k-accent: #FAFAFA;
+  --k-accent-2: #A3A3A3;
+  --k-radius: 8px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a8a8a8;
+  --k-accent-3: #FACC15;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #141414;
+  --k-card-fg: #FAFAFA;
+  --k-field-bg: #242424;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FAFAFA59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Paper Grid — paper-grid (HeySVGs UI theme)
+   Live demo: styles/paper-grid.html · Agent brief: docs/styles/paper-grid.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: hairline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="paper-grid" data-btn="hairline" data-pattern="grid" data-type="cormorant-garamond" on <body>. */
+[data-style="paper-grid"] {
+  --k-bg: #FAF9F6;
+  --k-surface: #FFFFFF;
+  --k-ink: #151515;
+  --k-accent: #D7263D;
+  --k-accent-2: #1B1B1B;
+  --k-radius: 4px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6c6c6b;
+  --k-accent-3: #2E86AB;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #151515;
+  --k-field-bg: #fdfdfc;
+  --k-line: #d5d5d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cccbc933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #D7263D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Soft Ivory — soft-ivory (HeySVGs UI theme)
+   Live demo: styles/soft-ivory.html · Agent brief: docs/styles/soft-ivory.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: underline · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="soft-ivory" data-btn="underline" data-pattern="none" data-type="manrope" on <body>. */
+[data-style="soft-ivory"] {
+  --k-bg: #FBF8F3;
+  --k-surface: #FFFFFF;
+  --k-ink: #26221D;
+  --k-accent: #A0522D;
+  --k-accent-2: #6B7280;
+  --k-radius: 16px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #77736e;
+  --k-accent-3: #3D7A5A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #26221D;
+  --k-field-bg: #fefdfb;
+  --k-line: #d9d6d1;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d0cdc833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #A0522D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Hairline — hairline (HeySVGs UI theme)
+   Live demo: styles/hairline.html · Agent brief: docs/styles/hairline.md
+   Signature: Libre Baskerville / Libre Franklin / Space Mono · buttons: editorial · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="hairline" data-btn="editorial" data-pattern="rules" data-type="libre-baskerville" on <body>. */
+[data-style="hairline"] {
+  --k-bg: #F8F8F8;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F0F0F;
+  --k-accent: #0F0F0F;
+  --k-accent-2: #666666;
+  --k-radius: 2px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #686868;
+  --k-accent-3: #FF5A1F;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F0F0F;
+  --k-field-bg: #fdfdfd;
+  --k-line: #d3d3d3;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c9c9c933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0F0F0F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Calm Sage — calm-sage (HeySVGs UI theme)
+   Live demo: styles/calm-sage.html · Agent brief: docs/styles/calm-sage.md
+   Signature: Fraunces / Manrope / JetBrains Mono · buttons: soft · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="calm-sage" data-btn="soft" data-pattern="dots" data-type="fraunces" on <body>. */
+[data-style="calm-sage"] {
+  --k-bg: #F3F6F2;
+  --k-surface: #FFFFFF;
+  --k-ink: #24302A;
+  --k-accent: #4F7A5F;
+  --k-accent-2: #8A9A5B;
+  --k-radius: 16px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #737b76;
+  --k-accent-3: #C97B5A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #24302A;
+  --k-field-bg: #fbfcfa;
+  --k-line: #d2d6d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #caceca33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #4F7A5F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* VHS Night — vhs-night (HeySVGs UI theme)
+   Live demo: styles/vhs-night.html · Agent brief: docs/styles/vhs-night.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="vhs-night" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="vhs-night"] {
+  --k-bg: #140B22;
+  --k-surface: #201233;
+  --k-ink: #FFF3FB;
+  --k-accent: #FF4FD8;
+  --k-accent-2: #22D3EE;
+  --k-radius: 10px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #afa4b1;
+  --k-accent-3: #FDE047;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #201233;
+  --k-card-fg: #FFF3FB;
+  --k-field-bg: #302341;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF4FD859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Diner 50s — diner-50s (HeySVGs UI theme)
+   Live demo: styles/diner-50s.html · Agent brief: docs/styles/diner-50s.md
+   Signature: Bebas Neue / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="diner-50s" data-btn="brutal" data-pattern="stripes" data-type="bebas-neue" on <body>. */
+[data-style="diner-50s"] {
+  --k-bg: #FFF4E0;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B1A12;
+  --k-accent: #E63946;
+  --k-accent-2: #F4A261;
+  --k-radius: 20px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7c6d60;
+  --k-accent-3: #2A9D8F;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B1A12;
+  --k-field-bg: #fffbf4;
+  --k-line: #ddd1bf;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d5c8b733;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E6394659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Cassette — cassette (HeySVGs UI theme)
+   Live demo: styles/cassette.html · Agent brief: docs/styles/cassette.md
+   Signature: Anton / DM Sans / JetBrains Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cassette" data-btn="pill" data-pattern="dots" data-type="anton" on <body>. */
+[data-style="cassette"] {
+  --k-bg: #1E1A17;
+  --k-surface: #2A2420;
+  --k-ink: #F5E6C8;
+  --k-accent: #F2B134;
+  --k-accent-2: #E4572E;
+  --k-radius: 8px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #aca18c;
+  --k-accent-3: #4CB963;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #2A2420;
+  --k-card-fg: #F5E6C8;
+  --k-field-bg: #393330;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #F2B13459;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pop Art — pop-art (HeySVGs UI theme)
+   Live demo: styles/pop-art.html · Agent brief: docs/styles/pop-art.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: bevel · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pop-art" data-btn="bevel" data-pattern="grid" data-type="playfair-display" on <body>. */
+[data-style="pop-art"] {
+  --k-bg: #FFF8E7;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #FF2D55;
+  --k-accent-2: #FFD60A;
+  --k-radius: 8px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6b6962;
+  --k-accent-3: #007AFF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #111111;
+  --k-field-bg: #fffdf7;
+  --k-line: #d9d3c5;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfcabc33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF2D5559;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Eight Bit — eight-bit (HeySVGs UI theme)
+   Live demo: styles/eight-bit.html · Agent brief: docs/styles/eight-bit.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="eight-bit" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="eight-bit"] {
+  --k-bg: #0B1020;
+  --k-surface: #121A33;
+  --k-ink: #E6FFF4;
+  --k-accent: #3DF08A;
+  --k-accent-2: #FFD23F;
+  --k-radius: 0px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9caeac;
+  --k-accent-3: #FF5C8A;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #121A33;
+  --k-card-fg: #E6FFF4;
+  --k-field-bg: #232a41;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #3DF08A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Retro Postcard — retro-postcard (HeySVGs UI theme)
+   Live demo: styles/retro-postcard.html · Agent brief: docs/styles/retro-postcard.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="retro-postcard" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="retro-postcard"] {
+  --k-bg: #FDF2E3;
+  --k-surface: #FFFFFF;
+  --k-ink: #33221A;
+  --k-accent: #D95D39;
+  --k-accent-2: #2A9D8F;
+  --k-radius: 16px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #807166;
+  --k-accent-3: #E9C46A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #33221A;
+  --k-field-bg: #fefaf5;
+  --k-line: #ddd1c3;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d5c8bb33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #D95D3959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Neon 80s — neon-80s (HeySVGs UI theme)
+   Live demo: styles/neon-80s.html · Agent brief: docs/styles/neon-80s.md
+   Signature: Bebas Neue / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="neon-80s" data-btn="brutal" data-pattern="stripes" data-type="bebas-neue" on <body>. */
+[data-style="neon-80s"] {
+  --k-bg: #0E0B1F;
+  --k-surface: #1A1438;
+  --k-ink: #FFF4FF;
+  --k-accent: #FF3EA5;
+  --k-accent-2: #00E5FF;
+  --k-radius: 12px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #ada5b3;
+  --k-accent-3: #FFE94A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1A1438;
+  --k-card-fg: #FFF4FF;
+  --k-field-bg: #2a2446;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF3EA559;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Forest Mist — forest-mist (HeySVGs UI theme)
+   Live demo: styles/forest-mist.html · Agent brief: docs/styles/forest-mist.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: organic · pattern: organic
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="forest-mist" data-btn="organic" data-pattern="organic" data-type="fraunces" on <body>. */
+[data-style="forest-mist"] {
+  --k-bg: #EEF4EF;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B2E24;
+  --k-accent: #2F6B4F;
+  --k-accent-2: #7BA05B;
+  --k-radius: 16px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6b7971;
+  --k-accent-3: #C98A4B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B2E24;
+  --k-field-bg: #f9fbf9;
+  --k-line: #ccd4cf;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c4ccc633;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2F6B4F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Ocean Breeze — ocean-breeze (HeySVGs UI theme)
+   Live demo: styles/ocean-breeze.html · Agent brief: docs/styles/ocean-breeze.md
+   Signature: Libre Baskerville / DM Sans / Space Mono · buttons: soft · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ocean-breeze" data-btn="soft" data-pattern="mesh" data-type="libre-baskerville" on <body>. */
+[data-style="ocean-breeze"] {
+  --k-bg: #EEF8FB;
+  --k-surface: #FFFFFF;
+  --k-ink: #0B2B3A;
+  --k-accent: #0E7490;
+  --k-accent-2: #22B8CF;
+  --k-radius: 18px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #617983;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0B2B3A;
+  --k-field-bg: #f9fdfe;
+  --k-line: #cad7dc;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c1cfd433;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0E749059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Desert Dune — desert-dune (HeySVGs UI theme)
+   Live demo: styles/desert-dune.html · Agent brief: docs/styles/desert-dune.md
+   Signature: Playfair Display / Manrope / Space Mono · buttons: organic · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="desert-dune" data-btn="organic" data-pattern="none" data-type="playfair-display" on <body>. */
+[data-style="desert-dune"] {
+  --k-bg: #FAF3E7;
+  --k-surface: #FFFFFF;
+  --k-ink: #33251A;
+  --k-accent: #C2703D;
+  --k-accent-2: #8C5E3C;
+  --k-radius: 16px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7f7368;
+  --k-accent-3: #5E8C7A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #33251A;
+  --k-field-bg: #fdfbf7;
+  --k-line: #dad2c6;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d2cabe33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #C2703D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Moss & Stone — moss-stone (HeySVGs UI theme)
+   Live demo: styles/moss-stone.html · Agent brief: docs/styles/moss-stone.md
+   Signature: Fraunces / DM Sans / JetBrains Mono · buttons: orb · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="moss-stone" data-btn="orb" data-pattern="grain" data-type="fraunces" on <body>. */
+[data-style="moss-stone"] {
+  --k-bg: #F1F0E8;
+  --k-surface: #FFFFFF;
+  --k-ink: #262B22;
+  --k-accent: #5B6C4B;
+  --k-accent-2: #8C7A5B;
+  --k-radius: 10px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #73766d;
+  --k-accent-3: #B4532A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #262B22;
+  --k-field-bg: #fafaf7;
+  --k-line: #d1d0c8;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c8c9c033;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #5B6C4B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Rainforest — rainforest (HeySVGs UI theme)
+   Live demo: styles/rainforest.html · Agent brief: docs/styles/rainforest.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: organic · pattern: organic
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="rainforest" data-btn="organic" data-pattern="organic" data-type="fraunces" on <body>. */
+[data-style="rainforest"] {
+  --k-bg: #071B14;
+  --k-surface: #0D2B20;
+  --k-ink: #EAFBF2;
+  --k-accent: #34D399;
+  --k-accent-2: #FBBF24;
+  --k-radius: 16px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9dafa7;
+  --k-accent-3: #60A5FA;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0D2B20;
+  --k-card-fg: #EAFBF2;
+  --k-field-bg: #1e3a30;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #34D39959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Sunset Beach — sunset-beach (HeySVGs UI theme)
+   Live demo: styles/sunset-beach.html · Agent brief: docs/styles/sunset-beach.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="sunset-beach" data-btn="pill" data-pattern="dots" data-type="cormorant-garamond" on <body>. */
+[data-style="sunset-beach"] {
+  --k-bg: #FFF5EC;
+  --k-surface: #FFFFFF;
+  --k-ink: #36201A;
+  --k-accent: #F97316;
+  --k-accent-2: #EC4899;
+  --k-radius: 22px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #82716a;
+  --k-accent-3: #0EA5E9;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #36201A;
+  --k-field-bg: #fffcf8;
+  --k-line: #dfd3ca;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d7cac233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #F9731659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Alpine Ice — alpine-ice (HeySVGs UI theme)
+   Live demo: styles/alpine-ice.html · Agent brief: docs/styles/alpine-ice.md
+   Signature: Libre Baskerville / DM Sans / Space Mono · buttons: soft · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="alpine-ice" data-btn="soft" data-pattern="mesh" data-type="libre-baskerville" on <body>. */
+[data-style="alpine-ice"] {
+  --k-bg: #F0F7FC;
+  --k-surface: #FFFFFF;
+  --k-ink: #102A43;
+  --k-accent: #2C7A9E;
+  --k-accent-2: #62B6CB;
+  --k-radius: 14px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #657889;
+  --k-accent-3: #D97706;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #102A43;
+  --k-field-bg: #fafcfe;
+  --k-line: #ccd6de;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c3ced733;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2C7A9E59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Honey Garden — honey-garden (HeySVGs UI theme)
+   Live demo: styles/honey-garden.html · Agent brief: docs/styles/honey-garden.md
+   Signature: Playfair Display / Manrope / Space Mono · buttons: organic · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="honey-garden" data-btn="organic" data-pattern="none" data-type="playfair-display" on <body>. */
+[data-style="honey-garden"] {
+  --k-bg: #FFFBEB;
+  --k-surface: #FFFFFF;
+  --k-ink: #3A2E0B;
+  --k-accent: #D97706;
+  --k-accent-2: #65A30D;
+  --k-radius: 20px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #857c60;
+  --k-accent-3: #D946EF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3A2E0B;
+  --k-field-bg: #fffef8;
+  --k-line: #dfdac7;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d8d2be33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #D9770659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Pottery Studio — pottery-studio (HeySVGs UI theme)
+   Live demo: styles/pottery-studio.html · Agent brief: docs/styles/pottery-studio.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: stamp · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pottery-studio" data-btn="stamp" data-pattern="paper" data-type="fraunces" on <body>. */
+[data-style="pottery-studio"] {
+  --k-bg: #F6EFE6;
+  --k-surface: #FFFFFF;
+  --k-ink: #3A2A1E;
+  --k-accent: #B5562F;
+  --k-accent-2: #6B7F5A;
+  --k-radius: 20px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #81756a;
+  --k-accent-3: #D8A25E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3A2A1E;
+  --k-field-bg: #fcf9f6;
+  --k-line: #d8cfc6;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d0c8be33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B5562F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Letterpress — letterpress (HeySVGs UI theme)
+   Live demo: styles/letterpress.html · Agent brief: docs/styles/letterpress.md
+   Signature: DM Serif Display / Manrope / JetBrains Mono · buttons: brutal · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="letterpress" data-btn="brutal" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="letterpress"] {
+  --k-bg: #F5F1E8;
+  --k-surface: #FFFFFF;
+  --k-ink: #1D1A16;
+  --k-accent: #1D1A16;
+  --k-accent-2: #B23A2B;
+  --k-radius: 6px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6f6c66;
+  --k-accent-3: #2F5D50;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1D1A16;
+  --k-field-bg: #fcfaf7;
+  --k-line: #d2cfc6;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cac6be33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #1D1A1659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Leather Bound — leather-bound (HeySVGs UI theme)
+   Live demo: styles/leather-bound.html · Agent brief: docs/styles/leather-bound.md
+   Signature: Libre Baskerville / Space Grotesk / Space Mono · buttons: organic · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="leather-bound" data-btn="organic" data-pattern="grain" data-type="libre-baskerville" on <body>. */
+[data-style="leather-bound"] {
+  --k-bg: #211713;
+  --k-surface: #2E211A;
+  --k-ink: #F5E7CF;
+  --k-accent: #D9A05B;
+  --k-accent-2: #9B2C2C;
+  --k-radius: 10px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #ada08f;
+  --k-accent-3: #6E8B74;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #2E211A;
+  --k-card-fg: #F5E7CF;
+  --k-field-bg: #3d312a;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D9A05B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Quilt Patch — quilt-patch (HeySVGs UI theme)
+   Live demo: styles/quilt-patch.html · Agent brief: docs/styles/quilt-patch.md
+   Signature: Cormorant Garamond / Libre Franklin / Space Mono · buttons: editorial · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="quilt-patch" data-btn="editorial" data-pattern="dots" data-type="cormorant-garamond" on <body>. */
+[data-style="quilt-patch"] {
+  --k-bg: #FFF8EC;
+  --k-surface: #FFFFFF;
+  --k-ink: #2E2218;
+  --k-accent: #D95F43;
+  --k-accent-2: #3F7C85;
+  --k-radius: 22px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7d7369;
+  --k-accent-3: #E1A93B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2E2218;
+  --k-field-bg: #fffdf8;
+  --k-line: #ded6ca;
+  --k-border-w: 1px;
+  --k-radius-sm: 16px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d5cdc233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #D95F4359;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Woodblock — woodblock (HeySVGs UI theme)
+   Live demo: styles/woodblock.html · Agent brief: docs/styles/woodblock.md
+   Signature: Fraunces / Libre Franklin / JetBrains Mono · buttons: stamp · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="woodblock" data-btn="stamp" data-pattern="paper" data-type="fraunces" on <body>. */
+[data-style="woodblock"] {
+  --k-bg: #F4EEE1;
+  --k-surface: #FFFFFF;
+  --k-ink: #1F1B16;
+  --k-accent: #1F1B16;
+  --k-accent-2: #1F5C8B;
+  --k-radius: 4px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #706b63;
+  --k-accent-3: #C84B31;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1F1B16;
+  --k-field-bg: #fbf9f5;
+  --k-line: #d2ccc1;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c9c4b833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #1F1B1659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Color Block — color-block (HeySVGs UI theme)
+   Live demo: styles/color-block.html · Agent brief: docs/styles/color-block.md
+   Signature: Anton / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="color-block" data-btn="brutal" data-pattern="stripes" data-type="anton" on <body>. */
+[data-style="color-block"] {
+  --k-bg: #F2EDE2;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #E63946;
+  --k-accent-2: #1D4ED8;
+  --k-radius: 12px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #676560;
+  --k-accent-3: #F4B400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #111111;
+  --k-field-bg: #faf9f5;
+  --k-line: #cecac1;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c5c1b833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E6394659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Poster Bold — poster-bold (HeySVGs UI theme)
+   Live demo: styles/poster-bold.html · Agent brief: docs/styles/poster-bold.md
+   Signature: Anton / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="poster-bold" data-btn="brutal" data-pattern="stripes" data-type="anton" on <body>. */
+[data-style="poster-bold"] {
+  --k-bg: #FFF7E6;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #FF3B30;
+  --k-accent-2: #111111;
+  --k-radius: 6px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6b6862;
+  --k-accent-3: #FFCC00;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #111111;
+  --k-field-bg: #fffcf6;
+  --k-line: #d9d2c4;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfc9bb33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF3B3059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* High Voltage — high-voltage (HeySVGs UI theme)
+   Live demo: styles/high-voltage.html · Agent brief: docs/styles/high-voltage.md
+   Signature: Archivo Black / Space Grotesk / JetBrains Mono · buttons: sticker · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="high-voltage" data-btn="sticker" data-pattern="grid" data-type="archivo-black" on <body>. */
+[data-style="high-voltage"] {
+  --k-bg: #0B0B0B;
+  --k-surface: #171717;
+  --k-ink: #FAFAFA;
+  --k-accent: #D7FF3F;
+  --k-accent-2: #FF4D8D;
+  --k-radius: 14px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a9a9a9;
+  --k-accent-3: #22D3EE;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #171717;
+  --k-card-fg: #FAFAFA;
+  --k-field-bg: #272727;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D7FF3F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Sticker Bomb — sticker-bomb (HeySVGs UI theme)
+   Live demo: styles/sticker-bomb.html · Agent brief: docs/styles/sticker-bomb.md
+   Signature: Bebas Neue / Manrope / Space Mono · buttons: solid · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="sticker-bomb" data-btn="solid" data-pattern="dots" data-type="bebas-neue" on <body>. */
+[data-style="sticker-bomb"] {
+  --k-bg: #FFFDF5;
+  --k-surface: #FFFFFF;
+  --k-ink: #161616;
+  --k-accent: #FF5C38;
+  --k-accent-2: #6C4DFF;
+  --k-radius: 18px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6f6e6b;
+  --k-accent-3: #38D6C4;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #161616;
+  --k-field-bg: #fffefc;
+  --k-line: #dad8d1;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d0cfc833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF5C3859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Grid Manifesto — grid-manifesto (HeySVGs UI theme)
+   Live demo: styles/grid-manifesto.html · Agent brief: docs/styles/grid-manifesto.md
+   Signature: Bricolage Grotesque / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="grid-manifesto" data-btn="brutal" data-pattern="stripes" data-type="bricolage-grotesque" on <body>. */
+[data-style="grid-manifesto"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F7F7F7;
+  --k-ink: #0A0A0A;
+  --k-accent: #FF3B00;
+  --k-accent-2: #0A0A0A;
+  --k-radius: 0px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #676767;
+  --k-accent-3: #0057FF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F7F7;
+  --k-card-fg: #0A0A0A;
+  --k-field-bg: #fafafa;
+  --k-line: #d8d8d8;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cecece33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF3B0059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Loud Lime — loud-lime (HeySVGs UI theme)
+   Live demo: styles/loud-lime.html · Agent brief: docs/styles/loud-lime.md
+   Signature: Anton / Manrope / JetBrains Mono · buttons: block · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="loud-lime" data-btn="block" data-pattern="confetti" data-type="anton" on <body>. */
+[data-style="loud-lime"] {
+  --k-bg: #F7FFE5;
+  --k-surface: #FFFFFF;
+  --k-ink: #16210A;
+  --k-accent: #84CC16;
+  --k-accent-2: #111827;
+  --k-radius: 16px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6c755d;
+  --k-accent-3: #F97316;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #16210A;
+  --k-field-bg: #fcfff6;
+  --k-line: #d3dbc2;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cad3b933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #84CC1659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Typo Giant — typo-giant (HeySVGs UI theme)
+   Live demo: styles/typo-giant.html · Agent brief: docs/styles/typo-giant.md
+   Signature: Anton / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="typo-giant" data-btn="brutal" data-pattern="stripes" data-type="anton" on <body>. */
+[data-style="typo-giant"] {
+  --k-bg: #111111;
+  --k-surface: #1A1A1A;
+  --k-ink: #FFFFFF;
+  --k-accent: #3B82F6;
+  --k-accent-2: #F43F5E;
+  --k-radius: 4px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #aeaeae;
+  --k-accent-3: #FACC15;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1A1A1A;
+  --k-card-fg: #FFFFFF;
+  --k-field-bg: #2a2a2a;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #3B82F659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Liquid Glass — liquid-glass (HeySVGs UI theme)
+   Live demo: styles/liquid-glass.html · Agent brief: docs/styles/liquid-glass.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: glass · pattern: aurora
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="liquid-glass" data-btn="glass" data-pattern="aurora" data-type="space-grotesk" on <body>. */
+[data-style="liquid-glass"] {
+  --k-bg: #E9E6F7;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B1533;
+  --k-accent: #8B5CF6;
+  --k-accent-2: #2DD4BF;
+  --k-radius: 26px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #69647d;
+  --k-accent-3: #F0ABFC;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B1533;
+  --k-field-bg: #f7f6fc;
+  --k-line: #c8c5d8;
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c0bcd033;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #8B5CF659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Chrome Y3K — chrome-y3k (HeySVGs UI theme)
+   Live demo: styles/chrome-y3k.html · Agent brief: docs/styles/chrome-y3k.md
+   Signature: Orbitron / Manrope / JetBrains Mono · buttons: glass · pattern: aurora
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="chrome-y3k" data-btn="glass" data-pattern="aurora" data-type="orbitron" on <body>. */
+[data-style="chrome-y3k"] {
+  --k-bg: #EDEDF5;
+  --k-surface: #FFFFFF;
+  --k-ink: #17172B;
+  --k-accent: #7C3AED;
+  --k-accent-2: #06B6D4;
+  --k-radius: 24px;
+  --k-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #686878;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #17172B;
+  --k-field-bg: #f9f9fc;
+  --k-line: #cbcbd5;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c2c2cd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7C3AED59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Neural Grid — neural-grid (HeySVGs UI theme)
+   Live demo: styles/neural-grid.html · Agent brief: docs/styles/neural-grid.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: pill · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="neural-grid" data-btn="pill" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="neural-grid"] {
+  --k-bg: #070B16;
+  --k-surface: #0F1729;
+  --k-ink: #EAF2FF;
+  --k-accent: #6C8CFF;
+  --k-accent-2: #2EE6FF;
+  --k-radius: 14px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9da3b0;
+  --k-accent-3: #FF6BD6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0F1729;
+  --k-card-fg: #EAF2FF;
+  --k-field-bg: #202738;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #6C8CFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Spatial UI — spatial-ui (HeySVGs UI theme)
+   Live demo: styles/spatial-ui.html · Agent brief: docs/styles/spatial-ui.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: glass · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="spatial-ui" data-btn="glass" data-pattern="grid" data-type="manrope" on <body>. */
+[data-style="spatial-ui"] {
+  --k-bg: #EFF3FA;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F1A2B;
+  --k-accent: #2563EB;
+  --k-accent-2: #7C3AED;
+  --k-radius: 28px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #646c7a;
+  --k-accent-3: #06B6D4;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F1A2B;
+  --k-field-bg: #f9fbfd;
+  --k-line: #cbd0d9;
+  --k-border-w: 1px;
+  --k-radius-sm: 22px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c2c8d133;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}
+
+/* Hyperlight — hyperlight (HeySVGs UI theme)
+   Live demo: styles/hyperlight.html · Agent brief: docs/styles/hyperlight.md
+   Signature: Archivo Black / Manrope / Space Mono · buttons: neon · pattern: glow
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="hyperlight" data-btn="neon" data-pattern="glow" data-type="archivo-black" on <body>. */
+[data-style="hyperlight"] {
+  --k-bg: #0A0A12;
+  --k-surface: #141422;
+  --k-ink: #F7F7FF;
+  --k-accent: #C6FF3D;
+  --k-accent-2: #7C5CFF;
+  --k-radius: 18px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a6a6ae;
+  --k-accent-3: #FF6BD6;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #141422;
+  --k-card-fg: #F7F7FF;
+  --k-field-bg: #242431;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #C6FF3D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

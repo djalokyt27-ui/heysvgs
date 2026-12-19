@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-dream-team-title hp-ill-dream-team-desc" data-hackpack="2.0.0" data-asset="illustrations/dream-team" data-svg="hp-ill-dream-team" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-dream-team-title">Dream team — Hackpack illustration</title>
+  <desc id="hp-ill-dream-team-desc">Three smiling teammates gather around a laptop table while chat bubbles with a heart and sparkles float above them. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="hp-ill-dream-team-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="hp-ill-dream-team-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#FFF2E6"/>
+      <g id="hp-ill-dream-team-scene" data-layer="scene" clip-path="url(#hp-ill-dream-team-frame)">
+        <g id="hp-ill-dream-team-background" data-layer="background">
+          <circle cx="270" cy="52" r="48" fill="var(--hp-accent-3, #D7FF3F)" opacity=".85"/>
+          <circle cx="270" cy="52" r="34" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2" stroke-dasharray="3 8" opacity=".35"/>
+          <circle cx="44" cy="44" r="7" fill="var(--hp-sky, #8FD3FF)"/>
+          <circle cx="282" cy="122" r="6" fill="var(--hp-pink, #FF9ECF)"/>
+          <path d="M34 120v12M28 126h12" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(58 130) rotate(10)"/>
+        </g>
+        <g id="hp-ill-dream-team-left-person" data-layer="left-person">
+          <path d="M26 196 C28 162 48 144 76 144 C96 144 112 156 118 178 L114 200 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M62 148 C70 158 80 158 90 148" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+          <circle cx="76" cy="106" r="22" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <circle cx="76" cy="78" r="10" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <path d="M54 106 C54 88 64 80 78 80 C92 80 99 90 98 106 C88 98 74 96 62 102 Z" fill="var(--hp-ink, #1A1724)"/>
+          <g id="hp-ill-dream-team-left-face" data-layer="left-face" fill="var(--hp-ink, #1A1724)">
+            <circle cx="69" cy="108" r="2.2"/><circle cx="84" cy="108" r="2.2"/>
+          </g>
+          <path d="M71 116c3 3.5 7 3.5 10 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="62" cy="115" r="3.5" fill="var(--hp-pink, #FF9ECF)" opacity=".75"/>
+          <circle cx="91" cy="115" r="3.5" fill="var(--hp-pink, #FF9ECF)" opacity=".75"/>
+        </g>
+        <g id="hp-ill-dream-team-right-person" data-layer="right-person">
+          <path d="M202 196 C204 164 224 146 248 146 C270 146 288 160 294 186 L292 200 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M236 150 C244 160 254 160 264 150" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round" opacity=".35"/>
+          <circle cx="247" cy="108" r="22" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M225 112 C222 86 238 78 254 82 C268 86 274 98 268 118 C264 106 256 100 244 100 C236 100 230 104 225 112 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <path d="M224 114 C220 128 222 140 230 146" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="6" stroke-linecap="round"/>
+          <g id="hp-ill-dream-team-right-face" data-layer="right-face" fill="var(--hp-ink, #1A1724)">
+            <circle cx="240" cy="110" r="2.2"/><circle cx="255" cy="110" r="2.2"/>
+          </g>
+          <path d="M242 118c3 3.5 7 3.5 10 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="234" cy="117" r="3.5" fill="var(--hp-pink, #FF9ECF)" opacity=".75"/>
+          <circle cx="262" cy="117" r="3.5" fill="var(--hp-pink, #FF9ECF)" opacity=".75"/>
+        </g>
+        <g id="hp-ill-dream-team-center-person" data-layer="center-person">
+          <path d="M108 198 C110 158 130 136 160 136 C190 136 210 158 212 198 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M142 138 L160 152 L178 138" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+          <circle cx="160" cy="94" r="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M134 96 C132 66 146 58 162 58 C180 58 192 72 186 100 C180 86 170 82 158 82 C148 82 140 86 134 96 Z" fill="var(--hp-ink, #1A1724)"/>
+          <g id="hp-ill-dream-team-center-glasses" data-layer="center-glasses" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4">
+            <circle cx="150" cy="96" r="7.5" fill="var(--hp-surface, #FFFDF7)"/><circle cx="170" cy="96" r="7.5" fill="var(--hp-surface, #FFFDF7)"/>
+            <path d="M157.5 96h5"/><path d="M134 94l8 1"/><path d="M186 94l-8 1"/>
+          </g>
+          <g id="hp-ill-dream-team-center-eyes" data-layer="center-eyes" fill="var(--hp-ink, #1A1724)">
+            <circle cx="150" cy="96" r="2.2"/><circle cx="170" cy="96" r="2.2"/>
+          </g>
+          <path d="M152 107c4 5 12 5 16 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="141" cy="106" r="4" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/>
+          <circle cx="179" cy="106" r="4" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/>
+        </g>
+        <g id="hp-ill-dream-team-table" data-layer="table">
+          <path d="M28 196 C28 182 86 174 160 174 C234 174 292 182 292 196 L292 214 L28 214 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M46 197 C92 188 228 188 274 197" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2" opacity=".25" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-dream-team-laptop" data-layer="laptop">
+          <path d="M126 194 L134 164 H186 L194 194 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M138 170 H182 L186 188 H134 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M144 177h22M144 182h14" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M116 196 H204" stroke="var(--hp-ink, #1A1724)" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-dream-team-coffee-cup" data-layer="coffee-cup" transform="rotate(5 238 184)">
+          <rect x="226" y="172" width="22" height="22" rx="5" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <path d="M248 178h4a6 6 0 0 1 0 12h-4" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <path d="M232 166c-2-3 2-4 0-7M240 166c-2-3 2-4 0-7" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-dream-team-sticky-note" data-layer="sticky-note" transform="rotate(-7 86 182)">
+          <rect x="66" y="162" width="44" height="38" rx="5" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <path d="M74 173h26M74 181h20M74 189h24" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-dream-team-heart-bubble" data-layer="heart-bubble">
+          <path d="M48 34h58a16 16 0 0 1 16 16v8a16 16 0 0 1-16 16H70L52 88l4-14h-8A16 16 0 0 1 32 58v-8a16 16 0 0 1 16-16Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <path d="M77 66S66 59.5 66 53a5.5 5.5 0 0 1 11-3.3A5.5 5.5 0 0 1 88 53c0 6.5-11 13-11 13Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+        </g>
+        <g id="hp-ill-dream-team-sparkle-bubble" data-layer="sparkle-bubble">
+          <path d="M222 28h50a16 16 0 0 1 16 16v12a16 16 0 0 1-16 16h-42l-18 14 5-14h-3a16 16 0 0 1-16-16V44a16 16 0 0 1 16-16Z" fill="var(--hp-ink, #1A1724)"/>
+          <path d="M0 -14 L3.64 -3.64 L14 0 L3.64 3.64 L0 14 L-3.64 3.64 L-14 0 L-3.64 -3.64 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(247 50) rotate(0)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(270 40) rotate(12)"/>
+          <circle cx="272" cy="58" r="3" fill="var(--hp-pink, #FF9ECF)"/>
+        </g>
+        <g id="hp-ill-dream-team-connecting-dots" data-layer="connecting-dots" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9">
+          <path d="M110 58 C124 70 124 84 114 108"/>
+          <path d="M212 62 C204 76 200 88 200 104"/>
+        </g>
+      </g>
+      <rect id="hp-ill-dream-team-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

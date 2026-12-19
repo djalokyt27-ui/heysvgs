@@ -1,0 +1,33 @@
+/* Matrix Code — matrix-code (HeySVGs UI theme)
+   Live demo: styles/matrix-code.html · Agent brief: docs/styles/matrix-code.md
+   Signature: Orbitron / Manrope / JetBrains Mono · buttons: brutal · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="matrix-code" data-btn="brutal" data-pattern="scan" data-type="orbitron" on <body>. */
+[data-style="matrix-code"] {
+  --k-bg: #030A05;
+  --k-surface: #06130A;
+  --k-ink: #D9FFE4;
+  --k-accent: #22C55E;
+  --k-accent-2: #86EFAC;
+  --k-radius: 6px;
+  --k-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #90ac98;
+  --k-accent-3: #FACC15;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #06130A;
+  --k-card-fg: #D9FFE4;
+  --k-field-bg: #17241b;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #22C55E59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="chonk-hamster-title chonk-hamster-desc" data-hackpack="2.0.0" data-asset="creatures/chonk-hamster">
+  <title id="chonk-hamster-title">Chonk hamster — Hackpack creature</title>
+  <desc id="chonk-hamster-desc">A plump golden hamster holding a seed, with full round cheeks, tiny ears, and a happy smile. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="chonk-hamster-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-yellow, #FFD84D)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="chonk-hamster-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="chonk-hamster-ears" data-layer="ears">
+        <circle cx="74" cy="84" r="20" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <circle cx="166" cy="84" r="20" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <circle cx="74" cy="84" r="9" fill="var(--hp-pink, #FF9ECF)"/>
+        <circle cx="166" cy="84" r="9" fill="var(--hp-pink, #FF9ECF)"/>
+      </g>
+      <g id="chonk-hamster-body" data-layer="body">
+        <path d="M120 78c42 0 72 28 72 68 0 38-28 62-72 62s-72-24-72-62c0-40 30-68 72-68Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="120" cy="170" rx="48" ry="38" fill="var(--hp-surface, #FFFDF7)" opacity=".85"/>
+        <ellipse cx="88" cy="204" rx="18" ry="10" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="152" cy="204" rx="18" ry="10" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="chonk-hamster-cheeks" data-layer="cheeks">
+        <circle cx="64" cy="160" r="22" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <circle cx="176" cy="160" r="22" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="64" cy="164" rx="12" ry="7" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="176" cy="164" rx="12" ry="7" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+      </g>
+      <g id="chonk-hamster-seed" data-layer="seed">
+        <ellipse cx="120" cy="186" rx="16" ry="12" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <path d="M112 184c4-4 12-4 16 0M120 176v20" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+      <g id="chonk-hamster-face" data-layer="face">
+        <g><ellipse cx="98" cy="128" rx="8" ry="8.96" fill="var(--hp-ink, #1A1724)"/><circle cx="100.72" cy="125.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="142" cy="128" rx="8" ry="8.96" fill="var(--hp-ink, #1A1724)"/><circle cx="144.72" cy="125.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="120" cy="146" rx="8" ry="6" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+        <path d="M120 152c0 7-7 9-12 6M120 152c0 7 7 9 12 6" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+      <g id="chonk-hamster-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(198 70) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(42 112) rotate(12)"/></g>
+</svg>

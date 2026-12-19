@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-waddle-penguin-title hp-creature-waddle-penguin-desc" data-hackpack="2.0.0" data-asset="creatures/waddle-penguin" data-svg="hp-creature-waddle-penguin" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-waddle-penguin-title">Waddle penguin — Hackpack creature</title>
+  <desc id="hp-creature-waddle-penguin-desc">A round dark penguin with a white belly, orange beak and feet, and blush on its cheeks. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-waddle-penguin-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-sky, #8FD3FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-waddle-penguin-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-waddle-penguin-flippers" data-layer="flippers">
+        <path d="M66 124c-24 12-28 44-12 56 12 8 24-6 26-28" fill="var(--hp-ink, #1A1724)"/>
+        <path d="M174 124c24 12 28 44 12 56-12 8-24-6-26-28" fill="var(--hp-ink, #1A1724)"/>
+      </g>
+      <g id="hp-creature-waddle-penguin-body" data-layer="body">
+        <path d="M120 64c40 0 64 32 64 78 0 38-26 60-64 60s-64-22-64-60c0-46 24-78 64-78Z" fill="var(--hp-ink, #1A1724)"/>
+        <ellipse cx="120" cy="156" rx="42" ry="46" fill="var(--hp-surface, #FFFDF7)"/>
+        <ellipse cx="98" cy="208" rx="20" ry="9" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="142" cy="208" rx="20" ry="9" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-waddle-penguin-face" data-layer="face">
+        <circle cx="97" cy="120" r="12" fill="var(--hp-surface, #FFFDF7)"/>
+        <circle cx="143" cy="120" r="12" fill="var(--hp-surface, #FFFDF7)"/>
+        <g><ellipse cx="99" cy="121" rx="6" ry="6.720000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="101.04" cy="118.84" r="1.92" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="141" cy="121" rx="6" ry="6.720000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="143.04" cy="118.84" r="1.92" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <path d="M120 132 106 143l14 9 14-9Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+        <ellipse cx="82" cy="142" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="158" cy="142" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+      </g>
+      <g id="hp-creature-waddle-penguin-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(198 62) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(44 96) rotate(12)"/><path d="M176 40h8M180 36v8M58 168h8M62 164v8" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

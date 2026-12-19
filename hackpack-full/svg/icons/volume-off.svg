@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="volume-off-title volume-off-desc" data-hackpack="2.0.0" data-asset="icons/volume-off">
+  <title id="volume-off-title">Volume off — Hackpack icon</title>
+  <desc id="volume-off-desc">A speaker with a cross for muted audio. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="volume-off-speaker" data-layer="speaker"><path d="M4 9.5h3L11 6v12l-4-3.5H4v-5Z"/></g><g id="volume-off-mute" data-layer="mute"><path d="m15 9.5 5 5M20 9.5l-5 5"/></g>
+</svg>

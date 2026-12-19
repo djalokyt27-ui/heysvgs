@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hackpack × HeySVGs v3.6 — 1,200 editable SVGs, 180 UI styles, 18 blocks, 19 fonts, Hackathon Kit &amp; 22 3D models</title>
+  <meta name="description" content="Hackpack × HeySVGs v3.6 Hackathon Kit: 1,200 editable SVGs, 160 complete UI styles (150 token-driven theme labs + 10 full-page Google Stitch designs), 18 theme-aware copy-paste page blocks with a starter landing, 22 ComfyUI 3D models, 19 OFL fonts, a hackathon playbook + templates, and browser generators for theme tokens, Tailwind, contrast checks, favicons, OG cards and device mockups — with a unified API and MCP server for AI agents.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hackpack × HeySVGs">
+  <meta property="og:title" content="Hackpack × HeySVGs v3.6 — Hackathon Kit, blocks, 180 UI styles &amp; 3D models">
+  <meta property="og:description" content="Everything for demo day: 1,200 editable SVGs, 180 UI styles, 18 copy-paste blocks, 22 textured 3D models, 19 fonts, Theme Studio + Tailwind export, favicon/OG/mockup generators and a hackathon playbook with templates.">
+  <meta property="og:url" content="https://ui.djalokyt27.workers.dev/">
+  <meta property="og:image" content="https://ui.djalokyt27.workers.dev/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hackpack × HeySVGs v3.6 — Hackathon Kit, blocks, 180 UI styles &amp; 3D models">
+  <meta name="twitter:description" content="1,200 editable SVGs, 180 UI styles, 18 theme-aware page blocks, 22 textured 3D models, 19 fonts, hackathon templates and browser tools. Live preview everything.">
+  <meta name="twitter:image" content="https://ui.djalokyt27.workers.dev/assets/og-image.png">
+  <meta name="theme-color" content="#F6F2E8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/pack-fonts.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#library">Skip to the library</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Hackpack home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#17141F"/>
+          <path d="M18.5 5 8 18.2h6.4L13 27l10.5-13.2h-6.4L18.5 5Z" fill="#D7FF3F"/>
+        </svg>
+        <span class="brand-name">hackpack<span class="brand-suffix">/svg</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#library">The pack</a>
+        <a href="#styles">UI styles</a>
+        <a href="#blocks">Blocks</a>
+        <a href="#models">3D models</a>
+        <a href="svgs.html">SVGs</a>
+      <a href="ui-components.html">UI Components</a>
+        <a href="fonts.html">Fonts</a>
+        <a href="#hackathon">Hackathon Kit</a>
+        <a href="#tools">Tools</a>
+        <a href="#agents">API + MCP</a>
+      </nav>
+      <button class="kbd-btn" id="open-palette" type="button" aria-haspopup="dialog" aria-controls="command-dialog" aria-label="Open command palette (Command or Control K)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.3 16.3 4.7 4.7"/></svg>
+        <span>Jump to…</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <a class="btn btn-dark btn-small header-cta" href="heysvgs-pack.zip" download>
+        <span class="header-cta-long">Download pack</span>
+        <span class="header-cta-short">Get .zip</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────────────────────────────────────────── Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> v3.6 Hackathon Kit — 18 blocks, 19 fonts, 180 UI styles &amp; 22 3D models</p>
+          <h1 id="hero-title">
+            Design like
+            <span class="hero-line">it’s <span class="hl">demo day.</span></span>
+          </h1>
+          <p class="hero-lede">
+            A hand-built library of characters, icons, buttons, illustrations, badges, backgrounds, animated device mockups, ComfyUI-generated 3D models and 160 complete UI styles — 150 token-driven theme labs plus 10 full-page Google Stitch designs — for hackathon sites, decks, and demos. Now with 18 theme-aware copy-paste page blocks, 19 fonts, a Hackathon playbook + templates, and browser tools for themes, Tailwind, contrast, favicons, OG cards and mockups.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="#library">
+              Browse the pack
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg>
+            </a>
+            <a class="btn btn-outline btn-large" href="heysvgs-pack.zip" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Download .zip
+            </a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>SVG files</dt><dd data-count="all">1,200</dd></div>
+            <div><dt>Characters &amp; mascots</dt><dd data-count="characters">86</dd></div>
+            <div><dt>3D models</dt><dd data-count="models">22</dd></div>
+            <div><dt>UI styles</dt><dd data-count="styles">180</dd></div>
+            <div><dt>Dependencies</dt><dd>0</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-art" aria-label="Preview of Hackpack illustrations, a badge and a 3D model">
+          <div class="hero-blob" aria-hidden="true"></div>
+          <div class="hero-stamp" aria-hidden="true">
+            <span>100%</span>
+            <span>vector</span>
+            <svg viewBox="0 0 24 24"><path d="M12 2.5 14.5 9l6.8.4-5.3 4.3 1.7 6.6L12 16.7l-5.7 3.6 1.7-6.6L2.7 9.4 9.5 9 12 2.5Z"/></svg>
+          </div>
+
+          <figure class="hero-card hero-card-launch">
+            <div class="hero-card-art" data-hero="hp-ill-launch-day"></div>
+            <figcaption>launch-day.svg</figcaption>
+          </figure>
+
+          <figure class="hero-card hero-card-ship">
+            <div class="hero-card-art" data-hero="hp-ill-ship-it"></div>
+            <figcaption>ship-it.svg</figcaption>
+          </figure>
+
+          <figure class="hero-card hero-card-3d">
+            <div class="hero-card-art"><canvas data-hero-model="model-rocket" aria-hidden="true"></canvas></div>
+            <figcaption>model-rocket.glb</figcaption>
+          </figure>
+
+          <div class="hero-badge" data-hero="hp-badge-hacker" aria-hidden="true"></div>
+
+          <div class="hero-palette" aria-hidden="true">
+            <div class="hero-palette-dots">
+              <span style="--c:#6C4DFF"></span><span style="--c:#FF7A45"></span><span style="--c:#D7FF3F"></span><span style="--c:#8FD3FF"></span><span style="--c:#FF9ECF"></span>
+            </div>
+            <div>
+              <strong>Retint in one line</strong>
+              <span>CSS variables inside</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>1,200 editable SVGs</span><i>✦</i><span>16 categories</span><i>✦</i><span>150 UI styles</span><i>✦</i><span>22 ComfyUI 3D models</span><i>✦</i><span>Cute creatures &amp; mascots</span><i>✦</i><span>Animated CSS + SMIL</span><i>✦</i><span>API + MCP for agents</span><i>✦</i><span>Copy · paste · ship</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>1,200 editable SVGs</span><i>✦</i><span>16 categories</span><i>✦</i><span>150 UI styles</span><i>✦</i><span>22 ComfyUI 3D models</span><i>✦</i><span>Cute creatures &amp; mascots</span><i>✦</i><span>Animated CSS + SMIL</span><i>✦</i><span>API + MCP for agents</span><i>✦</i><span>Copy · paste · ship</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ───────────────────────────────────────────── Library -->
+    <section class="library" id="library" aria-labelledby="library-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> The library</p>
+            <h2 id="library-title">Find it. Copy it. Ship it.</h2>
+            <p>Click any asset to inspect its layers, try a new colour theme, and take the SVG with you. Two collections live side by side: HeySVGs (CSS-animated, <code>--svg-*</code> tokens) and the original Hackpack set (named layers, SMIL, <code>--hp-*</code> tokens).</p>
+          </div>
+          <div class="search-wrap">
+            <label class="sr-only" for="search-input">Search assets</label>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.3 16.3 4.7 4.7"/></svg>
+            <input id="search-input" type="search" placeholder="Search 1,200 SVGs, 180 styles, 22 3D models…" autocomplete="off" spellcheck="false" aria-describedby="search-hint">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+          <span class="sr-only" id="search-hint">Press slash to jump to search. Results update as you type.</span>
+        </div>
+
+        <div class="search-global" id="search-global" hidden aria-live="polite"></div>
+
+        <div class="source-row">
+          <span class="source-label" id="source-label">Collection</span>
+          <div class="source-pills" id="source-pills" role="group" aria-labelledby="source-label">
+            <button class="source-pill is-active" type="button" data-source="all" aria-pressed="true">All assets <span class="pill-count">1,200</span></button>
+            <button class="source-pill" type="button" data-source="heysvgs" aria-pressed="false">HeySVGs <span class="pill-count">753</span></button>
+            <button class="source-pill" type="button" data-source="hackpack" aria-pressed="false">Hackpack <span class="pill-count">447</span></button>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter by category"></div>
+          <div class="icon-groups" id="icon-groups" role="group" aria-label="Filter icons by group" hidden></div>
+        </div>
+
+        <div class="results-row">
+          <p class="results-count" id="results-count" aria-live="polite">Showing 1,200 assets</p>
+          <p class="results-tip"><span class="tip-swatch" aria-hidden="true"></span> Every file previews live below</p>
+          <div class="sprite-actions" id="sprite-actions" hidden>
+            <button class="btn btn-outline btn-small" id="download-sprite" type="button">Icon sprite (.svg)</button>
+            <button class="btn btn-ghost btn-small" id="copy-sprite-usage" type="button">Copy &lt;use&gt; usage</button>
+          </div>
+        </div>
+
+        <div class="asset-grid" id="asset-grid"></div>
+
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button class="btn btn-outline" id="load-more" type="button">Show more assets</button>
+          <span class="load-more-info" id="load-more-info"></span>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-art" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#FFFDF7" stroke="#17141F" stroke-width="3"/><circle cx="53" cy="53" r="19" fill="#F3EFE6" stroke="#17141F" stroke-width="4"/><path d="m67 67 18 18" stroke="#17141F" stroke-width="7" stroke-linecap="round"/><path d="M46 54a8 8 0 0 1 8-8" fill="none" stroke="#6C4DFF" stroke-width="3" stroke-linecap="round"/><path d="M28 94c4-7 10-7 14 0M78 26c4-7 10-7 14 0" fill="none" stroke="#FF7A45" stroke-width="3.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>No assets match that search.</h3>
+          <p>Try a shorter word, or clear the filters and browse the whole pack.</p>
+          <button class="btn btn-primary" id="empty-reset" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── 3D models -->
+    <section class="models-showcase" id="models" aria-labelledby="models-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> 3D models · new</p>
+            <h2 id="models-title">22 3D models. Generated in ComfyUI.</h2>
+            <p>Every model below was generated locally in ComfyUI: Qwen-Image 2.1 draws a 2×2 turnaround sheet, then Pixal3D multi-view + TRELLIS.2 build the shape, unwrap UVs and bake a base-colour texture into a single glTF 2.0 binary (<code>.glb</code>). Folder, rocket, shopping cart, envelope, shield, lightbulb, bell, trophy, chat bubble, gift, coffee cup and cloud, plus ten new device, finance and symbol objects: smartphone, laptop, headphones, game controller, camera, smartwatch, credit card, padlock, globe and crown — drag to rotate in the inspector, download the <code>.glb</code>, or copy a three.js snippet.</p>
+          </div>
+          <div class="hero-actions" style="margin-bottom:6px">
+            <a class="btn btn-outline btn-small" href="models-3d.json" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
+              models-3d.json
+            </a>
+          </div>
+        </div>
+        <div class="model-cats" id="model-cats" role="group" aria-label="Filter 3D models by category"></div>
+        <div class="model-grid" id="model-grid"></div>
+        <p class="styles-foot" style="grid-column:1/-1"><span id="model-count">22 models</span> · Y-up · baked textures · <a href="docs/MCP.md">get_3d_model via MCP →</a> · <a href="models3d/model-folder.glb" download>Try model-folder.glb →</a></p>
+      </div>
+    </section>
+
+        <!-- ───────────────────────────────────────────── UI styles: 150 theme labs + 30 Stitch Studio full-page designs -->
+    <section class="styles-showcase" id="styles" aria-labelledby="styles-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> UI styles · <span data-text-count="styles">180</span> designs · 150 theme labs + 10 full-page Stitch Studio pages</p>
+            <h2 id="styles-title">180 UI styles. Each one a different design.</h2>
+            <p>Not recolours. Every style has its own <strong>layout design</strong> (14 design families × 3 structural variants), its own <strong>type pairing</strong> from 19 bundled fonts, its own <strong>button treatment</strong>, <strong>surface pattern</strong> and palette. The <strong>150 theme labs</strong> ship tokens, live components and copy-ready markup; at the top, <strong>10 full-page designs crafted in Google Stitch</strong> show complete landing pages. Filter both with the category pills — then hit <strong>Live preview</strong> on any card to open the real page in a popup.</p>
+          </div>
+        </div>
+        <div class="style-toolbar">
+          <div class="style-cats" id="style-cats" role="group" aria-label="Filter UI styles by category"></div>
+          <span class="style-visible-count" id="style-visible-count" aria-live="polite">180 styles</span>
+        </div>
+
+        <div class="studio-feature" id="studio" aria-labelledby="studio-feature-title">
+          <div class="studio-feature-head">
+            <div>
+              <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> Stitch Studio · <span id="studio-count">10</span> full-page designs</p>
+              <h3 id="studio-feature-title">Designed in Google Stitch. Wired into UI styles.</h3>
+              <p>Ten complete art directions — newsprint editorial, neon terminal, Parisian couture lookbook, candy land, aurora glass workspace, Oaxaca ceramics studio, Swiss poster, plaster-white architecture, pixel arcade and a misty forest retreat — each a self-contained responsive page with local fonts, compiled CSS and its own interactive details. They follow the category pills above and open in the same live preview popup.</p>
+            </div>
+            <div class="studio-badge" aria-hidden="true">
+              <span class="studio-badge-mark">S</span>
+              <span class="studio-badge-text"><b>Google Stitch</b><small>full pages · local fonts · live preview</small></span>
+            </div>
+          </div>
+          <div class="studio-grid" id="studio-grid"></div>
+        </div>
+
+        <div class="style-labs-head">
+          <div>
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> Theme labs · <span id="style-labs-count">150</span> token-driven pages</p>
+            <h3 id="labs-title">Pick a theme lab. Steal its tokens. Ship the whole look.</h3>
+          </div>
+          <p>Every lab is a live 8-component page with its own typography, button system, layout and surface — plus a <code>--k-*</code> token CSS file and an agent brief. <strong>Live preview</strong> opens the real page in a popup; <strong>Open page ↗</strong> opens it full-screen.</p>
+        </div>
+        <div class="style-grid" id="style-grid"></div>
+        <div class="style-more-wrap"><button class="btn btn-outline btn-small" id="style-more" type="button" hidden>Show more styles</button></div>
+        <p class="styles-foot" style="margin-top:20px"><a href="docs/UI-STYLES.md">Compare all <span id="styles-foot-count">150</span> theme labs →</a> · <a href="studio/studio.json">Stitch Studio catalog (10) →</a> · <a href="docs/AGENT-UI-GUIDE.md">Master UI guide for agents →</a> · <a href="themes/all-themes.css" target="_blank" rel="noopener">All theme tokens (CSS) →</a></p>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Blocks: copy-paste page sections in any UI style -->
+    <section class="blocks-showcase" id="blocks" aria-labelledby="blocks-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> Blocks &amp; starter templates · <span id="blocks-count">18</span> theme-aware sections</p>
+            <h2 id="blocks-title">Copy-paste blocks that adopt any UI style.</h2>
+            <p>Pick a block and a style — navbars, heroes, pricing, FAQ, auth, dashboard, chat, 404 and more render in that style’s tokens, typography, buttons and surface pattern. Copy HTML + CSS, copy JSX or download a ready <code>.html</code> file. Start with the <strong>Starter landing page</strong> block to get a full hackathon landing page.</p>
+          </div>
+        </div>
+        <div class="blocks-studio">
+          <aside class="blocks-side" aria-label="Block and style pickers">
+            <div class="blk-field"><label for="blocks-style-select">UI style</label><select id="blocks-style-select" class="tool-select"></select></div>
+            <div class="blocks-list" id="blocks-list" role="listbox" aria-label="Choose a block"></div>
+          </aside>
+          <div class="blocks-main">
+            <div class="blocks-toolbar">
+              <div class="blocks-meta"><span class="blocks-cat" id="blocks-cat">Hero</span><strong id="blocks-name">Hero with email signup</strong><span id="blocks-desc"></span></div>
+              <div class="blocks-controls">
+                <div class="seg" id="blocks-device" role="group" aria-label="Preview width">
+                  <button class="seg-btn is-active" type="button" data-device="desktop" aria-pressed="true">Desktop</button>
+                  <button class="seg-btn" type="button" data-device="mobile" aria-pressed="false">Mobile</button>
+                </div>
+                <button class="btn btn-outline btn-small" id="blocks-open" type="button">Open preview ↗</button>
+              </div>
+            </div>
+            <div class="blocks-stage" id="blocks-stage"><iframe id="blocks-frame" title="Live block preview in the selected UI style"></iframe></div>
+            <div class="blocks-actions">
+              <button class="btn btn-primary btn-small" id="blocks-copy-html" type="button">Copy HTML + CSS</button>
+              <button class="btn btn-lime btn-small" id="blocks-copy-jsx" type="button">Copy JSX</button>
+              <button class="btn btn-outline btn-small" id="blocks-download" type="button">Download .html</button>
+              <button class="btn btn-ghost btn-small" id="blocks-copy-tailwind" type="button">Copy Tailwind theme</button>
+              <span class="blocks-note" id="blocks-note">The preview is the real block wrapped in the selected style.</span>
+            </div>
+            <div class="toast toast-inline" id="blocks-toast" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Fonts & type pairings -->
+    <section class="fonts-showcase" id="fonts" aria-labelledby="fonts-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> Fonts &amp; type pairings · <span id="fonts-count">19</span> OFL families</p>
+            <h2 id="fonts-title">Typefaces that ship with the pack.</h2>
+            <p>All 19 families are bundled locally as woff2 — no network needed — and drive the UI styles. Copy a <code>font-family</code> stack for any family or load a curated pairing straight into Tools → Theme Studio.</p>
+          </div>
+        </div>
+        <div class="fontlib-cta">
+          <div>
+            <span class="fontlib-kicker">Full Font Library · new page</span>
+            <h3>Preview <span data-fontlib-count>3,643</span> free fonts on your own words.</h3>
+            <p>Type your text, pick a role (hero title, body, button, poster, full landing page) and preview every family using its real webfont from Google Fonts, Fontsource, Fontshare and Font Library — then copy CSS or an agent-ready prompt.</p>
+          </div>
+          <a class="btn btn-lime btn-large" href="fonts.html">Open the Font Library →</a>
+        </div>
+        <div class="pairings-grid" id="pairings-grid"></div>
+        <h3 class="subhead">All <span id="fonts-count-2">19</span> font families</h3>
+        <div class="fonts-grid" id="fonts-grid"></div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Hackathon Kit -->
+    <section class="hackathon-showcase" id="hackathon" aria-labelledby="hackathon-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> Hackathon Kit · playbooks &amp; copy-ready templates</p>
+            <h2 id="hackathon-title">From blank repo to submitted project.</h2>
+            <p>Copy-ready README, 60-second pitch, demo video storyboard, submission checklist, QA checklist, 24h/48h timeline and an <code>AGENTS.md</code> starter for AI coding agents — everything a hackathon team needs when the clock is running.</p>
+          </div>
+          <div class="hack-head-actions">
+            <a class="btn btn-dark btn-small" href="docs/HACKATHON-KIT.md" target="_blank" rel="noopener">Read the full playbook ↗</a>
+          </div>
+        </div>
+        <div class="hack-grid" id="hack-grid"></div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Tools: Theme Studio, palettes, favicon, OG, mockups -->
+    <section class="tools-showcase" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> Toolkit · make it yours</p>
+            <h2 id="tools-title">Theme Studio, contrast checker, favicon, OG cards &amp; mockups.</h2>
+            <p>Design tokens and launch assets right in the browser — no account, no dependencies, nothing uploaded. Every result is copyable or downloadable.</p>
+          </div>
+        </div>
+        <div class="tool-tabs" role="tablist" aria-label="Tools">
+          <button class="tool-tab is-active" type="button" role="tab" id="tool-tab-theme" aria-selected="true" aria-controls="tool-panel-theme" data-tool="theme">Theme Studio</button>
+          <button class="tool-tab" type="button" role="tab" id="tool-tab-palette" aria-selected="false" aria-controls="tool-panel-palette" data-tool="palette">Palette &amp; contrast</button>
+          <button class="tool-tab" type="button" role="tab" id="tool-tab-favicon" aria-selected="false" aria-controls="tool-panel-favicon" data-tool="favicon">Favicon</button>
+          <button class="tool-tab" type="button" role="tab" id="tool-tab-og" aria-selected="false" aria-controls="tool-panel-og" data-tool="og">OG card</button>
+          <button class="tool-tab" type="button" role="tab" id="tool-tab-mockup" aria-selected="false" aria-controls="tool-panel-mockup" data-tool="mockup">Device mockup</button>
+        </div>
+
+        <div class="tool-panel is-active" id="tool-panel-theme" role="tabpanel" aria-labelledby="tool-tab-theme">
+          <div class="ts-grid">
+            <div class="ts-controls">
+              <div class="ts-row"><label for="ts-preset">Start from a style</label><select id="ts-preset" class="tool-select"></select></div>
+              <div class="ts-row ts-row-between"><span class="tool-label">Mode</span><div class="seg" id="ts-mode" role="group" aria-label="Light or dark mode"><button class="seg-btn is-active" type="button" data-mode="light" aria-pressed="true">Light</button><button class="seg-btn" type="button" data-mode="dark" aria-pressed="false">Dark</button></div></div>
+              <div class="ts-colors">
+                <label>Background <input type="color" id="ts-bg" value="#F6F2E8"></label>
+                <label>Surface <input type="color" id="ts-surface" value="#FFFDF7"></label>
+                <label>Ink <input type="color" id="ts-ink" value="#17141F"></label>
+                <label>Accent <input type="color" id="ts-accent" value="#6C4DFF"></label>
+                <label>Accent 2 <input type="color" id="ts-accent2" value="#FF7A45"></label>
+                <label class="ts-radius">Radius <input type="range" id="ts-radius" min="0" max="32" step="1" value="16"><output id="ts-radius-out">16px</output></label>
+              </div>
+              <div class="ts-selects">
+                <label>Display font<select id="ts-font-display" class="tool-select"></select></label>
+                <label>Body font<select id="ts-font-body" class="tool-select"></select></label>
+                <label>Mono font<select id="ts-font-mono" class="tool-select"></select></label>
+                <label>Buttons<select id="ts-btn" class="tool-select"></select></label>
+                <label>Surface pattern<select id="ts-pattern" class="tool-select"></select></label>
+              </div>
+              <div class="ts-actions">
+                <button class="btn btn-primary btn-small" id="ts-copy-css" type="button">Copy CSS</button>
+                <button class="btn btn-lime btn-small" id="ts-copy-tailwind" type="button">Copy Tailwind @theme</button>
+                <button class="btn btn-outline btn-small" id="ts-copy-tailwind3" type="button">Copy Tailwind v3</button>
+                <button class="btn btn-outline btn-small" id="ts-copy-json" type="button">Copy JSON</button>
+                <button class="btn btn-ghost btn-small" id="ts-download" type="button">Download starter .html</button>
+              </div>
+              <div class="toast toast-inline" id="ts-toast" role="status" aria-live="polite"></div>
+            </div>
+            <div class="ts-preview">
+              <div class="ts-preview-head"><span>Live preview · hero + features</span><span class="ts-preview-meta" id="ts-summary">Neo-brutalist · light</span></div>
+              <div class="ts-frame-wrap"><iframe id="ts-frame" title="Theme Studio live preview"></iframe></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-panel" id="tool-panel-palette" role="tabpanel" aria-labelledby="tool-tab-palette" hidden>
+          <div class="tool-grid-2">
+            <div class="ts-controls">
+              <label for="palette-select">Palette</label>
+              <select id="palette-select" class="tool-select"></select>
+              <div class="palette-preview" id="palette-preview"></div>
+              <div class="ts-actions">
+                <button class="btn btn-primary btn-small" id="palette-copy-css" type="button">Copy CSS variables</button>
+                <button class="btn btn-outline btn-small" id="palette-copy-json" type="button">Copy JSON</button>
+              </div>
+              <div class="toast toast-inline" id="palette-toast" role="status" aria-live="polite"></div>
+            </div>
+            <div class="contrast-card" id="contrast-card" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="tool-panel" id="tool-panel-favicon" role="tabpanel" aria-labelledby="tool-tab-favicon" hidden>
+          <div class="tool-grid-2">
+            <div class="ts-controls">
+              <label>Text or emoji<input id="fav-text" class="tool-input" type="text" value="H" maxlength="2" autocomplete="off"></label>
+              <div class="ts-row ts-row-between"><span class="tool-label">Shape</span><select id="fav-shape" class="tool-select tool-select-inline"><option value="rounded">Rounded square</option><option value="circle">Circle</option><option value="square">Square</option></select></div>
+              <div class="ts-colors"><label>Background <input type="color" id="fav-bg" value="#17141F"></label><label>Foreground <input type="color" id="fav-fg" value="#D7FF3F"></label></div>
+              <div class="ts-actions"><button class="btn btn-outline btn-small" id="fav-copy-link" type="button">Copy &lt;link&gt; tag</button></div>
+              <p class="tool-hint">Exports a crisp PNG (64, 180, 512) and an SVG. Use 180px as your apple-touch-icon.</p>
+              <div class="toast toast-inline" id="fav-toast" role="status" aria-live="polite"></div>
+            </div>
+            <div class="fav-preview">
+              <canvas id="fav-canvas" width="512" height="512" aria-label="Favicon preview"></canvas>
+              <div class="fav-downloads">
+                <button class="btn btn-primary btn-small" type="button" data-fav-dl="64">PNG 64</button>
+                <button class="btn btn-outline btn-small" type="button" data-fav-dl="180">PNG 180</button>
+                <button class="btn btn-outline btn-small" type="button" data-fav-dl="512">PNG 512</button>
+                <button class="btn btn-lime btn-small" type="button" id="fav-download-svg">SVG</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-panel" id="tool-panel-og" role="tabpanel" aria-labelledby="tool-tab-og" hidden>
+          <div class="tool-grid-2">
+            <div class="ts-controls">
+              <label>Title<input id="og-title" class="tool-input" type="text" value="Design like it’s demo day." maxlength="70" autocomplete="off"></label>
+              <label>Subtitle<input id="og-sub" class="tool-input" type="text" value="1,200 editable SVGs, 180 UI styles &amp; 22 3D models." maxlength="110" autocomplete="off"></label>
+              <label>Badge<input id="og-badge" class="tool-input" type="text" value="HACKATHON KIT" maxlength="28" autocomplete="off"></label>
+              <div class="ts-colors ts-colors-3"><label>Background <input type="color" id="og-bg" value="#F6F2E8"></label><label>Ink <input type="color" id="og-ink" value="#17141F"></label><label>Accent <input type="color" id="og-accent" value="#D7FF3F"></label></div>
+              <div class="ts-actions"><button class="btn btn-primary btn-small" id="og-download" type="button">Download PNG (1200×630)</button><button class="btn btn-outline btn-small" id="og-copy-meta" type="button">Copy meta tags</button></div>
+              <div class="toast toast-inline" id="og-toast" role="status" aria-live="polite"></div>
+            </div>
+            <div class="og-preview"><canvas id="og-canvas" width="1200" height="630" aria-label="Social card preview"></canvas></div>
+          </div>
+        </div>
+
+        <div class="tool-panel" id="tool-panel-mockup" role="tabpanel" aria-labelledby="tool-tab-mockup" hidden>
+          <div class="tool-grid-2">
+            <div class="ts-controls">
+              <label>Screenshot (PNG / JPG)<input type="file" id="mup-file" class="tool-input" accept="image/*"></label>
+              <div class="ts-row ts-row-between"><span class="tool-label">Device</span><select id="mup-device" class="tool-select tool-select-inline"><option value="browser">Browser window</option><option value="phone">Phone</option><option value="laptop">Laptop</option><option value="tablet">Tablet</option></select></div>
+              <label>Background <input type="color" id="mup-bg" value="#F6F2E8"></label>
+              <label>URL / title (browser)<input id="mup-url" class="tool-input" type="text" value="northstar.app" maxlength="42" autocomplete="off"></label>
+              <p class="tool-hint">Your image stays in the browser — it is drawn locally onto a canvas and never uploaded.</p>
+              <div class="ts-actions"><button class="btn btn-primary btn-small" id="mup-download" type="button">Download PNG</button></div>
+              <div class="toast toast-inline" id="mup-toast" role="status" aria-live="polite"></div>
+            </div>
+            <div class="mup-preview"><canvas id="mup-canvas" width="1200" height="800" aria-label="Device mockup preview"></canvas></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ───────────────────────────────────────────── Agents: API + MCP + CLI -->
+    <section class="agents-showcase" id="agents" aria-labelledby="agents-title">
+      <div class="container">
+        <div class="edit-head">
+          <div>
+            <p class="kicker kicker-light"><span class="kicker-bar" aria-hidden="true"></span> For AI agents</p>
+            <h2 id="agents-title">One API. One MCP. Every asset.</h2>
+          </div>
+          <div class="edit-head-side">
+            <p>Everything in the pack is also exposed as a unified JSON catalog and a Model Context Protocol server, so an agent can search, fetch, recolour and use any SVG, UI style or 3D model without opening a single file.</p>
+            <div class="edit-head-actions">
+              <a class="btn btn-lime" href="api.json" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4l-3 16"/></svg>
+                Open API catalog
+              </a>
+              <a class="btn btn-ghost-light" href="docs/MCP.md" target="_blank" rel="noopener">Read the MCP guide ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="edit-cards">
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">01</span>
+              <span class="edit-tag">Unified API</span>
+            </div>
+            <h3>Every asset in one JSON catalog</h3>
+            <p><code>GET /api</code> returns resource groups, counts, 1,200 SVGs with source, 150 UI styles in 12 categories, 30 Stitch Studio designs, 18 hackathon blocks, 22 ComfyUI 3D models, 19 fonts, 16 guides (Hackathon Kit) and palettes — CORS enabled. Lighter per-type indexes ship alongside it.</p>
+            <pre class="mini-code" id="api-snippet" aria-label="API endpoints"><span class="c-sel">GET</span> /api             <span class="c-var"># unified catalog</span>
+<span class="c-sel">GET</span> /svg/index.json  <span class="c-var"># SVG manifest</span>
+<span class="c-sel">GET</span> /ui-themes.json  <span class="c-var"># 150 UI styles</span>
+<span class="c-sel">GET</span> /models-3d.json  <span class="c-var"># 22 textured GLB models</span>
+<span class="c-sel">GET</span> /openapi.json    <span class="c-var"># OpenAPI 3.1</span></pre>
+            <div class="agent-actions">
+              <button class="btn btn-lime btn-small" type="button" data-copy-text="GET /api               (unified catalog, CORS enabled)&#10;GET /svg/index.json    (SVG manifest)&#10;GET /ui-themes.json    (UI styles)&#10;GET /models-3d.json    (3D models)&#10;GET /openapi.json      (OpenAPI 3.1)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+                <span>Copy endpoints</span>
+              </button>
+              <button class="btn btn-ghost-light btn-small" type="button" data-copy-url="/api.json">
+                <span>Copy API URL</span>
+              </button>
+            </div>
+            <div class="agent-links"><a href="api.json" target="_blank" rel="noopener">api.json</a><a href="openapi.json" target="_blank" rel="noopener">openapi.json</a><a href="ui-themes.json" target="_blank" rel="noopener">ui-themes.json</a><a href="llms.txt" target="_blank" rel="noopener">llms.txt</a></div>
+          </article>
+
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">02</span>
+              <span class="edit-tag">MCP server</span>
+            </div>
+            <h3>Hand the pack to any AI agent</h3>
+            <p>Point an MCP client at the remote HTTP endpoint or run the zero-dependency local server. Eight tools cover search, fetch, customise, UI styles, 3D models, palettes and guides.</p>
+            <pre class="mini-code" id="mcp-snippet" aria-label="MCP client configuration">{
+  <span class="c-var">"mcpServers"</span>: {
+    <span class="c-var">"heysvgs"</span>: {
+      <span class="c-var">"type"</span>: <span class="c-val">"http"</span>,
+      <span class="c-var">"url"</span>: <span class="c-val">"<span data-mcp-url>https://your-site/mcp</span>"</span>
+    }
+  }
+}</pre>
+            <div class="agent-tools" aria-label="MCP tools">
+              <span class="agent-tool">list_resources</span><span class="agent-tool">search_assets</span><span class="agent-tool">get_svg</span><span class="agent-tool">customize_svg</span><span class="agent-tool">get_ui_theme</span><span class="agent-tool">get_3d_model</span><span class="agent-tool">list_palettes</span><span class="agent-tool">get_guide</span>
+            </div>
+            <div class="agent-actions">
+              <button class="btn btn-lime btn-small" type="button" id="copy-mcp-config">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+                <span>Copy MCP config</span>
+              </button>
+              <button class="btn btn-ghost-light btn-small" type="button" data-copy-url="/mcp"><span>Copy MCP URL</span></button>
+              <button class="btn btn-ghost-light btn-small" type="button" id="copy-master-prompt"><span>Copy master install prompt</span></button>
+            </div>
+            <div class="agent-links"><a href="docs/INSTALL-MCP.md" target="_blank" rel="noopener">Master install prompt</a><a href="docs/MCP.md" target="_blank" rel="noopener">MCP guide</a><a href="mcp.example.json" target="_blank" rel="noopener">mcp.example.json</a></div>
+          </article>
+
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">03</span>
+              <span class="edit-tag">CLI &amp; downloads</span>
+            </div>
+            <h3>Your terminal, sorted</h3>
+            <p>One zero-dependency CLI searches everything and exports ready-to-paste files: recoloured SVGs via <code>--tokens</code> or a palette, full UI style briefs, and <code>.glb</code> 3D models.</p>
+            <pre class="mini-code" id="cli-snippet" aria-label="CLI examples"><span class="c-sel">node</span> tools/cli.mjs search rocket --type all
+<span class="c-sel">node</span> tools/cli.mjs get char-astro-coral \
+  <span class="c-var">--tokens</span> primary=<span class="c-val">#0EA5E9</span> <span class="c-var">--out</span> hero.svg
+<span class="c-sel">node</span> tools/cli.mjs theme neobrutalist
+<span class="c-sel">node</span> tools/cli.mjs model model-folder <span class="c-var">--out</span> folder.glb
+<span class="c-sel">node</span> tools/cli.mjs mcp <span class="c-var">--selftest</span></pre>
+            <div class="agent-actions">
+              <button class="btn btn-lime btn-small" type="button" data-copy-text="node tools/cli.mjs list&#10;node tools/cli.mjs search rocket --type all --limit 8&#10;node tools/cli.mjs get char-astro-coral --tokens primary=#0EA5E9,accent=#F472B6 --speed 0.8 --out hero.svg&#10;node tools/cli.mjs get hp-ill-launch-day --palette ocean --out launch.svg&#10;node tools/cli.mjs theme neobrutalist&#10;node tools/cli.mjs model model-folder --out folder.glb&#10;node tools/cli.mjs mcp --selftest">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+                <span>Copy CLI examples</span>
+              </button>
+              <a class="btn btn-ghost-light btn-small" href="heysvgs-pack.zip" download>Download .zip</a>
+            </div>
+            <div class="agent-links"><a href="AGENTS.md" target="_blank" rel="noopener">AGENTS.md</a><a href="docs/MCP.md" target="_blank" rel="noopener">docs/MCP.md</a><a href="README.md" target="_blank" rel="noopener">README.md</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Edit guide -->
+    <section class="edit-guide" id="edit" aria-labelledby="edit-title">
+      <div class="container">
+        <div class="edit-head">
+          <div>
+            <p class="kicker kicker-light"><span class="kicker-bar" aria-hidden="true"></span> Built to be changed</p>
+            <h2 id="edit-title">Make it yours in seconds.</h2>
+          </div>
+          <div class="edit-head-side">
+            <p>No lock files, no plugins, no mystery. These are ordinary SVG and GLB files with clean structure. Open one in a design tool, style it from code, or hand it to an agent — <strong>Copy SVG agent prompt</strong> includes the complete real SVG source and current colours, and every asset’s inspect dialog has its own <strong>Agent prompt</strong> button.</p>
+            <div class="edit-head-actions">
+              <button class="btn btn-lime" id="copy-agent-prompt" type="button" title="Copies a complete prompt including the full SVG source for an asset (the open asset, or the Launch day illustration when no asset is open)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+                Copy SVG agent prompt
+              </button>
+              <a class="btn btn-ghost-light" href="heysvgs-pack.zip" download>Download all 1,200 →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="edit-cards">
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">01</span>
+              <span class="edit-tag">Design tools</span>
+            </div>
+            <h3>Open it in Figma or Illustrator</h3>
+            <p>Every file is plain vector. Drop it on a canvas and the groups are already named, the text is still text, and the shapes stay separate.</p>
+            <div class="layer-demo" aria-hidden="true">
+              <div class="layer-row"><span class="layer-eye"></span><span class="layer-caret">▾</span><span class="layer-icon">◇</span> launch-day</div>
+              <div class="layer-row is-child"><span class="layer-eye"></span><span class="layer-icon layer-icon-violet">◆</span> rocket</div>
+              <div class="layer-row is-child"><span class="layer-eye"></span><span class="layer-icon layer-icon-orange">◆</span> smoke</div>
+              <div class="layer-row is-child"><span class="layer-eye"></span><span class="layer-icon layer-icon-lime">◆</span> frame-outline</div>
+            </div>
+            <p class="edit-note">No embedded bitmaps. No traced outlines. No flattening.</p>
+          </article>
+
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">02</span>
+              <span class="edit-tag">Code</span>
+            </div>
+            <h3>Retint with CSS variables</h3>
+            <p>Hackpack files read <code>--hp-*</code> custom properties with safe fallbacks; HeySVGs files use <code>--svg-*</code> tokens. Icons follow <code>currentColor</code>.</p>
+            <pre class="mini-code" aria-label="CSS variables example"><span class="c-sel">.feature-card</span> {
+  <span class="c-var">--hp-accent</span>: <span class="c-val">#6C4DFF</span>;
+  <span class="c-var">--hp-accent-2</span>: <span class="c-val">#FF7A45</span>;
+  <span class="c-var">--svg-primary</span>: <span class="c-val">#0EA5E9</span>;
+  <span class="c-var">--svg-speed</span>: <span class="c-val">.8</span>;
+}</pre>
+            <p class="edit-note">Inline the SVG, then set the variables on any parent element.</p>
+          </article>
+
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">03</span>
+              <span class="edit-tag">AI agents</span>
+            </div>
+            <h3>Hand it to an AI agent</h3>
+            <p>Each file carries a <code>&lt;title&gt;</code>, a <code>&lt;desc&gt;</code>, unique ids, and (for Hackpack) <code>data-layer</code> names. Agents can find the right asset via MCP and change only the part you mean.</p>
+            <div class="agent-chips" aria-hidden="true">
+              <span>&lt;title&gt;Launch day&lt;/title&gt;</span>
+              <span>id="hp-ill-launch-day-rocket"</span>
+              <span>data-layer="fins"</span>
+              <span>viewBox="0 0 320 220"</span>
+              <span>model-folder.glb</span>
+            </div>
+            <p class="edit-note">Use the prompt button above for a ready-made editing brief.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <!-- ───────────────────────────────────────────── Command palette (⌘K) -->
+  <dialog class="command-dialog" id="command-dialog" aria-labelledby="command-label">
+    <div class="cmd-shell">
+      <div class="cmd-head">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.3 16.3 4.7 4.7"/></svg>
+        <label class="sr-only" id="command-label" for="command-input">Search styles, blocks, assets, tools and sections</label>
+        <input id="command-input" class="cmd-input" type="search" placeholder="Jump to a style, block, asset, font, tool or section…" autocomplete="off" spellcheck="false">
+        <kbd>Esc</kbd>
+      </div>
+      <div class="cmd-results" id="command-results" role="listbox" aria-label="Commands"></div>
+    </div>
+  </dialog>
+
+  <dialog class="export-dialog" id="export-dialog" aria-labelledby="export-title">
+    <div class="sd-shell">
+      <header class="sd-head">
+        <div class="sd-head-text">
+          <span class="sd-cat" id="export-cat">Block export</span>
+          <h3 id="export-title">Copy HTML + CSS</h3>
+          <p id="export-sub">Standalone preview of the exported code.</p>
+        </div>
+        <button class="sd-close" id="export-close" type="button" aria-label="Close export preview">×</button>
+      </header>
+      <div class="export-body">
+        <iframe id="export-frame" title="Exported block preview"></iframe>
+      </div>
+    </div>
+  </dialog>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Hackpack home">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" rx="9" fill="#17141F"/>
+              <path d="M18.5 5 8 18.2h6.4L13 27l10.5-13.2h-6.4L18.5 5Z" fill="#D7FF3F"/>
+            </svg>
+            <span class="brand-name">hackpack<span class="brand-suffix">/svg</span></span>
+          </a>
+          <p>Built for the 36-hour sprint. Original Hackpack pack plus 753 HeySVGs assets, 150 UI styles and 22 ComfyUI-generated 3D models. Free to use in personal and commercial projects.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <div>
+            <span class="footer-label">Explore</span>
+            <a href="#library">The pack</a>
+            <a href="#models">3D models</a>
+            <a href="#styles">UI styles</a>
+            <a href="#blocks">Blocks</a>
+            <a href="svgs.html">SVGs</a>
+        <a href="fonts.html">Fonts</a>
+            <a href="#hackathon">Hackathon Kit</a>
+            <a href="#tools">Toolkit</a>
+            <a href="#agents">API + MCP</a>
+            <a href="#edit">Edit guide</a>
+            <a href="#top">Back to top ↑</a>
+          </div>
+          <div>
+            <span class="footer-label">For agents</span>
+            <a href="api.json" target="_blank" rel="noopener">API catalog (api.json)</a>
+            <a href="docs/MCP.md" target="_blank" rel="noopener">MCP guide</a>
+            <a href="openapi.json" target="_blank" rel="noopener">OpenAPI spec</a>
+            <a href="llms.txt" target="_blank" rel="noopener">llms.txt</a>
+            <a href="AGENTS.md" target="_blank" rel="noopener">AGENTS.md</a>
+          </div>
+          <div>
+            <span class="footer-label">Take it</span>
+            <a href="heysvgs-pack.zip" download>Download pack (.zip)</a>
+            <a href="svg/index.json" target="_blank" rel="noopener">Manifest (JSON)</a>
+            <a href="docs/README.md" target="_blank" rel="noopener">Docs index</a>
+            <a href="docs/styles/neobrutalist.md" target="_blank" rel="noopener">Sample agent brief</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Hackpack × HeySVGs. Made with vectors, not luck.</span>
+        <span class="footer-mono">v3.6 · 1,200 SVGs · 180 UI styles · 18 blocks · 19 bundled + 3,643 web fonts · 22 3D models · 12 MCP tools · 0 dependencies</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───────────────────────────────────────────── Asset dialog -->
+  <dialog class="asset-modal" id="asset-dialog" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close asset details">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-left">
+        <div class="modal-stage" id="modal-stage" data-stage="cream">
+          <div class="modal-art" id="modal-art"></div>
+        </div>
+        <div class="modal-controls" id="modal-controls">
+          <div class="control-row" id="theme-row">
+            <span class="control-label">Colour theme</span>
+            <div class="theme-list" id="theme-list" role="group" aria-label="Preview colour theme"></div>
+          </div>
+          <div class="control-row token-row" id="token-row" hidden>
+            <span class="control-label">Tokens</span>
+            <div class="token-inputs" id="token-inputs"></div>
+          </div>
+          <div class="control-row" id="speed-row" hidden>
+            <span class="control-label">Speed</span>
+            <span class="speed-wrap">
+              <input class="speed-range" id="speed-range" type="range" min="0.25" max="2.5" step="0.05" value="1" aria-label="Animation speed multiplier">
+              <span class="speed-val" id="speed-val">1.00×</span>
+            </span>
+          </div>
+          <div class="control-row">
+            <span class="control-label">Stage</span>
+            <div class="stage-list" id="stage-list" role="group" aria-label="Preview background">
+              <button class="stage-btn is-active" type="button" data-stage="cream" aria-pressed="true"><span class="stage-dot stage-dot-cream"></span>Cream</button>
+              <button class="stage-btn" type="button" data-stage="dark" aria-pressed="false"><span class="stage-dot stage-dot-dark"></span>Dark</button>
+              <button class="stage-btn" type="button" data-stage="grid" aria-pressed="false"><span class="stage-dot stage-dot-grid"></span>Grid</button>
+            </div>
+          </div>
+          <p class="control-hint" id="control-extra" hidden></p>
+          <p class="control-note" id="theme-note">Showing the original palette. Pick a theme to retint the preview, copied SVG, and download.</p>
+        </div>
+      </div>
+
+      <div class="modal-right">
+        <p class="modal-eyebrow"><span class="cat-dot" id="modal-dot"></span><span id="modal-cat">Illustration</span><span class="modal-sep">/</span><span id="modal-dims">320 × 220</span></p>
+        <h2 id="modal-title">Launch day</h2>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="tag-row" id="modal-tags"></div>
+
+        <div class="layers-block" id="layers-block">
+          <div class="layers-head"><span id="layers-label">Editable layers</span><span class="layers-count" id="modal-layer-count"></span></div>
+          <div class="layer-list" id="modal-layers"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="modal-copy" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+            <span id="modal-copy-label">Copy SVG</span>
+          </button>
+          <button class="btn btn-outline" id="modal-download" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            <span id="modal-download-label">Download .svg</span>
+          </button>
+          <button class="btn btn-ghost" id="modal-copy-prompt" type="button" title="Copy a complete, self-contained prompt with this asset's actual SVG and current colours for an AI agent">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
+            <span>Agent prompt</span>
+          </button>
+          <a class="btn btn-ghost" id="modal-raw" href="#" target="_blank" rel="noopener">Open file ↗</a>
+        </div>
+        <div class="export-row" role="group" aria-label="Copy asset in another format">
+          <span class="export-label">Copy as</span>
+          <button class="chip-btn" type="button" data-copy-format="jsx">JSX</button>
+          <button class="chip-btn" type="button" data-copy-format="vue">Vue</button>
+          <button class="chip-btn" type="button" data-copy-format="datauri">Data URI</button>
+          <button class="chip-btn" type="button" data-copy-format="mask">CSS mask</button>
+          <button class="chip-btn" type="button" data-copy-format="img">&lt;img&gt;</button>
+          <button class="chip-btn" type="button" data-copy-format="optimized">Minified SVG</button>
+          <button class="chip-btn" type="button" data-export-png="1">PNG ↓</button>
+        </div>
+
+        <div class="code-block">
+          <div class="code-head">
+            <span class="code-file" id="code-file">svg/hp-illustrations/hp-ill-launch-day.svg</span>
+            <span class="code-status" id="code-status">Original</span>
+          </div>
+          <pre tabindex="0" aria-label="Source code"><code id="modal-code"></code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="toast toast-modal" id="modal-toast" role="status" aria-live="polite"></div>
+  </dialog>
+
+  <dialog class="style-dialog" id="style-dialog" aria-labelledby="sd-title">
+    <div class="sd-shell">
+      <header class="sd-head">
+        <div class="sd-head-text">
+          <span class="sd-cat" id="sd-cat">OS &amp; Device</span>
+          <h3 id="sd-title">iOS Glass</h3>
+          <p id="sd-tagline">Frosted panels, SF blue and rounded rhythm.</p>
+        </div>
+        <button class="sd-close" id="sd-close" type="button" aria-label="Close style preview">×</button>
+      </header>
+      <div class="sd-body">
+        <div class="sd-frame-wrap">
+          <div class="sd-frame-bar"><span class="sd-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sd-url" id="sd-url">styles/ios-glass.html</span><a class="sd-open-top" id="sd-open-top" href="#" target="_blank" rel="noopener">Open full page ↗</a></div>
+          <div class="sd-frame-stage"><iframe id="sd-frame" title="Live UI style preview" loading="lazy"></iframe></div>
+        </div>
+        <aside class="sd-side">
+          <div class="sd-block">
+            <span class="sd-label">Live preview</span>
+            <p class="sd-note" id="sd-note">The frame above is the real style page — scroll it, then open the full demo or grab the tokens.</p>
+          </div>
+          <div class="sd-block">
+            <span class="sd-label">Palette</span>
+            <div class="sd-swatches" id="sd-swatches"></div>
+          </div>
+          <div class="sd-block">
+            <span class="sd-label">Theme tokens</span>
+            <pre class="sd-tokens" id="sd-tokens" tabindex="0"></pre>
+          </div>
+          <div class="sd-actions">
+            <button class="btn btn-lime btn-small" id="sd-copy-css" type="button"><span>Copy theme CSS</span></button>
+            <button class="btn btn-outline btn-small" id="sd-copy-tailwind" type="button">Copy Tailwind @theme</button>
+            <a class="btn btn-primary btn-small" id="sd-open" href="#" target="_blank" rel="noopener">Open live demo ↗</a>
+            <a class="btn btn-ghost btn-small" id="sd-brief" href="#" target="_blank" rel="noopener">Agent brief</a>
+            <button class="btn btn-outline btn-small" id="sd-agent" type="button">Copy agent prompt</button>
+          </div>
+          <div class="toast toast-modal" id="sd-toast" role="status" aria-live="polite"></div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="studio-dialog" id="studio-dialog" aria-labelledby="std-title">
+    <div class="sd-shell">
+      <header class="sd-head">
+        <div class="sd-head-text">
+          <span class="sd-cat" id="std-cat">Stitch Studio</span>
+          <h3 id="std-title">Broadsheet</h3>
+          <p id="std-tagline">A full-page design crafted in Google Stitch.</p>
+        </div>
+        <button class="sd-close" id="std-close" type="button" aria-label="Close design preview">×</button>
+      </header>
+      <div class="std-body">
+        <div class="sd-frame-wrap">
+          <div class="sd-frame-bar"><span class="sd-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sd-url" id="std-url">studio/broadsheet/index.html</span><a class="sd-open-top" id="std-open-top" href="#" target="_blank" rel="noopener">Open full page ↗</a></div>
+          <div class="sd-frame-stage std-frame-stage"><iframe id="std-frame" title="Live Stitch Studio design preview" loading="lazy"></iframe></div>
+        </div>
+        <aside class="sd-side">
+          <div class="sd-block">
+            <span class="sd-label">Layout design</span>
+            <p class="sd-note" id="std-family">Editorial Columns</p>
+          </div>
+          <div class="sd-block">
+            <span class="sd-label">Palette</span>
+            <div class="sd-swatches" id="std-swatches"></div>
+          </div>
+          <div class="sd-block">
+            <span class="sd-label">Type</span>
+            <p class="sd-note" id="std-fonts">—</p>
+          </div>
+          <div class="sd-actions">
+            <a class="btn btn-primary btn-small" id="std-open" href="#" target="_blank" rel="noopener">Open live page ↗</a>
+            <a class="btn btn-ghost btn-small" href="studio/studio.json" target="_blank" rel="noopener">studio.json</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Hackpack needs JavaScript to show previews and copy buttons. You can still open the files in the <a href="docs/README.md">docs</a> or download the <a href="heysvgs-pack.zip">zip pack</a>.</div>
+  </noscript>
+
+  <script src="catalog.js"></script>
+  <script src="preview/viewer3d.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="log-in-title log-in-desc" data-hackpack="2.0.0" data-asset="icons/log-in">
+  <title id="log-in-title">Log in — Hackpack icon</title>
+  <desc id="log-in-desc">An arrow entering an open door for sign-in actions. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="log-in-door" data-layer="door"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/></g><g id="log-in-arrow" data-layer="arrow"><path d="M3 12h13M12 8l4 4-4 4"/></g>
+</svg>

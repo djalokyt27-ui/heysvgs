@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-snail-stroll-title hp-anim-snail-stroll-desc" data-hackpack="2.0.0" data-asset="animated/snail-stroll" data-svg="hp-anim-snail-stroll" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-snail-stroll-title">Snail stroll — Hackpack animated SVG</title>
+  <desc id="hp-anim-snail-stroll-desc">A mint snail sliding slowly along a dotted trail while its eye stalks bob and its shell sparkles. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-snail-stroll-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-mint, #9AF0C3)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="hp-anim-snail-stroll-trail" data-layer="trail" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 11" opacity=".35">
+        <path d="M26 162h60"><animate attributeName="stroke-dashoffset" values="0;-26" dur="1.6s" repeatCount="indefinite"/></path>
+      </g>
+      <g id="hp-anim-snail-stroll-snail" data-layer="snail">
+        <animateTransform attributeName="transform" type="translate" values="-10 0;10 0;-10 0" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+        <g id="hp-anim-snail-stroll-foot" data-layer="foot">
+          <path d="M36 164c0-12 10-20 24-20h88c10 0 16 8 16 20 0 6-4 8-10 8H48c-8 0-12-4-12-8Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        </g>
+        <g id="hp-anim-snail-stroll-shell" data-layer="shell">
+          <circle cx="94" cy="110" r="44" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+          <path d="M94 78c18 0 30 14 30 32s-12 32-30 32c-14 0-24-10-24-24 0-10 8-18 18-18 8 0 14 6 14 14 0 4-4 8-8 8" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M62 88c8-14 22-22 38-22" fill="none" stroke="var(--hp-lilac, #CFC5FF)" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+          <g fill="var(--hp-accent-3, #D7FF3F)"><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(118 70) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/></g>
+        </g>
+        <g id="hp-anim-snail-stroll-head" data-layer="head">
+          <path d="M152 146c2-22 8-36 16-40" fill="none" stroke="var(--hp-yellow, #FFD84D)" stroke-width="14" stroke-linecap="round"/>
+          <path d="M170 144c0-20 2-34 8-40" fill="none" stroke="var(--hp-yellow, #FFD84D)" stroke-width="14" stroke-linecap="round"/>
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-6 160 140;6 160 140;-6 160 140" dur="1.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+            <path d="M158 108 164 86M172 108l4-20" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="164" cy="82" r="10" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+            <circle cx="176" cy="84" r="10" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+            <g><g><ellipse cx="166" cy="83" rx="4.5" ry="5.175" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.84;0.88;0.92;1" dur="3.8s" repeatCount="indefinite"/></ellipse><circle cx="167.53" cy="81.38" r="1.6" fill="var(--hp-surface, #FFFDF7)"/></g></g><g><g><ellipse cx="178" cy="85" rx="4.5" ry="5.175" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.84;0.88;0.92;1" dur="3.8s" repeatCount="indefinite"/></ellipse><circle cx="179.53" cy="83.38" r="1.6" fill="var(--hp-surface, #FFFDF7)"/></g></g>
+          </g>
+          <path d="M150 140c6 4 12 4 18 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="150" cy="148" rx="9" ry="5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        </g>
+      </g>
+      <g id="hp-anim-snail-stroll-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(162 48) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(38 62) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin=".5s" repeatCount="indefinite"/></g>
+</svg>

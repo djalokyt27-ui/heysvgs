@@ -1,0 +1,33 @@
+/* Deep Space — deep-space (HeySVGs UI theme)
+   Live demo: styles/deep-space.html · Agent brief: docs/styles/deep-space.md
+   Signature: JetBrains Mono / Space Grotesk / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="deep-space" data-btn="neon" data-pattern="grid" data-type="jetbrains-mono" on <body>. */
+[data-style="deep-space"] {
+  --k-bg: #03051A;
+  --k-surface: #0A0F2E;
+  --k-ink: #EAF0FF;
+  --k-accent: #7C6CFF;
+  --k-accent-2: #2EE6FF;
+  --k-radius: 16px;
+  --k-display: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ba0b1;
+  --k-accent-3: #FF6BD6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0A0F2E;
+  --k-card-fg: #EAF0FF;
+  --k-field-bg: #1b203d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #7C6CFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

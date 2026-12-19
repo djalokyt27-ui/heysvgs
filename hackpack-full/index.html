@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hackpack — editable SVG pack for hackathon UIs</title>
+  <meta name="description" content="447 hand-built, editable SVG icons, illustrations, cute creatures, animated vectors, badges, and backgrounds for hackathon sites, decks, and demos. Preview, recolor, copy, and ship.">
+  <meta name="theme-color" content="#F6F2E8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#library">Skip to the library</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Hackpack home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#17141F"/>
+          <path d="M18.5 5 8 18.2h6.4L13 27l10.5-13.2h-6.4L18.5 5Z" fill="#D7FF3F"/>
+        </svg>
+        <span class="brand-name">hackpack<span class="brand-suffix">/svg</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#library">The pack</a>
+        <a href="#styles">UI styles</a>
+        <a href="#edit">Edit guide</a>
+      </nav>
+      <a class="btn btn-dark btn-small header-cta" href="hackpack-svg-pack.zip" download>
+        <span class="header-cta-long">Download pack</span>
+        <span class="header-cta-short">Get .zip</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────────────────────────────────────────── Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> v2.0 — 447 editable SVGs for builders</p>
+          <h1 id="hero-title">
+            Design like
+            <span class="hero-line">it’s <span class="hl">demo day.</span></span>
+          </h1>
+          <p class="hero-lede">
+            A hand-built pack of icons, illustrations, badges, and backgrounds for hackathon sites, decks, and demos. Every file is plain vector, with named layers and colors you can change in one line.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="#library">
+              Browse the pack
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg>
+            </a>
+            <a class="btn btn-outline btn-large" href="hackpack-svg-pack.zip" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Download .zip
+            </a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>SVG files</dt><dd data-count="all">447</dd></div>
+            <div><dt>Illustrations</dt><dd data-count="illustrations">32</dd></div>
+            <div><dt>Icons</dt><dd data-count="icons">161</dd></div>
+            <div><dt>Creatures</dt><dd data-count="creatures">64</dd></div>
+            <div><dt>Dependencies</dt><dd>0</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-art" aria-label="Preview of Hackpack illustrations and a badge">
+          <div class="hero-blob" aria-hidden="true"></div>
+          <div class="hero-stamp" aria-hidden="true">
+            <span>100%</span>
+            <span>vector</span>
+            <svg viewBox="0 0 24 24"><path d="M12 2.5 14.5 9l6.8.4-5.3 4.3 1.7 6.6L12 16.7l-5.7 3.6 1.7-6.6L2.7 9.4 9.5 9 12 2.5Z"/></svg>
+          </div>
+
+          <figure class="hero-card hero-card-launch">
+            <div class="hero-card-art" data-hero="illustrations/launch-day"></div>
+            <figcaption>launch-day.svg</figcaption>
+          </figure>
+
+          <figure class="hero-card hero-card-ship">
+            <div class="hero-card-art" data-hero="illustrations/ship-it"></div>
+            <figcaption>ship-it.svg</figcaption>
+          </figure>
+
+          <div class="hero-badge" data-hero="badges/hacker" aria-hidden="true"></div>
+
+          <div class="hero-palette" aria-hidden="true">
+            <div class="hero-palette-dots">
+              <span style="--c:#6C4DFF"></span><span style="--c:#FF7A45"></span><span style="--c:#D7FF3F"></span><span style="--c:#8FD3FF"></span><span style="--c:#FF9ECF"></span>
+            </div>
+            <div>
+              <strong>Retint in one line</strong>
+              <span>CSS variables inside</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>447 editable SVGs</span><i>✦</i><span>6 categories</span><i>✦</i><span>Cute creatures</span><i>✦</i><span>Animated SMIL</span><i>✦</i><span>16 UI styles</span><i>✦</i><span>Copy · paste · ship</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>447 editable SVGs</span><i>✦</i><span>6 categories</span><i>✦</i><span>Cute creatures</span><i>✦</i><span>Animated SMIL</span><i>✦</i><span>16 UI styles</span><i>✦</i><span>Copy · paste · ship</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ───────────────────────────────────────────── Library -->
+    <section class="library" id="library" aria-labelledby="library-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> The library</p>
+            <h2 id="library-title">Find it. Copy it. Ship it.</h2>
+            <p>Click any asset to inspect its layers, try a new color theme, and take the SVG with you.</p>
+          </div>
+          <div class="search-wrap">
+            <label class="sr-only" for="search-input">Search assets</label>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.3 16.3 4.7 4.7"/></svg>
+            <input id="search-input" type="search" placeholder="Search rocket, ticket, dark…" autocomplete="off" spellcheck="false" aria-describedby="search-hint">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+          <span class="sr-only" id="search-hint">Press slash to jump to search. Results update as you type.</span>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter by category">
+            <button class="filter-pill is-active" type="button" data-cat="all" aria-pressed="true">All assets <span class="pill-count">447</span></button>
+            <button class="filter-pill" type="button" data-cat="illustrations" aria-pressed="false">Illustrations <span class="pill-count">32</span></button>
+            <button class="filter-pill" type="button" data-cat="creatures" aria-pressed="false">Creatures <span class="pill-count">64</span></button>
+            <button class="filter-pill" type="button" data-cat="animated" aria-pressed="false">Animated <span class="pill-count">174</span></button>
+            <button class="filter-pill" type="button" data-cat="badges" aria-pressed="false">Badges <span class="pill-count">8</span></button>
+            <button class="filter-pill" type="button" data-cat="icons" aria-pressed="false">Icons <span class="pill-count">161</span></button>
+            <button class="filter-pill" type="button" data-cat="backgrounds" aria-pressed="false">Backgrounds <span class="pill-count">8</span></button>
+          </div>
+          <div class="icon-groups" id="icon-groups" role="group" aria-label="Filter icons by group" hidden></div>
+        </div>
+
+        <div class="results-row">
+          <p class="results-count" id="results-count" aria-live="polite">Showing 447 assets</p>
+          <p class="results-tip"><span class="tip-swatch" aria-hidden="true"></span> Every file previews live below</p>
+        </div>
+
+        <div class="asset-grid" id="asset-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-art" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#FFFDF7" stroke="#17141F" stroke-width="3"/><circle cx="53" cy="53" r="19" fill="#F3EFE6" stroke="#17141F" stroke-width="4"/><path d="m67 67 18 18" stroke="#17141F" stroke-width="7" stroke-linecap="round"/><path d="M46 54a8 8 0 0 1 8-8" fill="none" stroke="#6C4DFF" stroke-width="3" stroke-linecap="round"/><path d="M28 94c4-7 10-7 14 0M78 26c4-7 10-7 14 0" fill="none" stroke="#FF7A45" stroke-width="3.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>No assets match that search.</h3>
+          <p>Try a shorter word, or clear the filters and browse the whole pack.</p>
+          <button class="btn btn-primary" id="empty-reset" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── UI styles -->
+    <section class="styles-showcase" id="styles" aria-labelledby="styles-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="kicker"><span class="kicker-bar" aria-hidden="true"></span> UI styles</p>
+            <h2 id="styles-title">Sixteen complete UI styles. Copy the tokens.</h2>
+            <p>Each style is a standalone site with a live component lab and an agent brief. Pick one and ship.</p>
+          </div>
+        </div>
+        <div class="style-grid">
+          <a class="style-card" href="styles/neobrutalist.html"><span class="style-num">01</span><img class="style-preview" src="svg/animated/rocket-launch.svg" alt="" width="48" height="48"><strong>Neo-brutalist</strong><span>Chunky borders, hard shadows, loud color.</span></a>
+        <a class="style-card" href="styles/glass.html"><span class="style-num">02</span><img class="style-preview" src="svg/animated/orbit-racer.svg" alt="" width="48" height="48"><strong>Glassmorphism</strong><span>Frosted panels floating over deep color.</span></a>
+        <a class="style-card" href="styles/terminal.html"><span class="style-num">03</span><img class="style-preview" src="svg/animated/cat-blink.svg" alt="" width="48" height="48"><strong>Terminal</strong><span>Green phosphor, monospace, command line energy.</span></a>
+        <a class="style-card" href="styles/kawaii.html"><span class="style-num">04</span><img class="style-preview" src="svg/animated/sparkle-twinkle.svg" alt="" width="48" height="48"><strong>Kawaii pastel</strong><span>Soft shapes, blush colors, and cute creatures.</span></a>
+        <a class="style-card" href="styles/editorial.html"><span class="style-num">05</span><img class="style-preview" src="svg/animated/night-drift.svg" alt="" width="48" height="48"><strong>Editorial</strong><span>Cream paper, black ink, one red accent.</span></a>
+        <a class="style-card" href="styles/clay.html"><span class="style-num">06</span><img class="style-preview" src="svg/animated/wave-hand.svg" alt="" width="48" height="48"><strong>Claymorphism</strong><span>Puffy, rounded, candy-colored 3D shapes.</span></a>
+        <a class="style-card" href="styles/aurora.html"><span class="style-num">07</span><img class="style-preview" src="svg/animated/trophy-glow.svg" alt="" width="48" height="48"><strong>Aurora dark SaaS</strong><span>Deep navy, glowing gradients, calm density.</span></a>
+        <a class="style-card" href="styles/arcade.html"><span class="style-num">08</span><img class="style-preview" src="svg/animated/coin-spin.svg" alt="" width="48" height="48"><strong>Retro arcade</strong><span>Pixel shadows, CRT glow, 8-bit attitude.</span></a>
+        <a class="style-card" href="styles/papercraft.html"><span class="style-num">09</span><img class="style-preview" src="svg/animated/float-blob.svg" alt="" width="48" height="48"><strong>Paper craft</strong><span>Layered paper, soft shadows, handmade warmth.</span></a>
+        <a class="style-card" href="styles/cyberpunk.html"><span class="style-num">10</span><img class="style-preview" src="svg/animated/bell-swing.svg" alt="" width="48" height="48"><strong>Cyberpunk neon</strong><span>Black chrome, magenta, and electric cyan.</span></a>
+        <a class="style-card" href="styles/botanical.html"><span class="style-num">11</span><img class="style-preview" src="svg/animated/frog-hop.svg" alt="" width="48" height="48"><strong>Botanical</strong><span>Warm greens, paper, and quiet nature.</span></a>
+        <a class="style-card" href="styles/luxury.html"><span class="style-num">12</span><img class="style-preview" src="svg/animated/night-drift.svg" alt="" width="48" height="48"><strong>Luxury minimal</strong><span>Black, gold, and quiet space.</span></a>
+        <a class="style-card" href="styles/y2k.html"><span class="style-num">13</span><img class="style-preview" src="svg/animated/bell-swing.svg" alt="" width="48" height="48"><strong>Y2K glossy</strong><span>Chrome, bubblegum, and glossy 3D.</span></a>
+        <a class="style-card" href="styles/swiss.html"><span class="style-num">14</span><img class="style-preview" src="svg/animated/check-draw.svg" alt="" width="48" height="48"><strong>Swiss minimal</strong><span>Grid, type, and one red accent.</span></a>
+        <a class="style-card" href="styles/memphis.html"><span class="style-num">15</span><img class="style-preview" src="svg/animated/confetti-pop.svg" alt="" width="48" height="48"><strong>Memphis pop</strong><span>Bright shapes, squiggles, and bold color.</span></a>
+        <a class="style-card" href="styles/retro70s.html"><span class="style-num">16</span><img class="style-preview" src="svg/animated/bee-buzz.svg" alt="" width="48" height="48"><strong>Retro 70s</strong><span>Warm orange, brown, and groovy type.</span></a>
+        <a class="style-card" href="styles/frost.html"><span class="style-num">17</span><img class="style-preview" src="svg/animated/gen-motion-01.svg" alt="" width="48" height="48"><strong>Frost minimal</strong><span>Crisp white, ice blue, and sharp clarity.</span></a>
+        <a class="style-card" href="styles/midnight.html"><span class="style-num">18</span><img class="style-preview" src="svg/animated/gen-motion-02.svg" alt="" width="48" height="48"><strong>Midnight blue</strong><span>Deep navy, silver text, quiet focus.</span></a>
+        <a class="style-card" href="styles/sunset-glow.html"><span class="style-num">19</span><img class="style-preview" src="svg/animated/gen-motion-03.svg" alt="" width="48" height="48"><strong>Sunset glow</strong><span>Warm orange sky, soft peach cards.</span></a>
+        <a class="style-card" href="styles/forest.html"><span class="style-num">20</span><img class="style-preview" src="svg/animated/gen-motion-04.svg" alt="" width="48" height="48"><strong>Forest green</strong><span>Deep greens, paper cream, natural calm.</span></a>
+        <a class="style-card" href="styles/coral-reef.html"><span class="style-num">21</span><img class="style-preview" src="svg/animated/gen-motion-05.svg" alt="" width="48" height="48"><strong>Coral reef</strong><span>Bright coral, aqua, and playful depth.</span></a>
+        <a class="style-card" href="styles/lavender-dream.html"><span class="style-num">22</span><img class="style-preview" src="svg/animated/gen-motion-06.svg" alt="" width="48" height="48"><strong>Lavender dream</strong><span>Soft lavender, violet, and dreamy blur.</span></a>
+        <a class="style-card" href="styles/monochrome.html"><span class="style-num">23</span><img class="style-preview" src="svg/animated/gen-motion-07.svg" alt="" width="48" height="48"><strong>Monochrome</strong><span>Black, white, and nothing else.</span></a>
+        <a class="style-card" href="styles/high-contrast.html"><span class="style-num">24</span><img class="style-preview" src="svg/animated/gen-motion-08.svg" alt="" width="48" height="48"><strong>High contrast</strong><span>Maximum contrast for clarity.</span></a>
+        <a class="style-card" href="styles/pastel-pop.html"><span class="style-num">25</span><img class="style-preview" src="svg/animated/gen-motion-09.svg" alt="" width="48" height="48"><strong>Pastel pop</strong><span>Soft pastels with punchy accents.</span></a>
+        <a class="style-card" href="styles/industrial.html"><span class="style-num">26</span><img class="style-preview" src="svg/animated/gen-motion-10.svg" alt="" width="48" height="48"><strong>Industrial</strong><span>Steel grey, bolts, and hard edges.</span></a>
+        <a class="style-card" href="styles/blueprint.html"><span class="style-num">27</span><img class="style-preview" src="svg/animated/gen-motion-11.svg" alt="" width="48" height="48"><strong>Blueprint</strong><span>Blue lines on white, technical grid.</span></a>
+        <a class="style-card" href="styles/chalkboard.html"><span class="style-num">28</span><img class="style-preview" src="svg/animated/gen-motion-12.svg" alt="" width="48" height="48"><strong>Chalkboard</strong><span>Dark green board, chalk white text.</span></a>
+        <a class="style-card" href="styles/candy.html"><span class="style-num">29</span><img class="style-preview" src="svg/animated/gen-motion-13.svg" alt="" width="48" height="48"><strong>Candy</strong><span>Bright pinks, yellows, and round joy.</span></a>
+        <a class="style-card" href="styles/cosmic.html"><span class="style-num">30</span><img class="style-preview" src="svg/animated/gen-motion-14.svg" alt="" width="48" height="48"><strong>Cosmic</strong><span>Deep space, stars, and purple glow.</span></a>
+        <a class="style-card" href="styles/desert.html"><span class="style-num">31</span><img class="style-preview" src="svg/animated/gen-motion-15.svg" alt="" width="48" height="48"><strong>Desert</strong><span>Sand, terracotta, and warm sun.</span></a>
+        <a class="style-card" href="styles/ocean-depths.html"><span class="style-num">32</span><img class="style-preview" src="svg/animated/gen-motion-16.svg" alt="" width="48" height="48"><strong>Ocean depths</strong><span>Deep blue sea and teal light.</span></a>
+        <a class="style-card" href="styles/mint-fresh.html"><span class="style-num">33</span><img class="style-preview" src="svg/animated/gen-motion-17.svg" alt="" width="48" height="48"><strong>Mint fresh</strong><span>Cool mint, white, and crisp type.</span></a>
+        <a class="style-card" href="styles/rose-gold.html"><span class="style-num">34</span><img class="style-preview" src="svg/animated/gen-motion-18.svg" alt="" width="48" height="48"><strong>Rose gold</strong><span>Soft rose and warm gold luxury.</span></a>
+        <a class="style-card" href="styles/slate.html"><span class="style-num">35</span><img class="style-preview" src="svg/animated/gen-motion-19.svg" alt="" width="48" height="48"><strong>Slate</strong><span>Cool grey, blue accent, calm.</span></a>
+        <a class="style-card" href="styles/vibrant-neon.html"><span class="style-num">36</span><img class="style-preview" src="svg/animated/gen-motion-20.svg" alt="" width="48" height="48"><strong>Vibrant neon</strong><span>Black base with neon pops.</span></a>
+        <p class="styles-foot"><a href="docs/UI-STYLES.md">Compare all 36 styles →</a> · <a href="docs/AGENT-UI-GUIDE.md">Master UI guide for agents →</a></p>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────── Edit guide -->
+    <section class="edit-guide" id="edit" aria-labelledby="edit-title">
+      <div class="container">
+        <div class="edit-head">
+          <div>
+            <p class="kicker kicker-light"><span class="kicker-bar" aria-hidden="true"></span> Built to be changed</p>
+            <h2 id="edit-title">Make it yours in seconds.</h2>
+          </div>
+          <div class="edit-head-side">
+            <p>No lock files, no plugins, no mystery. These are ordinary SVG files with clean structure. Open one in a design tool, style it from code, or hand it to an agent.</p>
+            <div class="edit-head-actions">
+              <button class="btn btn-lime" id="copy-agent-prompt" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+                Copy an agent prompt
+              </button>
+              <a class="btn btn-ghost-light" href="hackpack-svg-pack.zip" download>Download all 447 →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="edit-cards">
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">01</span>
+              <span class="edit-tag">Design tools</span>
+            </div>
+            <h3>Open it in Figma or Illustrator</h3>
+            <p>Every file is plain vector. Drop it on a canvas and the groups are already named, the text is still text, and the shapes stay separate.</p>
+            <div class="layer-demo" aria-hidden="true">
+              <div class="layer-row"><span class="layer-eye"></span><span class="layer-caret">▾</span><span class="layer-icon">◇</span> launch-day</div>
+              <div class="layer-row is-child"><span class="layer-eye"></span><span class="layer-icon layer-icon-violet">◆</span> rocket</div>
+              <div class="layer-row is-child"><span class="layer-eye"></span><span class="layer-icon layer-icon-orange">◆</span> smoke</div>
+              <div class="layer-row is-child"><span class="layer-eye"></span><span class="layer-icon layer-icon-lime">◆</span> frame-outline</div>
+            </div>
+            <p class="edit-note">No embedded bitmaps. No traced outlines. No flattening.</p>
+          </article>
+
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">02</span>
+              <span class="edit-tag">Code</span>
+            </div>
+            <h3>Retint with CSS variables</h3>
+            <p>Illustrations, badges, and backgrounds read their colors from custom properties with safe fallbacks. Icons follow <code>currentColor</code>.</p>
+            <pre class="mini-code" aria-label="CSS variables example"><span class="c-sel">.feature-card</span> {
+  <span class="c-var">--hp-accent</span>: <span class="c-val">#6C4DFF</span>;
+  <span class="c-var">--hp-accent-2</span>: <span class="c-val">#FF7A45</span>;
+  <span class="c-var">--hp-accent-3</span>: <span class="c-val">#D7FF3F</span>;
+  <span class="c-var">--hp-surface</span>: <span class="c-val">#FFFDF7</span>;
+}</pre>
+            <p class="edit-note">Inline the SVG, then set the variables on any parent element.</p>
+          </article>
+
+          <article class="edit-card">
+            <div class="edit-card-top">
+              <span class="edit-num">03</span>
+              <span class="edit-tag">AI agents</span>
+            </div>
+            <h3>Hand it to an AI agent</h3>
+            <p>Each file carries a <code>&lt;title&gt;</code>, a <code>&lt;desc&gt;</code>, unique ids, and <code>data-layer</code> names. An agent can find the part you mean and change only that part.</p>
+            <div class="agent-chips" aria-hidden="true">
+              <span>&lt;title&gt;Launch day&lt;/title&gt;</span>
+              <span>id="launch-day-rocket"</span>
+              <span>data-layer="fins"</span>
+              <span>viewBox="0 0 320 220"</span>
+            </div>
+            <p class="edit-note">Use the prompt button above for a ready-made editing brief.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Hackpack home">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" rx="9" fill="#17141F"/>
+              <path d="M18.5 5 8 18.2h6.4L13 27l10.5-13.2h-6.4L18.5 5Z" fill="#D7FF3F"/>
+            </svg>
+            <span class="brand-name">hackpack<span class="brand-suffix">/svg</span></span>
+          </a>
+          <p>Built for the 36-hour sprint. Free to use in personal and commercial projects.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <div>
+            <span class="footer-label">Explore</span>
+            <a href="#library">The pack</a>
+            <a href="#edit">Edit guide</a>
+            <a href="#top">Back to top ↑</a>
+          </div>
+          <div>
+            <span class="footer-label">Take it</span>
+            <a href="hackpack-svg-pack.zip" download>Download pack (.zip)</a>
+            <a href="svg/manifest.json" target="_blank" rel="noopener">Manifest (JSON)</a>
+            <a href="svg/README.md" target="_blank" rel="noopener">SVG readme</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Hackpack. Made with vectors, not luck.</span>
+        <span class="footer-mono">v2.0 · 447 SVGs · 6 categories · 0 dependencies</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───────────────────────────────────────────── Asset dialog -->
+  <dialog class="asset-modal" id="asset-dialog" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close asset details">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-left">
+        <div class="modal-stage" id="modal-stage" data-stage="cream">
+          <div class="modal-art" id="modal-art"></div>
+        </div>
+        <div class="modal-controls">
+          <div class="control-row">
+            <span class="control-label">Color theme</span>
+            <div class="theme-list" id="theme-list" role="group" aria-label="Preview color theme"></div>
+          </div>
+          <div class="control-row">
+            <span class="control-label">Stage</span>
+            <div class="stage-list" id="stage-list" role="group" aria-label="Preview background">
+              <button class="stage-btn is-active" type="button" data-stage="cream" aria-pressed="true"><span class="stage-dot stage-dot-cream"></span>Cream</button>
+              <button class="stage-btn" type="button" data-stage="dark" aria-pressed="false"><span class="stage-dot stage-dot-dark"></span>Dark</button>
+              <button class="stage-btn" type="button" data-stage="grid" aria-pressed="false"><span class="stage-dot stage-dot-grid"></span>Grid</button>
+            </div>
+          </div>
+          <p class="control-note" id="theme-note">Showing the original palette. Pick a theme to retint the preview, copied SVG, and download.</p>
+        </div>
+      </div>
+
+      <div class="modal-right">
+        <p class="modal-eyebrow"><span class="cat-dot" id="modal-dot"></span><span id="modal-cat">Illustration</span><span class="modal-sep">/</span><span id="modal-dims">320 × 220</span></p>
+        <h2 id="modal-title">Launch day</h2>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="tag-row" id="modal-tags"></div>
+
+        <div class="layers-block">
+          <div class="layers-head"><span>Editable layers</span><span class="layers-count" id="modal-layer-count"></span></div>
+          <div class="layer-list" id="modal-layers"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="modal-copy" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+            <span>Copy SVG</span>
+          </button>
+          <button class="btn btn-outline" id="modal-download" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            <span>Download .svg</span>
+          </button>
+          <a class="btn btn-ghost" id="modal-raw" href="#" target="_blank" rel="noopener">Open file ↗</a>
+        </div>
+
+        <div class="code-block">
+          <div class="code-head">
+            <span class="code-file" id="code-file">svg/illustrations/launch-day.svg</span>
+            <span class="code-status" id="code-status">Original</span>
+          </div>
+          <pre tabindex="0" aria-label="SVG source code"><code id="modal-code"></code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="toast toast-modal" id="modal-toast" role="status" aria-live="polite"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Hackpack needs JavaScript to show previews and copy buttons. You can still open the SVG files in the <a href="svg/README.md">SVG pack readme</a> or download the <a href="hackpack-svg-pack.zip">zip pack</a>.</div>
+  </noscript>
+
+  <script src="catalog.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

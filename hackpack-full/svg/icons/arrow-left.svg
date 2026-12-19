@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="arrow-left-title arrow-left-desc" data-hackpack="2.0.0" data-asset="icons/arrow-left">
+  <title id="arrow-left-title">Arrow left — Hackpack icon</title>
+  <desc id="arrow-left-desc">A long left-pointing arrow for back buttons and previous steps. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="arrow-left-arrow" data-layer="arrow"><path d="M20 12H4M11 5l-7 7 7 7"/></g>
+</svg>

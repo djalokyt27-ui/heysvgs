@@ -1,0 +1,809 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GUMMY BEARS — Squish into a sweeter world</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Dotted candy-paper background */
+    .polka-bg {
+      background-color: #FFF6E9;
+      background-image: radial-gradient(#EAE1D5 2.5px, transparent 2.5px);
+      background-size: 26px 26px;
+    }
+    .polka-pink {
+      background-color: #FFECF0;
+      background-image: radial-gradient(#FFD9E3 2.5px, transparent 2.5px);
+      background-size: 20px 20px;
+    }
+
+    /* Sticker-book tactile shadows */
+    .sticker-btn {
+      box-shadow: 4px 4px 0 #1F1B14;
+      transition: transform 120ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 120ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .sticker-btn:hover:not(:disabled) {
+      transform: translate(-1px, -2px);
+      box-shadow: 5px 6px 0 #1F1B14;
+    }
+    .sticker-btn:active:not(:disabled) {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 #1F1B14;
+    }
+
+    .sticker-chip {
+      box-shadow: 3px 3px 0 #1F1B14;
+      transition: transform 120ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 120ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .sticker-chip:hover:not(:disabled) {
+      transform: translate(-1px, -2px);
+      box-shadow: 4px 5px 0 #1F1B14;
+    }
+    .sticker-chip[aria-pressed="true"] {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #1F1B14;
+    }
+
+    .sticker-card {
+      box-shadow: 6px 6px 0 #1F1B14;
+      transition: transform 200ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 200ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .sticker-card-interactive:hover {
+      transform: translate(-2px, -4px) rotate(0deg);
+      box-shadow: 8px 10px 0 #1F1B14;
+    }
+
+    .sticker-badge {
+      box-shadow: 3px 3px 0 #1F1B14;
+    }
+
+    /* Gentle floating animation for hero bears & sparkles */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .float-bear-1 { animation: floatSlow 3.6s ease-in-out infinite; }
+    .float-bear-2 { animation: floatSlow 4.2s ease-in-out 0.6s infinite; }
+
+    /* Marquee strip of smiles */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 22s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-bear-1, .float-bear-2, .marquee-track { animation: none; }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="min-h-[1024px] polka-bg text-cocoa-ink font-body antialiased selection:bg-raspberry-pink selection:text-cocoa-ink" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Main 1440px Desktop Wrapper -->
+  <div class="w-full mx-auto flex flex-col min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Playful Top Nav -->
+    <header class="w-full mx-auto px-6 lg:px-page-margin pt-6 pb-4" style="max-width: 1440px;">
+      <nav aria-label="Primary" class="sticker-card bg-light-surface-container-lowest border-4 border-cocoa-ink rounded-full px-6 py-3 flex items-center justify-between gap-4">
+        <!-- Bear Mascot Logo -->
+        <a href="#top" class="flex items-center gap-3 shrink-0 group">
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-raspberry-pink border-4 border-cocoa-ink sticker-badge" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="9" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4"></circle>
+              <circle cx="46" cy="18" r="9" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4"></circle>
+              <circle cx="32" cy="36" r="20" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4"></circle>
+              <ellipse cx="24" cy="27" rx="4" ry="2.5" transform="rotate(-25 24 27)" fill="#FFFFFF" opacity="0.85"></ellipse>
+              <circle cx="25" cy="34" r="2.8" fill="#1F1B14"></circle>
+              <circle cx="39" cy="34" r="2.8" fill="#1F1B14"></circle>
+              <ellipse cx="32" cy="42" rx="8" ry="6" fill="#FFEEE0" stroke="#1F1B14" stroke-width="3"></ellipse>
+              <ellipse cx="32" cy="39.5" rx="3" ry="2" fill="#1F1B14"></ellipse>
+              <path d="M29 44C30.5 46 33.5 46 35 44" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+          </span>
+          <span class="font-display text-headline-md text-cocoa-ink tracking-tight" data-design-text-token="headline-md">GUMMY BEARS</span>
+        </a>
+
+        <!-- Center Pill Links -->
+        <ul class="hidden md:flex items-center gap-2">
+          <li>
+            <a href="#flavours" class="inline-flex items-center px-4 py-2 rounded-full font-label text-label-lg text-cocoa-ink hover:bg-raspberry-container border-2 border-transparent hover:border-cocoa-ink transition-colors">
+              <span data-design-text-token="label-lg">Flavours</span>
+            </a>
+          </li>
+          <li>
+            <a href="#jar-builder" class="inline-flex items-center px-4 py-2 rounded-full font-label text-label-lg text-cocoa-ink hover:bg-tangerine-container border-2 border-transparent hover:border-cocoa-ink transition-colors">
+              <span data-design-text-token="label-lg">Build a Jar</span>
+            </a>
+          </li>
+          <li>
+            <a href="#features" class="inline-flex items-center px-4 py-2 rounded-full font-label text-label-lg text-cocoa-ink hover:bg-lime-container border-2 border-transparent hover:border-cocoa-ink transition-colors">
+              <span data-design-text-token="label-lg">Play App</span>
+            </a>
+          </li>
+          <li>
+            <a href="#smiles" class="inline-flex items-center px-4 py-2 rounded-full font-label text-label-lg text-cocoa-ink hover:bg-grape-container border-2 border-transparent hover:border-cocoa-ink transition-colors">
+              <span data-design-text-token="label-lg">Sticker Club</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="sticker-btn inline-flex items-center justify-center gap-2 rounded-full bg-blueberry text-on-blueberry border-4 border-cocoa-ink px-5 py-2.5 font-label">
+            <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">sports_esports</span>
+            <span data-design-text-token="label-lg">Play App</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open candy bag" class="sticker-btn relative inline-flex items-center justify-center rounded-full bg-lime text-on-lime border-4 border-cocoa-ink w-12 h-12">
+            <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+            <span id="nav-bag-count" class="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-raspberry-pink text-on-raspberry-pink border-2 border-cocoa-ink font-mono text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">1</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-section pb-16">
+
+      <!-- HERO SECTION -->
+      <section class="relative w-full mx-auto px-6 lg:px-page-margin pt-6 pb-8" style="max-width: 1440px;">
+        <!-- Decorative Confetti Shapes (flat vector, non-intrusive) -->
+        <svg class="hidden lg:block absolute top-4 left-10 pointer-events-none" width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path d="M22 3L26.5 16.5L40 21L26.5 25.5L22 39L17.5 25.5L4 21L17.5 16.5L22 3Z" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3" stroke-linejoin="round"></path>
+        </svg>
+        <svg class="hidden lg:block absolute bottom-6 left-1/2 pointer-events-none" width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+          <rect x="7" y="7" width="24" height="24" rx="8" transform="rotate(18 19 19)" fill="#8BD450" stroke="#1F1B14" stroke-width="3"></rect>
+        </svg>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left Copy Column -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <!-- Sticker Badge -->
+            <div class="sticker-badge inline-flex items-center gap-2 rounded-full bg-lime text-on-lime border-4 border-cocoa-ink px-4 py-1.5 -rotate-2">
+              <span class="material-symbols-outlined text-label-md leading-none" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">auto_awesome</span>
+              <span class="font-label text-label-md leading-none" data-design-text-token="label-md">NEW! CANDY + KIDS PLAY APP</span>
+            </div>
+
+            <!-- Giant Display Headline -->
+            <h1 class="font-display text-display-xl-mobile lg:text-display-xl text-cocoa-ink text-balance" data-design-text-token="display-xl">
+              Squish into a sweeter world
+            </h1>
+
+            <!-- Friendly Subcopy -->
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Meet the bounciest bears in Candyland! Scoop your own rainbow jar made with real fruit juice, then hop into our ad-free kids&#39; play app.
+            </p>
+
+            <!-- Bouncy Pill CTA Row -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#jar-builder" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="sticker-btn inline-flex items-center justify-center gap-2 rounded-full bg-raspberry-pink text-on-raspberry-pink border-4 border-cocoa-ink px-8 py-4 font-label text-label-lg">
+                <span class="text-label-lg" data-design-text-token="label-lg">Start Squishing</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#features" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="sticker-btn inline-flex items-center justify-center gap-2 rounded-full bg-tangerine text-on-tangerine border-4 border-cocoa-ink px-8 py-4 font-label text-label-lg">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">play_circle</span>
+                <span class="text-label-lg" data-design-text-token="label-lg">Try Play App</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual Column: Glossy Gummy Bear Cluster in Candy Swirl -->
+          <div class="lg:col-span-6 relative flex items-center justify-center">
+            <div class="relative w-full max-w-xl aspect-square flex items-center justify-center">
+              <!-- Tilted Sticker Badges around the Swirl -->
+              <div class="sticker-badge absolute top-4 left-2 z-20 rounded-full bg-tangerine text-on-tangerine border-4 border-cocoa-ink px-4 py-1.5 -rotate-6">
+                <span class="font-label text-label-md" data-design-text-token="label-md">100% REAL JUICE</span>
+              </div>
+              <div class="sticker-badge absolute bottom-8 right-2 z-20 rounded-full bg-grape text-on-grape border-4 border-cocoa-ink px-4 py-1.5 rotate-6">
+                <span class="font-label text-label-md" data-design-text-token="label-md">SUPER SQUISHY!</span>
+              </div>
+
+              <!-- Flat-Vector Candy Swirl + 5 Glossy Gummy Bears + Sparkles -->
+              <svg viewBox="0 0 560 540" class="w-full h-full overflow-visible" role="img" aria-label="Five glossy gummy bear characters floating in a colourful candy swirl with sparkles">
+                <!-- Outer Dotted Halo -->
+                <circle cx="280" cy="270" r="228" fill="#FFECF0" stroke="#1F1B14" stroke-width="5" stroke-dasharray="14 12"></circle>
+
+                <!-- Candy Swirl Ribbon -->
+                <path d="M88 308C68 202 150 96 270 92C396 88 486 184 472 300C458 416 346 472 226 446C136 426 102 350 132 276C162 202 252 174 328 202C390 226 416 296 382 352C350 404 268 414 222 372" fill="none" stroke="#1F1B14" stroke-width="38" stroke-linecap="round"></path>
+                <path d="M88 308C68 202 150 96 270 92C396 88 486 184 472 300C458 416 346 472 226 446C136 426 102 350 132 276C162 202 252 174 328 202C390 226 416 296 382 352C350 404 268 414 222 372" fill="none" stroke="#FF9F1C" stroke-width="28" stroke-linecap="round"></path>
+                <path d="M126 176C188 104 300 78 394 126" fill="none" stroke="#5B8DEF" stroke-width="28" stroke-linecap="round"></path>
+                <path d="M466 254C476 346 408 432 304 448" fill="none" stroke="#8BD450" stroke-width="28" stroke-linecap="round"></path>
+                <path d="M196 436C124 406 104 334 134 274" fill="none" stroke="#9B6BFF" stroke-width="28" stroke-linecap="round"></path>
+
+                <!-- Confetti Dots -->
+                <circle cx="88" cy="126" r="10" fill="#8BD450" stroke="#1F1B14" stroke-width="3.5"></circle>
+                <circle cx="484" cy="144" r="12" fill="#FF5DA2" stroke="#1F1B14" stroke-width="3.5"></circle>
+                <circle cx="496" cy="368" r="9" fill="#5B8DEF" stroke="#1F1B14" stroke-width="3.5"></circle>
+                <circle cx="76" cy="404" r="11" fill="#9B6BFF" stroke="#1F1B14" stroke-width="3.5"></circle>
+
+                <!-- Sparkles -->
+                <path d="M440 72L446 92L466 98L446 104L440 124L434 104L414 98L434 92L440 72Z" fill="#FFF6E9" stroke="#1F1B14" stroke-width="3.5" stroke-linejoin="round"></path>
+                <path d="M98 204L103 218L117 223L103 228L98 242L93 228L79 223L93 218L98 204Z" fill="#FFF6E9" stroke="#1F1B14" stroke-width="3" stroke-linejoin="round"></path>
+                <path d="M294 468L299 482L313 487L299 492L294 506L289 492L275 487L289 482L294 468Z" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3" stroke-linejoin="round"></path>
+
+                <!-- BEAR 2: Tangerine Bear (Top Left) -->
+                <g transform="translate(115, 100) rotate(-14)">
+                  <g class="float-bear-2">
+                    <!-- Ears -->
+                    <circle cx="24" cy="20" r="14" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="76" cy="20" r="14" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <!-- Body & Legs -->
+                    <rect x="20" y="64" width="60" height="58" rx="28" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></rect>
+                    <circle cx="16" cy="78" r="13" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="84" cy="78" r="13" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="32" cy="118" r="14" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="68" cy="118" r="14" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <!-- Head -->
+                    <circle cx="50" cy="44" r="30" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <!-- Glossy Highlights -->
+                    <ellipse cx="36" cy="28" rx="8" ry="4" transform="rotate(-24 36 28)" fill="#FFFFFF" opacity="0.85"></ellipse>
+                    <ellipse cx="34" cy="84" rx="5" ry="9" fill="#FFFFFF" opacity="0.55"></ellipse>
+                    <!-- Face -->
+                    <circle cx="40" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <circle cx="60" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <ellipse cx="50" cy="53" rx="11" ry="8" fill="#FFEEE0" stroke="#1F1B14" stroke-width="3"></ellipse>
+                    <ellipse cx="50" cy="50" rx="4" ry="2.6" fill="#1F1B14"></ellipse>
+                    <path d="M46 56C48 58.5 52 58.5 54 56" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path>
+                  </g>
+                </g>
+
+                <!-- BEAR 3: Blueberry Bear (Top Right) -->
+                <g transform="translate(335, 92) rotate(12)">
+                  <g class="float-bear-1">
+                    <circle cx="24" cy="20" r="14" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="76" cy="20" r="14" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <rect x="20" y="64" width="60" height="58" rx="28" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></rect>
+                    <circle cx="16" cy="78" r="13" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="84" cy="78" r="13" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="32" cy="118" r="14" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="68" cy="118" r="14" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="50" cy="44" r="30" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <ellipse cx="36" cy="28" rx="8" ry="4" transform="rotate(-24 36 28)" fill="#FFFFFF" opacity="0.85"></ellipse>
+                    <ellipse cx="34" cy="84" rx="5" ry="9" fill="#FFFFFF" opacity="0.55"></ellipse>
+                    <!-- Winking face -->
+                    <circle cx="40" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <path d="M56 42C58 39.5 62 39.5 64 42" stroke="#1F1B14" stroke-width="3.2" stroke-linecap="round"></path>
+                    <ellipse cx="50" cy="53" rx="11" ry="8" fill="#EDF0FF" stroke="#1F1B14" stroke-width="3"></ellipse>
+                    <ellipse cx="50" cy="50" rx="4" ry="2.6" fill="#1F1B14"></ellipse>
+                    <path d="M45 55.5C47.5 59 52.5 59 55 55.5" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path>
+                  </g>
+                </g>
+
+                <!-- BEAR 4: Lime Bear (Bottom Left) -->
+                <g transform="translate(96, 305) rotate(10)">
+                  <g class="float-bear-1">
+                    <circle cx="24" cy="20" r="14" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="76" cy="20" r="14" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <rect x="20" y="64" width="60" height="58" rx="28" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></rect>
+                    <circle cx="16" cy="78" r="13" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="84" cy="78" r="13" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="32" cy="118" r="14" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="68" cy="118" r="14" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="50" cy="44" r="30" fill="#8BD450" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <ellipse cx="36" cy="28" rx="8" ry="4" transform="rotate(-24 36 28)" fill="#FFFFFF" opacity="0.85"></ellipse>
+                    <ellipse cx="34" cy="84" rx="5" ry="9" fill="#FFFFFF" opacity="0.55"></ellipse>
+                    <circle cx="40" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <circle cx="60" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <ellipse cx="50" cy="53" rx="11" ry="8" fill="#CFFFA6" stroke="#1F1B14" stroke-width="3"></ellipse>
+                    <ellipse cx="50" cy="50" rx="4" ry="2.6" fill="#1F1B14"></ellipse>
+                    <path d="M46 56C48 58.5 52 58.5 54 56" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path>
+                  </g>
+                </g>
+
+                <!-- BEAR 5: Grape Bear (Bottom Right) -->
+                <g transform="translate(345, 298) rotate(-10)">
+                  <g class="float-bear-2">
+                    <circle cx="24" cy="20" r="14" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="76" cy="20" r="14" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <rect x="20" y="64" width="60" height="58" rx="28" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></rect>
+                    <circle cx="16" cy="78" r="13" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="84" cy="78" r="13" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="32" cy="118" r="14" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="68" cy="118" r="14" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <circle cx="50" cy="44" r="30" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4.5"></circle>
+                    <ellipse cx="36" cy="28" rx="8" ry="4" transform="rotate(-24 36 28)" fill="#FFFFFF" opacity="0.85"></ellipse>
+                    <ellipse cx="34" cy="84" rx="5" ry="9" fill="#FFFFFF" opacity="0.55"></ellipse>
+                    <circle cx="40" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <circle cx="60" cy="42" r="3.8" fill="#1F1B14"></circle>
+                    <ellipse cx="50" cy="53" rx="11" ry="8" fill="#F6EDFF" stroke="#1F1B14" stroke-width="3"></ellipse>
+                    <ellipse cx="50" cy="50" rx="4" ry="2.6" fill="#1F1B14"></ellipse>
+                    <path d="M46 56C48 58.5 52 58.5 54 56" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path>
+                  </g>
+                </g>
+
+                <!-- BEAR 1: Hero Center Raspberry Pink Bear (Larger & Glossy) -->
+                <g transform="translate(205, 175) scale(1.45)">
+                  <g class="float-bear-1">
+                    <circle cx="24" cy="20" r="14" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <circle cx="76" cy="20" r="14" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <rect x="20" y="64" width="60" height="58" rx="28" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></rect>
+                    <circle cx="15" cy="76" r="13" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <circle cx="85" cy="76" r="13" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <circle cx="32" cy="118" r="14" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <circle cx="68" cy="118" r="14" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <circle cx="50" cy="44" r="30" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                    <!-- Glossy candy shine -->
+                    <ellipse cx="35" cy="27" rx="9" ry="4.5" transform="rotate(-24 35 27)" fill="#FFFFFF" opacity="0.9"></ellipse>
+                    <circle cx="46" cy="22" r="2.5" fill="#FFFFFF" opacity="0.9"></circle>
+                    <ellipse cx="34" cy="84" rx="5" ry="10" fill="#FFFFFF" opacity="0.6"></ellipse>
+                    <!-- Happy face -->
+                    <circle cx="40" cy="41" r="3.8" fill="#1F1B14"></circle>
+                    <circle cx="60" cy="41" r="3.8" fill="#1F1B14"></circle>
+                    <circle cx="38.5" cy="39.5" r="1.2" fill="#FFFFFF"></circle>
+                    <circle cx="58.5" cy="39.5" r="1.2" fill="#FFFFFF"></circle>
+                    <ellipse cx="50" cy="52.5" rx="11.5" ry="8.5" fill="#FFECF0" stroke="#1F1B14" stroke-width="2.8"></ellipse>
+                    <ellipse cx="50" cy="49.5" rx="4" ry="2.6" fill="#1F1B14"></ellipse>
+                    <path d="M44.5 54.5C47 58.5 53 58.5 55.5 54.5" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FLAVOUR PICKER ROW -->
+      <section id="flavours" class="w-full mx-auto px-6 lg:px-page-margin" style="max-width: 1440px;">
+        <div class="sticker-card bg-light-surface-container-lowest border-4 border-cocoa-ink rounded-xl p-6 lg:p-8 flex flex-col gap-6">
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h2 class="font-headline text-headline-lg text-cocoa-ink" data-design-text-token="headline-lg">Pick your squish flavour</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tap a candy chip to preview its fruity burst or drop it straight into your jar.</p>
+            </div>
+
+            <!-- Coloured Candy Chips Row -->
+            <div class="flex flex-wrap items-center gap-3" role="group" aria-label="Gummy bear flavours">
+              <!-- COMPONENT: chip-filter -->
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" data-flavour="raspberry" class="flavour-chip sticker-chip inline-flex items-center gap-2 rounded-full bg-raspberry-pink text-on-raspberry-pink border-4 border-cocoa-ink px-5 py-2.5 font-label">
+                <span class="w-3.5 h-3.5 rounded-full bg-creamy-vanilla border-2 border-cocoa-ink" aria-hidden="true"></span>
+                <span class="text-label-md" data-design-text-token="label-md">Raspberry</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-flavour="tangerine" class="flavour-chip sticker-chip inline-flex items-center gap-2 rounded-full bg-tangerine text-on-tangerine border-4 border-cocoa-ink px-5 py-2.5 font-label">
+                <span class="w-3.5 h-3.5 rounded-full bg-creamy-vanilla border-2 border-cocoa-ink" aria-hidden="true"></span>
+                <span class="text-label-md" data-design-text-token="label-md">Tangerine</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-flavour="blueberry" class="flavour-chip sticker-chip inline-flex items-center gap-2 rounded-full bg-blueberry text-on-blueberry border-4 border-cocoa-ink px-5 py-2.5 font-label">
+                <span class="w-3.5 h-3.5 rounded-full bg-creamy-vanilla border-2 border-cocoa-ink" aria-hidden="true"></span>
+                <span class="text-label-md" data-design-text-token="label-md">Blueberry</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-flavour="lime" class="flavour-chip sticker-chip inline-flex items-center gap-2 rounded-full bg-lime text-on-lime border-4 border-cocoa-ink px-5 py-2.5 font-label">
+                <span class="w-3.5 h-3.5 rounded-full bg-creamy-vanilla border-2 border-cocoa-ink" aria-hidden="true"></span>
+                <span class="text-label-md" data-design-text-token="label-md">Lime</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-flavour="grape" class="flavour-chip sticker-chip inline-flex items-center gap-2 rounded-full bg-grape text-on-grape border-4 border-cocoa-ink px-5 py-2.5 font-label">
+                <span class="w-3.5 h-3.5 rounded-full bg-creamy-vanilla border-2 border-cocoa-ink" aria-hidden="true"></span>
+                <span class="text-label-md" data-design-text-token="label-md">Grape</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Flavour Tasting Bar -->
+          <div id="flavour-preview" class="rounded-lg bg-raspberry-container border-4 border-cocoa-ink p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <span id="flavour-dot" class="w-10 h-10 rounded-full bg-raspberry-pink border-4 border-cocoa-ink shrink-0" aria-hidden="true"></span>
+              <div>
+                <h3 id="flavour-title" class="font-headline text-headline-md text-cocoa-ink" data-design-text-token="headline-md">Raspberry Zing</h3>
+                <p id="flavour-desc" class="font-body text-body-md text-cocoa-ink" data-design-text-token="body-md">Bright summer berry pop with a soft, pillowy chew and tangy finish.</p>
+              </div>
+            </div>
+            <button id="quick-scoop-btn" type="button" class="sticker-btn shrink-0 inline-flex items-center gap-2 rounded-full bg-light-surface-container-lowest text-cocoa-ink border-4 border-cocoa-ink px-5 py-2.5 font-label">
+              <span class="material-symbols-outlined" aria-hidden="true">add_circle</span>
+              <span class="text-label-md" data-design-text-token="label-md">Scoop into Jar</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUILD YOUR OWN JAR CARD -->
+      <section id="jar-builder" class="w-full mx-auto px-6 lg:px-page-margin" style="max-width: 1440px;">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="sticker-card polka-pink rounded-xl border-4 border-cocoa-ink p-6 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Left: Flat Vector Candy Jar Illustration -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center gap-4">
+            <div class="relative bg-light-surface-container-lowest border-4 border-cocoa-ink rounded-xl p-6 w-full max-w-sm flex flex-col items-center sticker-card">
+              <svg viewBox="0 0 280 290" class="w-60 h-64" role="img" aria-label="Custom candy jar filled with colourful gummy bears">
+                <!-- Jar Lid -->
+                <rect x="66" y="18" width="148" height="30" rx="12" fill="#FF9F1C" stroke="#1F1B14" stroke-width="5"></rect>
+                <rect x="82" y="25" width="44" height="8" rx="4" fill="#FFFFFF" opacity="0.7"></rect>
+                <!-- Jar Neck -->
+                <rect x="78" y="48" width="124" height="18" rx="6" fill="#FFF6E9" stroke="#1F1B14" stroke-width="5"></rect>
+                <!-- Jar Body -->
+                <rect x="42" y="66" width="196" height="202" rx="42" fill="#FFF6E9" stroke="#1F1B14" stroke-width="5"></rect>
+                <!-- Bears inside the jar (layered flat vector) -->
+                <g id="jar-bears-layer">
+                  <circle cx="96" cy="222" r="22" fill="#FF5DA2" stroke="#1F1B14" stroke-width="4"></circle>
+                  <circle cx="82" cy="202" r="9" fill="#FF5DA2" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="110" cy="202" r="9" fill="#FF5DA2" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="90" cy="220" r="2.5" fill="#1F1B14"></circle>
+                  <circle cx="102" cy="220" r="2.5" fill="#1F1B14"></circle>
+
+                  <circle cx="146" cy="224" r="22" fill="#8BD450" stroke="#1F1B14" stroke-width="4"></circle>
+                  <circle cx="132" cy="204" r="9" fill="#8BD450" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="160" cy="204" r="9" fill="#8BD450" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="140" cy="222" r="2.5" fill="#1F1B14"></circle>
+                  <circle cx="152" cy="222" r="2.5" fill="#1F1B14"></circle>
+
+                  <circle cx="190" cy="218" r="22" fill="#5B8DEF" stroke="#1F1B14" stroke-width="4"></circle>
+                  <circle cx="176" cy="198" r="9" fill="#5B8DEF" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="204" cy="198" r="9" fill="#5B8DEF" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="184" cy="216" r="2.5" fill="#1F1B14"></circle>
+                  <circle cx="196" cy="216" r="2.5" fill="#1F1B14"></circle>
+
+                  <circle cx="118" cy="172" r="22" fill="#FF9F1C" stroke="#1F1B14" stroke-width="4"></circle>
+                  <circle cx="104" cy="152" r="9" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="132" cy="152" r="9" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="112" cy="170" r="2.5" fill="#1F1B14"></circle>
+                  <circle cx="124" cy="170" r="2.5" fill="#1F1B14"></circle>
+
+                  <circle cx="168" cy="170" r="22" fill="#9B6BFF" stroke="#1F1B14" stroke-width="4"></circle>
+                  <circle cx="154" cy="150" r="9" fill="#9B6BFF" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="182" cy="150" r="9" fill="#9B6BFF" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="162" cy="168" r="2.5" fill="#1F1B14"></circle>
+                  <circle cx="174" cy="168" r="2.5" fill="#1F1B14"></circle>
+                </g>
+                <!-- Jar Sticker Label -->
+                <rect x="76" y="102" width="128" height="44" rx="18" fill="#FFFFFF" stroke="#1F1B14" stroke-width="4"></rect>
+                <text x="140" y="130" text-anchor="middle" fill="#1F1B14" font-family="Boogaloo, sans-serif" font-size="22">MY MIX</text>
+                <!-- Glass Highlight -->
+                <path d="M62 96V228" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.75"></path>
+              </svg>
+              <div class="flex items-center gap-3 mt-2">
+                <span class="rounded-full bg-tangerine-container border-2 border-cocoa-ink px-3 py-1 font-mono text-mono-md tabular-nums" id="jar-count-pill" data-design-text-token="mono-md">12 / 20 bears</span>
+                <span class="rounded-full bg-lime-container border-2 border-cocoa-ink px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">240g</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Builder Controls -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <header class="flex flex-col gap-2">
+              <span class="sticker-badge self-start rounded-full bg-blueberry text-on-blueberry border-4 border-cocoa-ink px-4 py-1 font-label text-label-sm" data-design-text-token="label-sm">CUSTOM PARTY JAR</span>
+              <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-cocoa-ink text-balance" data-design-text-token="display-lg">Build your own jar</h2>
+              <p class="font-body text-body-lg text-cocoa-ink max-w-prose text-pretty" data-design-text-token="body-lg">
+                Mix up to 20 squishy bears in a reusable keepsake jar. Add extra scoops of your favourites or clear a flavour anytime.
+              </p>
+            </header>
+
+            <!-- Current Mix Chips -->
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-md text-cocoa-ink" data-design-text-token="label-md">In your jar right now:</span>
+              <div id="jar-mix-list" class="flex flex-wrap items-center gap-3">
+                <!-- COMPONENT: chip-input -->
+                <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" data-jar-flavour="raspberry" class="sticker-chip inline-flex items-center gap-2 rounded-full bg-raspberry-pink text-on-raspberry-pink border-4 border-cocoa-ink pl-4 pr-2 py-1.5 font-label">
+                  <span class="text-label-md" data-design-text-token="label-md">Raspberry x4</span>
+                  <button type="button" aria-label="Remove Raspberry" class="jar-remove-btn inline-flex items-center justify-center rounded-full bg-creamy-vanilla border-2 border-cocoa-ink w-6 h-6">
+                    <span class="material-symbols-outlined text-label-sm" aria-hidden="true">close</span>
+                  </button>
+                </span>
+                <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" data-jar-flavour="tangerine" class="sticker-chip inline-flex items-center gap-2 rounded-full bg-tangerine text-on-tangerine border-4 border-cocoa-ink pl-4 pr-2 py-1.5 font-label">
+                  <span class="text-label-md" data-design-text-token="label-md">Tangerine x4</span>
+                  <button type="button" aria-label="Remove Tangerine" class="jar-remove-btn inline-flex items-center justify-center rounded-full bg-creamy-vanilla border-2 border-cocoa-ink w-6 h-6">
+                    <span class="material-symbols-outlined text-label-sm" aria-hidden="true">close</span>
+                  </button>
+                </span>
+                <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" data-jar-flavour="lime" class="sticker-chip inline-flex items-center gap-2 rounded-full bg-lime text-on-lime border-4 border-cocoa-ink pl-4 pr-2 py-1.5 font-label">
+                  <span class="text-label-md" data-design-text-token="label-md">Lime x4</span>
+                  <button type="button" aria-label="Remove Lime" class="jar-remove-btn inline-flex items-center justify-center rounded-full bg-creamy-vanilla border-2 border-cocoa-ink w-6 h-6">
+                    <span class="material-symbols-outlined text-label-sm" aria-hidden="true">close</span>
+                  </button>
+                </span>
+              </div>
+            </div>
+
+            <!-- Action Footer -->
+            <footer class="flex flex-wrap items-center gap-4 pt-2">
+              <button id="mix-jar-btn" type="button" class="sticker-btn inline-flex items-center justify-center gap-2 rounded-full bg-tangerine text-on-tangerine border-4 border-cocoa-ink px-8 py-4 font-label">
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">celebration</span>
+                <span data-design-text-token="label-lg">Mix My Jar — $14</span>
+              </button>
+              <button id="random-jar-btn" type="button" class="sticker-btn inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-lowest text-cocoa-ink border-4 border-cocoa-ink px-6 py-4 font-label">
+                <span class="material-symbols-outlined" aria-hidden="true">casino</span>
+                <span data-design-text-token="label-lg">Surprise Me</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      </section>
+
+      <!-- THREE PLAYFUL FEATURE CARDS WITH TILTED SHAPES -->
+      <section id="features" class="w-full mx-auto px-6 lg:px-page-margin" style="max-width: 1440px;">
+        <div class="flex flex-col items-center text-center gap-3 mb-10">
+          <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-cocoa-ink text-balance" data-design-text-token="display-lg">Why kids &amp; grown-ups love us</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">Real fruit goodness in the bag, nonstop giggles in the app.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <!-- Feature Card 1: Lime + Tilted Starburst Shape -->
+          <!-- COMPONENT: card-interactive -->
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="sticker-card sticker-card-interactive h-full rounded-xl bg-lime text-on-lime border-4 border-cocoa-ink p-8 flex flex-col justify-between gap-6 -rotate-1">
+            <div class="flex flex-col gap-4">
+              <div class="w-20 h-20 rounded-lg bg-creamy-vanilla border-4 border-cocoa-ink flex items-center justify-center rotate-6 sticker-badge">
+                <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M24 4L29 15L41 13L35 24L44 33L31 35L28 46L19 37L7 40L12 28L3 20L15 16L24 4Z" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3.5" stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <h3 class="font-headline text-headline-md text-cocoa-ink" data-design-text-token="headline-md">100% Real Fruit Juice</h3>
+              <p class="font-body text-body-md text-cocoa-ink" data-design-text-token="body-md">
+                Every squishy bear is crafted with sun-ripened berry, citrus, and orchard juice—no artificial dyes or weird stuff.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 font-label text-label-md text-cocoa-ink" data-design-text-token="label-md">
+              See ingredients <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+
+          <!-- Feature Card 2: Blueberry + Tilted Diamond/Play Shape -->
+          <!-- COMPONENT: card-interactive -->
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="sticker-card sticker-card-interactive h-full rounded-xl bg-blueberry text-on-blueberry border-4 border-cocoa-ink p-8 flex flex-col justify-between gap-6 rotate-1">
+            <div class="flex flex-col gap-4">
+              <div class="w-20 h-20 rounded-lg bg-creamy-vanilla border-4 border-cocoa-ink flex items-center justify-center -rotate-6 sticker-badge">
+                <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="8" y="8" width="32" height="32" rx="10" transform="rotate(12 24 24)" fill="#FF5DA2" stroke="#1F1B14" stroke-width="3.5"></rect>
+                  <path d="M20 17L32 24L20 31V17Z" fill="#FFF6E9" stroke="#1F1B14" stroke-width="3" stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <h3 class="font-headline text-headline-md text-cocoa-ink" data-design-text-token="headline-md">Gummy Bounce Play App</h3>
+              <p class="font-body text-body-md text-cocoa-ink" data-design-text-token="body-md">
+                Tap, squish, and stack dancing bears across 25 candy-cloud levels in our ad-free kids&#39; play app.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 font-label text-label-md text-cocoa-ink" data-design-text-token="label-md">
+              Launch mini-games <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+
+          <!-- Feature Card 3: Grape + Tilted Sticker Pill Shape -->
+          <!-- COMPONENT: card-interactive -->
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="sticker-card sticker-card-interactive h-full rounded-xl bg-grape text-on-grape border-4 border-cocoa-ink p-8 flex flex-col justify-between gap-6 -rotate-1">
+            <div class="flex flex-col gap-4">
+              <div class="w-20 h-20 rounded-lg bg-creamy-vanilla border-4 border-cocoa-ink flex items-center justify-center rotate-12 sticker-badge">
+                <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="17" fill="#8BD450" stroke="#1F1B14" stroke-width="3.5"></circle>
+                  <circle cx="18" cy="21" r="2.6" fill="#1F1B14"></circle>
+                  <circle cx="30" cy="21" r="2.6" fill="#1F1B14"></circle>
+                  <path d="M16 28C18.5 33 29.5 33 32 28" stroke="#1F1B14" stroke-width="3.5" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <h3 class="font-headline text-headline-md text-cocoa-ink" data-design-text-token="headline-md">Collectible Sticker Club</h3>
+              <p class="font-body text-body-md text-cocoa-ink" data-design-text-token="body-md">
+                Every jar and bag comes with glossy bear stickers to decorate notebooks, lunchboxes, and trade with friends.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 font-label text-label-md text-cocoa-ink" data-design-text-token="label-md">
+              View sticker book <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+          </article>
+        </div>
+      </section>
+
+      <!-- MARQUEE STRIP OF SMILES -->
+      <section id="smiles" aria-label="Marquee strip of smiles" class="w-full overflow-hidden border-y-4 border-cocoa-ink bg-tangerine py-5">
+        <div class="marquee-track items-center gap-8">
+          <!-- Set 1 -->
+          <div class="flex items-center gap-8 shrink-0 pr-8">
+            <span class="inline-flex items-center gap-3 bg-creamy-vanilla border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#FF5DA2" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink" data-design-text-token="headline-md">SQUISH!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-lime-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#8BD450" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M9 18C11.5 23 20.5 23 23 18" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink" data-design-text-token="headline-md">SMILE!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-blueberry-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><path d="M19 13C20 11 22 11 23 13" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink" data-design-text-token="headline-md">BOUNCE!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-grape-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#9B6BFF" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink" data-design-text-token="headline-md">POP!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-raspberry-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#5B8DEF" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink" data-design-text-token="headline-md">YUM!</span>
+            </span>
+          </div>
+          <!-- Set 2 (duplicate for seamless loop) -->
+          <div class="flex items-center gap-8 shrink-0 pr-8" aria-hidden="true">
+            <span class="inline-flex items-center gap-3 bg-creamy-vanilla border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" fill="#FF5DA2" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink">SQUISH!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-lime-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" fill="#8BD450" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M9 18C11.5 23 20.5 23 23 18" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink">SMILE!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-blueberry-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" fill="#FF9F1C" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><path d="M19 13C20 11 22 11 23 13" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink">BOUNCE!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-grape-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" fill="#9B6BFF" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink">POP!</span>
+            </span>
+            <span class="inline-flex items-center gap-3 bg-raspberry-container border-4 border-cocoa-ink rounded-full px-5 py-2 sticker-badge">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" fill="#5B8DEF" stroke="#1F1B14" stroke-width="3"></circle><circle cx="11" cy="13" r="2" fill="#1F1B14"></circle><circle cx="21" cy="13" r="2" fill="#1F1B14"></circle><path d="M10 19C12 23 20 23 22 19" stroke="#1F1B14" stroke-width="2.5" stroke-linecap="round"></path></svg>
+              <span class="font-display text-headline-md text-cocoa-ink">YUM!</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Playful Footer -->
+    <footer class="w-full mx-auto px-6 lg:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4" style="max-width: 1440px;">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-headline-md text-cocoa-ink" data-design-text-token="headline-md">GUMMY BEARS</span>
+        <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Made with real fruit juice &amp; giggles</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#flavours" class="font-label text-label-md text-cocoa-ink hover:underline" data-design-text-token="label-md">Flavours</a>
+        <a href="#jar-builder" class="font-label text-label-md text-cocoa-ink hover:underline" data-design-text-token="label-md">Jar Builder</a>
+        <a href="#features" class="font-label text-label-md text-cocoa-ink hover:underline" data-design-text-token="label-md">Parents Guide</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Flavour Picker & Jar Builder Script -->
+  <script>
+    (function () {
+      const flavours = {
+        raspberry: {
+          title: 'Raspberry Zing',
+          desc: 'Bright summer berry pop with a soft, pillowy chew and tangy finish.',
+          dotClass: 'bg-raspberry-pink',
+          boxClass: 'bg-raspberry-container',
+          chipClass: 'bg-raspberry-pink text-on-raspberry-pink',
+          label: 'Raspberry'
+        },
+        tangerine: {
+          title: 'Tangerine Twist',
+          desc: 'Sunny orchard tangerine bursting with zesty citrus sweetness.',
+          dotClass: 'bg-tangerine',
+          boxClass: 'bg-tangerine-container',
+          chipClass: 'bg-tangerine text-on-tangerine',
+          label: 'Tangerine'
+        },
+        blueberry: {
+          title: 'Blueberry Bounce',
+          desc: 'Cool wild blueberry juice with an extra-squishy berry centre.',
+          dotClass: 'bg-blueberry',
+          boxClass: 'bg-blueberry-container',
+          chipClass: 'bg-blueberry text-on-blueberry',
+          label: 'Blueberry'
+        },
+        lime: {
+          title: 'Sour Lime Zap',
+          desc: 'Cheeky lime zing with a sparkle of sour-sweet sugar crystals.',
+          dotClass: 'bg-lime',
+          boxClass: 'bg-lime-container',
+          chipClass: 'bg-lime text-on-lime',
+          label: 'Lime'
+        },
+        grape: {
+          title: 'Grape Fizz',
+          desc: 'Juicy concord grape that pops like a soda bubble in every bite.',
+          dotClass: 'bg-grape',
+          boxClass: 'bg-grape-container',
+          chipClass: 'bg-grape text-on-grape',
+          label: 'Grape'
+        }
+      };
+
+      let activeFlavour = 'raspberry';
+      const jarCounts = { raspberry: 4, tangerine: 4, lime: 4 };
+
+      const chips = document.querySelectorAll('.flavour-chip');
+      const previewBox = document.getElementById('flavour-preview');
+      const previewDot = document.getElementById('flavour-dot');
+      const previewTitle = document.getElementById('flavour-title');
+      const previewDesc = document.getElementById('flavour-desc');
+      const scoopBtn = document.getElementById('quick-scoop-btn');
+      const jarList = document.getElementById('jar-mix-list');
+      const jarCountPill = document.getElementById('jar-count-pill');
+      const navBagCount = document.getElementById('nav-bag-count');
+      const mixBtn = document.getElementById('mix-jar-btn');
+      const randomBtn = document.getElementById('random-jar-btn');
+
+      function renderFlavourPreview(key) {
+        const f = flavours[key];
+        if (!f) return;
+        activeFlavour = key;
+        chips.forEach((c) => {
+          c.setAttribute('aria-pressed', c.dataset.flavour === key ? 'true' : 'false');
+        });
+        previewBox.className = 'rounded-lg border-4 border-cocoa-ink p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 ' + f.boxClass;
+        previewDot.className = 'w-10 h-10 rounded-full border-4 border-cocoa-ink shrink-0 ' + f.dotClass;
+        previewTitle.textContent = f.title;
+        previewDesc.textContent = f.desc;
+      }
+
+      function renderJar() {
+        const total = Object.values(jarCounts).reduce((a, b) => a + b, 0);
+        jarCountPill.textContent = total + ' / 20 bears';
+        jarList.innerHTML = '';
+        Object.entries(jarCounts).forEach(([key, count]) => {
+          if (count <= 0) return;
+          const f = flavours[key];
+          const chip = document.createElement('span');
+          chip.setAttribute('data-component-id', 'chip-input');
+          chip.setAttribute('data-component-type', 'chip');
+          chip.setAttribute('data-component-variant', 'input');
+          chip.className = 'sticker-chip inline-flex items-center gap-2 rounded-full border-4 border-cocoa-ink pl-4 pr-2 py-1.5 font-label ' + f.chipClass;
+          chip.innerHTML =
+            '<span class="text-label-md" data-design-text-token="label-md">' + f.label + ' x' + count + '</span>' +
+            '<button type="button" aria-label="Remove ' + f.label + '" class="inline-flex items-center justify-center rounded-full bg-creamy-vanilla border-2 border-cocoa-ink w-6 h-6">' +
+            '<span class="material-symbols-outlined text-label-sm" aria-hidden="true">close</span></button>';
+          chip.querySelector('button').addEventListener('click', () => {
+            delete jarCounts[key];
+            renderJar();
+          });
+          jarList.appendChild(chip);
+        });
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => renderFlavourPreview(chip.dataset.flavour));
+      });
+
+      scoopBtn.addEventListener('click', () => {
+        const total = Object.values(jarCounts).reduce((a, b) => a + b, 0);
+        if (total >= 20) return;
+        jarCounts[activeFlavour] = (jarCounts[activeFlavour] || 0) + 2;
+        renderJar();
+      });
+
+      randomBtn.addEventListener('click', () => {
+        Object.keys(jarCounts).forEach((k) => delete jarCounts[k]);
+        const keys = Object.keys(flavours);
+        for (let i = 0; i < 4; i++) {
+          const pick = keys[Math.floor(Math.random() * keys.length)];
+          jarCounts[pick] = (jarCounts[pick] || 0) + 4;
+        }
+        renderJar();
+      });
+
+      mixBtn.addEventListener('click', () => {
+        const bag = parseInt(navBagCount.textContent || '1', 10) + 1;
+        navBagCount.textContent = String(bag);
+        mixBtn.querySelector('[data-design-text-token]').textContent = 'Added to Bag!';
+        setTimeout(() => {
+          mixBtn.querySelector('[data-design-text-token]').textContent = 'Mix My Jar — $14';
+        }, 1400);
+      });
+
+      renderJar();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,61 @@
+#!/usr/bin/env node
+// Live deployment smoke test. Usage: npm run test:live  (HEYSVGS_URL overrides the base URL)
+const BASE = (process.env.HEYSVGS_URL || 'https://ui.djalokyt27.workers.dev').replace(/\/$/, '');
+let pass = 0; const failed = [];
+const ok = (name, cond, extra = '') => { if (cond) { pass++; console.log(`  ✓ ${name}${extra ? ' — ' + extra : ''}`); } else { failed.push(name); console.log(`  ✗ ${name}${extra ? ' — ' + extra : ''}`); } };
+const j = async (p) => (await fetch(BASE + p)).json();
+const t = async (p) => (await fetch(BASE + p)).text();
+
+console.log('\nLive:', BASE);
+try {
+  const api = await j('/api');
+  ok('/api version 3.6 + counts + studio + blocks + fonts + guides', api.items.length >= 1200 && api.items.length === api.counts.svgs && api.uiThemes.length === 150 && api.studio.length >= 10 && api.models3d.length === 22 && api.blocks?.length === 18 && api.fonts?.length === 19 && api.guides?.length === 16 && api.hackathon?.length === 8 && api.version === '3.6.0', api.version);
+  const fc = await j('/fonts/index.json');
+  ok('font catalog: 3,643 families from 4 sources + metadata only', fc.count === 3643 && fc.fonts.length === 3643 && fc.sources.length === 4 && ['google', 'fontsource', 'fontshare', 'fontlibrary'].every((id) => fc.sources.some((s) => s.id === id)) && fc.fonts.every((f) => f.id && f.name && f.preview && f.sources?.some((s) => s.id === f.preview)) && api.counts.webFonts === 3643 && api.webFonts?.count === 3643 && api.endpoints.fontLibrary === '/fonts.html', `${fc.count} families · ${fc.sourceEntries} entries`);
+  const fontsPage = await t('/fonts.html');
+  ok('/fonts.html + fonts.js/css served with all controls + preview/prompt dialogs', fontsPage.includes('id="fl-text"') && fontsPage.includes('id="fl-grid"') && fontsPage.includes('id="fl-preview-dialog"') && fontsPage.includes('id="fl-prompt-dialog"') && fontsPage.includes('fonts.js') && fontsPage.includes('fonts.css') && (await fetch(BASE + '/fonts.js')).status === 200 && (await fetch(BASE + '/fonts.css')).status === 200);
+  ok('docs/FONT-LIBRARY.md + font catalog docs served', (await fetch(BASE + '/docs/FONT-LIBRARY.md')).status === 200);
+  const studio = await j('/studio/studio.json');
+  ok('/studio/studio.json matches /api studio list', studio.designs?.length >= 10 && studio.designs.length === api.studio.length, `${studio.designs?.length} designs`);
+  const blocksIdx = await j('/blocks/index.json');
+  ok('/blocks/index.json + /blocks/blocks.css served', blocksIdx.count === 18 && blocksIdx.blocks?.length === 18 && (await fetch(BASE + '/blocks/blocks.css')).status === 200);
+  ok('/blocks contain real HTML markup', blocksIdx.blocks.every((b) => b.html && b.html.length > 150 && /class="[^"]*bk-/.test(b.html)));
+  ok('all 19 fonts resolve via api.fonts[].urls', (await Promise.all(api.fonts.flatMap((f) => f.urls || []).map(async (u) => (await fetch(BASE + u, { method: 'HEAD' })).status))).every((s) => s === 200));
+  ok('Hackathon playbook + 7 templates served', (await fetch(BASE + '/docs/HACKATHON-KIT.md')).status === 200 && (await Promise.all(['README-TEMPLATE.md', 'PITCH-60S.md', 'DEMO-VIDEO.md', 'SUBMISSION-CHECKLIST.md', 'BUILD-TIMELINE.md', 'QA-CHECKLIST.md', 'AGENTS-STARTER.md'].map(async (f) => (await fetch(BASE + '/docs/hackathon/' + f)).status))).every((s) => s === 200));
+  const rpc = async (method, params, id = 1) => (await fetch(BASE + '/mcp', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id, method, ...(params ? { params } : {}) }) })).json();
+  await rpc('initialize', { protocolVersion: '2025-03-26', capabilities: {}, clientInfo: { name: 'live-test', version: '1' } });
+  const tools = await rpc('tools/list', {});
+  ok('MCP tools/list has 12 tools incl. get_block, search_fonts, get_font', tools.result?.tools?.length === 12 && ['get_studio_design', 'get_block', 'search_fonts', 'get_font'].every((n) => tools.result.tools.some((x) => x.name === n)));
+  const resList = await rpc('resources/list', {});
+  ok('MCP resources/list has >= 199 resources', (resList.result?.resources?.length ?? 0) >= 199, String(resList.result?.resources?.length));
+  const sf = await rpc('tools/call', { name: 'search_fonts', arguments: { query: 'playfair', limit: 3 } });
+  const sfData = sf.result?.structuredContent;
+  ok('MCP search_fonts returns fonts with preview CSS URLs', sfData?.totalFamilies === 3643 && sfData.results?.length > 0 && sfData.results.every((r) => r.previewCssUrl), `${sfData?.matched} matched / ${sfData?.totalFamilies}`);
+  const gf = await rpc('tools/call', { name: 'get_font', arguments: { id: 'playfair-display', context: 'hero', text: 'Ship it beautifully' } });
+  const gfData = gf.result?.structuredContent;
+  ok('MCP get_font returns sources, CSS, embed + agent prompt', gfData?.id === 'playfair-display' && gfData.previewCssUrls?.[0]?.includes('fonts.googleapis.com') && gfData.embed?.includes('font-family') && gfData.agentPrompt?.includes('Ship it beautifully') && gfData.sources?.length >= 2);
+  const sff = await rpc('tools/call', { name: 'search_fonts', arguments: { source: 'fontlibrary', category: 'display', limit: 2 } });
+  ok('MCP search_fonts source=fontlibrary works', sff.result?.structuredContent?.results?.length > 0 && sff.result.structuredContent.results.every((r) => r.sources.includes('fontlibrary')));
+  const gb = await rpc('tools/call', { name: 'get_block', arguments: { id: 'hero', style: 'neobrutalist', includeCss: false } });
+  ok('MCP get_block returns themed HTML + token CSS', !!gb.result?.structuredContent?.html && gb.result.structuredContent.attributes?.includes('data-style="neobrutalist"') && !!gb.result.structuredContent.tokensCss);
+  const sb = await rpc('tools/call', { name: 'search_assets', arguments: { query: 'pricing', type: 'blocks', limit: 5 } });
+  ok('MCP search_assets type=blocks works', sb.result?.structuredContent?.results?.length > 0 && sb.result.structuredContent.results[0].type === 'block');
+  const hg = await rpc('tools/call', { name: 'get_guide', arguments: { id: 'hackathon-kit' } });
+  ok('MCP get_guide hackathon-kit works', hg.result?.structuredContent?.content?.includes('Hackathon'));
+  const sd = await rpc('tools/call', { name: 'get_studio_design', arguments: { slug: 'noir-gold', includeHtml: false } });
+  ok('MCP get_studio_design works', sd.result?.structuredContent?.page === '/studio/noir-gold/index.html' && !!sd.result.structuredContent.designFamily);
+  const ss = await rpc('tools/call', { name: 'search_assets', arguments: { query: 'arcade', type: 'studio', limit: 5 } });
+  ok('MCP search_assets type=studio works', ss.result?.structuredContent?.results?.length > 0 && ss.result.structuredContent.results[0].type === 'studio-design');
+  const pages = await Promise.all(api.studio.map(async (d) => ({ slug: d.slug, page: (await fetch(`${BASE}/${d.url}`)).status, css: (await fetch(`${BASE}/studio/${d.slug}/style.css`)).status, html: await t(`/${d.url}`) })));
+  ok('10 studio pages + CSS served, self-contained', pages.every((p) => p.page === 200 && p.css === 200 && p.html.includes('./fonts.css') && !p.html.includes('fonts.googleapis.com') && !p.html.includes('cdn.tailwindcss.com')));
+  ok('labs have signatures + typography tokens', api.uiThemes.every((x) => x.btn && x.pattern && x.tokens['--k-display']));
+  const main = await t('/');
+  const mainSiteJs = await t('/site.js');
+  ok('main site has unified #styles → #studio → labs markup + v3.6 sections + Font Library links', main.includes('id="studio-grid"') && main.includes('id="style-grid"') && main.includes('assets/fonts/pack-fonts.css') && main.includes('id="search-global"') && ['blocks', 'fonts', 'hackathon', 'tools', 'command-dialog', 'export-dialog', 'modal-copy-prompt'].every((id) => main.includes(`id="${id}"`)) && main.includes('href="fonts.html"') && main.includes('class="fontlib-cta"') && (await t('/sitemap.xml')).includes('/fonts.html'));
+  ok('SVG agent prompts embed real SVG and contain no bracket placeholders', mainSiteJs.includes('function agentPrompt(') && mainSiteJs.includes('COMPLETE SVG SOURCE TO EDIT') && !mainSiteJs.includes('[paste the SVG here]') && !mainSiteJs.includes('[describe your edit here') && !mainSiteJs.includes('Here is the SVG:'));
+  ok('robots.txt + sitemap.xml + og-image served', (await fetch(BASE + '/robots.txt')).status === 200 && (await t('/sitemap.xml')).includes('/studio/noir-gold/index.html') && (await fetch(BASE + '/assets/og-image.png')).status === 200);
+  const nf = await fetch(BASE + '/definitely-not-a-real-page-xyz');
+  ok('branded 404 page', nf.status === 404 && (await nf.text()).includes('Back to the gallery'));
+} catch (e) { failed.push('exception: ' + e.message); console.log('  ✗ exception', e.message); }
+console.log(`\n${pass}/${pass + failed.length} live checks passed${failed.length ? ' — FAILED: ' + failed.join(', ') : ''}`);
+process.exit(failed.length ? 1 : 0);

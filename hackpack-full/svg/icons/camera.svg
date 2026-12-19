@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="camera-title camera-desc" data-hackpack="2.0.0" data-asset="icons/camera">
+  <title id="camera-title">Camera — Hackpack icon</title>
+  <desc id="camera-desc">A photo camera with a raised top, round lens, and shutter dot. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="camera-body" data-layer="body"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/></g><g id="camera-lens" data-layer="lens"><circle cx="12" cy="13" r="3.5"/></g>
+</svg>

@@ -1,0 +1,33 @@
+/* Risograph — risograph (HeySVGs UI theme)
+   Live demo: styles/risograph.html · Agent brief: docs/styles/risograph.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: brutal · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="risograph" data-btn="brutal" data-pattern="none" data-type="fraunces" on <body>. */
+[data-style="risograph"] {
+  --k-bg: #F4EBDD;
+  --k-surface: #FBF4E8;
+  --k-ink: #1E1B4B;
+  --k-accent: #FF4D8D;
+  --k-accent-2: #2D5BFF;
+  --k-radius: 8px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #564E73;
+  --k-accent-3: #FFB629;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF4E8;
+  --k-card-fg: #1E1B4B;
+  --k-field-bg: #f9f1e4;
+  --k-line: #d2cac6;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #FF4D8D, 8px 8px 0 #2D5BFF;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF4D8D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

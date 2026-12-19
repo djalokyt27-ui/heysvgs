@@ -1,0 +1,33 @@
+/* Security Ops — security-ops (HeySVGs UI theme)
+   Live demo: styles/security-ops.html · Agent brief: docs/styles/security-ops.md
+   Signature: Bricolage Grotesque / DM Sans / Space Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="security-ops" data-btn="soft" data-pattern="grid" data-type="bricolage-grotesque" on <body>. */
+[data-style="security-ops"] {
+  --k-bg: #0A0F14;
+  --k-surface: #111A22;
+  --k-ink: #E6F5EF;
+  --k-accent: #2EE6A6;
+  --k-accent-2: #FF5C5C;
+  --k-radius: 8px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9ba7a5;
+  --k-accent-3: #5CA8FF;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #111A22;
+  --k-card-fg: #E6F5EF;
+  --k-field-bg: #222a31;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #2EE6A659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

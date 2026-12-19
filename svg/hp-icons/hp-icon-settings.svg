@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-settings-title hp-icon-settings-desc" data-hackpack="2.0.0" data-asset="icons/settings" data-svg="hp-icon-settings" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-settings-title">Settings — Hackpack icon</title>
+  <desc id="hp-icon-settings-desc">Two sliders with round knobs for preferences and filters. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-settings-track-one" data-layer="track-one">
+        <path d="M4 7h9"/><path d="M18.5 7H20"/>
+      </g>
+      <g id="hp-icon-settings-track-two" data-layer="track-two">
+        <path d="M4 17h2.5"/><path d="M12 17h8"/>
+      </g>
+      <g id="hp-icon-settings-knobs" data-layer="knobs">
+        <circle cx="15.5" cy="7" r="2.5"/>
+        <circle cx="9.2" cy="17" r="2.5"/>
+      </g>
+</svg>

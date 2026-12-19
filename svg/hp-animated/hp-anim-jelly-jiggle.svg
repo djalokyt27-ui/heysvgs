@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-jelly-jiggle-title hp-anim-jelly-jiggle-desc" data-hackpack="2.0.0" data-asset="animated/jelly-jiggle" data-svg="hp-anim-jelly-jiggle" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-jelly-jiggle-title">Jelly jiggle — Hackpack animated SVG</title>
+  <desc id="hp-anim-jelly-jiggle-desc">A pink jellyfish with a bobbing bell, wobbling tentacles, and a soft pulsing glow. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-jelly-jiggle-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-sky, #8FD3FF)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="hp-anim-jelly-jiggle-glow" data-layer="glow"><circle cx="100" cy="96" r="56" fill="var(--hp-pink, #FF9ECF)" opacity=".35"><animate attributeName="opacity" values=".2;.5;.2" dur="2.2s" repeatCount="indefinite"/></circle></g>
+      <g id="hp-anim-jelly-jiggle-tentacles" data-layer="tentacles" fill="none" stroke-linecap="round">
+        <g><animateTransform attributeName="transform" type="rotate" values="-5 72 116;5 72 116;-5 72 116" dur="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><path d="M72 116c-10 20 6 34-6 56" stroke="var(--hp-ink, #1A1724)" stroke-width="13"/><path d="M72 116c-10 20 6 34-6 56" stroke="var(--hp-pink, #FF9ECF)" stroke-width="7"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="4 88 120;-4 88 120;4 88 120" dur="1.9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><path d="M88 120c8 22-4 36 4 54" stroke="var(--hp-ink, #1A1724)" stroke-width="13"/><path d="M88 120c8 22-4 36 4 54" stroke="var(--hp-pink, #FF9ECF)" stroke-width="7"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="-4 112 120;4 112 120;-4 112 120" dur="2.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><path d="M112 120c-8 22 4 36-4 54" stroke="var(--hp-ink, #1A1724)" stroke-width="13"/><path d="M112 120c-8 22 4 36-4 54" stroke="var(--hp-pink, #FF9ECF)" stroke-width="7"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="5 128 116;-5 128 116;5 128 116" dur="1.7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><path d="M128 116c10 20-6 34 6 56" stroke="var(--hp-ink, #1A1724)" stroke-width="13"/><path d="M128 116c10 20-6 34 6 56" stroke="var(--hp-pink, #FF9ECF)" stroke-width="7"/></g>
+      </g>
+      <g id="hp-anim-jelly-jiggle-bell" data-layer="bell">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+        <g transform="translate(100 108)">
+          <g>
+            <animateTransform attributeName="transform" type="scale" values="1 1;1.06 .94;1 1" dur="2.2s" repeatCount="indefinite"/>
+            <path d="M0 -54c-34 0-56 24-56 52 0 10 8 16 20 14 10-2 18 4 24 10 4 4 8 4 12 0 6-6 14-12 24-10 12 2 20-4 20-14 0-28-22-52-44-52Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M-34 -34c8-10 20-16 32-16" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+            <circle cx="-18" cy="-6" r="6.5" fill="var(--hp-ink, #1A1724)"/><circle cx="18" cy="-6" r="6.5" fill="var(--hp-ink, #1A1724)"/>
+            <circle cx="-15.5" cy="-8.5" r="2.3" fill="var(--hp-surface, #FFFDF7)"/><circle cx="20.5" cy="-8.5" r="2.3" fill="var(--hp-surface, #FFFDF7)"/>
+            <ellipse cx="-30" cy="8" rx="9" ry="5" fill="var(--hp-accent-2, #FF7A45)" opacity=".7"/><ellipse cx="30" cy="8" rx="9" ry="5" fill="var(--hp-accent-2, #FF7A45)" opacity=".7"/>
+            <path d="M-8 6c5 6 11 6 16 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g id="hp-anim-jelly-jiggle-bubbles" data-layer="bubbles" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3.5">
+        <circle cx="42" cy="150" r="6"><animate attributeName="cy" values="156;132;156" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="2.6s" repeatCount="indefinite"/></circle>
+        <circle cx="162" cy="72" r="5"><animate attributeName="cy" values="80;54;80" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      </g>
+</svg>

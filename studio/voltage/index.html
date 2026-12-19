@@ -1,0 +1,543 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOLTAGE — Charge Your Day</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .shadow-poster-pink { box-shadow: 4px 4px 0px #FF1E7A; }
+    .shadow-poster-yellow { box-shadow: 4px 4px 0px #F5E600; }
+    .shadow-poster-black { box-shadow: 4px 4px 0px #0D0D0F; }
+    .shadow-poster-sm-pink { box-shadow: 2px 2px 0px #FF1E7A; }
+    .halftone-dots {
+      background-image: radial-gradient(rgba(245, 230, 0, 0.16) 1.5px, transparent 1.5px);
+      background-size: 14px 14px;
+    }
+    .halftone-dots-dark {
+      background-image: radial-gradient(rgba(13, 13, 15, 0.18) 1.5px, transparent 1.5px);
+      background-size: 12px 12px;
+    }
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-ticker {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 22s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-ticker { animation: none; }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-hot-pink selection:text-on-hot-pink">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-50 bg-surface border-b-2 border-electric-yellow">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm group">
+          <span class="inline-flex items-center justify-center w-9 h-9 bg-electric-yellow text-on-electric-yellow rounded-sm border-2 border-deep-black shadow-poster-sm-pink">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+          </span>
+          <span class="font-display text-headline-md uppercase tracking-wide text-electric-yellow" data-design-text-token="headline-md">VOLTAGE</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary">
+          <a href="#flavors" class="font-body text-label-lg uppercase text-on-surface hover:text-electric-yellow transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Flavors</span>
+          </a>
+          <a href="#inside" class="font-body text-label-lg uppercase text-on-surface hover:text-electric-yellow transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">What&#39;s Inside</span>
+          </a>
+          <a href="#athletes" class="font-body text-label-lg uppercase text-on-surface hover:text-electric-yellow transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Athletes</span>
+          </a>
+          <a href="#retailers" class="font-body text-label-lg uppercase text-on-surface hover:text-electric-yellow transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Where to Buy</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="relative">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="cart-button" aria-label="Open cart" class="inline-flex items-center justify-center w-11 h-11 bg-surface-container text-electric-yellow border-2 border-electric-yellow rounded-sm hover:bg-electric-yellow hover:text-on-electric-yellow transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined">shopping_bag</span>
+            </button>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" id="cart-count" class="absolute -top-2 -right-2 inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs bg-hot-pink text-on-hot-pink font-mono text-label-sm rounded-full border-2 border-deep-black">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </div>
+
+          <a href="#flavors" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-electric-yellow text-on-electric-yellow font-body text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-sm rounded-sm border-2 border-deep-black shadow-poster-pink hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 transition-transform duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Shop Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO: Explosive Full-Bleed Composition -->
+      <section class="relative min-h-[620px] md:min-h-[700px] flex items-center bg-surface overflow-hidden border-b-2 border-electric-yellow">
+        <!-- Full-bleed hero image -->
+        <img src="./assets/img-1.png" alt="VOLTAGE energy drink can splashing through fresh citrus slices with electric yellow and hot pink light streaks" class="absolute inset-0 w-full h-full object-cover object-right">
+        <!-- Left directional dark scrim + halftone texture for crisp text contrast -->
+        <div class="absolute inset-0 bg-gradient-to-r from-deep-black via-deep-black/85 to-transparent"></div>
+        <div class="absolute inset-0 halftone-dots pointer-events-none"></div>
+
+        <!-- Decorative Electric Bolt Motif -->
+        <svg class="hidden lg:block absolute right-12 top-10 w-24 h-24 text-electric-yellow opacity-90 rotate-12 pointer-events-none" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+          <path d="M36 4L10 36h18l-4 24 30-34H36L36 4z" stroke="#0D0D0F" stroke-width="3"></path>
+        </svg>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg md:px-page-margin py-section">
+          <div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+            <!-- Sticker Badges Row -->
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-electric-yellow text-on-electric-yellow font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black -rotate-2 shadow-poster-sm-pink">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                <span data-design-text-token="label-sm">200MG CAFFEINE</span>
+              </span>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-hot-pink text-on-hot-pink font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black rotate-2 shadow-poster-yellow">
+                <span data-design-text-token="label-sm">0G SUGAR // ZERO CRASH</span>
+              </span>
+            </div>
+
+            <!-- Massive Condensed Headline -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl uppercase text-electric-yellow tracking-tight text-balance">
+              Charge Your Day
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface max-w-prose text-pretty">
+              High-voltage sparkling fuel with real citrus bite, 200mg clean green-tea caffeine, and zero sugar. Built for early lifts, late sessions, and full-throttle days.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#flavors" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-electric-yellow text-on-electric-yellow font-body text-label-lg uppercase tracking-wider px-gutter-xl py-gutter-md rounded-sm border-2 border-deep-black shadow-poster-pink hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                <span data-design-text-token="label-lg">Shop Voltage</span>
+              </a>
+
+              <a href="#inside" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-hot-pink text-on-hot-pink font-body text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-md rounded-sm border-2 border-deep-black shadow-poster-yellow hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">See The Formula</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOLD MARQUEE TICKER -->
+      <div class="bg-electric-yellow text-on-electric-yellow border-b-2 border-deep-black py-gutter-md overflow-hidden" aria-label="Brand highlights">
+        <div class="animate-ticker items-center gap-gutter-xl whitespace-nowrap">
+          <div class="flex items-center gap-gutter-xl pr-gutter-xl">
+            <span class="font-display text-headline-md uppercase" data-design-text-token="headline-md">0G SUGAR</span>
+            <span class="material-symbols-outlined text-hot-pink" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase" data-design-text-token="headline-md">200MG NATURAL CAFFEINE</span>
+            <span class="material-symbols-outlined text-hot-pink" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase" data-design-text-token="headline-md">100% B-VITAMINS</span>
+            <span class="material-symbols-outlined text-hot-pink" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase" data-design-text-token="headline-md">10 CALORIES</span>
+            <span class="material-symbols-outlined text-hot-pink" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase" data-design-text-token="headline-md">FULL VOLTAGE</span>
+            <span class="material-symbols-outlined text-hot-pink" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+          </div>
+          <div class="flex items-center gap-gutter-xl pr-gutter-xl" aria-hidden="true">
+            <span class="font-display text-headline-md uppercase">0G SUGAR</span>
+            <span class="material-symbols-outlined text-hot-pink" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase">200MG NATURAL CAFFEINE</span>
+            <span class="material-symbols-outlined text-hot-pink" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase">100% B-VITAMINS</span>
+            <span class="material-symbols-outlined text-hot-pink" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase">10 CALORIES</span>
+            <span class="material-symbols-outlined text-hot-pink" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <span class="font-display text-headline-md uppercase">FULL VOLTAGE</span>
+            <span class="material-symbols-outlined text-hot-pink" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FLAVOR LINEUP CARDS -->
+      <section id="flavors" class="py-section bg-surface relative halftone-dots border-b-2 border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">THE LINEUP // 16OZ CANS</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface" data-design-text-token="display-lg">
+                Pick Your Charge
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Three bold, crisp flavor profiles brewed for maximum refreshment without the syrupy aftertaste.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-gutter-xl">
+            <!-- Citrus Surge -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative bg-surface-container border-2 border-citrus-surge rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-poster-yellow">
+              <span class="absolute -top-3 right-4 px-gutter-sm py-gutter-xs bg-electric-yellow text-on-electric-yellow font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black rotate-2 shadow-poster-sm-pink" data-design-text-token="label-sm">
+                BEST SELLER
+              </span>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-full h-72 bg-deep-black rounded-sm overflow-hidden border-2 border-outline">
+                  <img src="./assets/img-2.png" alt="Citrus Surge VOLTAGE energy drink can with blood orange slices" class="w-full h-full object-cover">
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-citrus-surge uppercase" data-design-text-token="headline-md">Citrus Surge</h3>
+                  <p class="font-mono text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Yuzu + Blood Orange</p>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Razor-sharp yuzu peel meets sweet blood orange for an electric morning wake-up hit.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between font-mono text-label-sm text-on-surface tabular-nums">
+                  <span data-design-text-token="label-sm">12-PACK // 16OZ</span>
+                  <span class="text-electric-yellow" data-design-text-token="label-sm">$32.00</span>
+                </div>
+                <button type="button" data-flavor="Citrus Surge" class="add-pack-btn w-full inline-flex items-center justify-center gap-gutter-xs bg-citrus-surge text-on-citrus-surge font-body text-label-lg uppercase px-gutter-md py-gutter-sm rounded-sm border-2 border-deep-black hover:-translate-y-0.5 transition-transform duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                  <span data-design-text-token="label-lg">Grab 12-Pack</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Berry Volt -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative bg-surface-container border-2 border-hot-pink rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-poster-pink">
+              <span class="absolute -top-3 right-4 px-gutter-sm py-gutter-xs bg-hot-pink text-on-hot-pink font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black -rotate-2 shadow-poster-yellow" data-design-text-token="label-sm">
+                NEW DROP
+              </span>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-full h-72 bg-deep-black rounded-sm overflow-hidden border-2 border-outline">
+                  <img src="./assets/img-3.png" alt="Berry Volt VOLTAGE energy drink can with blackberries and raspberries" class="w-full h-full object-cover">
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-hot-pink uppercase" data-design-text-token="headline-md">Berry Volt</h3>
+                  <p class="font-mono text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Wild Blackberry + Raspberry</p>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Deep dark berry punch with a tart raspberry finish built for late-night studio and gym runs.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between font-mono text-label-sm text-on-surface tabular-nums">
+                  <span data-design-text-token="label-sm">12-PACK // 16OZ</span>
+                  <span class="text-electric-yellow" data-design-text-token="label-sm">$32.00</span>
+                </div>
+                <button type="button" data-flavor="Berry Volt" class="add-pack-btn w-full inline-flex items-center justify-center gap-gutter-xs bg-berry-volt text-on-berry-volt font-body text-label-lg uppercase px-gutter-md py-gutter-sm rounded-sm border-2 border-deep-black hover:-translate-y-0.5 transition-transform duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                  <span data-design-text-token="label-lg">Grab 12-Pack</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Mango Spark -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative bg-surface-container border-2 border-mango-spark rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-poster-yellow">
+              <span class="absolute -top-3 right-4 px-gutter-sm py-gutter-xs bg-electric-yellow text-on-electric-yellow font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black rotate-1 shadow-poster-sm-pink" data-design-text-token="label-sm">
+                FAN FAVORITE
+              </span>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-full h-72 bg-deep-black rounded-sm overflow-hidden border-2 border-outline">
+                  <img src="./assets/img-4.png" alt="Mango Spark VOLTAGE energy drink can with fresh mango slices" class="w-full h-full object-cover">
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-mango-spark uppercase" data-design-text-token="headline-md">Mango Spark</h3>
+                  <p class="font-mono text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Alphonso Mango + Chili Lime</p>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Juicy golden mango lifted by a crisp lime snap that keeps every sip bright and clean.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between font-mono text-label-sm text-on-surface tabular-nums">
+                  <span data-design-text-token="label-sm">12-PACK // 16OZ</span>
+                  <span class="text-electric-yellow" data-design-text-token="label-sm">$32.00</span>
+                </div>
+                <button type="button" data-flavor="Mango Spark" class="add-pack-btn w-full inline-flex items-center justify-center gap-gutter-xs bg-mango-spark text-on-mango-spark font-body text-label-lg uppercase px-gutter-md py-gutter-sm rounded-sm border-2 border-deep-black hover:-translate-y-0.5 transition-transform duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+                  <span data-design-text-token="label-lg">Grab 12-Pack</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT'S INSIDE NUTRITION STRIP -->
+      <section id="inside" class="py-section bg-electric-yellow text-on-electric-yellow halftone-dots-dark border-b-2 border-deep-black">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="inline-block self-start px-gutter-sm py-gutter-xs bg-deep-black text-electric-yellow font-mono text-label-sm uppercase rounded-sm" data-design-text-token="label-sm">
+                CLEAN FORMULA TELEMETRY
+              </span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-electric-yellow" data-design-text-token="display-lg">
+                What&#39;s Inside Every Can
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-electric-yellow max-w-md text-pretty" data-design-text-token="body-md">
+              Zero artificial dyes, zero sugar, and a balanced electrolyte + B-vitamin matrix engineered for steady focus.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 items-stretch gap-gutter-lg">
+            <div class="bg-deep-black text-on-deep-black border-2 border-deep-black rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-poster-pink">
+              <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">NATURAL CAFFEINE</span>
+              <p class="font-mono text-mono-stat-mobile md:text-mono-stat text-electric-yellow tabular-nums" data-design-text-token="mono-stat">200MG</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Extracted from organic green tea leaves for clean lift.</p>
+            </div>
+
+            <div class="bg-deep-black text-on-deep-black border-2 border-deep-black rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-poster-pink">
+              <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">ADDED SUGAR</span>
+              <p class="font-mono text-mono-stat-mobile md:text-mono-stat text-electric-yellow tabular-nums" data-design-text-token="mono-stat">0G</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Zero crash, zero syrupy residue, crisp sparkling finish.</p>
+            </div>
+
+            <div class="bg-deep-black text-on-deep-black border-2 border-deep-black rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-poster-pink">
+              <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">B-VITAMIN COMPLEX</span>
+              <p class="font-mono text-mono-stat-mobile md:text-mono-stat text-electric-yellow tabular-nums" data-design-text-token="mono-stat">100%</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Daily value of B3, B5, B6, and B12 for cellular energy.</p>
+            </div>
+
+            <div class="bg-deep-black text-on-deep-black border-2 border-deep-black rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-poster-pink">
+              <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">TOTAL CALORIES</span>
+              <p class="font-mono text-mono-stat-mobile md:text-mono-stat text-electric-yellow tabular-nums" data-design-text-token="mono-stat">10</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Plus 250mg electrolytes to keep hydration locked in.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ATHLETE AMBASSADOR CARDS -->
+      <section id="athletes" class="py-section bg-surface border-b-2 border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm uppercase text-electric-yellow" data-design-text-token="label-sm">TEAM VOLTAGE // AMBASSADORS</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface" data-design-text-token="display-lg">
+                Powered By The Roster
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Built alongside athletes who train under floodlights and push past the final whistle.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-gutter-xl">
+            <!-- Kai Mercer -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative bg-surface-container border-2 border-electric-yellow rounded-sm p-gutter-lg flex flex-col gap-gutter-md shadow-poster-yellow">
+              <span class="absolute -top-3 left-4 px-gutter-sm py-gutter-xs bg-citrus-surge text-on-citrus-surge font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black -rotate-2" data-design-text-token="label-sm">
+                FUELS WITH: CITRUS SURGE
+              </span>
+              <div class="w-full h-80 bg-deep-black rounded-sm overflow-hidden border-2 border-outline">
+                <img src="./assets/img-5.png" alt="Kai Mercer, Pro BMX Freestyle rider at night skatepark" class="w-full h-full object-cover object-top">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Kai Mercer</h3>
+                <p class="font-mono text-label-sm text-electric-yellow uppercase" data-design-text-token="label-sm">Pro BMX Freestyle</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                &#34;Two hours into a night session, one cold Citrus Surge resets my focus before dropping into the mega ramp.&#34;
+              </p>
+            </article>
+
+            <!-- Zara Chen -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative bg-surface-container border-2 border-hot-pink rounded-sm p-gutter-lg flex flex-col gap-gutter-md shadow-poster-pink">
+              <span class="absolute -top-3 left-4 px-gutter-sm py-gutter-xs bg-hot-pink text-on-hot-pink font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black rotate-2" data-design-text-token="label-sm">
+                FUELS WITH: BERRY VOLT
+              </span>
+              <div class="w-full h-80 bg-deep-black rounded-sm overflow-hidden border-2 border-outline">
+                <img src="./assets/img-6.png" alt="Zara Chen, 100m track sprinter in starting blocks" class="w-full h-full object-cover object-top">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Zara Chen</h3>
+                <p class="font-mono text-label-sm text-hot-pink uppercase" data-design-text-token="label-sm">100M Track Sprinter</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                &#34;Zero sugar means zero heaviness on the track. Just clean reaction speed out of the blocks.&#34;
+              </p>
+            </article>
+
+            <!-- Devon Brooks -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative bg-surface-container border-2 border-electric-yellow rounded-sm p-gutter-lg flex flex-col gap-gutter-md shadow-poster-yellow">
+              <span class="absolute -top-3 left-4 px-gutter-sm py-gutter-xs bg-mango-spark text-on-mango-spark font-mono text-label-sm uppercase rounded-sm border-2 border-deep-black -rotate-1" data-design-text-token="label-sm">
+                FUELS WITH: MANGO SPARK
+              </span>
+              <div class="w-full h-80 bg-deep-black rounded-sm overflow-hidden border-2 border-outline">
+                <img src="./assets/img-7.png" alt="Devon Brooks, streetball player on outdoor night court" class="w-full h-full object-cover object-top">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Devon Brooks</h3>
+                <p class="font-mono text-label-sm text-electric-yellow uppercase" data-design-text-token="label-sm">Pro Streetball Dunker</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                &#34;Fourth-quarter legs stay fresh when you&#39;re hydrated with electrolytes and Mango Spark.&#34;
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHERE TO BUY ROW OF RETAILER LOGOS -->
+      <section id="retailers" class="py-section bg-surface-container border-b-2 border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">IN COLD CASES NATIONWIDE</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">
+                Where To Buy Voltage
+              </h2>
+            </div>
+            <a href="#newsletter" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-hot-pink text-on-hot-pink font-body text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-sm rounded-sm border-2 border-deep-black shadow-poster-yellow self-start md:self-auto">
+              <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-lg">Find Near You</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-md">
+            <!-- Target -->
+            <div class="bg-surface border-2 border-outline rounded-sm p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm hover:border-electric-yellow transition-colors duration-state-change">
+              <svg class="w-8 h-8 text-hot-pink" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="3.5"></circle>
+                <circle cx="16" cy="16" r="4.5" fill="currentColor"></circle>
+              </svg>
+              <span class="font-display text-headline-md uppercase tracking-wide text-on-surface" data-design-text-token="headline-md">TARGET</span>
+            </div>
+
+            <!-- Whole Foods -->
+            <div class="bg-surface border-2 border-outline rounded-sm p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm hover:border-electric-yellow transition-colors duration-state-change">
+              <svg class="w-8 h-8 text-electric-yellow" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 4C11 10 8 15 8 20a8 8 0 0016 0c0-5-3-10-8-16z" stroke="currentColor" stroke-width="3"></path>
+              </svg>
+              <span class="font-display text-headline-md uppercase tracking-wide text-on-surface" data-design-text-token="headline-md">WHOLE FOODS</span>
+            </div>
+
+            <!-- 7-Eleven -->
+            <div class="bg-surface border-2 border-outline rounded-sm p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm hover:border-electric-yellow transition-colors duration-state-change">
+              <svg class="w-8 h-8 text-citrus-surge" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M6 8h20L14 26" stroke="currentColor" stroke-width="4" stroke-linecap="square"></path>
+              </svg>
+              <span class="font-display text-headline-md uppercase tracking-wide text-on-surface" data-design-text-token="headline-md">7-ELEVEN</span>
+            </div>
+
+            <!-- GNC -->
+            <div class="bg-surface border-2 border-outline rounded-sm p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm hover:border-electric-yellow transition-colors duration-state-change">
+              <svg class="w-8 h-8 text-electric-yellow" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <polygon points="16,3 29,16 16,29 3,16" stroke="currentColor" stroke-width="3"></polygon>
+              </svg>
+              <span class="font-display text-headline-md uppercase tracking-wide text-on-surface" data-design-text-token="headline-md">GNC LIVE WELL</span>
+            </div>
+
+            <!-- Amazon -->
+            <div class="col-span-2 sm:col-span-1 bg-surface border-2 border-outline rounded-sm p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm hover:border-electric-yellow transition-colors duration-state-change">
+              <svg class="w-8 h-8 text-mango-spark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M6 18c6 6 14 6 20 0" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path>
+                <path d="M22 15l4 3-3 4" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <span class="font-display text-headline-md uppercase tracking-wide text-on-surface" data-design-text-token="headline-md">AMAZON</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER WITH NEWSLETTER -->
+    <footer id="newsletter" class="bg-deep-black text-on-deep-black border-t-2 border-electric-yellow py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 bg-electric-yellow text-on-electric-yellow rounded-sm border-2 border-deep-black">
+              <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            </span>
+            <span class="font-display text-headline-md uppercase text-electric-yellow" data-design-text-token="headline-md">VOLTAGE</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-md">
+            High-voltage sparkling energy crafted with 200mg natural caffeine, zero sugar, and bold citrus &amp; berry flavor.
+          </p>
+          <span class="font-mono text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">© 2026 VOLTAGE BEVERAGE CO.</span>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-label-sm uppercase text-electric-yellow" data-design-text-token="label-sm">EXPLORE</h3>
+          <a href="#flavors" class="font-body text-body-md text-on-surface hover:text-electric-yellow transition-colors"><span data-design-text-token="body-md">Flavor Lineup</span></a>
+          <a href="#inside" class="font-body text-body-md text-on-surface hover:text-electric-yellow transition-colors"><span data-design-text-token="body-md">Nutrition &amp; Formula</span></a>
+          <a href="#athletes" class="font-body text-body-md text-on-surface hover:text-electric-yellow transition-colors"><span data-design-text-token="body-md">Athlete Roster</span></a>
+          <a href="#retailers" class="font-body text-body-md text-on-surface hover:text-electric-yellow transition-colors"><span data-design-text-token="body-md">Store Locator</span></a>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm uppercase text-hot-pink" data-design-text-token="label-sm">VIP DROPS &amp; 15% OFF</span>
+            <h3 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">Join The Grid</h3>
+          </div>
+          <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" type="email" required placeholder="you@domain.com" class="flex-1 bg-surface-container text-on-surface placeholder-on-surface-variant border-2 border-outline focus:border-electric-yellow focus:ring-0 rounded-sm px-gutter-md py-gutter-sm font-body text-body-md">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-electric-yellow text-on-electric-yellow font-body text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-sm rounded-sm border-2 border-deep-black shadow-poster-pink hover:-translate-y-0.5 transition-transform duration-state-change cursor-pointer">
+              <span data-design-text-token="label-lg">Plug In</span>
+            </button>
+          </form>
+          <p id="newsletter-status" class="font-mono text-label-sm text-electric-yellow hidden" data-design-text-token="label-sm">
+            YOU&#39;RE WIRED IN. CHECK YOUR INBOX FOR 15% OFF.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var count = 0;
+      var cartBadge = document.getElementById('cart-count');
+      var packButtons = document.querySelectorAll('.add-pack-btn');
+      packButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          count += 1;
+          if (cartBadge) {
+            var span = cartBadge.querySelector('span');
+            if (span) span.textContent = String(count);
+          }
+          var label = btn.querySelector('[data-design-text-token="label-lg"]');
+          if (label) {
+            var original = label.textContent;
+            label.textContent = 'Added to Bag';
+            setTimeout(function () {
+              label.textContent = original;
+            }, 1200);
+          }
+        });
+      });
+
+      var form = document.getElementById('newsletter-form');
+      var status = document.getElementById('newsletter-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

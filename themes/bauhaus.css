@@ -1,0 +1,33 @@
+/* Bauhaus — bauhaus (HeySVGs UI theme)
+   Live demo: styles/bauhaus.html · Agent brief: docs/styles/bauhaus.md
+   Signature: Bricolage Grotesque / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="bauhaus" data-btn="brutal" data-pattern="stripes" data-type="bricolage-grotesque" on <body>. */
+[data-style="bauhaus"] {
+  --k-bg: #F2EDE2;
+  --k-surface: #FBF7EE;
+  --k-ink: #141414;
+  --k-accent: #E63946;
+  --k-accent-2: #1D4ED8;
+  --k-radius: 999px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4B4740;
+  --k-accent-3: #F4B400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF7EE;
+  --k-card-fg: #141414;
+  --k-field-bg: #f8f4ea;
+  --k-line: #cecac1;
+  --k-border-w: 1px;
+  --k-radius-sm: 993px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E6394659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

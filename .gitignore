@@ -1,0 +1,8 @@
+# build + deploy artifacts
+dist/
+.wrangler/
+.vercel/
+node_modules/
+*.log
+
+# keep generated content committed: svg/, models3d/, themes/, styles/, docs/styles/, api.json, heysvgs-pack.zip, preview/inline-data.js

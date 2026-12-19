@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="launch-day-title launch-day-desc" data-hackpack="2.0.0" data-asset="illustrations/launch-day">
+  <title id="launch-day-title">Launch day — Hackpack illustration</title>
+  <desc id="launch-day-desc">A violet rocket lifts off through clouds with a ringed planet, a dashed orbit, and bright stars. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="launch-day-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath>
+      <linearGradient id="launch-day-rocket-glass" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="var(--hp-sky, #8FD3FF)"/><stop offset="1" stop-color="var(--hp-accent, #6C4DFF)"/>
+      </linearGradient>
+      <linearGradient id="launch-day-flame-grad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="var(--hp-yellow, #FFD84D)"/><stop offset="1" stop-color="var(--hp-accent-2, #FF7A45)"/>
+      </linearGradient></defs>
+  <rect id="launch-day-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#EEE9FF"/>
+      <g id="launch-day-scene" data-layer="scene" clip-path="url(#launch-day-frame)">
+        <circle id="launch-day-halo" data-layer="halo" cx="162" cy="108" r="94" fill="var(--hp-accent, #6C4DFF)" opacity=".13"/>
+        <circle id="launch-day-halo-ring" data-layer="halo-ring" cx="162" cy="108" r="76" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="2" stroke-dasharray="3 9" opacity=".35"/>
+        <g id="launch-day-planet" data-layer="planet" transform="rotate(-18 64 56)">
+          <circle cx="64" cy="56" r="17" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <ellipse cx="64" cy="56" rx="29" ry="8" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="58" cy="51" r="3.5" fill="var(--hp-ink, #1A1724)" opacity=".18"/>
+        </g>
+        <g id="launch-day-stars" data-layer="stars">
+          <path d="M0 -11 L2.8600000000000003 -2.8600000000000003 L11 0 L2.8600000000000003 2.8600000000000003 L0 11 L-2.8600000000000003 2.8600000000000003 L-11 0 L-2.8600000000000003 -2.8600000000000003 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(262 52) rotate(10)"/>
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(98 36) rotate(-8)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(278 138) rotate(12)"/>
+          <circle cx="222" cy="34" r="3" fill="var(--hp-accent, #6C4DFF)"/>
+          <circle cx="40" cy="108" r="3.5" fill="var(--hp-accent-2, #FF7A45)"/>
+          <circle cx="34" cy="154" r="2.5" fill="var(--hp-ink, #1A1724)" opacity=".4"/>
+          <path d="M284 84v10M279 89h10" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+        </g>
+        <g id="launch-day-orbit-trail" data-layer="orbit-trail" fill="none" stroke-linecap="round">
+          <path d="M78 166 C46 138 72 106 116 112" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3" stroke-dasharray="2 9"/>
+          <path d="M244 150 C270 138 276 118 262 106" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-dasharray="2 9"/>
+        </g>
+        <g id="launch-day-rocket" data-layer="rocket" transform="rotate(16 160 112)">
+          <g id="launch-day-flame" data-layer="flame">
+            <path d="M145 137 C145 157 152 171 160 184 C168 171 175 157 175 137 Z" fill="url(#launch-day-flame-grad)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+            <path d="M154 141 C155 153 158 162 160 168 C163 161 165 152 166 141 Z" fill="var(--hp-surface, #FFFDF7)"/>
+          </g>
+          <g id="launch-day-fins" data-layer="fins">
+            <path d="M131 108 C113 113 104 127 102 149 L131 135 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+            <path d="M189 108 C207 113 216 127 218 149 L189 135 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          </g>
+          <g id="launch-day-body" data-layer="body">
+            <path d="M160 40 C184 56 195 84 190 116 L160 141 L130 116 C125 84 136 56 160 40 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M160 40 C171 48 180 59 184 72 H136 C140 59 149 48 160 40 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M131 112 C148 119 172 119 189 112 L190 121 L160 141 L130 121 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          </g>
+          <g id="launch-day-window" data-layer="window">
+            <circle cx="160" cy="93" r="16" fill="url(#launch-day-rocket-glass)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M150 91 a11 11 0 0 1 7-8" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="160" cy="93" r="16" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          </g>
+          <g id="launch-day-rivets" data-layer="rivets" fill="var(--hp-ink, #1A1724)">
+            <circle cx="140" cy="124" r="2"/><circle cx="180" cy="124" r="2"/>
+          </g>
+        </g>
+        <g id="launch-day-smoke" data-layer="smoke">
+          <circle cx="96" cy="190" r="24" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="130" cy="194" r="30" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="176" cy="198" r="33" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="220" cy="192" r="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="250" cy="196" r="20" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <path d="M112 176 a16 16 0 0 1 12-8" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+          <path d="M194 178 a18 18 0 0 1 14-7" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <g id="launch-day-confetti" data-layer="confetti">
+          <path d="M36 68 C42 62 48 62 54 68" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="268" y="168" width="9" height="9" rx="2" fill="var(--hp-mint, #9AF0C3)" transform="rotate(22 272 172)"/>
+          <rect x="54" y="124" width="8" height="14" rx="3" fill="var(--hp-pink, #FF9ECF)" transform="rotate(-32 58 131)"/>
+          <circle cx="286" cy="110" r="4" fill="var(--hp-yellow, #FFD84D)"/>
+        </g>
+      </g>
+      <rect id="launch-day-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

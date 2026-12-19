@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="file-text-title file-text-desc" data-hackpack="2.0.0" data-asset="icons/file-text">
+  <title id="file-text-title">Document — Hackpack icon</title>
+  <desc id="file-text-desc">A folded-corner document with two lines of text. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="file-text-page" data-layer="page">
+        <path d="M6 3h8l4 4v14H6V3Z"/>
+        <path d="M14 3v4h4"/>
+      </g>
+      <g id="file-text-text-lines" data-layer="text-lines">
+        <path d="M9 12h6"/><path d="M9 16h6"/>
+      </g>
+</svg>

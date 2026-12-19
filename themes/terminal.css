@@ -1,0 +1,15 @@
+/* Terminal — terminal (HeySVGs UI theme)
+   Live demo: styles/terminal.html · Agent brief: docs/styles/terminal.md
+   Signature: JetBrains Mono / JetBrains Mono / JetBrains Mono · buttons: neon · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="terminal" data-btn="neon" data-pattern="scan" data-type="jetbrains-mono" on <body>. */
+[data-style="terminal"] {
+  --k-bg: #06110B;
+  --k-surface: #0B1D13;
+  --k-ink: #B9FFD0;
+  --k-accent: #39FF88;
+  --k-accent-2: #FFD166;
+  --k-radius: 2px;
+  --k-display: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="hp-badge-shipper-title hp-badge-shipper-desc" data-hackpack="2.0.0" data-asset="badges/shipper" data-svg="hp-badge-shipper" data-category="hp-badges" data-collection="hackpack" data-motion="none">
+  <title id="hp-badge-shipper-title">Shipper — Hackpack badge</title>
+  <desc id="hp-badge-shipper-desc">A sky-blue sticker with a launching orange paper plane and bold SHIPPED lettering. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Text stays editable.</desc>
+  <g id="hp-badge-shipper-badge" data-layer="badge" transform="rotate(-5 80 80)">
+        <rect id="hp-badge-shipper-shadow" data-layer="shadow" x="18" y="46" width="126" height="92" rx="24" fill="var(--hp-ink, #1A1724)"/>
+        <g id="hp-badge-shipper-sticker" data-layer="sticker">
+          <rect x="16" y="38" width="128" height="92" rx="24" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+          <path d="M30 46 C48 40 68 40 86 40" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+          <path d="M28 118 C30 122 32 124 36 126" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        </g>
+        <g id="hp-badge-shipper-plane" data-layer="plane">
+          <path d="M58 74 C66 67 74 64 84 65" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 6"/>
+          <path d="M124 48 78 63 92 71 101 88 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M92 71 124 48" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6"/>
+          <path d="M92 71 101 88" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6"/>
+          <path d="M78 63 92 71 86 76 Z" fill="var(--hp-surface, #FFFDF7)" opacity=".5"/>
+        </g>
+        <g id="hp-badge-shipper-label" data-layer="label">
+          <text x="80" y="108" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="25" font-weight="800" letter-spacing="0.4" fill="var(--hp-ink, #1A1724)">SHIPPED</text>
+          <text x="80" y="123" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="7.8" font-weight="600" letter-spacing="0.25" fill="var(--hp-ink, #1A1724)">v1.0.0 · finally live</text>
+        </g>
+        <g id="hp-badge-shipper-sparkles" data-layer="sparkles">
+          <path d="M140 20 L141.8 26.2 L148 28 L141.8 29.8 L140 36 L138.2 29.8 L132 28 L138.2 26.2 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <circle cx="22" cy="24" r="4.5" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M136 140v9M131.5 144.5h9" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+      </g>
+</svg>

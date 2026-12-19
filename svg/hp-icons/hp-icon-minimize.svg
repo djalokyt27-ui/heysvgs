@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-minimize-title hp-icon-minimize-desc" data-hackpack="2.0.0" data-asset="icons/minimize" data-svg="hp-icon-minimize" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-minimize-title">Minimize — Hackpack icon</title>
+  <desc id="hp-icon-minimize-desc">Four inward corner brackets for leaving fullscreen. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-minimize-corners" data-layer="corners"><path d="M3.5 8.5h5v-5M20.5 8.5h-5v-5M15.5 20.5v-5h5M8.5 20.5v-5h-5"/></g>
+</svg>

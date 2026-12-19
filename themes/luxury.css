@@ -1,0 +1,33 @@
+/* Luxury minimal — luxury (HeySVGs UI theme)
+   Live demo: styles/luxury.html · Agent brief: docs/styles/luxury.md
+   Signature: Cormorant Garamond / Manrope / Space Mono · buttons: lux · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="luxury" data-btn="lux" data-pattern="none" data-type="cormorant-garamond" on <body>. */
+[data-style="luxury"] {
+  --k-bg: #0A0A0A;
+  --k-surface: #141414;
+  --k-ink: #F5F1E8;
+  --k-accent: #C9A227;
+  --k-accent-2: #F5F1E8;
+  --k-radius: 0px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9A9488;
+  --k-accent-3: #7A6F5C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #141414;
+  --k-card-fg: #F5F1E8;
+  --k-field-bg: #242424;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #C9A22759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

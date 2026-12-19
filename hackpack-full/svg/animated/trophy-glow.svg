@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="trophy-glow-title trophy-glow-desc" data-hackpack="2.0.0" data-asset="animated/trophy-glow">
+  <title id="trophy-glow-title">Trophy glow — Hackpack animated SVG</title>
+  <desc id="trophy-glow-desc">A golden trophy bouncing gently with rotating sparkles and a glowing halo behind it. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="trophy-glow-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-yellow, #FFD84D)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="trophy-glow-halo" data-layer="halo">
+        <circle cx="100" cy="100" r="72" fill="var(--hp-yellow, #FFD84D)" opacity=".45"><animate attributeName="opacity" values=".2;.5;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+        <g><animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="12s" repeatCount="indefinite"/>
+          <circle cx="100" cy="100" r="80" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3.5" stroke-dasharray="6 12"/></g>
+      </g>
+      <g id="trophy-glow-trophy" data-layer="trophy">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="2.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+        <g id="trophy-glow-handles" data-layer="handles" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="9" stroke-linecap="round">
+          <path d="M68 70c-24 0-26 34-2 38M132 70c24 0 26 34 2 38"/>
+        </g>
+        <g id="trophy-glow-cup" data-layer="cup">
+          <path d="M64 56h72v20c0 26-14 44-36 44S64 102 64 76V56Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M64 66H52c0 22 8 36 24 38M136 66h12c0 22-8 36-24 38" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M76 64v14c0 18 8 30 22 32" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+        </g>
+        <g id="trophy-glow-stem" data-layer="stem">
+          <path d="M94 120h12v22H94zM74 142h52l8 18H66Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        </g>
+        <g id="trophy-glow-star" data-layer="star">
+          <path d="M100 70 109 86 127 89 114 102 117 120 100 112 83 120 86 102 73 89 91 86Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <g id="trophy-glow-sparkles" data-layer="sparkles">
+        <path d="M0 -10 L2.6 -2.6 L10 0 L2.6 2.6 L0 10 L-2.6 2.6 L-10 0 L-2.6 -2.6 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(44 52) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+        <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(158 48) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin=".5s" repeatCount="indefinite"/>
+        <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(160 146) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin=".9s" repeatCount="indefinite"/>
+      </g>
+</svg>

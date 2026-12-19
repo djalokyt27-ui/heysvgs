@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-sprout-dino-title hp-creature-sprout-dino-desc" data-hackpack="2.0.0" data-asset="creatures/sprout-dino" data-svg="hp-creature-sprout-dino" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-sprout-dino-title">Sprout dino — Hackpack creature</title>
+  <desc id="hp-creature-sprout-dino-desc">A mint baby dinosaur with orange back spikes, a cream belly, and a leafy sprout on its head. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-sprout-dino-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-mint, #9AF0C3)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-sprout-dino-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-sprout-dino-tail" data-layer="tail">
+        <path d="M164 178c30 4 44 20 40 36-20 2-40-4-52-18" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-sprout-dino-spikes" data-layer="spikes" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round">
+        <path d="M146 70c8-20 24-18 26 2Z"/>
+        <path d="M64 112c-22-6-26 10-8 20Z"/>
+        <path d="M58 148c-22 2-22 18-2 22Z"/>
+      </g>
+      <g id="hp-creature-sprout-dino-body" data-layer="body">
+        <path d="M118 74c36-2 62 24 60 64-2 42-26 66-60 66-36 0-58-26-58-64 0-38 24-64 58-66Z" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="118" cy="170" rx="34" ry="34" fill="var(--hp-yellow, #FFD84D)" opacity=".9"/>
+        <path d="M90 196c0-6 5-10 11-10s11 4 11 10M126 196c0-6 5-10 11-10s11 4 11 10" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-sprout-dino-sprout" data-layer="sprout">
+        <path d="M118 74V56" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M118 60c-16-2-22-14-20-22 12 0 20 8 20 22ZM118 60c16-2 22-14 20-22-12 0-20 8-20 22Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-sprout-dino-face" data-layer="face">
+        <g><ellipse cx="98" cy="128" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="100.38" cy="125.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="138" cy="128" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="140.38" cy="125.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="80" cy="148" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="154" cy="148" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M109 148c6 7 12 7 18 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="108" cy="120" r="1.8" fill="var(--hp-ink, #1A1724)"/><circle cx="128" cy="120" r="1.8" fill="var(--hp-ink, #1A1724)"/>
+      </g>
+      <g id="hp-creature-sprout-dino-sparkles" data-layer="sparkles"><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(48 92) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(200 70) rotate(10)"/></g>
+</svg>

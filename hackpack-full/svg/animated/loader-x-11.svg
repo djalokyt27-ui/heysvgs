@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="loader-x-11-title loader-x-11-desc" data-hackpack="2.0.0" data-asset="animated/loader-x-11">
+  <title id="loader-x-11-title">Bouncing ball — Hackpack animated SVG</title>
+  <desc id="loader-x-11-desc">An animated bouncing ball loader that loops forever without JavaScript. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="loader-x-11-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-accent-3, #D7FF3F)" opacity=".22"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      <g id="loader-x-11-ball" data-layer="ball">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -60;0 0" dur="1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.45;1" keySplines=".3 0 .7 1;.4 0 .6 1"/>
+        <circle cx="100" cy="120" r="26" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+      </g>
+      <g id="loader-x-11-shadow" data-layer="shadow"><ellipse cx="100" cy="172" rx="24" ry="6" fill="var(--hp-ink, #1A1724)" opacity=".16"><animate attributeName="rx" values="24;14;24" dur="1s" repeatCount="indefinite"/></ellipse></g>
+</svg>

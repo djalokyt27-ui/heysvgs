@@ -1,0 +1,33 @@
+/* Cosmic — cosmic (HeySVGs UI theme)
+   Live demo: styles/cosmic.html · Agent brief: docs/styles/cosmic.md
+   Signature: Manrope / Manrope / Space Mono · buttons: glitch · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cosmic" data-btn="glitch" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="cosmic"] {
+  --k-bg: #0B0A1F;
+  --k-surface: #15133A;
+  --k-ink: #F5F3FF;
+  --k-accent: #A78BFA;
+  --k-accent-2: #22D3EE;
+  --k-radius: 18px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #B4AEDB;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #15133A;
+  --k-card-fg: #F5F3FF;
+  --k-field-bg: #252448;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 20px 48px rgba(0,0,0,0.5);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #A78BFA59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

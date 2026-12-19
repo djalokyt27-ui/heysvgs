@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-star-title hp-icon-star-desc" data-hackpack="2.0.0" data-asset="icons/star" data-svg="hp-icon-star" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-star-title">Star — Hackpack icon</title>
+  <desc id="hp-icon-star-desc">A five-point star for ratings and featured items. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-star-star" data-layer="star"><path d="m12 3.5 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.9l6-.9L12 3.5Z"/></g>
+</svg>

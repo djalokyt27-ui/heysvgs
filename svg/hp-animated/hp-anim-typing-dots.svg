@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-typing-dots-title hp-anim-typing-dots-desc" data-hackpack="2.0.0" data-asset="animated/typing-dots" data-svg="hp-anim-typing-dots" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-typing-dots-title">Typing dots — Hackpack animated SVG</title>
+  <desc id="hp-anim-typing-dots-desc">A chat bubble where three dots bounce one after another to show someone is typing. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-typing-dots-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-sky, #8FD3FF)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="hp-anim-typing-dots-bubble" data-layer="bubble">
+        <path d="M40 54h120c12 0 20 8 20 20v52c0 12-8 20-20 20H86l-24 22v-22H40c-12 0-20-8-20-20V74c0-12 8-20 20-20Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M36 70c8-10 20-16 36-16" fill="none" stroke="var(--hp-sky, #8FD3FF)" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+      </g>
+      <g id="hp-anim-typing-dots-dots" data-layer="dots" fill="var(--hp-accent, #6C4DFF)">
+        <circle cx="68" cy="100" r="11"><animate attributeName="cy" values="100;84;100" dur="1s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+        <circle cx="100" cy="100" r="11"><animate attributeName="cy" values="100;84;100" dur="1s" begin=".16s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+        <circle cx="132" cy="100" r="11"><animate attributeName="cy" values="100;84;100" dur="1s" begin=".32s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+      </g>
+      <g id="hp-anim-typing-dots-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(164 48) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(36 158) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin=".4s" repeatCount="indefinite"/></g>
+</svg>

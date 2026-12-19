@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="play-title play-desc" data-hackpack="2.0.0" data-asset="icons/play">
+  <title id="play-title">Play — Hackpack icon</title>
+  <desc id="play-desc">A right-pointing triangle for starting audio or video. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="play-play" data-layer="play"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></g>
+</svg>

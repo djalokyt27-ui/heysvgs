@@ -1,0 +1,33 @@
+/* Ocean Breeze — ocean-breeze (HeySVGs UI theme)
+   Live demo: styles/ocean-breeze.html · Agent brief: docs/styles/ocean-breeze.md
+   Signature: Libre Baskerville / DM Sans / Space Mono · buttons: soft · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="ocean-breeze" data-btn="soft" data-pattern="mesh" data-type="libre-baskerville" on <body>. */
+[data-style="ocean-breeze"] {
+  --k-bg: #EEF8FB;
+  --k-surface: #FFFFFF;
+  --k-ink: #0B2B3A;
+  --k-accent: #0E7490;
+  --k-accent-2: #22B8CF;
+  --k-radius: 18px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #617983;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0B2B3A;
+  --k-field-bg: #f9fdfe;
+  --k-line: #cad7dc;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c1cfd433;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0E749059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

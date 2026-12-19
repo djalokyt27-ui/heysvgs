@@ -1,0 +1,33 @@
+/* Gummy Bears — gummy-bears (HeySVGs UI theme)
+   Live demo: styles/gummy-bears.html · Agent brief: docs/styles/gummy-bears.md
+   Signature: Baloo 2 / Fredoka / Space Mono · buttons: sticker · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="gummy-bears" data-btn="sticker" data-pattern="confetti" data-type="baloo-2" on <body>. */
+[data-style="gummy-bears"] {
+  --k-bg: #FFF6D6;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B2A00;
+  --k-accent: #FF6B2C;
+  --k-accent-2: #FF3D8B;
+  --k-radius: 26px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #857851;
+  --k-accent-3: #6C4DFF;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3B2A00;
+  --k-field-bg: #fffcf1;
+  --k-line: #e0d5b4;
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d8cdab33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF6B2C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

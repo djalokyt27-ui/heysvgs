@@ -1,0 +1,760 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUILL — Write like your team is twice as big</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details summary::-webkit-details-marker { display: none; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+          <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20.24 3.76a4.5 4.5 0 0 0-6.36 0L4.5 13.14V19.5h6.36l9.38-9.38a4.5 4.5 0 0 0 0-6.36Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M16 8L2 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight text-light-on-surface">QUILL</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#features" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Features</span>
+          </a>
+          <a href="#workflow" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Workflow</span>
+          </a>
+          <a href="#pricing" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Pricing</span>
+          </a>
+          <a href="#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">FAQ</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#pricing" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2 rounded-md text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Sign in</span>
+          </a>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;hero-email&#39;).focus()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:opacity-90">
+            <span data-design-text-token="label-lg">Start free trial</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="pt-12 pb-16 md:pt-20 md:pb-20 px-page-margin">
+        <div class="max-w-6xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-light-primary-container border border-light-outline-variant text-light-on-primary-container">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">AI writing workspace for product &amp; editorial teams</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance max-w-3xl">Write like your team is twice as big</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-2xl">QUILL turns rough notes into clear, on-brand docs—with inline tone rewrites, verified citations, and shared voice rules across every draft.</p>
+
+          <!-- Email Capture Form -->
+          <form id="hero-capture-form" class="w-full max-w-lg flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-gutter-xs" onsubmit="handleHeroSubmit(event)">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex flex-col text-left">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface sr-only">Work email</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-light-on-surface-variant text-title-lg absolute left-3.5 pointer-events-none">mail</span>
+                <input id="hero-email" type="email" required placeholder="you@company.com" inputmode="email" class="w-full pl-11 pr-gutter-md py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+              </div>
+            </label>
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:opacity-90 shrink-0">
+              <span data-design-text-token="label-lg">Start free trial</span>
+            </button>
+          </form>
+
+          <p id="hero-form-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            14-day team trial · No credit card required · SOC 2 Type II certified
+          </p>
+
+          <!-- Product Screenshot: Document Editor with Tone-Rewrite Toolbar & AI Suggestion Bubble -->
+          <div class="w-full mt-gutter-lg text-left">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl shadow-xl shadow-light-on-surface/5 overflow-hidden">
+
+              <!-- Editor Window Chrome & Tone-Rewrite Toolbar -->
+              <div class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md md:px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="flex items-center gap-1.5" aria-hidden="true">
+                    <span class="w-3 h-3 rounded-full bg-light-outline-variant"></span>
+                    <span class="w-3 h-3 rounded-full bg-light-outline-variant"></span>
+                    <span class="w-3 h-3 rounded-full bg-light-outline-variant"></span>
+                  </div>
+                  <div class="h-4 w-px bg-light-outline-variant hidden sm:block"></div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">description</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Q4 Release Brief — Enterprise Launch</span>
+                  </div>
+                </div>
+
+                <!-- Tone-Rewrite Toolbar -->
+                <div class="flex flex-wrap items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-1" role="toolbar" aria-label="Tone rewrite toolbar">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant px-2 hidden sm:inline">Tone:</span>
+                  <button type="button" data-tone="crisp" onclick="selectTone(&#39;crisp&#39;)" class="tone-chip px-2.5 py-1 rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Crisp</span>
+                  </button>
+                  <button type="button" data-tone="executive" onclick="selectTone(&#39;executive&#39;)" class="tone-chip px-2.5 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Executive</span>
+                  </button>
+                  <button type="button" data-tone="friendly" onclick="selectTone(&#39;friendly&#39;)" class="tone-chip px-2.5 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Friendly</span>
+                  </button>
+                  <div class="h-4 w-px bg-light-outline-variant mx-1"></div>
+                  <button type="button" onclick="applyRewrite()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:bg-light-surface-container-high transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">auto_awesome</span>
+                    <span data-design-text-token="label-sm">Rewrite</span>
+                  </button>
+                </div>
+
+                <!-- Collaborator Avatars -->
+                <div class="hidden lg:flex items-center gap-gutter-sm">
+                  <div class="flex -space-x-2">
+                    <img src="./assets/img-1.png" alt="David Kim" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-lowest">
+                    <img src="./assets/img-2.png" alt="Sofia Patel" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-lowest">
+                  </div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Brand Voice: Active</span>
+                </div>
+              </div>
+
+              <!-- Document Canvas + Floating AI Suggestion Bubble -->
+              <div class="p-gutter-lg md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start bg-light-surface-container-lowest">
+                <!-- Document Body -->
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-primary-container px-2.5 py-0.5 rounded-full">Product Marketing</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Updated 2m ago</span>
+                  </div>
+
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                    Why teams switch to shared workspace memory
+                  </h2>
+
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                    Every growing team hits the same bottleneck: product specs, launch emails, and help docs all sound like they were written by different companies.
+                  </p>
+
+                  <!-- Highlighted Paragraph Selected for AI Rewrite -->
+                  <div id="editor-target-block" class="p-gutter-md rounded-lg bg-light-surface-container border border-light-primary/30 relative">
+                    <p id="editor-draft-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface leading-relaxed">
+                      Our new workflow engine helps teams collaborate much faster by automatically keeping all of their documents aligned with the company&#39;s official tone and style guidelines in real time.
+                    </p>
+                    <div class="mt-gutter-sm flex items-center gap-gutter-sm">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">34 words · Passive phrasing detected</span>
+                    </div>
+                  </div>
+
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                    With source-linked citations from Notion and Google Drive, reviewers can verify claims in one click without hunting through Slack threads.
+                  </p>
+                </div>
+
+                <!-- Floating AI Suggestion Bubble -->
+                <div class="lg:col-span-5">
+                  <aside aria-label="QUILL AI suggestion" class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg shadow-lg shadow-light-on-surface/5 flex flex-col gap-gutter-md">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div class="flex items-center gap-gutter-sm">
+                        <span class="w-7 h-7 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                        </span>
+                        <div>
+                          <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">QUILL Suggestion</p>
+                          <p id="suggestion-tone-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Crisp · 41% shorter</p>
+                        </div>
+                      </div>
+                      <!-- COMPONENT: button-icon -->
+                      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close suggestion" class="inline-flex items-center justify-center w-8 h-8 rounded-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                      </button>
+                    </div>
+
+                    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+                      <p id="suggestion-preview-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface leading-relaxed">
+                        &#34;Our workflow engine keeps every team draft aligned with your brand voice—automatically, in real time.&#34;
+                      </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm pt-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Brand Voice: 98% match</span>
+                      <div class="flex items-center gap-gutter-sm">
+                        <!-- COMPONENT: button-with-icon -->
+                        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="applyRewrite()" class="inline-flex items-center justify-center gap-1.5 px-gutter-md py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-on-primary-container transition-colors duration-state-change">
+                          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+                          <span data-design-text-token="label-md">Apply rewrite</span>
+                        </button>
+                      </div>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Logos Strip -->
+      <section class="py-10 px-page-margin border-y border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="max-w-6xl mx-auto flex flex-col items-center gap-gutter-lg">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant text-center text-balance">
+            Trusted by 4,200+ product, marketing, and editorial teams
+          </p>
+          <div class="w-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-lg items-center justify-items-center text-light-on-surface-variant">
+            <div class="flex items-center gap-2 font-headline text-title-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9" opacity="0.2"></circle><path d="M12 3l3.5 7.5L23 12l-7.5 1.5L12 21l-1.5-7.5L3 12l7.5-1.5L12 3z"></path></svg>
+              <span data-design-text-token="title-lg">Northstar</span>
+            </div>
+            <div class="flex items-center gap-2 font-headline text-title-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="2"></rect><rect x="13" y="4" width="8" height="10" rx="2" opacity="0.45"></rect></svg>
+              <span data-design-text-token="title-lg">Vellum</span>
+            </div>
+            <div class="flex items-center gap-2 font-headline text-title-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18L10 6l4 7 6-9v14H4z"></path></svg>
+              <span data-design-text-token="title-lg">Kinetix</span>
+            </div>
+            <div class="flex items-center gap-2 font-headline text-title-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5" opacity="0.4"></rect><rect x="4" y="13" width="16" height="7" rx="1.5"></rect></svg>
+              <span data-design-text-token="title-lg">Fieldwork</span>
+            </div>
+            <div class="flex items-center gap-2 font-headline text-title-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8" cy="12" r="5"></circle><circle cx="16" cy="12" r="5" opacity="0.45"></circle></svg>
+              <span data-design-text-token="title-lg">Bramble</span>
+            </div>
+            <div class="flex items-center gap-2 font-headline text-title-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12,3 21,19 3,19"></polygon></svg>
+              <span data-design-text-token="title-lg">Camber</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Bento Section -->
+      <section id="features" class="py-16 md:py-section px-page-margin">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Capabilities</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Everything your team needs to ship sharp writing
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Built for multi-author teams—not solo prompts. Keep voice, facts, and structure consistent from first draft to publish.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+            <!-- 1. Rewrite (7 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <header class="flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit_note</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Contextual rewrite</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Tighten wordy paragraphs, fix passive voice, or expand rough bullets into structured prose without losing your intent.</p>
+                </div>
+              </header>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Before</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through">We are reaching out to let you know that the Q3 roadmap has been updated.</p>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">After · QUILL</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Here is the updated Q3 roadmap—two launch dates moved up.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Tone (5 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <header class="flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Instant tone shift</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Adapt one draft for customers, executives, or engineering in a single click.</p>
+                </div>
+              </header>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container">Executive</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">Direct</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">Warm</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">Technical</span>
+              </div>
+            </article>
+
+            <!-- 3. Summarize (4 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md h-full">
+              <header class="flex flex-col gap-gutter-sm">
+                <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">summarize</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Smart summarize</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Distill 20-page research briefs or noisy Slack threads into scannable TL;DRs and owner action items.</p>
+              </header>
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">2,400 words → 4 bullets</span>
+                <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">arrow_forward</span>
+              </div>
+            </article>
+
+            <!-- 4. Brand voice (8 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <header class="flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Shared brand voice</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Codify your style guide, banned buzzwords, and product terminology so every teammate—from new hires to execs—writes as one brand.</p>
+                </div>
+              </header>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <div class="bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Prefer</span>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">&#34;Workspace&#34;</p>
+                </div>
+                <div class="bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-error">Avoid</span>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">&#34;Synergize&#34;</p>
+                </div>
+                <div class="bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Sentence length</span>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1 tabular-nums">Max 22 words</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Citations (6 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-6 bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md h-full">
+              <header class="flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">link</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Verified citations</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Ground every claim with inline links back to your Notion specs, Google Drive docs, or live web sources.</p>
+                </div>
+              </header>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface min-w-0 truncate">[1] Q3_Benchmarks_Final.pdf · p. 4</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success shrink-0">Verified</span>
+              </div>
+            </article>
+
+            <!-- 6. Collaboration (6 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md h-full">
+              <header class="flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">group</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Multiplayer collaboration</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Co-edit in real time, @mention QUILL in comment threads, and resolve suggested rewrites together.</p>
+                </div>
+              </header>
+              <div class="flex items-center justify-between bg-light-surface-container-low border border-light-outline-variant rounded-lg px-gutter-md py-3">
+                <div class="flex items-center gap-gutter-sm">
+                  <div class="flex -space-x-2">
+                    <img src="./assets/img-1.png" alt="David Kim" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-low">
+                    <img src="./assets/img-2.png" alt="Sofia Patel" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-low">
+                  </div>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Sofia accepted 3 rewrites</span>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Just now</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workflow 3-Step Row -->
+      <section id="workflow" class="py-16 md:py-section px-page-margin bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">How it works</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              From messy notes to final sign-off in three steps
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center font-headline text-title-md tabular-nums">
+                <span data-design-text-token="title-md">1</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Drop in rough context</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Paste meeting bullets, import a Notion spec, or pull directly from Google Docs. QUILL structures the first draft around your goal.</p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center font-headline text-title-md tabular-nums">
+                <span data-design-text-token="title-md">2</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Calibrate tone &amp; voice</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Run your team&#39;s Brand Voice check and use the inline tone toolbar to sharpen clarity, trim fluff, and align terminology.</p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md h-full">
+              <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center font-headline text-title-md tabular-nums">
+                <span data-design-text-token="title-md">3</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Verify &amp; ship together</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Attach source-linked citations, collect teammate sign-off in one place, and publish straight to Docs, Slack, or your CMS.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial with Portrait -->
+      <section class="py-16 md:py-section px-page-margin">
+        <div class="max-w-5xl mx-auto">
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl md:p-12 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-4">
+              <img src="./assets/img-3.png" alt="Portrait of Maya Lin, VP of Content at Northstar" class="w-full aspect-square object-cover rounded-xl border border-light-outline-variant">
+            </div>
+            <div class="md:col-span-8 flex flex-col gap-gutter-lg">
+              <blockquote data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-pretty">
+                “Before QUILL, I spent half my week rewriting product announcements to sound like us. Now every PM ships a clean, on-voice draft on the first try.”
+              </blockquote>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Maya Lin</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">VP of Content, Northstar</p>
+                </div>
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg px-gutter-md py-2">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">3.2× faster doc turnaround</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Teaser Cards -->
+      <section id="pricing" class="py-16 md:py-section px-page-margin bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Simple pricing</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Start free, scale when your team is ready
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Every plan includes our core rewrite engine and browser extension.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Starter -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Starter</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">For individuals and small pilots.</p>
+                </header>
+                <div class="flex items-center gap-1">
+                  <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums">$0</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ month</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Up to 3 workspace members</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">50 AI rewrites per week</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">1 shared Brand Voice profile</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="document.getElementById(&#39;hero-email&#39;).focus()" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Get started free</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Team (Highlighted) -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border-2 border-light-primary rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full shadow-lg shadow-light-primary/5">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Team</h3>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-primary-container text-light-on-primary-container px-2.5 py-0.5 rounded-full">Most popular</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">For growing product and editorial teams.</p>
+                </header>
+                <div class="flex items-center gap-1">
+                  <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface tabular-nums">$18</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ seat / month</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Unlimited rewrites &amp; tone shifts</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Unlimited Brand Voice profiles</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Notion, Google Docs &amp; Slack sync</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="document.getElementById(&#39;hero-email&#39;).focus()" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Start 14-day trial</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Enterprise -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Enterprise</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">For organizations with strict governance.</p>
+                </header>
+                <div class="flex items-center gap-1">
+                  <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Custom</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">SAML SSO &amp; SCIM provisioning</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Zero-data-retention model routing</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Dedicated editorial onboarding</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="document.getElementById(&#39;hero-email&#39;).focus()" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Book a team demo</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion -->
+      <section id="faq" class="py-16 md:py-section px-page-margin">
+        <div class="max-w-3xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">FAQ</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Common questions
+            </h2>
+          </div>
+
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="w-full flex flex-col gap-gutter-sm">
+            <details name="faq-group" open class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg group">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-md">How does QUILL learn our team&#39;s brand voice?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-0">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Upload your existing style guide, terminology list, or three published articles. QUILL extracts your tone rules, sentence rhythm, and preferred vocabulary, then applies them across every team draft.</p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg group">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-md">Is our team&#39;s writing used to train public AI models?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-0">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Never. Your documents, brand voice profiles, and prompts are encrypted in transit and at rest, isolated to your workspace, and never used to train external models. QUILL is SOC 2 Type II certified.</p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg group">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-md">Can we use QUILL inside Google Docs and Notion?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-0">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Yes. Alongside our multiplayer web editor, QUILL includes native extensions for Google Docs, Notion, Linear, and Slack so your team gets the same tone toolbar wherever they write.</p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg group">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-5 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-md">How do verified citations work?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-5 pt-0">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">When you connect Notion, Google Drive, or upload PDFs, QUILL links every factual claim or metric directly to the source page and paragraph so reviewers can verify numbers in one click.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-14 px-page-margin">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-gutter-xl">
+          <div class="col-span-2 flex flex-col gap-gutter-sm">
+            <a href="#" class="flex items-center gap-gutter-sm text-light-on-surface w-fit">
+              <span class="w-7 h-7 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20.24 3.76a4.5 4.5 0 0 0-6.36 0L4.5 13.14V19.5h6.36l9.38-9.38a4.5 4.5 0 0 0 0-6.36Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M16 8L2 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg">QUILL</span>
+            </a>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-xs">
+              The AI writing workspace for teams that care about clarity, citations, and consistent voice.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Product</h3>
+            <a href="#features" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Features</a>
+            <a href="#workflow" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Workflow</a>
+            <a href="#pricing" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Pricing</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Solutions</h3>
+            <a href="#features" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Product teams</a>
+            <a href="#features" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Editorial</a>
+            <a href="#features" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Customer docs</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Resources</h3>
+            <a href="#faq" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Help center</a>
+            <a href="#faq" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Security &amp; SOC 2</a>
+            <a href="#faq" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Changelog</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Company</h3>
+            <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">About</a>
+            <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Careers</a>
+            <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Contact</a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            © 2026 QUILL Inc. All rights reserved.
+          </p>
+          <div class="flex items-center gap-gutter-lg">
+            <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Privacy</a>
+            <a href="#" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const tonePresets = {
+      crisp: {
+        label: 'Crisp · 41% shorter',
+        text: '"Our workflow engine keeps every team draft aligned with your brand voice—automatically, in real time."'
+      },
+      executive: {
+        label: 'Executive · Outcome-led',
+        text: '"Teams ship consistent, brand-aligned docs in half the review cycles using automated voice guardrails."'
+      },
+      friendly: {
+        label: 'Friendly · Conversational',
+        text: '"Your team stays on the same page effortlessly—QUILL keeps every doc sounding unmistakably like you."'
+      }
+    };
+
+    let activeTone = 'crisp';
+
+    function selectTone(tone) {
+      activeTone = tone;
+      const preset = tonePresets[tone];
+      if (!preset) return;
+      document.getElementById('suggestion-tone-label').textContent = preset.label;
+      document.getElementById('suggestion-preview-text').textContent = preset.text;
+
+      document.querySelectorAll('.tone-chip').forEach((chip) => {
+        const isSelected = chip.getAttribute('data-tone') === tone;
+        chip.className = isSelected
+          ? 'tone-chip px-2.5 py-1 rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change'
+          : 'tone-chip px-2.5 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change';
+      });
+    }
+
+    function applyRewrite() {
+      const preset = tonePresets[activeTone];
+      const target = document.getElementById('editor-draft-text');
+      if (preset && target) {
+        target.textContent = preset.text.replace(/^"|"$/g, '');
+      }
+    }
+
+    function handleHeroSubmit(event) {
+      event.preventDefault();
+      const input = document.getElementById('hero-email');
+      const status = document.getElementById('hero-form-status');
+      if (input && status && input.value) {
+        status.textContent = `Invite link sent to ${input.value}. Check your inbox to open your QUILL workspace.`;
+        status.className = 'font-label text-label-md text-light-primary';
+        input.value = '';
+      }
+    }
+  </script>
+
+
+</body></html>

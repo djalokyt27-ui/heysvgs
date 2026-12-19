@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-edit-title hp-icon-edit-desc" data-hackpack="2.0.0" data-asset="icons/edit" data-svg="hp-icon-edit" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-edit-title">Edit — Hackpack icon</title>
+  <desc id="hp-icon-edit-desc">A pencil drawing a line for editing and writing. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-edit-pencil" data-layer="pencil">
+        <path d="M4 20h4L19 9l-4-4L4 16v4Z"/>
+        <path d="m13.5 6.5 4 4"/>
+      </g>
+      <g id="hp-icon-edit-tip" data-layer="tip"><path d="m4 20 4.5-.8"/></g>
+</svg>

@@ -1,0 +1,33 @@
+/* iPhone SE — iphone-se (HeySVGs UI theme)
+   Live demo: styles/iphone-se.html · Agent brief: docs/styles/iphone-se.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: pill · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="iphone-se" data-btn="pill" data-pattern="mesh" data-type="manrope" on <body>. */
+[data-style="iphone-se"] {
+  --k-bg: #F7F7F7;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #FF3B30;
+  --k-accent-2: #007AFF;
+  --k-radius: 10px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #686868;
+  --k-accent-3: #34C759;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #111111;
+  --k-field-bg: #fcfcfc;
+  --k-line: #d2d2d2;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c9c9c933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF3B3059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

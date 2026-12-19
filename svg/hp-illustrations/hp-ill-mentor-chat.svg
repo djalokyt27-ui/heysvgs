@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-mentor-chat-title hp-ill-mentor-chat-desc" data-hackpack="2.0.0" data-asset="illustrations/mentor-chat" data-svg="hp-ill-mentor-chat" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-mentor-chat-title">Mentor chat — Hackpack illustration</title>
+  <desc id="hp-ill-mentor-chat-desc">Two large speech bubbles trade a question mark and an answer, with a small sparkle bubble and a smiling avatar nearby. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="hp-ill-mentor-chat-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="hp-ill-mentor-chat-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#FFF2DA"/>
+      <g id="hp-ill-mentor-chat-scene" data-layer="scene" clip-path="url(#hp-ill-mentor-chat-frame)">
+        <g id="hp-ill-mentor-chat-background" data-layer="background">
+          <circle cx="42" cy="72" r="54" fill="var(--hp-yellow, #FFD84D)" opacity=".45"/>
+          <circle cx="284" cy="152" r="50" fill="var(--hp-pink, #FF9ECF)" opacity=".38"/>
+          <g fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2" stroke-dasharray="3 9" opacity=".25">
+            <path d="M18 178 C70 204 256 206 302 176"/>
+            <path d="M20 32 C84 12 248 12 300 38"/>
+          </g>
+        </g>
+        <g id="hp-ill-mentor-chat-question-bubble" data-layer="question-bubble">
+          <path d="M54 40 H176 A24 24 0 0 1 200 64 V108 A24 24 0 0 1 176 132 H104 L64 164 L70 132 H54 A24 24 0 0 1 30 108 V64 A24 24 0 0 1 54 40 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linejoin="round"/>
+          <path d="M62 56 C70 50 82 47 96 47" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+          <text x="116" y="109" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="60" font-weight="800" fill="var(--hp-surface, #FFFDF7)">?</text>
+          <g id="hp-ill-mentor-chat-small-avatar" data-layer="small-avatar">
+            <circle cx="174" cy="112" r="21" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M157 108 C158 94 168 90 176 92 C186 94 190 102 188 112 C182 104 170 102 162 106 Z" fill="var(--hp-ink, #1A1724)"/>
+            <circle cx="169" cy="113" r="2.2" fill="var(--hp-ink, #1A1724)"/><circle cx="181" cy="113" r="2.2" fill="var(--hp-ink, #1A1724)"/>
+            <path d="M170 120c3 3 6 3 9 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g id="hp-ill-mentor-chat-answer-bubble" data-layer="answer-bubble">
+          <path d="M174 82 H264 A24 24 0 0 1 288 106 V142 A24 24 0 0 1 264 166 H268 L282 190 L248 166 H174 A24 24 0 0 1 150 142 V106 A24 24 0 0 1 174 82 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linejoin="round"/>
+          <g id="hp-ill-mentor-chat-answer-lightbulb" data-layer="answer-lightbulb">
+            <circle cx="184" cy="118" r="17" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+            <path d="M180 133v4a4 4 0 0 0 8 0v-4" fill="var(--hp-ink, #1A1724)"/>
+            <path d="M178 118l4-5 4 5-4 6-4-6Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M207 108h50M207 120h38M207 132h22" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+            <path d="M207 120h38" stroke="var(--hp-accent, #6C4DFF)" stroke-width="5" stroke-linecap="round"/>
+            <path d="M207 132h22" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <path d="M160 100 C166 94 176 91 188 91" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3.6" stroke-linecap="round" opacity=".4"/>
+        </g>
+        <g id="hp-ill-mentor-chat-sparkle-bubble" data-layer="sparkle-bubble">
+          <path d="M234 24 H278 A14 14 0 0 1 292 38 V52 A14 14 0 0 1 278 66 H252 L236 78 L241 66 H234 A14 14 0 0 1 220 52 V38 A14 14 0 0 1 234 24 Z" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M0 -11 L2.8600000000000003 -2.8600000000000003 L11 0 L2.8600000000000003 2.8600000000000003 L0 11 L-2.8600000000000003 2.8600000000000003 L-11 0 L-2.8600000000000003 -2.8600000000000003 Z" fill="var(--hp-surface, #FFFDF7)" transform="translate(251 45) rotate(0)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-ink, #1A1724)" transform="translate(272 45) rotate(10)"/>
+        </g>
+        <g id="hp-ill-mentor-chat-floating-avatar" data-layer="floating-avatar" transform="rotate(-6 66 180)">
+          <circle cx="66" cy="180" r="23" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M47 176 C48 160 60 155 70 158 C82 160 86 170 84 180 C76 172 62 168 52 174 Z" fill="var(--hp-ink, #1A1724)"/>
+          <circle cx="60" cy="182" r="2.4" fill="var(--hp-surface, #FFFDF7)"/><circle cx="73" cy="182" r="2.4" fill="var(--hp-surface, #FFFDF7)"/>
+          <path d="M61 189c3 3 6 3 9 0" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.4" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-mentor-chat-decorations" data-layer="decorations">
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(36 152) rotate(10)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(294 110) rotate(-8)"/>
+          <path d="M100 184 C108 178 116 178 122 184" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M112 192 C120 186 128 186 134 192" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="206" cy="186" r="5" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+        </g>
+      </g>
+      <rect id="hp-ill-mentor-chat-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="sparkle-twinkle-title sparkle-twinkle-desc" data-hackpack="2.0.0" data-asset="animated/sparkle-twinkle">
+  <title id="sparkle-twinkle-title">Sparkle twinkle — Hackpack animated SVG</title>
+  <desc id="sparkle-twinkle-desc">A cluster of four-point sparkles that twinkle and rotate at different speeds on a soft lilac tile. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="sparkle-twinkle-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-lilac, #CFC5FF)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="sparkle-twinkle-big" data-layer="big">
+        <g transform="translate(100 100)">
+          <g>
+            <animateTransform attributeName="transform" type="scale" values=".8;1.08;.8" dur="2.2s" repeatCount="indefinite"/>
+            <g><animateTransform attributeName="transform" type="rotate" values="0;18;0" dur="2.2s" repeatCount="indefinite"/>
+              <path d="M0 -58 12 -12 58 0 12 12 0 58 -12 12 -58 0 -12 -12Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M0 -34 7 -7 34 0 7 7 0 34 -7 7 -34 0 -7 -7Z" fill="var(--hp-surface, #FFFDF7)" opacity=".7"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g id="sparkle-twinkle-small" data-layer="small">
+        <g transform="translate(46 52)"><g><animateTransform attributeName="transform" type="scale" values=".5;1;.5" dur="1.6s" repeatCount="indefinite"/><path d="M0 -18 4 -4 18 0 4 4 0 18 -4 4 -18 0 -4 -4Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linejoin="round"/></g></g>
+        <g transform="translate(156 58)"><g><animateTransform attributeName="transform" type="scale" values="1;.45;1" dur="1.8s" repeatCount="indefinite"/><path d="M0 -16 4 -4 16 0 4 4 0 16 -4 4 -16 0 -4 -4Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linejoin="round"/></g></g>
+        <g transform="translate(154 150)"><g><animateTransform attributeName="transform" type="scale" values=".6;1.05;.6" dur="2s" begin=".3s" repeatCount="indefinite"/><path d="M0 -14 3.5 -3.5 14 0 3.5 3.5 0 14 -3.5 3.5 -14 0 -3.5 -3.5Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linejoin="round"/></g></g>
+        <g transform="translate(42 148)"><g><animateTransform attributeName="transform" type="scale" values="1;.5;1" dur="1.7s" begin=".5s" repeatCount="indefinite"/><path d="M0 -14 3.5 -3.5 14 0 3.5 3.5 0 14 -3.5 3.5 -14 0 -3.5 -3.5Z" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linejoin="round"/></g></g>
+        <circle cx="140" cy="104" r="4" fill="var(--hp-accent-3, #D7FF3F)"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle>
+        <circle cx="60" cy="102" r="3.5" fill="var(--hp-surface, #FFFDF7)"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" begin=".4s" repeatCount="indefinite"/></circle>
+      </g>
+</svg>

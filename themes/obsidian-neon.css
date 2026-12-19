@@ -1,0 +1,33 @@
+/* Obsidian Neon — obsidian-neon (HeySVGs UI theme)
+   Live demo: styles/obsidian-neon.html · Agent brief: docs/styles/obsidian-neon.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="obsidian-neon" data-btn="neon" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="obsidian-neon"] {
+  --k-bg: #08090D;
+  --k-surface: #10131A;
+  --k-ink: #F8FAFC;
+  --k-accent: #22D3EE;
+  --k-accent-2: #A855F7;
+  --k-radius: 12px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a6a8ab;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #10131A;
+  --k-card-fg: #F8FAFC;
+  --k-field-bg: #21242a;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #22D3EE59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

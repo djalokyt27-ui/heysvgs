@@ -1,0 +1,33 @@
+/* Rainforest — rainforest (HeySVGs UI theme)
+   Live demo: styles/rainforest.html · Agent brief: docs/styles/rainforest.md
+   Signature: Fraunces / Libre Franklin / Space Mono · buttons: organic · pattern: organic
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="rainforest" data-btn="organic" data-pattern="organic" data-type="fraunces" on <body>. */
+[data-style="rainforest"] {
+  --k-bg: #071B14;
+  --k-surface: #0D2B20;
+  --k-ink: #EAFBF2;
+  --k-accent: #34D399;
+  --k-accent-2: #FBBF24;
+  --k-radius: 16px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #9dafa7;
+  --k-accent-3: #60A5FA;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0D2B20;
+  --k-card-fg: #EAFBF2;
+  --k-field-bg: #1e3a30;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #34D39959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

@@ -1,0 +1,33 @@
+/* Memphis pop — memphis (HeySVGs UI theme)
+   Live demo: styles/memphis.html · Agent brief: docs/styles/memphis.md
+   Signature: Archivo Black / Space Grotesk / JetBrains Mono · buttons: sticker · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="memphis" data-btn="sticker" data-pattern="grid" data-type="archivo-black" on <body>. */
+[data-style="memphis"] {
+  --k-bg: #FFF7E6;
+  --k-surface: #FFFFFF;
+  --k-ink: #1A1A1A;
+  --k-accent: #FF5C5C;
+  --k-accent-2: #4F7CFF;
+  --k-radius: 12px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5A5A5A;
+  --k-accent-3: #FFD400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1A1A1A;
+  --k-field-bg: #fffcf6;
+  --k-line: #dad4c5;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 6px 6px 0 #1A1A1A;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #FF5C5C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

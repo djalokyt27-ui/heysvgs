@@ -1,0 +1,7 @@
+/* Self-hosted typefaces for Atelier Blanc (latin woff2 subsets + icon subset, OFL). */
+@font-face { font-family: 'Crimson Pro'; src: url('./fonts/text-1.woff2') format('woff2'); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Crimson Pro'; src: url('./fonts/text-2.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Crimson Pro'; src: url('./fonts/text-3.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('./fonts/text-4.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('./fonts/text-5.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Source Code Pro'; src: url('./fonts/text-6.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }

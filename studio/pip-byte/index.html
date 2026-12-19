@@ -1,0 +1,620 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIP &amp; BYTE — Code adventures for curious kids</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Tactile Sticker-Book Borders & Solid Offset Shadows */
+    .toy-btn {
+      border: 3px solid #171C20;
+      box-shadow: 0 5px 0 #171C20;
+      transition: transform 120ms ease-out, box-shadow 120ms ease-out;
+    }
+    .toy-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 7px 0 #171C20;
+    }
+    .toy-btn:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #171C20;
+    }
+
+    .toy-card {
+      border: 3px solid #171C20;
+      box-shadow: 0 6px 0 #171C20;
+      transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .toy-card-interactive:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 0 #171C20;
+    }
+
+    .toy-badge {
+      border: 2.5px solid #171C20;
+      box-shadow: 0 3px 0 #171C20;
+    }
+
+    .toy-sticker-icon {
+      border: 3px solid #171C20;
+      box-shadow: 0 4px 0 #171C20;
+    }
+
+    /* Confetti dots backdrop for the hero stage */
+    .confetti-bg {
+      background-color: #F5FAFF;
+      background-image:
+        radial-gradient(#FFD93D 4px, transparent 4px),
+        radial-gradient(#38BDF8 3.5px, transparent 3.5px),
+        radial-gradient(#FF6B9D 3.5px, transparent 3.5px),
+        radial-gradient(#4ADE80 3px, transparent 3px);
+      background-size: 120px 120px, 140px 140px, 160px 160px, 110px 110px;
+      background-position: 12px 18px, 68px 42px, 34px 86px, 92px 14px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .toy-btn, .toy-card {
+        transition: none;
+      }
+      .toy-btn:hover, .toy-card-interactive:hover {
+        transform: none;
+      }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-bright border-b-4 border-ink-outline">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm group shrink-0">
+          <span class="toy-sticker-icon w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-sunny-yellow text-on-sunny-yellow flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md sm:text-headline-sm" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">smart_toy</span>
+          </span>
+          <span class="font-headline text-headline-sm sm:text-headline-md text-light-on-surface tracking-wide">PIP &amp; BYTE</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#worlds" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Worlds</a>
+          <a href="#learn" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">What kids learn</a>
+          <a href="#editor" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Game editor</a>
+          <a href="#pricing" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Families</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#pricing" class="hidden sm:inline-block font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Log in</a>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="toy-btn shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-xs sm:py-gutter-sm rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Start playing</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section class="confetti-bg border-b-4 border-ink-outline py-gutter-xl lg:py-section overflow-hidden">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="toy-badge inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-bubblegum-pink text-on-bubblegum-pink">
+                <span class="material-symbols-outlined text-label-sm" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">celebration</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Ages 6–11</span>
+              </span>
+              <!-- COMPONENT: badge-success -->
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="toy-badge inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-grass-green text-on-grass-green">
+                <span class="material-symbols-outlined text-label-sm" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">100% Kid-Safe</span>
+              </span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Code adventures for curious kids
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Team up with Pip the round robot and Byte the fuzzy creature! Kids snap colorful puzzle blocks to dodge obstacles, build loops, and squash silly bugs—no typing required.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="toy-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">rocket_launch</span>
+                <span data-design-text-token="label-lg">Start playing</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="toy-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-bright text-light-on-surface font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">play_circle</span>
+                <span data-design-text-token="label-lg">Try a free level</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hero Right Stage + Floating Game-Level Code Block -->
+          <div class="lg:col-span-6 relative pb-gutter-xl lg:pb-gutter-lg">
+            <div class="toy-card bg-sky-blue rounded-xl p-gutter-md relative">
+              <div class="flex items-center justify-between mb-gutter-sm px-gutter-xs">
+                <span class="toy-badge inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-bright text-light-on-surface font-label text-label-sm">
+                  <span class="material-symbols-outlined text-label-sm text-light-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">smart_toy</span>
+                  Meet Pip &amp; Byte!
+                </span>
+                <span class="toy-badge inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-sm tabular-nums">
+                  <span class="material-symbols-outlined text-label-sm" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  3 / 3 Stars
+                </span>
+              </div>
+
+              <img src="./assets/img-inline.png" alt="Pip the round blue robot and Byte the fuzzy bubblegum-pink creature smiling together" class="w-full h-72 sm:h-80 object-cover rounded-lg border-2 border-ink-outline bg-light-surface-bright">
+            </div>
+
+            <!-- Floating Code Block Styled Like a Game Level -->
+            <div class="toy-card bg-light-surface-bright rounded-lg p-gutter-md max-w-xs w-full relative z-10 -mt-10 ml-auto mr-gutter-sm lg:-mr-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Level 1 • Jump Bridge</span>
+                <span class="toy-badge px-gutter-sm py-gutter-xs rounded-full bg-grass-green text-on-grass-green font-label text-label-sm">Run!</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs font-code text-code-md">
+                <div class="px-gutter-md py-gutter-xs rounded-md bg-sunny-yellow text-on-sunny-yellow border-2 border-ink-outline flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">repeat</span>
+                  <span>repeat 3 times:</span>
+                </div>
+                <div class="ml-gutter-lg px-gutter-md py-gutter-xs rounded-md bg-grass-green text-on-grass-green border-2 border-ink-outline flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_upward</span>
+                  <span>pip.hop()</span>
+                </div>
+                <div class="ml-gutter-lg px-gutter-md py-gutter-xs rounded-md bg-bubblegum-pink text-on-bubblegum-pink border-2 border-ink-outline flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+                  <span>byte.cheer()</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PARENT & TEACHER TRUST STRIP WITH STATS -->
+      <section aria-label="Parent and teacher trust stats" class="max-w-6xl mx-auto px-page-margin -mt-8 relative z-20">
+        <div class="toy-card bg-light-surface-bright rounded-xl p-gutter-lg lg:p-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-center">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="toy-sticker-icon w-12 h-12 rounded-full bg-sunny-yellow text-on-sunny-yellow flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">child_care</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums">250,000+</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Curious young coders</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="toy-sticker-icon w-12 h-12 rounded-full bg-sky-blue text-on-sky-blue flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">school</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums">4,200+</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Elementary classrooms</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="toy-sticker-icon w-12 h-12 rounded-full bg-bubblegum-pink text-on-bubblegum-pink flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums">4.9 / 5</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Parent &amp; teacher rating</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="toy-sticker-icon w-12 h-12 rounded-full bg-grass-green text-on-grass-green flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">shield</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-headline text-headline-md text-light-on-surface">100% Safe</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Zero ads, COPPA certified</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GAME LEVELS AS A PATH OF CARDS -->
+      <section id="worlds" class="py-section max-w-6xl mx-auto px-page-margin">
+        <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col items-center gap-gutter-sm">
+          <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-sky-blue text-on-sky-blue font-label text-label-sm">
+            Adventure Map
+          </span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+            Follow the coding path
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Each colorful world introduces one big coding idea through bite-sized puzzles and playful surprises.
+          </p>
+        </div>
+
+        <div class="relative">
+          <!-- Dotted Adventure Path Connector (Desktop) -->
+          <svg class="hidden lg:block absolute top-1/2 left-0 w-full h-32 -translate-y-1/2 pointer-events-none z-0" viewBox="0 0 1200 120" fill="none" aria-hidden="true">
+            <path d="M 120 35 C 320 35, 360 85, 600 65 C 840 45, 880 95, 1080 95" stroke="#171C20" stroke-width="5" stroke-dasharray="12 12" stroke-linecap="round"></path>
+          </svg>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-start relative z-10">
+
+            <!-- World 1: Loop Island -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#editor" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="toy-card toy-card-interactive bg-grass-green text-on-grass-green rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-light-surface-bright text-light-on-surface font-label text-label-sm">World 1</span>
+                <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-sm tabular-nums">12 levels</span>
+              </div>
+              <img src="./assets/img-1.png" alt="Loop Island sunny tropical world with stepping stones" class="w-full h-48 object-cover rounded-lg border-2 border-ink-outline bg-light-surface-bright">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-grass-green">Loop Island</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-grass-green">
+                  Spot repeating patterns and use Repeat Loops to help Pip bounce across sunny coconut bridges.
+                </p>
+              </header>
+            </a>
+
+            <!-- World 2: Bug Garden (Stepped down on desktop path) -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#editor" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="toy-card toy-card-interactive bg-bubblegum-pink text-on-bubblegum-pink rounded-xl p-gutter-lg flex flex-col gap-gutter-md lg:mt-8">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-light-surface-bright text-light-on-surface font-label text-label-sm">World 2</span>
+                <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-sm tabular-nums">14 levels</span>
+              </div>
+              <img src="./assets/img-2.png" alt="Bug Garden with giant flowers and friendly cartoon ladybugs" class="w-full h-48 object-cover rounded-lg border-2 border-ink-outline bg-light-surface-bright">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-bubblegum-pink">Bug Garden</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-bubblegum-pink">
+                  Grab Byte&#39;s magnifying glass to find mixed-up blocks, fix silly mistakes, and make flowers bloom.
+                </p>
+              </header>
+            </a>
+
+            <!-- World 3: Robot Lab (Stepped further on desktop path) -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#editor" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="toy-card toy-card-interactive bg-sky-blue text-on-sky-blue rounded-xl p-gutter-lg flex flex-col gap-gutter-md lg:mt-16">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-light-surface-bright text-light-on-surface font-label text-label-sm">World 3</span>
+                <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-sm tabular-nums">16 levels</span>
+              </div>
+              <img src="./assets/img-3.png" alt="Robot Lab inventor workshop with colorful gears and tiny helper bots" class="w-full h-48 object-cover rounded-lg border-2 border-ink-outline bg-light-surface-bright">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-sky-blue">Robot Lab</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-sky-blue">
+                  Snap If/Then switches and sensor blocks together to power up Pip&#39;s wildest workshop inventions.
+                </p>
+              </header>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT KIDS LEARN GRID WITH STICKER ICONS -->
+      <section id="learn" class="py-section bg-light-surface-container-low border-y-4 border-ink-outline">
+        <div class="max-w-6xl mx-auto px-page-margin">
+          <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col items-center gap-gutter-sm">
+            <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-sm">
+              Real Skills, Zero Jargon
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              What kids learn while they play
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Built with elementary computer-science teachers so every game puzzle builds real problem-solving confidence.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Skill 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <div class="toy-sticker-icon w-14 h-14 rounded-full bg-sunny-yellow text-on-sunny-yellow flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">repeat</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Loops &amp; Patterns</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Spot repeating steps and bundle them into tidy loops instead of doing the same work twice.
+              </p>
+            </article>
+
+            <!-- Skill 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <div class="toy-sticker-icon w-14 h-14 rounded-full bg-bubblegum-pink text-on-bubblegum-pink flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bug_report</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bug Squashing</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Treat mistakes like fun clues! Kids test, spot what went sideways, and fix their own code.
+              </p>
+            </article>
+
+            <!-- Skill 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <div class="toy-sticker-icon w-14 h-14 rounded-full bg-sky-blue text-on-sky-blue flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">alt_route</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">If / Then Logic</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Make smart choices in code—like jumping when a puddle appears or waving at friendly critters.
+              </p>
+            </article>
+
+            <!-- Skill 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <div class="toy-sticker-icon w-14 h-14 rounded-full bg-grass-green text-on-grass-green flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">extension</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Creative Building</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Unlock sandbox mode to remix levels, invent obstacle courses, and share with family.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- GAME EDITOR SCREENSHOT SECTION -->
+      <section id="editor" class="py-section max-w-6xl mx-auto px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col items-start gap-gutter-md">
+            <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-grass-green text-on-grass-green font-label text-label-sm">
+              Inside the Playground
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Snap blocks on the left. Watch Pip &amp; Byte go!
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Our extra-chunky block editor is built for little fingers and big ideas. Kids drag, snap, and press play to see their code come alive instantly.
+            </p>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-grass-green" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>Picture-first blocks for early readers</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-sky-blue" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>Gentle hints from Byte when you get stuck</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-bubblegum-pink" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>Works smoothly on iPad, Chromebook &amp; desktop</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="toy-card bg-sunny-yellow rounded-xl p-gutter-md">
+              <!-- Playful Toy Window Bar -->
+              <div class="flex items-center justify-between mb-gutter-sm px-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-4 h-4 rounded-full bg-bubblegum-pink border-2 border-ink-outline inline-block"></span>
+                  <span class="w-4 h-4 rounded-full bg-grass-green border-2 border-ink-outline inline-block"></span>
+                  <span class="w-4 h-4 rounded-full bg-sky-blue border-2 border-ink-outline inline-block"></span>
+                </div>
+                <span class="font-label text-label-sm text-on-sunny-yellow">PIP &amp; BYTE • Level Editor</span>
+              </div>
+              <img src="./assets/img-4.png" alt="Screenshot of the PIP &amp; BYTE block coding editor showing colorful blocks on the left and Pip and Byte on a grassy level on the right" class="w-full rounded-lg border-3 border-ink-outline bg-light-surface-bright object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KID TESTIMONIALS WITH STAR RATINGS -->
+      <section class="py-section bg-sky-blue border-y-4 border-ink-outline">
+        <div class="max-w-6xl mx-auto px-page-margin">
+          <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col items-center gap-gutter-sm">
+            <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-light-surface-bright text-light-on-surface font-label text-label-sm">
+              High Fives
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-sky-blue text-balance">
+              Loved by young coders
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Testimonial 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-sunny-yellow" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  &#34;I made Pip do a triple backflip on Loop Island! Byte cheers every time I squash a bug.&#34;
+                </p>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm">
+                <span class="toy-sticker-icon w-10 h-10 rounded-full bg-bubblegum-pink text-on-bubblegum-pink font-headline text-headline-sm flex items-center justify-center">M</span>
+                <div>
+                  <p class="font-label text-label-lg text-light-on-surface">Maya</p>
+                  <p class="font-label text-label-sm text-light-on-surface-variant">Age 8 • Seattle</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-sunny-yellow" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  &#34;Bug Garden is my favorite because I get to use the giant magnifying glass to fix silly robot dances.&#34;
+                </p>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm">
+                <span class="toy-sticker-icon w-10 h-10 rounded-full bg-grass-green text-on-grass-green font-headline text-headline-sm flex items-center justify-center">L</span>
+                <div>
+                  <p class="font-label text-label-lg text-light-on-surface">Leo</p>
+                  <p class="font-label text-label-sm text-light-on-surface-variant">Age 7 • Austin</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="toy-card bg-light-surface-bright text-light-on-surface rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-sunny-yellow" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  &#34;I built my own obstacle course in Robot Lab and my little brother played it for an hour!&#34;
+                </p>
+              </div>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm">
+                <span class="toy-sticker-icon w-10 h-10 rounded-full bg-sunny-yellow text-on-sunny-yellow font-headline text-headline-sm flex items-center justify-center">S</span>
+                <div>
+                  <p class="font-label text-label-lg text-light-on-surface">Samira</p>
+                  <p class="font-label text-label-sm text-light-on-surface-variant">Age 10 • Toronto</p>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICING CARD FOR FAMILIES -->
+      <section id="pricing" class="py-section confetti-bg">
+        <div class="max-w-3xl mx-auto px-page-margin">
+          <div class="text-center mb-gutter-xl flex flex-col items-center gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Simple, safe pricing for families
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">
+              Try every world free for 7 days. Cancel anytime in one click.
+            </p>
+          </div>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="toy-card bg-light-surface-bright text-light-on-surface rounded-xl p-gutter-xl flex flex-col gap-gutter-lg relative">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b-2 border-light-outline-variant pb-gutter-lg">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Family Adventure Pass</h3>
+                  <span class="toy-badge px-gutter-md py-gutter-xs rounded-full bg-bubblegum-pink text-on-bubblegum-pink font-label text-label-sm">
+                    7-Day Free Trial
+                  </span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Everything Pip &amp; Byte offers, for up to 4 kids in one home
+                </p>
+              </header>
+
+              <div class="text-left sm:text-right">
+                <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">$7.99<span class="font-body text-body-md text-light-on-surface-variant"> / mo</span></p>
+                <p class="font-label text-label-sm text-light-primary">Or $59/year (save 38%)</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md font-body text-body-md text-light-on-surface">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-grass-green" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>All 42+ puzzle levels &amp; Sandbox</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-grass-green" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>Up to 4 separate kid profiles</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-grass-green" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>Weekly parent progress notes</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-grass-green" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+                <span>Offline play on iPad &amp; Android</span>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="toy-btn w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg sm:px-gutter-xl py-gutter-md rounded-full bg-sunny-yellow text-on-sunny-yellow font-label text-label-sm sm:text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">rocket_launch</span>
+                <span data-design-text-token="label-lg">Start 7-day free trial</span>
+              </button>
+              <span class="font-label text-label-sm text-light-on-surface-variant">
+                Teachers? <a href="#top" class="text-light-primary underline">Get free classroom access</a>
+              </span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-light-surface-container-low border-t-4 border-ink-outline py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="toy-sticker-icon w-9 h-9 rounded-full bg-sunny-yellow text-on-sunny-yellow flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">smart_toy</span>
+            </span>
+            <span class="font-headline text-headline-sm text-light-on-surface">PIP &amp; BYTE</span>
+          </div>
+          <p class="font-body text-label-sm text-light-on-surface-variant">
+            Joyful, ad-free coding adventures for curious kids.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-sm text-light-on-surface">
+          <a href="#worlds" class="hover:text-light-primary">Worlds</a>
+          <a href="#learn" class="hover:text-light-primary">Curriculum</a>
+          <a href="#pricing" class="hover:text-light-primary">For Families</a>
+          <a href="#top" class="hover:text-light-primary">For Teachers</a>
+          <a href="#top" class="hover:text-light-primary">Kid-Safe Privacy</a>
+        </div>
+
+        <p class="font-label text-label-sm text-light-on-surface-variant">
+          © 2026 Pip &amp; Byte Labs
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

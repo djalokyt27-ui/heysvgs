@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-calendar-title hp-icon-calendar-desc" data-hackpack="2.0.0" data-asset="icons/calendar" data-svg="hp-icon-calendar" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-calendar-title">Calendar — Hackpack icon</title>
+  <desc id="hp-icon-calendar-desc">A calendar page with binding rings and date marks. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-calendar-frame" data-layer="frame">
+        <rect x="3" y="5" width="18" height="16" rx="3"/>
+        <path d="M3 10h18"/>
+      </g>
+      <g id="hp-icon-calendar-binding" data-layer="binding">
+        <path d="M8 3v4"/><path d="M16 3v4"/>
+      </g>
+      <g id="hp-icon-calendar-dates" data-layer="dates" stroke-width="2.2">
+        <path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/>
+        <path d="M8 17.5h.01"/><path d="M12 17.5h.01"/>
+      </g>
+</svg>

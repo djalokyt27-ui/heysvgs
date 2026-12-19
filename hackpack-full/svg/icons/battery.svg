@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="battery-title battery-desc" data-hackpack="2.0.0" data-asset="icons/battery">
+  <title id="battery-title">Battery — Hackpack icon</title>
+  <desc id="battery-desc">A horizontal battery with two charge bars and a raised terminal. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="battery-case" data-layer="case"><rect x="2.5" y="8" width="17" height="8" rx="2.5"/><path d="M22 11v2"/></g><g id="battery-bars" data-layer="bars"><path d="M6 11v2M9.5 11v2"/></g>
+</svg>

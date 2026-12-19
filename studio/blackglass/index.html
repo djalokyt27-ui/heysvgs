@@ -1,0 +1,653 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLACKGLASS — Cybersecurity Operations Platform</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .bg-grid-texture {
+      background-image:
+        linear-gradient(to right, rgba(44, 52, 68, 0.28) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(44, 52, 68, 0.28) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] bg-surface bg-grid-texture flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Command Navigation -->
+    <header class="sticky top-0 z-40 bg-surface/85 backdrop-blur-md border-b border-outline">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-xs">
+          <svg class="w-6 h-6 text-primary shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="1.75"></path>
+            <path d="M12 6.5L16.5 9V15L12 17.5L7.5 15V9L12 6.5Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25"></path>
+          </svg>
+          <span class="font-headline text-headline-sm tracking-tight text-on-surface" data-design-text-token="headline-sm">BLACKGLASS</span>
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary-container/60 border border-primary/30 font-mono text-label-sm text-on-primary-container" data-design-text-token="label-sm">v4.8 LIVE</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#threat-feed" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Threat Feed</a>
+          <a href="#platform" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Platform</a>
+          <a href="#metrics" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Telemetry</a>
+          <a href="#pricing" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Pricing</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#pricing" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-sm bg-surface-container-high border border-outline text-on-surface font-body text-label-lg transition-colors duration-state-change hover:border-secondary hover:text-secondary" data-design-text-token="label-lg">
+            SOC Login
+          </a>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;audit-modal-banner&#39;)?.scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Start free audit</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Command-Center Stage -->
+      <section class="relative overflow-hidden border-b border-outline">
+        <div class="absolute inset-0 pointer-events-none">
+          <img src="./assets/img-1.png" alt="Global cybersecurity telemetry network globe" class="w-full h-full object-cover object-right opacity-75">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-surface/35"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/60"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-page-margin py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left: Headline, Subline, Primary CTA -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-surface-container/90 backdrop-blur-md border border-outline">
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Sensor grid online" class="inline-block w-2 h-2 rounded-full bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">GLOBAL TELEMETRY GRID // 142 EDGE NODES ACTIVE</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              See every breach before it happens
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Autonomous attack surface discovery, petabyte-scale SIEM correlation, and sub-second containment across every cloud workload, endpoint, and identity plane.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">terminal</span>
+                <span data-design-text-token="label-lg">Start free audit</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-surface-container-high/90 backdrop-blur-md border border-outline text-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">Watch live SOC tour</span>
+              </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm font-mono text-mono-sm text-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs" data-design-text-token="mono-sm">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">verified_user</span>
+                Zero-agent cloud sweep in 90s
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs" data-design-text-token="mono-sm">
+                <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">shield_lock</span>
+                SOC 2 Type II &amp; ISO 27001
+              </span>
+            </div>
+          </div>
+
+          <!-- Right: Terminal Snippet Card -->
+          <div class="lg:col-span-5">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest/90 backdrop-blur-md border border-outline rounded-lg overflow-hidden">
+              <header class="px-gutter-md py-gutter-sm bg-surface-container-low border-b border-outline flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-warning"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant ml-gutter-xs" data-design-text-token="mono-sm">blackglass-cli — prod-audit</span>
+                </div>
+                <button id="copy-cli-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Copy CLI command" onclick="copyCliCommand()" class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-surface-container border border-outline text-on-surface-variant transition-colors duration-state-change hover:border-secondary hover:text-secondary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                </button>
+              </header>
+
+              <div class="p-gutter-lg font-mono text-mono-md flex flex-col gap-gutter-sm tabular-nums">
+                <div class="flex items-center gap-gutter-sm text-on-surface">
+                  <span class="text-primary select-none" data-design-text-token="mono-md">$</span>
+                  <code id="cli-command" data-design-text-token="mono-md">npx @blackglass/audit --target prod-global</code>
+                </div>
+                <div class="text-on-surface-variant text-mono-sm pt-gutter-xs flex flex-col gap-gutter-xs">
+                  <p data-design-text-token="mono-sm">[00:01.14] <span class="text-secondary">EASM</span> Discovered 1,284 external endpoints (14 shadow APIs)</p>
+                  <p data-design-text-token="mono-sm">[00:02.42] <span class="text-secondary">IAM</span>  Flagged 2 over-privileged AWS cross-account roles</p>
+                  <p data-design-text-token="mono-sm">[00:03.08] <span class="text-warning">CVE</span>  CVE-2026-1842 detected on edge-ingress-09</p>
+                  <p data-design-text-token="mono-sm">[00:03.39] <span class="text-primary">SOAR</span> Virtual patch applied &amp; session tokens rotated</p>
+                </div>
+                <div class="mt-gutter-xs pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-mono-sm">
+                  <span class="text-primary" data-design-text-token="mono-sm">STATUS: PERIMETER HARDENED</span>
+                  <span id="copy-feedback" class="text-secondary" data-design-text-token="mono-sm">READY</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Logos Strip -->
+      <section class="border-b border-outline bg-surface-container-low/70">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+          <span class="font-mono text-label-sm text-on-surface-variant uppercase shrink-0" data-design-text-token="label-sm">
+            Trusted by security teams at
+          </span>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-gutter-xl w-full items-center justify-items-center text-on-surface-variant">
+            <div class="flex items-center gap-gutter-sm opacity-80 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 text-secondary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L2 19h20L12 2zm0 4.8L17.5 17h-11L12 6.8z"></path></svg>
+              <span class="font-headline text-title-md tracking-wider text-on-surface" data-design-text-token="title-md">KESTREL BANK</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm opacity-80 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8" height="8"></rect><rect x="13" y="13" width="8" height="8"></rect><rect x="13" y="3" width="8" height="8" fill-opacity="0.35"></rect></svg>
+              <span class="font-headline text-title-md tracking-wider text-on-surface" data-design-text-token="title-md">VERIDIAN</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm opacity-80 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 text-secondary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9" fill-opacity="0.2" stroke="currentColor" stroke-width="2"></circle><circle cx="12" cy="12" r="3"></circle></svg>
+              <span class="font-headline text-title-md tracking-wider text-on-surface" data-design-text-token="title-md">NORTHSTAR</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm opacity-80 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16v4H4V4zm0 6h10v4H4v-4zm0 6h16v4H4v-4z"></path></svg>
+              <span class="font-headline text-title-md tracking-wider text-on-surface" data-design-text-token="title-md">HELIX GRID</span>
+            </div>
+            <div class="col-span-2 sm:col-span-1 flex items-center gap-gutter-sm opacity-80 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 text-secondary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l4 7h-8l4-7zm0 20l-4-7h8l-4 7zM2 12l7-4v8l-7-4zm20 0l-7 4V8l7 4z"></path></svg>
+              <span class="font-headline text-title-md tracking-wider text-on-surface" data-design-text-token="title-md">AETHERIA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Threat Feed Panel -->
+      <section id="threat-feed" class="max-w-7xl mx-auto px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">LIVE TELEMETRY STREAM // SOC-01</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Real-time threat feed &amp; autonomous triage
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-gutter-xs bg-surface-container border border-outline rounded-sm p-gutter-xs self-start" role="tablist" aria-label="Filter threat feed">
+            <button type="button" role="tab" aria-selected="true" onclick="filterFeed(&#39;all&#39;, this)" class="feed-tab px-gutter-md py-gutter-xs rounded-xs bg-surface-container-highest text-on-surface font-mono text-label-sm transition-colors" data-design-text-token="label-sm">ALL (5)</button>
+            <button type="button" role="tab" aria-selected="false" onclick="filterFeed(&#39;critical&#39;, this)" class="feed-tab px-gutter-md py-gutter-xs rounded-xs text-on-surface-variant hover:text-on-surface font-mono text-label-sm transition-colors" data-design-text-token="label-sm">CRITICAL</button>
+            <button type="button" role="tab" aria-selected="false" onclick="filterFeed(&#39;mitigated&#39;, this)" class="feed-tab px-gutter-md py-gutter-xs rounded-xs text-on-surface-variant hover:text-on-surface font-mono text-label-sm transition-colors" data-design-text-token="label-sm">MITIGATED</button>
+          </div>
+        </div>
+
+        <!-- COMPONENT: table-standard -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-outline bg-surface-container-low">
+                <th scope="col" class="px-gutter-lg py-gutter-md font-mono text-label-sm text-on-surface-variant uppercase">
+                  <span data-design-text-token="label-sm">Timestamp</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-mono text-label-sm text-on-surface-variant uppercase">
+                  <span data-design-text-token="label-sm">Vector / Target Asset</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-mono text-label-sm text-on-surface-variant uppercase">
+                  <span data-design-text-token="label-sm">Origin IP</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-mono text-label-sm text-on-surface-variant uppercase">
+                  <span data-design-text-token="label-sm">Severity</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-mono text-label-sm text-on-surface-variant uppercase text-right">
+                  <span data-design-text-token="label-sm">Containment</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="threat-feed-body" class="divide-y divide-outline-variant">
+              <tr data-severity="critical" class="transition-colors duration-state-change hover:bg-surface-container-high/60">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">14:22:08 UTC</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">Lateral SMB credential relay — prod-eu-west-04</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">185.220.101.47</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <!-- COMPONENT: badge-error -->
+                  <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-error-container border border-error/40 text-on-error-container font-mono text-label-sm uppercase">
+                    <span data-design-text-token="label-sm">CRITICAL</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-md text-primary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">Host isolated (310ms)</span>
+                </td>
+              </tr>
+
+              <tr data-severity="high" class="transition-colors duration-state-change hover:bg-surface-container-high/60">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">14:21:44 UTC</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">Anomalous OAuth token refresh — svc-billing-api</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">45.155.205.92</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <!-- COMPONENT: badge-warning -->
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container border border-warning/40 text-on-warning-container font-mono text-label-sm uppercase">
+                    <span data-design-text-token="label-sm">HIGH</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-md text-primary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">Session revoked (190ms)</span>
+                </td>
+              </tr>
+
+              <tr data-severity="critical" class="transition-colors duration-state-change hover:bg-surface-container-high/60">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">14:20:19 UTC</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">Zero-day RCE probe (CVE-2026-1842) — edge-ingress-09</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">91.214.124.18</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-error-container border border-error/40 text-on-error-container font-mono text-label-sm uppercase">
+                    <span data-design-text-token="label-sm">CRITICAL</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-md text-primary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">WAF rule pushed (140ms)</span>
+                </td>
+              </tr>
+
+              <tr data-severity="medium" class="transition-colors duration-state-change hover:bg-surface-container-high/60">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">14:19:02 UTC</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">Unencrypted S3 staging bucket policy drift</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">10.42.8.114</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-secondary-container border border-secondary/40 text-on-secondary-container font-mono text-label-sm uppercase">
+                    <span data-design-text-token="label-sm">MEDIUM</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-md text-secondary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">Policy auto-reverted</span>
+                </td>
+              </tr>
+
+              <tr data-severity="mitigated" class="transition-colors duration-state-change hover:bg-surface-container-high/60">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">14:17:51 UTC</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">Brute-force SSH spray — bastion-ap-south-02</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">194.26.135.73</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md">
+                  <!-- COMPONENT: badge-success -->
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-primary-container border border-primary/40 text-on-primary-container font-mono text-label-sm uppercase">
+                    <span data-design-text-token="label-sm">MITIGATED</span>
+                  </span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-md text-primary tabular-nums whitespace-nowrap">
+                  <span data-design-text-token="mono-md">ASN blocked (95ms)</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Product Bento Grid: Attack Surface, SIEM, Response, Compliance -->
+      <section id="platform" class="max-w-7xl mx-auto px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">UNIFIED DEFENSE ARCHITECTURE</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Four autonomous modules. One telemetry graph.
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Replace fragmented point tools with a single command plane that maps exposure, correlates signals, and executes containment.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Bento 1: Attack Surface (7 cols) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-7 h-full bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">01 // ATTACK SURFACE (EASM)</span>
+                <span class="material-symbols-outlined text-secondary" aria-hidden="true">radar</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Continuous External Attack Surface</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Discover shadow APIs, unmanaged cloud buckets, misconfigured DNS records, and expiring TLS certificates across multi-cloud environments every 60 seconds.
+              </p>
+            </div>
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-outline-variant font-mono tabular-nums">
+              <div>
+                <p class="text-headline-sm font-headline text-on-surface" data-design-text-token="headline-sm">1,284</p>
+                <p class="text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Assets mapped</p>
+              </div>
+              <div>
+                <p class="text-headline-sm font-headline text-secondary" data-design-text-token="headline-sm">60s</p>
+                <p class="text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Sweep cadence</p>
+              </div>
+              <div>
+                <p class="text-headline-sm font-headline text-primary" data-design-text-token="headline-sm">0</p>
+                <p class="text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Blind spots</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bento 2: SIEM (5 cols) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-5 h-full bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">02 // CLOUD SIEM</span>
+                <span class="material-symbols-outlined text-secondary" aria-hidden="true">query_stats</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sub-Second SIEM Correlation</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Ingest petabyte-scale telemetry from Kubernetes, Okta, AWS CloudTrail, and EDR agents with zero indexing lag and deterministic MITRE ATT&amp;CK tagging.
+              </p>
+            </div>
+            <div class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container-lowest border border-outline-variant font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">
+              QUERY: actor.ip == &#34;185.220.*&#34; | stats count() → 12ms
+            </div>
+          </article>
+
+          <!-- Bento 3: Response (5 cols) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-5 h-full bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">03 // AUTONOMOUS RESPONSE</span>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">bolt</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Playbook Execution in Milliseconds</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Contain lateral movement automatically—isolate compromised hosts, revoke OAuth sessions, and quarantine malicious containers before human triage begins.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-md border-t border-outline-variant font-mono text-mono-sm">
+              <span class="text-on-surface-variant" data-design-text-token="mono-sm">AVG CONTAINMENT</span>
+              <span class="text-primary tabular-nums" data-design-text-token="mono-sm">&lt; 380ms</span>
+            </div>
+          </article>
+
+          <!-- Bento 4: Compliance (7 cols) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-7 h-full bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">04 // CONTINUOUS COMPLIANCE</span>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Audit-Ready Evidence on Autopilot</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Map live telemetry controls directly to SOC 2 Type II, ISO 27001, DORA, and NIST 800-53 frameworks with cryptographic proof logs exported in one click.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">SOC 2 TYPE II — 100%</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">ISO 27001 — 100%</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">DORA — VERIFIED</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NIST 800-53</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Metrics Band (MTTD, Blocked Attacks) -->
+      <section id="metrics" class="border-y border-outline bg-surface-container-low/85 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-page-margin py-section-md grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">MTTD // MEAN TIME TO DETECT</span>
+            <p class="font-headline text-display-md-mobile md:text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">14s</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Down from 42 minutes industry median</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">BLOCKED ATTACKS (30D)</span>
+            <p class="font-headline text-display-md-mobile md:text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">4.28M</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">99.98% automated edge &amp; host containment</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">FALSE POSITIVE REDUCTION</span>
+            <p class="font-headline text-display-md-mobile md:text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">94.6%</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Graph-correlated alerts only</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">GLOBAL SENSOR UPTIME</span>
+            <p class="font-headline text-display-md-mobile md:text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">99.99%</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Multi-region active-active telemetry</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOC Analyst Quote -->
+      <section class="max-w-7xl mx-auto px-page-margin py-section-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container/80 backdrop-blur-md border border-outline rounded-xl p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">FIELD REPORT // VERIDIAN CLOUD SOC</span>
+            <blockquote class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-pretty" data-design-text-token="headline-lg">
+              “Before BLACKGLASS, our tier-2 analysts spent 40 minutes correlating alerts across three consoles. Now lateral movement is isolated in under a second before the ticket even hits Slack.”
+            </blockquote>
+          </div>
+          <div class="lg:col-span-4 lg:border-l lg:border-outline lg:pl-gutter-xl flex flex-col gap-gutter-xs">
+            <p class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Elena Vance</p>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Principal SOC Architect, Veridian Cloud</p>
+            <span class="font-mono text-mono-sm text-primary pt-gutter-xs" data-design-text-token="mono-sm">PROTECTING 18,400+ PRODUCTION NODES</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Pricing Tiers -->
+      <section id="pricing" class="max-w-7xl mx-auto px-page-margin pb-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">DEPLOYMENT TIERS</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Predictable pricing for every security posture
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg">
+            Start with a 14-day zero-agent perimeter audit. Scale into full autonomous SOC operations with zero ingestion penalties.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Tier 1: Sentinel -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-on-surface-variant uppercase" data-design-text-token="mono-sm">TIER 01 // PERIMETER</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sentinel</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Continuous EASM and vulnerability telemetry for lean infrastructure teams.</p>
+              </header>
+              <p class="font-headline text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">$890<span class="font-mono text-mono-sm text-on-surface-variant"> / mo</span></p>
+              <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Up to 500 monitored assets</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">5-minute external surface sweeps</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Slack &amp; PagerDuty alert routing</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">30-day telemetry retention</span></li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline-variant">
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-surface-container-high border border-outline text-on-surface font-body text-label-lg transition-colors duration-state-change hover:border-secondary hover:text-secondary">
+                <span data-design-text-token="label-lg">Start free audit</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Tier 2: Command SOC (Featured) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-high/90 backdrop-blur-md border border-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">TIER 02 // RECOMMENDED</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-mono text-label-sm uppercase" data-design-text-token="label-sm">MOST DEPLOYED</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Command SOC</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Full SIEM correlation, autonomous SOAR playbooks, and continuous compliance.</p>
+              </header>
+              <p class="font-headline text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">$2,400<span class="font-mono text-mono-sm text-on-surface-variant"> / mo</span></p>
+              <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Up to 5,000 endpoints &amp; cloud nodes</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Autonomous host &amp; IAM containment</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">SOC 2, ISO 27001 &amp; DORA evidence</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">1-year hot SIEM retention</span></li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline-variant">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change hover:bg-on-primary-container">
+                <span data-design-text-token="label-lg">Start free audit</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Tier 3: Sovereign Enterprise -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container/80 backdrop-blur-md border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">TIER 03 // DEDICATED</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sovereign</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Air-gapped or single-tenant deployment with 24/7 threat hunter escalation.</p>
+              </header>
+              <p class="font-headline text-display-md text-on-surface" data-design-text-token="display-md">Custom</p>
+              <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Unlimited global sensors &amp; ingestion</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">BYOC / VPC &amp; air-gapped deployment</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Dedicated incident commander SLA</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">7-year immutable audit archive</span></li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-outline-variant">
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-surface-container-high border border-outline text-on-surface font-body text-label-lg transition-colors duration-state-change hover:border-secondary hover:text-secondary">
+                <span data-design-text-token="label-lg">Request briefing</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="1.75"></path>
+            </svg>
+            <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">BLACKGLASS</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant max-w-sm" data-design-text-token="body-sm">
+            Autonomous cybersecurity operations platform for continuous exposure management, cloud SIEM, and sub-second threat containment.
+          </p>
+          <div class="inline-flex items-center gap-gutter-sm font-mono text-mono-sm text-primary">
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+            <span data-design-text-token="mono-sm">ALL SENSORS OPERATIONAL // 99.99% UPTIME</span>
+          </div>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-mono text-label-sm text-on-surface uppercase" data-design-text-token="label-sm">Platform</span>
+          <a href="#platform" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">Attack Surface</a>
+          <a href="#platform" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">Cloud SIEM</a>
+          <a href="#platform" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">SOAR Response</a>
+          <a href="#platform" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">Compliance</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-mono text-label-sm text-on-surface uppercase" data-design-text-token="label-sm">Operations</span>
+          <a href="#threat-feed" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">Threat Feed</a>
+          <a href="#metrics" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">SLA &amp; Telemetry</a>
+          <a href="#pricing" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">Pricing Tiers</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-mono text-label-sm text-on-surface uppercase" data-design-text-token="label-sm">Security &amp; Legal</span>
+          <a href="#" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">PGP Key &amp; Vulnerability Disclosure</a>
+          <a href="#" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">SOC 2 Type II Trust Portal</a>
+          <a href="#" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-design-text-token="body-sm">Privacy &amp; Data Processing</a>
+        </div>
+      </div>
+      <div class="border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-mono text-mono-sm text-on-surface-variant">
+          <span data-design-text-token="mono-sm">© 2026 BLACKGLASS SECURITY INC.</span>
+          <span data-design-text-token="mono-sm">REGION: GLOBAL-ANYCAST // TLS 1.3</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function copyCliCommand() {
+      const cmd = document.getElementById('cli-command')?.textContent || '';
+      const feedback = document.getElementById('copy-feedback');
+      if (navigator.clipboard && cmd) {
+        navigator.clipboard.writeText(cmd).catch(() => {});
+      }
+      if (feedback) {
+        feedback.textContent = 'COPIED';
+        setTimeout(() => { feedback.textContent = 'READY'; }, 1600);
+      }
+    }
+
+    function filterFeed(filter, btn) {
+      const tabs = document.querySelectorAll('.feed-tab');
+      tabs.forEach((t) => {
+        t.setAttribute('aria-selected', 'false');
+        t.classList.remove('bg-surface-container-highest', 'text-on-surface');
+        t.classList.add('text-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-surface-container-highest', 'text-on-surface');
+      btn.classList.remove('text-on-surface-variant');
+
+      const rows = document.querySelectorAll('#threat-feed-body tr');
+      rows.forEach((row) => {
+        const sev = row.getAttribute('data-severity');
+        if (filter === 'all' || sev === filter) {
+          row.removeAttribute('hidden');
+        } else {
+          row.setAttribute('hidden', 'true');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

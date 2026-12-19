@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="map-pin-title map-pin-desc" data-hackpack="2.0.0" data-asset="icons/map-pin">
+  <title id="map-pin-title">Map pin — Hackpack icon</title>
+  <desc id="map-pin-desc">A location pin with a round center mark. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="map-pin-pin" data-layer="pin"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/></g>
+      <g id="map-pin-center" data-layer="center"><circle cx="12" cy="10" r="2.5"/></g>
+</svg>

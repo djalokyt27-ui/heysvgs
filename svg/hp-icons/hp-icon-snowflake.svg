@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-snowflake-title hp-icon-snowflake-desc" data-hackpack="2.0.0" data-asset="icons/snowflake" data-svg="hp-icon-snowflake" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-snowflake-title">Snowflake — Hackpack icon</title>
+  <desc id="hp-icon-snowflake-desc">A six-point snowflake with small branch ticks. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-snowflake-flake" data-layer="flake"><path d="M12 2v20M3.5 7l17 10M20.5 7l-17 10M9.5 3.5 12 5.5l2.5-2M9.5 20.5 12 18.5l2.5 2"/></g>
+</svg>

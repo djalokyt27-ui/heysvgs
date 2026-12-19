@@ -1,0 +1,33 @@
+/* Midnight blue — midnight (HeySVGs UI theme)
+   Live demo: styles/midnight.html · Agent brief: docs/styles/midnight.md
+   Signature: Space Mono / Space Mono / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="midnight" data-btn="neon" data-pattern="grid" data-type="space-mono" on <body>. */
+[data-style="midnight"] {
+  --k-bg: #0A0F1F;
+  --k-surface: #121A33;
+  --k-ink: #F8FAFC;
+  --k-accent: #60A5FA;
+  --k-accent-2: #818CF8;
+  --k-radius: 16px;
+  --k-display: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #A7B4CC;
+  --k-accent-3: #34D399;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #121A33;
+  --k-card-fg: #F8FAFC;
+  --k-field-bg: #232a41;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 44px rgba(0,0,0,0.45);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #60A5FA59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

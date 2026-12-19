@@ -1,0 +1,513 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LADLE — The Soup Issue</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility & Masthead Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <!-- Issue Bar -->
+        <div class="py-2.5 border-b border-light-outline-variant flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+            <span data-design-text-token="mono-sm">NO. 14</span>
+            <span aria-hidden="true">/</span>
+            <span data-design-text-token="mono-sm">WINTER 2026</span>
+          </div>
+          <p class="hidden sm:block font-body text-body-sm italic text-light-on-surface-variant" data-design-text-token="body-sm">
+            A quarterly journal for the home kitchen
+          </p>
+          <a href="#newsletter" class="font-label text-label-md uppercase text-light-primary hover:underline" data-design-text-token="label-md">
+            Sunday Dispatch
+          </a>
+        </div>
+
+        <!-- Masthead & Primary Nav -->
+        <div class="py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <a href="#" class="font-display text-headline-lg-mobile md:text-display-lg tracking-tight text-light-on-surface leading-none" data-design-text-token="display-lg">
+            LADLE
+          </a>
+
+          <nav aria-label="Primary" class="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <a href="#featured" class="font-label text-label-lg uppercase text-light-primary border-b border-light-primary pb-0.5" data-design-text-token="label-lg">Recipes</a>
+            <a href="#test-kitchen" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Test Kitchen</a>
+            <a href="#seasonal" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Seasonal</a>
+            <a href="#most-read" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Essays</a>
+            <a href="#masthead" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Masthead</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section: The Soup Issue -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8 md:py-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <!-- Hero Editorial Copy -->
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <span class="px-2.5 py-1 bg-light-primary/10 text-light-primary font-label text-label-md uppercase rounded-xs" data-design-text-token="label-md">
+                  Cover Story
+                </span>
+                <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">
+                  16 Winter Pots
+                </span>
+              </div>
+
+              <h1 class="font-display text-display-xl-mobile md:text-display-xl text-light-on-surface text-balance" data-design-text-token="display-xl">
+                The soup issue
+              </h1>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                Slow-simmered broths, charred-allium stews, and the quiet comfort of a pot left gently bubbling on a Sunday afternoon.
+              </p>
+
+              <div class="pt-3 border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">By Clara Vance</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Photographs by Julian Cho</span>
+                </div>
+
+                <!-- COMPONENT: button-with-icon -->
+                <a href="#featured" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg uppercase hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+                  <span data-design-text-token="label-lg">Read the issue</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Photograph -->
+            <div class="lg:col-span-7 flex flex-col gap-2">
+              <div class="w-full aspect-[4/3] overflow-hidden bg-light-surface-container-high border border-light-outline-variant">
+                <img src="./assets/img-1.png" alt="Steaming ceramic bowl of roasted tomato and white bean soup drizzled with olive oil beside crusty sourdough bread" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-4 pt-1">
+                <span class="font-body text-body-sm italic text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Roasted plum tomato &amp; cannellini soup finished with early-harvest olive oil.
+                </span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">
+                  P. 24
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Editorial Grid: Featured Story Grid + Test Kitchen & Most Read -->
+      <section id="featured" class="py-12 md:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+
+            <!-- Left 8 Columns: Featured Story Grid -->
+            <div class="lg:col-span-8 flex flex-col gap-6">
+              <div class="pb-3 border-b border-light-on-surface flex items-center justify-between gap-4">
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                  Featured recipes
+                </h2>
+                <a href="#featured" class="font-label text-label-md uppercase text-light-primary hover:underline" data-design-text-token="label-md">
+                  View all 16 pots
+                </a>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-10 items-stretch">
+                <!-- Recipe Card 1 -->
+                <!-- COMPONENT: card-interactive -->
+                <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-3 pb-5 border-b border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                  <div class="flex flex-col gap-3">
+                    <div class="w-full aspect-[4/3] bg-light-surface-container-high overflow-hidden rounded-none">
+                      <img src="./assets/img-2.png" alt="Tuscan kale and white bean ribollita with toasted sourdough" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover">
+                    </div>
+                    <header class="flex flex-col gap-1.5">
+                      <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Hearty Greens</span>
+                      <h3 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="headline-sm">
+                        Charred leek and white bean ribollita
+                      </h3>
+                    </header>
+                    <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                      Day-old country loaf thickens a garlicky pot of lacinato kale and creamy cannellini beans.
+                    </p>
+                  </div>
+                  <div class="flex items-center gap-3 pt-1 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-sm">55 min</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="text-light-secondary font-label text-label-md uppercase" data-design-text-token="label-md">Easy</span>
+                  </div>
+                </a>
+
+                <!-- Recipe Card 2 -->
+                <!-- COMPONENT: card-interactive -->
+                <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-3 pb-5 border-b border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                  <div class="flex flex-col gap-3">
+                    <div class="w-full aspect-[4/3] bg-light-surface-container-high overflow-hidden rounded-none">
+                      <img src="./assets/img-3.png" alt="Velvety roasted delicata squash and white miso soup with crispy sage" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover">
+                    </div>
+                    <header class="flex flex-col gap-1.5">
+                      <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Weeknight Velouté</span>
+                      <h3 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="headline-sm">
+                        Roasted delicata squash with white miso
+                      </h3>
+                    </header>
+                    <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                      Caramelized winter squash blended with sweet shiro miso, fresh ginger, and fried sage leaves.
+                    </p>
+                  </div>
+                  <div class="flex items-center gap-3 pt-1 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-sm">40 min</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="text-light-secondary font-label text-label-md uppercase" data-design-text-token="label-md">Easy</span>
+                  </div>
+                </a>
+
+                <!-- Recipe Card 3 -->
+                <!-- COMPONENT: card-interactive -->
+                <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-3 pb-5 border-b border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                  <div class="flex flex-col gap-3">
+                    <div class="w-full aspect-[4/3] bg-light-surface-container-high overflow-hidden rounded-none">
+                      <img src="./assets/img-4.png" alt="Golden chicken broth with fresh dill, carrots, and herb dumplings" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover">
+                    </div>
+                    <header class="flex flex-col gap-1.5">
+                      <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Clear Broths</span>
+                      <h3 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="headline-sm">
+                        Ginger chicken broth with herb dumplings
+                      </h3>
+                    </header>
+                    <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                      A restorative, crystal-clear stock steeped with charred ginger, dill fronds, and pillowy dumplings.
+                    </p>
+                  </div>
+                  <div class="flex items-center gap-3 pt-1 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-sm">1 hr 20 min</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="text-light-secondary font-label text-label-md uppercase" data-design-text-token="label-md">Moderate</span>
+                  </div>
+                </a>
+
+                <!-- Recipe Card 4 -->
+                <!-- COMPONENT: card-interactive -->
+                <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-3 pb-5 border-b border-light-outline-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                  <div class="flex flex-col gap-3">
+                    <div class="w-full aspect-[4/3] bg-light-surface-container-high overflow-hidden rounded-none">
+                      <img src="./assets/img-5.png" alt="Caramelized French onion soup in an earthenware crock with Gruyere toast" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover">
+                    </div>
+                    <header class="flex flex-col gap-1.5">
+                      <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Sunday Project</span>
+                      <h3 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="headline-sm">
+                        Deep-amber cider French onion soup
+                      </h3>
+                    </header>
+                    <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                      Five pounds of yellow onions cooked down to mahogany jam, deglazed with dry Normandy cider.
+                    </p>
+                  </div>
+                  <div class="flex items-center gap-3 pt-1 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-sm">1 hr 45 min</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="text-light-secondary font-label text-label-md uppercase" data-design-text-token="label-md">Weekend</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right 4 Columns: From the Test Kitchen + Most Read -->
+            <aside class="lg:col-span-4 lg:border-l lg:border-light-outline-variant lg:pl-8 flex flex-col gap-10">
+
+              <!-- From the Test Kitchen -->
+              <div id="test-kitchen" class="bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-5">
+                <div class="pb-3 border-b border-light-outline-variant flex items-center justify-between">
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    From the test kitchen
+                  </h2>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">skillet</span>
+                </div>
+
+                <ol class="flex flex-col gap-5">
+                  <li class="flex gap-4 items-start pb-4 border-b border-light-outline-variant">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0 pt-0.5" data-design-text-token="mono-md">01</span>
+                    <div class="flex flex-col gap-1">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Freeze your Parmesan rinds</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                        Drop one rind into any bean or vegetable soup during the last 25 minutes for quiet umami depth.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="flex gap-4 items-start pb-4 border-b border-light-outline-variant">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0 pt-0.5" data-design-text-token="mono-md">02</span>
+                    <div class="flex flex-col gap-1">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bloom tomato paste until brick-red</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                        Cook double-concentrated paste in olive oil for three full minutes before adding broth to round out tinny acidity.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="flex gap-4 items-start pb-4 border-b border-light-outline-variant">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0 pt-0.5" data-design-text-token="mono-md">03</span>
+                    <div class="flex flex-col gap-1">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Salt dried beans from the start</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                        Salting the soaking and simmering water seasons the bean all the way through and keeps skins intact.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="flex gap-4 items-start">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0 pt-0.5" data-design-text-token="mono-md">04</span>
+                    <div class="flex flex-col gap-1">
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Finish with acid off the heat</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                        A squeeze of lemon or splash of sherry vinegar right before ladling wakes up heavy winter root purées.
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+
+              <!-- Most Read List -->
+              <div id="most-read" class="flex flex-col gap-4">
+                <div class="pb-3 border-b border-light-on-surface flex items-baseline justify-between">
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Most read
+                  </h2>
+                  <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">
+                    This week
+                  </span>
+                </div>
+
+                <ol class="flex flex-col">
+                  <li class="py-3.5 border-b border-light-outline-variant flex items-baseline gap-4 group">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">01</span>
+                    <a href="#most-read" class="flex flex-col gap-0.5">
+                      <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                        Why your stockpot needs a wider base
+                      </span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Equipment · 5 min read</span>
+                    </a>
+                  </li>
+                  <li class="py-3.5 border-b border-light-outline-variant flex items-baseline gap-4 group">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">02</span>
+                    <a href="#most-read" class="flex flex-col gap-0.5">
+                      <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                        The pantry guide to dried legumes
+                      </span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pantry · 7 min read</span>
+                    </a>
+                  </li>
+                  <li class="py-3.5 border-b border-light-outline-variant flex items-baseline gap-4 group">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">03</span>
+                    <a href="#most-read" class="flex flex-col gap-0.5">
+                      <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                        In defense of the crusty heel of sourdough
+                      </span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Essay · 4 min read</span>
+                    </a>
+                  </li>
+                  <li class="py-3.5 border-b border-light-outline-variant flex items-baseline gap-4 group">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">04</span>
+                    <a href="#most-read" class="flex flex-col gap-0.5">
+                      <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                        How to build a 20-minute dashi on a Tuesday
+                      </span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Technique · 6 min read</span>
+                    </a>
+                  </li>
+                  <li class="py-3.5 flex items-baseline gap-4 group">
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0" data-design-text-token="mono-md">05</span>
+                    <a href="#most-read" class="flex flex-col gap-0.5">
+                      <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                        Olive oil tasting notes for winter cooking
+                      </span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ingredients · 5 min read</span>
+                    </a>
+                  </li>
+                </ol>
+              </div>
+
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seasonal Produce Strip -->
+      <section id="seasonal" class="bg-light-surface-container-low border-b border-light-outline-variant py-10 md:py-12">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-3 border-b border-light-outline-variant">
+            <div class="flex items-center gap-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md uppercase" data-design-text-token="label-md">
+                Market Index
+              </span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                In season this December
+              </h2>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              What our cooks are bringing home from the market
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <div class="flex flex-col gap-1.5 pr-4 lg:border-r lg:border-light-outline-variant">
+              <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Squash</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Delicata</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Thin edible skin; roast halved with thyme before puréeing.</p>
+            </div>
+            <div class="flex flex-col gap-1.5 pr-4 lg:border-r lg:border-light-outline-variant">
+              <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Greens</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Lacinato Kale</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Frost-sweetened leaves that hold their bite in long simmers.</p>
+            </div>
+            <div class="flex flex-col gap-1.5 pr-4 lg:border-r lg:border-light-outline-variant">
+              <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Alliums</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Winter Leeks</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sweat slowly in butter for a silky, aromatic soup base.</p>
+            </div>
+            <div class="flex flex-col gap-1.5 pr-4 lg:border-r lg:border-light-outline-variant">
+              <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Roots</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Celeriac</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Nutty, herbaceous root that pairs with browned butter and hazelnut.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Citrus</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Meyer Lemon</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Floral zest and gentle acidity to brighten lentil and chickpea pots.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Signup Card -->
+      <section id="newsletter" class="py-12 md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container border border-light-outline-variant rounded-xs p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-3">
+              <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">
+                The Sunday Pot · Free Weekly Letter
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Cook along with our test kitchen every Thursday.
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Receive one seasonal recipe, three pantry shortcuts, and a weekend reading list—straight from the LADLE editors.
+              </p>
+            </div>
+
+            <div class="lg:col-span-6">
+              <form id="newsletter-form" class="flex flex-col sm:flex-row items-stretch sm:items-end gap-3" novalidate>
+                <div class="flex-1">
+                  <!-- COMPONENT: input-field-text -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Email address</span>
+                    <input id="newsletter-email" type="email" required placeholder="cook@homekitchen.com" aria-describedby="newsletter-hint" class="w-full px-4 py-3 rounded-sm bg-light-surface-container-lowest border border-light-outline text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+                  </label>
+                </div>
+
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center px-6 py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg uppercase hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+                  <span data-design-text-token="label-lg">Join the table</span>
+                </button>
+              </form>
+              <p id="newsletter-hint" class="mt-2.5 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Published every Thursday morning. Unsubscribe with one click.
+              </p>
+              <p id="newsletter-success" hidden role="status" class="mt-2.5 font-title text-title-md text-light-secondary" data-design-text-token="title-md">
+                Welcome to the table—your first Thursday letter arrives this week.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer with Masthead Links -->
+    <footer id="masthead" class="border-t border-light-on-surface bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-light-outline-variant">
+          <!-- Brand & Colophon -->
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">LADLE</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-sm">
+              An independent quarterly food magazine celebrating home cooking, seasonal markets, and unhurried meals.
+            </p>
+          </div>
+
+          <!-- Masthead Credits -->
+          <div class="md:col-span-3 flex flex-col gap-2.5">
+            <h3 class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Masthead</h3>
+            <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface">
+              <li><span class="text-light-on-surface-variant">Editor-in-Chief:</span> Clara Vance</li>
+              <li><span class="text-light-on-surface-variant">Test Kitchen:</span> Mateo Morales</li>
+              <li><span class="text-light-on-surface-variant">Art Direction:</span> Nora Lindqvist</li>
+              <li><span class="text-light-on-surface-variant">Photography:</span> Julian Cho</li>
+            </ul>
+          </div>
+
+          <!-- Magazine Links -->
+          <div class="md:col-span-3 flex flex-col gap-2.5">
+            <h3 class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Magazine</h3>
+            <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface">
+              <li><a href="#featured" class="hover:text-light-primary transition-colors duration-state-change">Recipe Index</a></li>
+              <li><a href="#test-kitchen" class="hover:text-light-primary transition-colors duration-state-change">Test Kitchen Notes</a></li>
+              <li><a href="#seasonal" class="hover:text-light-primary transition-colors duration-state-change">Seasonal Produce Guide</a></li>
+              <li><a href="#newsletter" class="hover:text-light-primary transition-colors duration-state-change">Print Subscriptions</a></li>
+            </ul>
+          </div>
+
+          <!-- Editorial Office -->
+          <div class="md:col-span-2 flex flex-col gap-2.5">
+            <h3 class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Connect</h3>
+            <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface">
+              <li><a href="#masthead" class="hover:text-light-primary transition-colors duration-state-change">About LADLE</a></li>
+              <li><a href="#masthead" class="hover:text-light-primary transition-colors duration-state-change">Contributors</a></li>
+              <li><a href="#masthead" class="hover:text-light-primary transition-colors duration-state-change">Stockists</a></li>
+              <li><a href="#masthead" class="hover:text-light-primary transition-colors duration-state-change">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+          <span data-design-text-token="mono-sm">© 2026 LADLE MAGAZINE · ISSUE 14</span>
+          <span data-design-text-token="mono-sm">PRINTED &amp; PUBLISHED FOR HOME COOKS</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('newsletter-form');
+      var emailInput = document.getElementById('newsletter-email');
+      var successMsg = document.getElementById('newsletter-success');
+      var hintMsg = document.getElementById('newsletter-hint');
+      if (form && emailInput && successMsg && hintMsg) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (emailInput.value.trim()) {
+            hintMsg.hidden = true;
+            successMsg.hidden = false;
+            emailInput.value = '';
+          } else {
+            emailInput.focus();
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

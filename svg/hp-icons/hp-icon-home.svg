@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-home-title hp-icon-home-desc" data-hackpack="2.0.0" data-asset="icons/home" data-svg="hp-icon-home" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-home-title">Home — Hackpack icon</title>
+  <desc id="hp-icon-home-desc">A house with a pitched roof and an open door. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-home-roof" data-layer="roof">
+        <path d="M3 10.8 12 3l9 7.8"/>
+      </g>
+      <g id="hp-icon-home-walls" data-layer="walls">
+        <path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5"/>
+      </g>
+      <g id="hp-icon-home-door" data-layer="door">
+        <path d="M9.5 21v-6.5h5V21"/>
+      </g>
+</svg>

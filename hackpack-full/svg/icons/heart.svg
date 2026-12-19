@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="heart-title heart-desc" data-hackpack="2.0.0" data-asset="icons/heart">
+  <title id="heart-title">Heart — Hackpack icon</title>
+  <desc id="heart-desc">A rounded heart for likes, favorites, and support. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="heart-heart" data-layer="heart"><path d="M12 20.5S4 15.6 4 9.3A4.3 4.3 0 0 1 12 6.8a4.3 4.3 0 0 1 8 2.5c0 6.3-8 11.2-8 11.2Z"/></g>
+</svg>

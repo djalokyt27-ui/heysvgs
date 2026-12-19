@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-mail-title hp-icon-mail-desc" data-hackpack="2.0.0" data-asset="icons/mail" data-svg="hp-icon-mail" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-mail-title">Mail — Hackpack icon</title>
+  <desc id="hp-icon-mail-desc">An envelope with a V-shaped flap for email and invites. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-mail-envelope" data-layer="envelope"><rect x="3" y="5" width="18" height="14" rx="3"/></g>
+      <g id="hp-icon-mail-flap" data-layer="flap"><path d="m4 7 8 6 8-6"/></g>
+</svg>

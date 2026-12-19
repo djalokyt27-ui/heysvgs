@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-cookie-title hp-icon-cookie-desc" data-hackpack="2.0.0" data-asset="icons/cookie" data-svg="hp-icon-cookie" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-cookie-title">Cookie — Hackpack icon</title>
+  <desc id="hp-icon-cookie-desc">A round cookie with a bite taken out and three chocolate chips. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-cookie-cookie" data-layer="cookie"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a3 3 0 0 0 3.7 4 3 3 0 0 0 4 3.7 3 3 0 0 0 2 2Z"/></g><g id="hp-icon-cookie-chips" data-layer="chips"><circle cx="8.5" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="11" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1" fill="currentColor" stroke="none"/></g>
+</svg>

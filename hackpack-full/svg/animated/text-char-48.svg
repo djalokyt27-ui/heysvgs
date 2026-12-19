@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="text-char-48-title text-char-48-desc" data-hackpack="2.0.0" data-asset="animated/text-char-48">
+  <title id="text-char-48-title">Animated “&amp;” — Hackpack animated SVG</title>
+  <desc id="text-char-48-desc">An animated text effect for the character “&amp;”, looping forever without JavaScript. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="text-char-48-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-sky, #8FD3FF)" opacity=".22"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      <g id="text-char-48-char" data-layer="char" transform="translate(100 100)">
+        <animateTransform attributeName="transform" type="rotate" values="-8 100 100;8 100 100;-8 100 100" dur="1.8s" repeatCount="indefinite"/>
+        <text x="0" y="46" text-anchor="middle" font-family="'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif" font-size="150" font-weight="800" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" paint-order="stroke">&amp;</text>
+      </g>
+      <g id="text-char-48-sparkles" data-layer="sparkles">
+        <circle cx="40" cy="50" r="5" fill="var(--hp-accent-3, #D7FF3F)"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></circle>
+        <circle cx="160" cy="150" r="4" fill="var(--hp-pink, #FF9ECF)"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+      </g>
+</svg>

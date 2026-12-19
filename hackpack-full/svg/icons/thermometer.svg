@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="thermometer-title thermometer-desc" data-hackpack="2.0.0" data-asset="icons/thermometer">
+  <title id="thermometer-title">Thermometer — Hackpack icon</title>
+  <desc id="thermometer-desc">A tall thermometer with a round bulb and a warm inner line. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="thermometer-tube" data-layer="tube"><path d="M10 13.5V5a2 2 0 0 1 4 0v8.5a4.5 4.5 0 1 1-4 0Z"/></g><g id="thermometer-mercury" data-layer="mercury"><path d="M12 9v5.5"/><circle cx="12" cy="17.5" r="1.8" fill="currentColor" stroke="none"/></g>
+</svg>

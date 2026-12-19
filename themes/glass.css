@@ -1,0 +1,15 @@
+/* Glassmorphism — glass (HeySVGs UI theme)
+   Live demo: styles/glass.html · Agent brief: docs/styles/glass.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: glass · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="glass" data-btn="glass" data-pattern="mesh" data-type="manrope" on <body>. */
+[data-style="glass"] {
+  --k-bg: #0B1026;
+  --k-surface: rgba(255,255,255,0.08);
+  --k-ink: #F6F4FF;
+  --k-accent: #8B7BFF;
+  --k-accent-2: #4FD8FF;
+  --k-radius: 24px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

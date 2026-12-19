@@ -1,0 +1,33 @@
+/* Industrial — industrial (HeySVGs UI theme)
+   Live demo: styles/industrial.html · Agent brief: docs/styles/industrial.md
+   Signature: DM Serif Display / Manrope / JetBrains Mono · buttons: brutal · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="industrial" data-btn="brutal" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="industrial"] {
+  --k-bg: #E8ECF0;
+  --k-surface: #F7F8FA;
+  --k-ink: #0F172A;
+  --k-accent: #B45309;
+  --k-accent-2: #334155;
+  --k-radius: 4px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4B5A6B;
+  --k-accent-3: #0F766E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F8FA;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #f2f4f7;
+  --k-line: #c5cad0;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #94A3B8;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B4530959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

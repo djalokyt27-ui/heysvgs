@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="cloud-bunny-title cloud-bunny-desc" data-hackpack="2.0.0" data-asset="creatures/cloud-bunny">
+  <title id="cloud-bunny-title">Cloud bunny — Hackpack creature</title>
+  <desc id="cloud-bunny-desc">A soft white bunny with two tall pink-lined ears, a fluffy tail, and a tiny smile. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="cloud-bunny-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-sky, #8FD3FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="cloud-bunny-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="cloud-bunny-ears" data-layer="ears">
+        <ellipse cx="88" cy="66" rx="19" ry="46" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" transform="rotate(-10 88 66)"/>
+        <ellipse cx="152" cy="66" rx="19" ry="46" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" transform="rotate(10 152 66)"/>
+        <ellipse cx="88" cy="68" rx="8" ry="28" fill="var(--hp-pink, #FF9ECF)" transform="rotate(-10 88 68)"/>
+        <ellipse cx="152" cy="68" rx="8" ry="28" fill="var(--hp-pink, #FF9ECF)" transform="rotate(10 152 68)"/>
+      </g>
+      <g id="cloud-bunny-tail" data-layer="tail"><circle cx="188" cy="172" r="17" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/></g>
+      <g id="cloud-bunny-body" data-layer="body">
+        <path d="M120 88c38 0 64 26 64 60 0 36-28 54-64 54s-64-18-64-54c0-34 26-60 64-60Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="100" cy="198" rx="17" ry="10" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="140" cy="198" rx="17" ry="10" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="cloud-bunny-face" data-layer="face">
+        <g><ellipse cx="98" cy="138" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="100.38" cy="135.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="142" cy="138" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="144.38" cy="135.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="79" cy="154" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="161" cy="154" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <ellipse cx="120" cy="148" rx="6" ry="4.5" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+        <path d="M120 152.5c0 5-4 7-8 6M120 152.5c0 5 4 7 8 6" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linecap="round"/>
+      </g>
+      <g id="cloud-bunny-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(196 66) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(42 128) rotate(0)"/></g>
+</svg>

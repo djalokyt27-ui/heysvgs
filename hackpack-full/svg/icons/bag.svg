@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="bag-title bag-desc" data-hackpack="2.0.0" data-asset="icons/bag">
+  <title id="bag-title">Bag — Hackpack icon</title>
+  <desc id="bag-desc">A shopping bag with a curved handle for merch and checkouts. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="bag-bag" data-layer="bag"><path d="M5 8h14l1 12H4L5 8Z"/></g><g id="bag-handle" data-layer="handle"><path d="M8.5 9V6.5a3.5 3.5 0 0 1 7 0V9"/></g>
+</svg>

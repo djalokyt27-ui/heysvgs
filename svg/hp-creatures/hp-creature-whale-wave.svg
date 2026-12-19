@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-whale-wave-title hp-creature-whale-wave-desc" data-hackpack="2.0.0" data-asset="creatures/whale-wave" data-svg="hp-creature-whale-wave" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-whale-wave-title">Whale wave — Hackpack creature</title>
+  <desc id="hp-creature-whale-wave-desc">A round blue whale with a spouting heart, a raised tail, and a soft smile. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-whale-wave-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-sky, #8FD3FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-whale-wave-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-whale-wave-spout" data-layer="spout">
+        <path d="M120 78c-2-22 4-34 18-42-2 14 4 22 14 24-2 12-10 20-22 22" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+        <path d="M120 76c-12-16-26-20-38-14 8 10 18 16 32 18" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+        <path d="M166 34c8-10 22-8 22 4 0 8-14 16-22 22-8-6-22-14-22-22 0-12 14-14 22-4Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" transform="rotate(12 166 46)"/>
+      </g>
+      <g id="hp-creature-whale-wave-tail" data-layer="tail">
+        <path d="M176 158c20-2 30-20 26-42 16 6 26 2 30-8-2 20-12 34-26 40 12 6 18 16 18 28-14-2-24-6-32-14" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-whale-wave-body" data-layer="body">
+        <path d="M38 148c0-38 34-66 82-66 44 0 78 26 78 60 0 36-32 58-80 58-46 0-80-18-80-52Z" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M46 164c14 22 44 34 78 34 30 0 52-10 64-26-24 12-58 16-88 8-20-6-38-12-54-16Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+        <path d="M118 176c-8 14-2 28 14 32 6-12 2-24-8-30" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-whale-wave-face" data-layer="face">
+        <path d="M76 140c6-8 16-8 22 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M66 148c8 14 24 18 40 10" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+        <ellipse cx="64" cy="156" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+      </g>
+      <g id="hp-creature-whale-wave-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(204 92) rotate(0)"/><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-surface, #FFFDF7)" transform="translate(40 92) rotate(12)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(196 196) rotate(0)"/><circle cx="42" cy="196" r="4" fill="var(--hp-sky, #8FD3FF)"/><circle cx="60" cy="210" r="3" fill="var(--hp-sky, #8FD3FF)"/></g>
+</svg>

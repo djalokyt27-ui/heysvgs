@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-check-draw-title hp-anim-check-draw-desc" data-hackpack="2.0.0" data-asset="animated/check-draw" data-svg="hp-anim-check-draw" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-check-draw-title">Check draw — Hackpack animated SVG</title>
+  <desc id="hp-anim-check-draw-desc">A mint badge where a tick mark draws itself inside a slowly rotating dashed ring. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-check-draw-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-mint, #9AF0C3)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="hp-anim-check-draw-ring" data-layer="ring">
+        <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="7s" repeatCount="indefinite"/>
+        <circle cx="100" cy="100" r="70" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-dasharray="4 11" opacity=".45"/>
+      </g>
+      <g id="hp-anim-check-draw-badge" data-layer="badge">
+        <circle cx="100" cy="100" r="54" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <circle cx="100" cy="100" r="54" fill="var(--hp-accent-3, #D7FF3F)" opacity=".55">
+          <animate attributeName="opacity" values=".35;.85;.35" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g id="hp-anim-check-draw-tick" data-layer="tick" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M70 102 92 124 132 78" stroke="var(--hp-accent, #6C4DFF)" stroke-width="22" stroke-dasharray="105" stroke-dashoffset="105">
+          <animate attributeName="stroke-dashoffset" values="105;0;0;105" keyTimes="0;.3;.78;1" dur="2.6s" repeatCount="indefinite"/>
+        </path>
+        <path d="M70 102 92 124 132 78" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="11" stroke-dasharray="104" stroke-dashoffset="104">
+          <animate attributeName="stroke-dashoffset" values="104;0;0;104" keyTimes="0;.3;.78;1" dur="2.6s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <g id="hp-anim-check-draw-sparkles" data-layer="sparkles"><path d="M0 -9 L2.34 -2.34 L9 0 L2.34 2.34 L0 9 L-2.34 2.34 L-9 0 L-2.34 -2.34 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(162 46) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(38 60) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin=".5s" repeatCount="indefinite"/></g>
+</svg>

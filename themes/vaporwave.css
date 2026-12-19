@@ -1,0 +1,33 @@
+/* Vaporwave — vaporwave (HeySVGs UI theme)
+   Live demo: styles/vaporwave.html · Agent brief: docs/styles/vaporwave.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: bevel · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="vaporwave" data-btn="bevel" data-pattern="grid" data-type="playfair-display" on <body>. */
+[data-style="vaporwave"] {
+  --k-bg: #12082B;
+  --k-surface: #1C0F42;
+  --k-ink: #FDF4FF;
+  --k-accent: #FF4FD8;
+  --k-accent-2: #22D3EE;
+  --k-radius: 14px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #C4B5FD;
+  --k-accent-3: #FDE047;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C0F42;
+  --k-card-fg: #FDF4FF;
+  --k-field-bg: #2c204f;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 0 0 1px rgba(34,211,238,0.18), 0 18px 46px rgba(255,79,216,0.22);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF4FD859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

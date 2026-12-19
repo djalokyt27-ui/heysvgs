@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "heysvgs": {
+      "command": "node",
+      "args": ["D:/games/heysvgs/runtime/mcp-server.mjs"],
+      "env": {
+        "HEYSVGS_ROOT": "D:/games/heysvgs"
+      }
+    }
+  }
+}

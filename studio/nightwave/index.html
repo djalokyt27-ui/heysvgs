@@ -1,0 +1,567 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIGHTWAVE — Music for the hours after midnight</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    .eq-bar {
+      transform-origin: bottom;
+      animation: eqBar 1.4s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .eq-bar, .animate-pulse { animation: none !important; }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-neon-magenta selection:text-on-surface">
+  <div class="min-h-[1024px] flex flex-col bg-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest/80 backdrop-blur-md border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-cyan rounded-sm">
+          <span class="w-8 h-8 rounded-full bg-surface-container-high border border-neon-magenta/60 flex items-center justify-center shadow-[0_0_16px_rgba(255,46,147,0.3)]">
+            <span class="material-symbols-outlined text-neon-magenta text-lg" aria-hidden="true">graphic_eq</span>
+          </span>
+          <span class="font-headline text-headline-md tracking-wider uppercase text-on-surface" data-design-text-token="headline-md">NIGHTWAVE</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-gutter-xl">
+            <li>
+              <a href="#live-now" aria-current="page" class="font-body text-label-lg text-on-surface hover:text-electric-cyan transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Live Radio</span>
+              </a>
+            </li>
+            <li>
+              <a href="#featured-mixes" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Mixes</span>
+              </a>
+            </li>
+            <li>
+              <a href="#artist-spotlight" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Artists</span>
+              </a>
+            </li>
+            <li>
+              <a href="#top-tracks" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Charts</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="loadTrack(&#39;Subzero Transit 04&#39;, &#39;Klara Vane · Ch. 01 Berlin&#39;, &#39;132 BPM&#39;, &#39;14:22 / 58:40&#39;, &#39;./assets/img-2.png&#39;, true)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-surface-container-high/80 backdrop-blur-md border border-outline-variant text-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change hover:border-electric-cyan hover:text-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-cyan">
+            <span class="material-symbols-outlined text-lg text-electric-cyan" aria-hidden="true">radio</span>
+            <span data-design-text-token="label-lg">Tune In</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-section pb-section">
+
+      <!-- Hero: Dark Obsidian Stage with Glowing Waveform, Big Play Button & Mini Player -->
+      <section aria-label="Midnight stage hero" class="relative overflow-hidden border-b border-outline-variant/40 bg-surface-container-lowest">
+        <div class="absolute inset-0">
+          <img src="./assets/img-1.png" alt="Obsidian electronic music stage illuminated by glowing magenta and cyan waveforms" class="w-full h-full object-cover object-center opacity-75">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/85 to-surface-container-lowest/40"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-surface-container-lowest/50"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <!-- Left Hero Stage Content -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/60">
+              <span class="w-2 h-2 rounded-full bg-neon-magenta animate-pulse" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">00:00 — 06:00 UTC · NIGHTWAVE STAGE</span>
+            </div>
+
+            <h1 class="font-headline text-display-xl-mobile md:text-display-xl uppercase text-on-surface text-balance" data-design-text-token="display-xl">
+              Music for the hours after midnight
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Uninterrupted club sets, modular ambient sessions, and live hardware transmissions from Berlin, Tokyo, and London.
+            </p>
+
+            <!-- Big Play Button + Waveform Visual -->
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+              <!-- COMPONENT: button-icon (hero big play) -->
+              <button id="heroPlayBtn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Play or pause Midnight Stage" onclick="togglePlayback()" class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary text-on-primary shadow-[0_0_36px_rgba(255,46,147,0.5)] transition-transform duration-state-change ease-state-change hover:scale-105 hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-cyan">
+                <span id="heroPlayIcon" class="material-symbols-outlined text-4xl" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+              </button>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">STREAMING NOW · 320 KBPS FLAC</span>
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Start Midnight Stream</span>
+              </div>
+
+              <!-- Glowing Waveform Visualizer Bars -->
+              <div class="hidden sm:flex items-end gap-1 h-12 px-gutter-md py-gutter-sm rounded-lg bg-surface-container-low/70 backdrop-blur-md border border-outline-variant/50" aria-hidden="true">
+                <span class="w-1 h-6 rounded-full bg-electric-cyan eq-bar" style="animation-delay: 0.0s;"></span>
+                <span class="w-1 h-9 rounded-full bg-neon-magenta eq-bar" style="animation-delay: 0.2s;"></span>
+                <span class="w-1 h-5 rounded-full bg-electric-cyan eq-bar" style="animation-delay: 0.4s;"></span>
+                <span class="w-1 h-10 rounded-full bg-neon-magenta eq-bar" style="animation-delay: 0.1s;"></span>
+                <span class="w-1 h-7 rounded-full bg-electric-cyan eq-bar" style="animation-delay: 0.5s;"></span>
+                <span class="w-1 h-10 rounded-full bg-neon-magenta eq-bar" style="animation-delay: 0.3s;"></span>
+                <span class="w-1 h-6 rounded-full bg-electric-cyan eq-bar" style="animation-delay: 0.6s;"></span>
+                <span class="w-1 h-8 rounded-full bg-neon-magenta eq-bar" style="animation-delay: 0.15s;"></span>
+                <span class="w-1 h-4 rounded-full bg-electric-cyan eq-bar" style="animation-delay: 0.35s;"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Now-Playing Mini Player -->
+          <div class="lg:col-span-5">
+            <aside aria-label="Now playing mini player" class="rounded-xl bg-surface-container-low/85 backdrop-blur-md border border-outline-variant/70 p-gutter-lg shadow-[0_12px_40px_rgba(0,0,0,0.6),0_0_24px_rgba(0,240,255,0.12)] flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-2 h-2 rounded-full bg-electric-cyan animate-pulse" aria-hidden="true"></span>
+                  <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">NOW PLAYING</span>
+                </div>
+                <span id="miniBpm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">132 BPM</span>
+              </div>
+
+              <div class="flex items-center gap-gutter-md">
+                <img id="miniCover" src="./assets/img-2.png" alt="Current mix cover" class="w-16 h-16 rounded-md object-cover border border-outline-variant/60 shrink-0">
+                <div class="min-w-0 flex-1 flex flex-col gap-gutter-xs">
+                  <h2 id="miniTitle" class="font-title text-title-lg text-on-surface truncate" data-design-text-token="title-lg">Subzero Transit 04</h2>
+                  <p id="miniArtist" class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Klara Vane · Ch. 01 Berlin</p>
+                </div>
+                <button id="miniPlayBtn" type="button" aria-label="Toggle mini player playback" onclick="togglePlayback()" class="w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant text-on-surface hover:border-neon-magenta hover:text-primary flex items-center justify-center shrink-0 transition-colors duration-state-change">
+                  <span id="miniPlayIcon" class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+                </button>
+              </div>
+
+              <!-- Progress Bar -->
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+                  <div class="w-2/5 h-full rounded-full bg-gradient-to-r from-neon-magenta to-electric-cyan"></div>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span id="miniTime" class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">14:22 / 58:40</span>
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">HI-RES AUDIO</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Now Strip with Pulsing Dots -->
+      <section id="live-now" aria-label="Live now channels" class="max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-xl">
+        <div class="rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/60 p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-neon-magenta animate-pulse shadow-[0_0_12px_rgba(255,46,147,0.8)]" aria-hidden="true"></span>
+              <h2 class="font-headline text-headline-md uppercase tracking-wide text-on-surface" data-design-text-token="headline-md">Live Now</h2>
+            </div>
+            <span class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums" data-design-text-token="label-sm">3 ACTIVE ROOMS · 5,440 LISTENING</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <button type="button" onclick="loadTrack(&#39;Afterhours Berlin&#39;, &#39;Klara Vane · Ch. 01 Live&#39;, &#39;134 BPM&#39;, &#39;LIVE · 01:42:10&#39;, &#39;./assets/img-2.png&#39;, true)" class="text-left rounded-lg bg-surface-container/80 border border-outline-variant/50 p-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-neon-magenta hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-cyan">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-2 h-2 rounded-full bg-neon-magenta animate-pulse" aria-hidden="true"></span>
+                  <span class="font-label text-label-sm uppercase text-neon-magenta" data-design-text-token="label-sm">CH. 01 · BERLIN</span>
+                </div>
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Tresor Vault — Klara Vane</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2,410</span>
+            </button>
+
+            <button type="button" onclick="loadTrack(&#39;Shibuya Dub Transmission&#39;, &#39;Sora Takahashi · Ch. 02 Live&#39;, &#39;118 BPM&#39;, &#39;LIVE · 00:54:18&#39;, &#39;./assets/img-4.png&#39;, true)" class="text-left rounded-lg bg-surface-container/80 border border-outline-variant/50 p-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-electric-cyan hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-cyan">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-2 h-2 rounded-full bg-electric-cyan animate-pulse" aria-hidden="true"></span>
+                  <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">CH. 02 · TOKYO</span>
+                </div>
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Shibuya Dub — Sora Takahashi</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">1,890</span>
+            </button>
+
+            <button type="button" onclick="loadTrack(&#39;East London Sub-Bass&#39;, &#39;Kofi Mensah · Ch. 03 Live&#39;, &#39;172 BPM&#39;, &#39;LIVE · 02:11:04&#39;, &#39;./assets/img-3.png&#39;, true)" class="text-left rounded-lg bg-surface-container/80 border border-outline-variant/50 p-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-neon-magenta hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-cyan">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="w-2 h-2 rounded-full bg-neon-magenta animate-pulse" aria-hidden="true"></span>
+                  <span class="font-label text-label-sm uppercase text-neon-magenta" data-design-text-token="label-sm">CH. 03 · LONDON</span>
+                </div>
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Sub-Bass Lab — Kofi Mensah</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">1,140</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Genre Selector + Featured Mixes -->
+      <section id="featured-mixes" aria-label="Featured mixes and genre selector" class="max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">CURATED SETS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">Featured Mixes</h2>
+          </div>
+
+          <!-- Genre Selector Chips -->
+          <div role="group" aria-label="Filter mixes by genre" class="flex flex-wrap items-center gap-gutter-sm">
+            <!-- COMPONENT: chip-filter-active -->
+            <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" onclick="selectGenre(this, &#39;all&#39;)" class="genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-secondary-container text-on-secondary-container border border-electric-cyan font-label text-label-md uppercase shadow-[0_0_16px_rgba(0,240,255,0.25)] transition-colors duration-state-change">
+              <span data-design-text-token="label-md">All</span>
+            </button>
+
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="selectGenre(this, &#39;techno&#39;)" class="genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md uppercase transition-colors duration-state-change hover:border-electric-cyan hover:text-secondary">
+              <span data-design-text-token="label-md">Techno</span>
+            </button>
+
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="selectGenre(this, &#39;ambient&#39;)" class="genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md uppercase transition-colors duration-state-change hover:border-electric-cyan hover:text-secondary">
+              <span data-design-text-token="label-md">Ambient</span>
+            </button>
+
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="selectGenre(this, &#39;house&#39;)" class="genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md uppercase transition-colors duration-state-change hover:border-electric-cyan hover:text-secondary">
+              <span data-design-text-token="label-md">House</span>
+            </button>
+
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="selectGenre(this, &#39;dnb&#39;)" class="genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md uppercase transition-colors duration-state-change hover:border-electric-cyan hover:text-secondary">
+              <span data-design-text-token="label-md">Drum &amp; Bass</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Featured Mixes Grid (Large Cards with Cover Art) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Mix Card 1 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-genre="techno" class="mix-card h-full rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/60 overflow-hidden shadow-[0_12px_36px_rgba(0,0,0,0.5)] flex flex-col justify-between transition-colors duration-state-change hover:border-electric-cyan">
+            <div class="relative aspect-square w-full bg-surface-container-high overflow-hidden group">
+              <img src="./assets/img-2.png" alt="Subzero Transit 04 cover art" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <button type="button" aria-label="Play Subzero Transit 04" onclick="loadTrack(&#39;Subzero Transit 04&#39;, &#39;Klara Vane · Berlin&#39;, &#39;132 BPM&#39;, &#39;00:00 / 58:40&#39;, &#39;./assets/img-2.png&#39;, true)" class="absolute bottom-gutter-md right-gutter-md w-12 h-12 rounded-full bg-primary text-on-primary shadow-[0_0_24px_rgba(255,46,147,0.45)] flex items-center justify-center transition-transform duration-state-change hover:scale-105">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">132 BPM · TECHNO</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Subzero Transit 04</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Hypnotic modular techno recorded live at Tresor Vault, Berlin.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant/40 flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Klara Vane</span>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">58:40</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mix Card 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-genre="dnb" class="mix-card h-full rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/60 overflow-hidden shadow-[0_12px_36px_rgba(0,0,0,0.5)] flex flex-col justify-between transition-colors duration-state-change hover:border-neon-magenta">
+            <div class="relative aspect-square w-full bg-surface-container-high overflow-hidden group">
+              <img src="./assets/img-3.png" alt="Velvet Oscillation cover art" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <button type="button" aria-label="Play Velvet Oscillation" onclick="loadTrack(&#39;Velvet Oscillation&#39;, &#39;Kofi Mensah · London&#39;, &#39;172 BPM&#39;, &#39;00:00 / 64:15&#39;, &#39;./assets/img-3.png&#39;, true)" class="absolute bottom-gutter-md right-gutter-md w-12 h-12 rounded-full bg-primary text-on-primary shadow-[0_0_24px_rgba(255,46,147,0.45)] flex items-center justify-center transition-transform duration-state-change hover:scale-105">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-neon-magenta" data-design-text-token="label-sm">172 BPM · DRUM &amp; BASS</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Velvet Oscillation</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Deep liquid breaks and atmospheric sub-bass rollers from East London.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant/40 flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kofi Mensah</span>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">64:15</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mix Card 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-genre="ambient" class="mix-card h-full rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/60 overflow-hidden shadow-[0_12px_36px_rgba(0,0,0,0.5)] flex flex-col justify-between transition-colors duration-state-change hover:border-electric-cyan">
+            <div class="relative aspect-square w-full bg-surface-container-high overflow-hidden group">
+              <img src="./assets/img-4.png" alt="Midnight Transit 03:00 cover art" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <button type="button" aria-label="Play Midnight Transit 03:00" onclick="loadTrack(&#39;Midnight Transit 03:00&#39;, &#39;Maren Lind · Oslo&#39;, &#39;94 BPM&#39;, &#39;00:00 / 72:08&#39;, &#39;./assets/img-4.png&#39;, true)" class="absolute bottom-gutter-md right-gutter-md w-12 h-12 rounded-full bg-primary text-on-primary shadow-[0_0_24px_rgba(255,46,147,0.45)] flex items-center justify-center transition-transform duration-state-change hover:scale-105">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">94 BPM · AMBIENT / HOUSE</span>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Midnight Transit 03:00</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Rain-soaked tape loops and slow-burn dub chords for late commutes.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant/40 flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Maren Lind</span>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">72:08</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Artist Spotlight with Avatar Row -->
+      <section id="artist-spotlight" aria-label="Artist spotlight" class="max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-neon-magenta" data-design-text-token="label-sm">RESIDENTS &amp; GUESTS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">Artist Spotlight</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">5 RESIDENTS ON AIR</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-gutter-lg items-stretch">
+          <!-- Artist 1 -->
+          <div class="rounded-xl bg-surface-container-low/70 backdrop-blur-md border border-outline-variant/50 p-gutter-md flex flex-col items-center text-center gap-gutter-sm transition-colors duration-state-change hover:border-electric-cyan">
+            <!-- COMPONENT: avatar-image -->
+            <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Klara Vane portrait" class="w-20 h-20 rounded-full overflow-hidden border-2 border-electric-cyan/70 bg-surface-container-high shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+              <img src="./assets/img-5.png" alt="Klara Vane" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Klara Vane</h3>
+              <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">BERLIN · TECHNO</span>
+            </div>
+          </div>
+
+          <!-- Artist 2 -->
+          <div class="rounded-xl bg-surface-container-low/70 backdrop-blur-md border border-outline-variant/50 p-gutter-md flex flex-col items-center text-center gap-gutter-sm transition-colors duration-state-change hover:border-neon-magenta">
+            <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Sora Takahashi portrait" class="w-20 h-20 rounded-full overflow-hidden border-2 border-neon-magenta/70 bg-surface-container-high shadow-[0_0_20px_rgba(255,46,147,0.2)]">
+              <img src="./assets/img-6.png" alt="Sora Takahashi" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Sora Takahashi</h3>
+              <span class="font-label text-label-sm uppercase text-neon-magenta" data-design-text-token="label-sm">TOKYO · DUB</span>
+            </div>
+          </div>
+
+          <!-- Artist 3 -->
+          <div class="rounded-xl bg-surface-container-low/70 backdrop-blur-md border border-outline-variant/50 p-gutter-md flex flex-col items-center text-center gap-gutter-sm transition-colors duration-state-change hover:border-electric-cyan">
+            <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Maren Lind portrait" class="w-20 h-20 rounded-full overflow-hidden border-2 border-electric-cyan/70 bg-surface-container-high shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+              <img src="./assets/img-inline.png" alt="Maren Lind" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Maren Lind</h3>
+              <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">OSLO · AMBIENT</span>
+            </div>
+          </div>
+
+          <!-- Artist 4 -->
+          <div class="rounded-xl bg-surface-container-low/70 backdrop-blur-md border border-outline-variant/50 p-gutter-md flex flex-col items-center text-center gap-gutter-sm transition-colors duration-state-change hover:border-neon-magenta">
+            <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Kofi Mensah portrait" class="w-20 h-20 rounded-full overflow-hidden border-2 border-neon-magenta/70 bg-surface-container-high shadow-[0_0_20px_rgba(255,46,147,0.2)]">
+              <img src="./assets/img-7.png" alt="Kofi Mensah" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kofi Mensah</h3>
+              <span class="font-label text-label-sm uppercase text-neon-magenta" data-design-text-token="label-sm">LONDON · D&amp;B</span>
+            </div>
+          </div>
+
+          <!-- Artist 5 -->
+          <div class="rounded-xl bg-surface-container-low/70 backdrop-blur-md border border-outline-variant/50 p-gutter-md flex flex-col items-center text-center gap-gutter-sm transition-colors duration-state-change hover:border-electric-cyan col-span-2 sm:col-span-1">
+            <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Nadia Okafor portrait" class="w-20 h-20 rounded-full overflow-hidden border-2 border-electric-cyan/70 bg-surface-container-high shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+              <img src="./assets/img-8.png" alt="Nadia Okafor" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Nadia Okafor</h3>
+              <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">DETROIT · HOUSE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chart List of Top Tracks with Play Counts -->
+      <section id="top-tracks" aria-label="Top tracks chart" class="max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-electric-cyan" data-design-text-token="label-sm">NIGHTLY ROTATION</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">Top Tracks After Midnight</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">UPDATED 02:00 UTC</span>
+        </div>
+
+        <!-- COMPONENT: list-trailing-action -->
+        <ul data-component-id="list-trailing-action" data-component-type="list" data-component-variant="with-trailing-action" class="divide-y divide-outline-variant/40 rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/60 overflow-hidden">
+          <!-- Row 1 -->
+          <li class="px-gutter-md md:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="font-label text-label-md text-neon-magenta tabular-nums w-6 shrink-0" data-design-text-token="label-md">01</span>
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Obsidian Pulse (Extended)</span>
+                <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Klara Vane · 132 BPM · 06:42</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-lg shrink-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums hidden sm:inline" data-design-text-token="label-md">418,920 plays</span>
+              <button type="button" aria-label="Play Obsidian Pulse" onclick="loadTrack(&#39;Obsidian Pulse (Extended)&#39;, &#39;Klara Vane · Top Chart #01&#39;, &#39;132 BPM&#39;, &#39;00:00 / 06:42&#39;, &#39;./assets/img-2.png&#39;, true)" class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </li>
+
+          <!-- Row 2 -->
+          <li class="px-gutter-md md:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="font-label text-label-md text-electric-cyan tabular-nums w-6 shrink-0" data-design-text-token="label-md">02</span>
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Neon Rain over Shibuya</span>
+                <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Sora Takahashi · 118 BPM · 05:18</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-lg shrink-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums hidden sm:inline" data-design-text-token="label-md">364,110 plays</span>
+              <button type="button" aria-label="Play Neon Rain over Shibuya" onclick="loadTrack(&#39;Neon Rain over Shibuya&#39;, &#39;Sora Takahashi · Top Chart #02&#39;, &#39;118 BPM&#39;, &#39;00:00 / 05:18&#39;, &#39;./assets/img-4.png&#39;, true)" class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </li>
+
+          <!-- Row 3 -->
+          <li class="px-gutter-md md:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums w-6 shrink-0" data-design-text-token="label-md">03</span>
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Sub-Zero Break</span>
+                <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Kofi Mensah · 172 BPM · 04:55</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-lg shrink-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums hidden sm:inline" data-design-text-token="label-md">291,480 plays</span>
+              <button type="button" aria-label="Play Sub-Zero Break" onclick="loadTrack(&#39;Sub-Zero Break&#39;, &#39;Kofi Mensah · Top Chart #03&#39;, &#39;172 BPM&#39;, &#39;00:00 / 04:55&#39;, &#39;./assets/img-3.png&#39;, true)" class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </li>
+
+          <!-- Row 4 -->
+          <li class="px-gutter-md md:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums w-6 shrink-0" data-design-text-token="label-md">04</span>
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">3AM Cassette Drift</span>
+                <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Maren Lind · 94 BPM · 07:12</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-lg shrink-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums hidden sm:inline" data-design-text-token="label-md">248,605 plays</span>
+              <button type="button" aria-label="Play 3AM Cassette Drift" onclick="loadTrack(&#39;3AM Cassette Drift&#39;, &#39;Maren Lind · Top Chart #04&#39;, &#39;94 BPM&#39;, &#39;00:00 / 07:12&#39;, &#39;./assets/img-4.png&#39;, true)" class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </li>
+
+          <!-- Row 5 -->
+          <li class="px-gutter-md md:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-surface-container transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums w-6 shrink-0" data-design-text-token="label-md">05</span>
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Warehouse Strobe 909</span>
+                <span class="font-label text-label-sm text-on-surface-variant truncate" data-design-text-token="label-sm">Nadia Okafor · 126 BPM · 06:04</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-lg shrink-0">
+              <span class="font-label text-label-md text-on-surface-variant tabular-nums hidden sm:inline" data-design-text-token="label-md">213,740 plays</span>
+              <button type="button" aria-label="Play Warehouse Strobe 909" onclick="loadTrack(&#39;Warehouse Strobe 909&#39;, &#39;Nadia Okafor · Top Chart #05&#39;, &#39;126 BPM&#39;, &#39;00:00 / 06:04&#39;, &#39;./assets/img-2.png&#39;, true)" class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/60 text-on-surface hover:bg-primary hover:text-on-primary hover:border-primary flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant/40 bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-md uppercase tracking-wider text-on-surface" data-design-text-token="headline-md">NIGHTWAVE</span>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">BROADCASTING 00:00–06:00 · BERLIN · TOKYO · LONDON</span>
+        </div>
+
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#live-now" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Schedule</span>
+          </a>
+          <a href="#featured-mixes" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Archive</span>
+          </a>
+          <a href="#artist-spotlight" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Residents</span>
+          </a>
+          <a href="#top-tracks" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Terms</span>
+          </a>
+        </nav>
+
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">© 2026 NIGHTWAVE AUDIO</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    let isPlaying = true;
+
+    function togglePlayback() {
+      isPlaying = !isPlaying;
+      const iconName = isPlaying ? 'pause' : 'play_arrow';
+      document.getElementById('heroPlayIcon').textContent = iconName;
+      document.getElementById('miniPlayIcon').textContent = iconName;
+    }
+
+    function loadTrack(title, artist, bpm, time, coverSrc, playNow) {
+      document.getElementById('miniTitle').textContent = title;
+      document.getElementById('miniArtist').textContent = artist;
+      document.getElementById('miniBpm').textContent = bpm;
+      document.getElementById('miniTime').textContent = time;
+      document.getElementById('miniCover').src = coverSrc;
+      if (playNow) {
+        isPlaying = true;
+        document.getElementById('heroPlayIcon').textContent = 'pause';
+        document.getElementById('miniPlayIcon').textContent = 'pause';
+      }
+    }
+
+    function selectGenre(btn, genre) {
+      const chips = document.querySelectorAll('.genre-chip');
+      chips.forEach((chip) => {
+        chip.setAttribute('aria-pressed', 'false');
+        chip.className = 'genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md uppercase transition-colors duration-state-change hover:border-electric-cyan hover:text-secondary';
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.className = 'genre-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-secondary-container text-on-secondary-container border border-electric-cyan font-label text-label-md uppercase shadow-[0_0_16px_rgba(0,240,255,0.25)] transition-colors duration-state-change';
+
+      const cards = document.querySelectorAll('.mix-card');
+      cards.forEach((card) => {
+        const cardGenre = card.getAttribute('data-genre');
+        if (genre === 'all' || cardGenre === genre || (genre === 'house' && cardGenre === 'ambient')) {
+          card.classList.remove('opacity-40');
+        } else {
+          card.classList.add('opacity-40');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

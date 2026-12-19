@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="hp-badge-mentor-title hp-badge-mentor-desc" data-hackpack="2.0.0" data-asset="badges/mentor" data-svg="hp-badge-mentor" data-category="hp-badges" data-collection="hackpack" data-motion="none">
+  <title id="hp-badge-mentor-title">Mentor — Hackpack badge</title>
+  <desc id="hp-badge-mentor-desc">A violet hexagon badge with a glowing bulb icon and MENTOR lettering. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Text stays editable.</desc>
+  <g id="hp-badge-mentor-badge" data-layer="badge">
+        <path id="hp-badge-mentor-shadow" data-layer="shadow" d="M80 15 L138.9 49 L138.9 117 L80 151 L21.1 117 L21.1 49 Z" fill="var(--hp-ink, #1A1724)"/>
+        <g id="hp-badge-mentor-hexagon" data-layer="hexagon">
+          <path d="M80 9 L138.9 43 L138.9 111 L80 145 L21.1 111 L21.1 43 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M80 19 L130.2 48 L130.2 106 L80 135 L29.8 106 L29.8 48 Z" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.4" stroke-dasharray="4 6" opacity=".5"/>
+        </g>
+        <g id="hp-badge-mentor-bulb" data-layer="bulb">
+          <circle cx="80" cy="50" r="17" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M75 66 H85 M76.5 71 H83.5" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M80 42 V57 M74 47 L80 53 L86 47" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M63 42 L58 37 M97 42 L102 37 M80 27 V31" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g id="hp-badge-mentor-label" data-layer="label">
+          <text x="80" y="99" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="23" font-weight="800" letter-spacing="0.8" fill="var(--hp-surface, #FFFDF7)">MENTOR</text>
+          <text x="80" y="114" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="8.4" font-weight="600" letter-spacing="0.9" fill="var(--hp-accent-3, #D7FF3F)">ASK ME ANYTHING</text>
+        </g>
+        <g id="hp-badge-mentor-sparkles" data-layer="sparkles">
+          <path d="M24 27 L25.7 32.3 L31 34 L25.7 35.7 L24 41 L22.3 35.7 L17 34 L22.3 32.3 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M138 111 L139.7 116.3 L145 118 L139.7 119.7 L138 125 L136.3 119.7 L131 118 L136.3 116.3 Z" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+        </g>
+      </g>
+</svg>

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HeySVGs UI Components – Open Source CSS & HTML Components</title>\n  <!-- v201fx -->
+  <meta name="description" content="Browse free, open-source UI components: buttons, checkboxes, toggles, cards, loaders, inputs, radios, forms, patterns and tooltips. Preview live, customize, copy HTML/CSS.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='8' width='32' height='32' fill='%230B2545'/%3E%3Ctext x='16' y='22' font-size='20' text-anchor='middle' fill='%23C7F464' font-family='Arial Black,Arial'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#0B2545;--paper:#F6F7FB;--lime:#C7F464;--sky:#9BE7FF;--coral:#FF8B6A;--line:rgba(11,37,69,.12);--muted:#5f7698;--radius:18px;--shadow:0 10px 30px rgba(11,37,69,.08);}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+    a{color:inherit} button{font:inherit;color:inherit}
+    .topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;background:rgba(246,247,251,.92);backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+    .logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.35rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+    .logo-mark{width:34px;height:34px;background:var(--lime);border:2px solid var(--ink);border-radius:10px;display:grid;place-items:center;box-shadow:3px 3px 0 var(--ink)}
+    .nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .nav a{text-decoration:none;font-weight:700;font-size:.95rem;color:var(--muted)}
+    .nav a:hover,.nav a.active{color:var(--ink)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;border:2px solid var(--ink);text-decoration:none;font-weight:800;background:#fff;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+    .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+    .btn-lime{background:var(--lime)}
+    .hero{padding:48px 24px 20px;max-width:1280px;margin:0 auto}
+    .eyebrow{display:inline-flex;padding:7px 12px;border:2px solid var(--ink);border-radius:999px;background:#fff;font:800 .78rem;letter-spacing:.06em;text-transform:uppercase;box-shadow:2px 2px 0 var(--ink)}
+    h1{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(2rem,5vw,4rem);line-height:.98;letter-spacing:-.03em;margin:16px 0 12px;max-width:900px}
+    .hero p{font-size:1.1rem;color:var(--muted);max-width:760px;line-height:1.7;margin:0}
+    .hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .stat{padding:10px 14px;background:#fff;border:2px solid var(--ink);border-radius:12px;font-weight:700;font-size:.9rem;box-shadow:2px 2px 0 var(--ink)}
+    .stat b{font-family:"Bricolage Grotesque",sans-serif}
+    .toolbar{position:sticky;top:73px;z-index:30;background:rgba(246,247,251,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:16px 24px}
+    .toolbar-inner{max-width:1280px;margin:0 auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .search{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;padding:0 14px;background:#fff;border:2px solid var(--ink);border-radius:12px;box-shadow:2px 2px 0 rgba(11,37,69,.08)}
+    .search input{width:100%;padding:13px 0;border:0;outline:none;background:transparent;font:500 15px "DM Sans",sans-serif;color:var(--ink)}
+    .search svg{width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:2;flex-shrink:0}
+    .pills{display:flex;gap:8px;flex-wrap:wrap}
+    .pill{padding:10px 14px;border-radius:999px;border:2px solid var(--line);background:#fff;font:700 .84rem;cursor:pointer;color:var(--muted)}
+    .pill:hover{border-color:var(--ink);color:var(--ink)}
+    .pill.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .main{max-width:1280px;margin:0 auto;padding:24px}
+    .count{font-weight:700;color:var(--muted);margin:0 0 16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+    .card{background:#fff;border:2px solid var(--ink);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+    .preview{min-height:240px;padding:28px;display:grid;place-items:center;background:
+      radial-gradient(circle at 1px 1px, rgba(11,37,69,.06) 1px, transparent 1px),
+      linear-gradient(180deg,#fbfcff,#f1f5fb);background-size:18px 18px, auto;border-bottom:1px solid var(--line);overflow:hidden;position:relative}
+    .preview-inner{display:grid;place-items:center;width:100%;min-height:180px}
+    .preview-slot{width:100%;height:220px;border:0;background:transparent;display:block}
+    .preview-ph{width:100%;height:220px;display:grid;place-items:center;color:var(--muted);font:700 .82rem;background:transparent}
+    .preview-overlay{position:absolute;inset:auto 14px 14px 14px;display:flex;justify-content:space-between;gap:10px;opacity:0;transform:translateY(6px);transition:.2s;pointer-events:none}
+    .card:hover .preview-overlay,.card:focus-within .preview-overlay{opacity:1;transform:translateY(0);pointer-events:auto}
+    .preview-overlay .sm{backdrop-filter:blur(6px);background:rgba(255,255,255,.92)}
+    .card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px}
+    .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+    .card h3{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-size:1rem}
+    .card p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .tag{font:700 11px/1 "DM Sans",sans-serif;padding:6px 10px;border-radius:999px;background:#eef3fb;color:var(--muted);white-space:nowrap}
+    .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+    .sm{padding:9px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font:700 .8rem;cursor:pointer}
+    .sm:hover{border-color:var(--ink)}
+    .sm.primary{background:var(--lime);border-color:var(--ink)}
+    /* modal */
+    .modal{position:fixed;inset:0;background:rgba(11,37,69,.45);display:none;align-items:center;justify-content:center;padding:24px;z-index:100}
+    .modal.open{display:flex}
+    .modal-panel{width:min(1100px,100%);max-height:calc(100vh - 48px);overflow:auto;background:#fff;border:2px solid var(--ink);border-radius:28px;box-shadow:0 24px 80px rgba(11,37,69,.25)}
+    .modal-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:22px 24px;border-bottom:1px solid var(--line)}
+    .modal-head h2{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-size:1.8rem}
+    .modal-head p{margin:6px 0 0;color:var(--muted)}
+    .close{width:42px;height:42px;border-radius:12px;border:2px solid var(--ink);background:#fff;font-size:20px;cursor:pointer;flex-shrink:0}
+    .modal-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:0}
+    .modal-preview{padding:28px;border-right:1px solid var(--line);background:radial-gradient(circle at 1px 1px, rgba(11,37,69,.06) 1px, transparent 1px),linear-gradient(180deg,#fbfcff,#f1f5fb);background-size:18px 18px,auto;min-height:460px;display:flex;flex-direction:column;gap:16px}
+    .preview-stage{flex:1;min-height:360px;border:1px solid #dbe5f3;border-radius:20px;background:#fff;display:grid;place-items:center;padding:32px;overflow:auto;box-shadow:0 8px 24px rgba(11,37,69,.05)}
+    .modal-side{padding:24px;display:flex;flex-direction:column;gap:16px}
+    .field label{display:block;font:800 .78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:8px}
+    .field input[type="text"], .field textarea{width:100%;padding:12px 14px;border:1.5px solid #d7e3f7;border-radius:12px;font:500 13px "JetBrains Mono",monospace;color:var(--ink);background:#fbfcff}
+    .field textarea{min-height:180px;resize:vertical;line-height:1.6}
+    .color-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .color-row input[type="color"]{width:44px;height:44px;border:2px solid var(--ink);border-radius:10px;padding:2px;background:#fff;cursor:pointer}
+    .color-row span{font:500 13px "JetBrains Mono",monospace;color:var(--muted)}
+    .modal-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .empty{padding:48px 24px;text-align:center;color:var(--muted);font-weight:600;border:2px dashed #d7e3f7;border-radius:20px;background:#fff}
+    @media (max-width:900px){.modal-grid{grid-template-columns:1fr}.modal-preview{border-right:0;border-bottom:1px solid var(--line);min-height:300px}}
+    @media (max-width:700px){.grid{grid-template-columns:1fr}.topbar{padding:12px 16px}.nav .hide-m{display:none}.hero,.main,.toolbar{padding-left:16px;padding-right:16px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html"><span class="logo-mark">H</span> HeySVGs</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="svgs.html">SVGs</a>
+      <a class="active" href="ui-components.html">UI Components</a>
+      <a class="hide-m" href="fonts.html">Fonts</a>
+      <a class="btn btn-lime" href="index.html#library">Browse SVGs</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">Open-source UI components</span>
+    <h1>UI Components. Preview, customize, copy.</h1>
+    <p>Free, original HTML &amp; CSS UI components you can preview live, tweak, and copy into your project. Buttons, toggles, cards, loaders, inputs, forms, patterns, tooltips and more — built to be clean, animated, and easy to customize.</p>
+    <div class="hero-stats">
+      <div class="stat"><b id="statCount">0</b> components</div>
+      <div class="stat"><b id="statCats">0</b> categories</div>
+      <div class="stat"><b>Live</b> preview + copy</div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <label class="search" aria-label="Search components">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search buttons, cards, loaders, forms..." autocomplete="off">
+      </label>
+      <div class="pills" id="pills"></div>
+    </div>
+  </div>
+
+  <main class="main">
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <div style="display:flex;justify-content:center;margin:22px 0 8px"><button class="btn" id="showMore" style="display:none">Show more</button></div>
+    <div class="empty" id="empty" style="display:none">No components match your search. Try another keyword or category.</div>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="mTitle"></h2>
+          <p id="mDesc"></p>
+        </div>
+        <button class="close" id="mClose" aria-label="Close">×</button>
+      </div>
+      <div class="modal-grid">
+        <div class="modal-preview">
+          <div class="preview-stage" id="mStage"></div>
+          <div class="modal-actions">
+            <button class="btn btn-lime" id="copyHtml">Copy HTML</button>
+            <button class="btn" id="copyCss">Copy CSS</button>
+            <button class="btn" id="copyBoth">Copy HTML + CSS</button>
+          </div>
+        </div>
+        <div class="modal-side">
+          <div class="field">
+            <label>Accent / theme color</label>
+            <div class="color-row"><input type="color" id="cAccent" value="#1D6BFF"><span id="cAccentVal">#1D6BFF</span></div>
+          </div>
+          <div class="field">
+            <label>Background</label>
+            <div class="color-row"><input type="color" id="cBg" value="#ffffff"><span id="cBgVal">#FFFFFF</span></div>
+          </div>
+          <div class="field">
+            <label>Text / ink</label>
+            <div class="color-row"><input type="color" id="cInk" value="#0B2545"><span id="cInkVal">#0B2545</span></div>
+          </div>
+          <div class="field">
+            <label>HTML</label>
+            <textarea id="mHtml" spellcheck="false"></textarea>
+          </div>
+          <div class="field">
+            <label>CSS</label>
+            <textarea id="mCss" spellcheck="false"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="ui-components/components-data.js?v=1741u"></script>
+  <script>
+    const DATA = window.UI_COMPONENTS || [];
+    const cats = ['All', ...[...new Set(DATA.map(c=>c.category))]];
+    const grid = document.getElementById('grid');
+    const pills = document.getElementById('pills');
+    const q = document.getElementById('q');
+    const count = document.getElementById('count');
+    const empty = document.getElementById('empty');
+    let active = 'All';
+    let current = null;
+
+    document.getElementById('statCount').textContent = DATA.length;
+    document.getElementById('statCats').textContent = new Set(DATA.map(c=>c.category)).size;
+
+    function esc(s){return String(s).replace(/[&<>"']/g,m=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));}
+    function norm(s){return String(s||'').toLowerCase();}
+
+    function renderPills(){
+      pills.innerHTML = cats.map(c=>{
+        const n = c==='All' ? DATA.length : DATA.filter(x=>x.category===c).length;
+        return `<button class="pill ${c===active?'active':''}" data-cat="${esc(c)}">${esc(c)} <span style="opacity:.7;font-weight:800">${n}</span></button>`;
+      }).join('');
+      pills.querySelectorAll('.pill').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.cat; renderPills(); render();}));
+    }
+
+    function filtered(){
+      const term = norm(q.value).trim();
+      return DATA.filter(c=>{
+        if(active!=='All' && c.category!==active) return false;
+        if(!term) return true;
+        const hay = norm([c.name,c.category,c.desc,...(c.tags||[])].join(' '));
+        return term.split(/\s+/).every(w=>hay.includes(w));
+      });
+    }
+
+    function previewHtml(c){
+      return `<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;height:100%}body{display:grid;place-items:center;padding:24px;background:#fbfcff;font-family:system-ui,sans-serif;overflow:auto}*{box-sizing:border-box}${c.css}</style></head><body>${c.html}</body></html>`;
+    }
+
+    const PAGE = 24;
+    let shown = 0;
+    let currentItems = [];
+    let io = null;
+
+    function ensureObserver(){
+      if(io) return io;
+      io = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(!e.isIntersecting) return;
+          const slot = e.target;
+          const id = slot.dataset.previewId;
+          if(!id || slot.dataset.loaded) return;
+          const comp = DATA.find(x=>x.id===id);
+          if(!comp) return;
+          const iframe = document.createElement('iframe');
+          iframe.title = comp.name + ' preview';
+          iframe.loading = 'lazy';
+          iframe.sandbox = 'allow-scripts';
+          iframe.className = 'preview-slot';
+          iframe.srcdoc = previewHtml(comp);
+          slot.replaceWith(iframe);
+        });
+      }, {rootMargin: '300px 0px'});
+      return io;
+    }
+
+    function cardHtml(c){
+      return `
+        <article class="card" data-id="${esc(c.id)}">
+          <div class="preview">
+            <div class="preview-inner"><div class="preview-ph preview-slot" data-preview-id="${esc(c.id)}">Loading preview…</div></div>
+            <div class="preview-overlay">
+              <button class="sm primary" data-open="${esc(c.id)}">Get code</button>
+              <button class="sm" data-copy-css="${esc(c.id)}">Copy CSS</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><h3>${esc(c.name)}</h3><span class="tag">${esc(c.category)}</span></div>
+            <p>${esc(c.desc)}</p>
+          </div>
+        </article>`;
+    }
+
+    function wireCards(root){
+      root.querySelectorAll('[data-open]').forEach(b=>{ if(b._wired) return; b._wired=true; b.addEventListener('click',()=>openModal(b.dataset.open)); });
+      root.querySelectorAll('[data-copy-html]').forEach(b=>{ if(b._wired) return; b._wired=true; b.addEventListener('click',()=>copyText(DATA.find(x=>x.id===b.dataset.copyHtml)?.html||'', b)); });
+      root.querySelectorAll('[data-copy-css]').forEach(b=>{ if(b._wired) return; b._wired=true; b.addEventListener('click',()=>copyText(DATA.find(x=>x.id===b.dataset.copyCss)?.css||'', b)); });
+      root.querySelectorAll('[data-preview-id]').forEach(el=>ensureObserver().observe(el));
+    }
+
+    function render(reset=true){
+      if(reset){ shown = 0; grid.innerHTML=''; window.scrollTo({top:0, behavior:'instant'}); }
+      currentItems = filtered();
+      count.textContent = `${currentItems.length} component${currentItems.length===1?'':'s'}${active!=='All'?` in ${active}`:''}${q.value.trim()?` for “${q.value.trim()}”`:''} · showing ${Math.min(shown + (reset?PAGE:0), currentItems.length)}`;
+      empty.style.display = currentItems.length ? 'none' : 'block';
+      const start = shown;
+      const end = Math.min(shown + PAGE, currentItems.length);
+      if(reset){
+        const slice = currentItems.slice(0, end);
+        grid.innerHTML = slice.map(cardHtml).join('');
+        shown = end;
+      } else {
+        // no-op
+      }
+      const more = document.getElementById('showMore');
+      more.style.display = shown < currentItems.length ? 'inline-flex' : 'none';
+      more.onclick = () => {
+        const next = currentItems.slice(shown, Math.min(shown + PAGE, currentItems.length));
+        const wrap = document.createElement('div');
+        wrap.innerHTML = next.map(cardHtml).join('');
+        [...wrap.children].forEach(ch=>grid.appendChild(ch));
+        shown = Math.min(shown + PAGE, currentItems.length);
+        count.textContent = `${currentItems.length} component${currentItems.length===1?'':'s'}${active!=='All'?` in ${active}`:''}${q.value.trim()?` for “${q.value.trim()}”`:''} · showing ${shown}`;
+        more.style.display = shown < currentItems.length ? 'inline-flex' : 'none';
+        wireCards(grid);
+      };
+      wireCards(grid);
+      count.textContent = `${currentItems.length} component${currentItems.length===1?'':'s'}${active!=='All'?` in ${active}`:''}${q.value.trim()?` for “${q.value.trim()}”`:''} · showing ${shown}`;
+    }
+
+    async function copyText(text, btn){
+      try{ await navigator.clipboard.writeText(text); if(btn){const t=btn.textContent; btn.textContent='Copied!'; setTimeout(()=>btn.textContent=t,1200);} }
+      catch{ const ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); if(btn){const t=btn.textContent; btn.textContent='Copied!'; setTimeout(()=>btn.textContent=t,1200);} }
+    }
+
+    function applyThemeVars(css){
+      const accent = document.getElementById('cAccent').value;
+      const bg = document.getElementById('cBg').value;
+      const ink = document.getElementById('cInk').value;
+      return css
+        .replace(/#1D6BFF/gi, accent)
+        .replace(/#0B2545/gi, ink)
+        .replace(/#FFFFFF/gi, bg)
+        .replace(/#fff(\b)/gi, bg+'$1');
+    }
+
+    function updateModalPreview(){
+      if(!current) return;
+      const html = document.getElementById('mHtml').value;
+      const css = document.getElementById('mCss').value;
+      const themed = applyThemeVars(css);
+      const doc = `<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;height:100%}body{display:grid;place-items:center;padding:28px;background:#fbfcff;font-family:system-ui,sans-serif;overflow:auto}*{box-sizing:border-box}${themed}</style></head><body>${html}</body></html>`;
+      document.getElementById('mStage').innerHTML = `<iframe title="Preview" sandbox="allow-scripts" style="width:100%;height:360px;border:0;background:transparent" srcdoc="${esc(doc)}"></iframe>`;
+    }
+
+    function openModal(id){
+      current = DATA.find(x=>x.id===id);
+      if(!current) return;
+      document.getElementById('mTitle').textContent = current.name;
+      document.getElementById('mDesc').textContent = current.desc + ' — ' + current.category;
+      document.getElementById('mHtml').value = current.html;
+      document.getElementById('mCss').value = current.css;
+      document.getElementById('modal').classList.add('open');
+      document.getElementById('modal').setAttribute('aria-hidden','false');
+      updateModalPreview();
+    }
+    function closeModal(){
+      document.getElementById('modal').classList.remove('open');
+      document.getElementById('modal').setAttribute('aria-hidden','true');
+      current = null;
+    }
+
+    document.getElementById('mClose').addEventListener('click', closeModal);
+    document.getElementById('modal').addEventListener('click', (e)=>{ if(e.target.id==='modal') closeModal(); });
+    document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeModal(); });
+    q.addEventListener('input', render);
+    ['cAccent','cBg','cInk'].forEach(id=>{
+      const el=document.getElementById(id); const val=document.getElementById(id+'Val');
+      el.addEventListener('input',()=>{ val.textContent = el.value.toUpperCase(); updateModalPreview(); });
+    });
+    document.getElementById('mHtml').addEventListener('input', updateModalPreview);
+    document.getElementById('mCss').addEventListener('input', updateModalPreview);
+    document.getElementById('copyHtml').addEventListener('click', (e)=>copyText(document.getElementById('mHtml').value, e.target));
+    document.getElementById('copyCss').addEventListener('click', (e)=>copyText(applyThemeVars(document.getElementById('mCss').value), e.target));
+    document.getElementById('copyBoth').addEventListener('click', (e)=>copyText(`<style>\n${applyThemeVars(document.getElementById('mCss').value)}\n</style>\n\n${document.getElementById('mHtml').value}`, e.target));
+
+    renderPills(); render();
+  </script>
+</body>
+</html>

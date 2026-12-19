@@ -1,0 +1,33 @@
+/* Candy — candy (HeySVGs UI theme)
+   Live demo: styles/candy.html · Agent brief: docs/styles/candy.md
+   Signature: Baloo 2 / DM Sans / Space Mono · buttons: sticker · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="candy" data-btn="sticker" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="candy"] {
+  --k-bg: #FFF0F6;
+  --k-surface: #FFFFFF;
+  --k-ink: #471332;
+  --k-accent: #EC4899;
+  --k-accent-2: #F59E0B;
+  --k-radius: 24px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #83456A;
+  --k-accent-3: #38BDF8;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #471332;
+  --k-field-bg: #fffafc;
+  --k-line: #e2cdd7;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(236,72,153,0.16);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EC489959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

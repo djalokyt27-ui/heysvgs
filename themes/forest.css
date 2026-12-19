@@ -1,0 +1,33 @@
+/* Forest green — forest (HeySVGs UI theme)
+   Live demo: styles/forest.html · Agent brief: docs/styles/forest.md
+   Signature: Libre Baskerville / DM Sans / Space Mono · buttons: soft · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="forest" data-btn="soft" data-pattern="mesh" data-type="libre-baskerville" on <body>. */
+[data-style="forest"] {
+  --k-bg: #ECF3EC;
+  --k-surface: #FFFFFF;
+  --k-ink: #13251A;
+  --k-accent: #15803D;
+  --k-accent-2: #65A30D;
+  --k-radius: 18px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4E6455;
+  --k-accent-3: #CA8A04;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #13251A;
+  --k-field-bg: #f8fbf8;
+  --k-line: #c9d2ca;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 32px rgba(19,37,26,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #15803D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

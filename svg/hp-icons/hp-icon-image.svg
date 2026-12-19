@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-image-title hp-icon-image-desc" data-hackpack="2.0.0" data-asset="icons/image" data-svg="hp-icon-image" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-image-title">Image — Hackpack icon</title>
+  <desc id="hp-icon-image-desc">A framed picture with a sun and two mountain peaks. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-image-frame" data-layer="frame"><rect x="3" y="4" width="18" height="16" rx="3"/></g>
+      <g id="hp-icon-image-sun" data-layer="sun"><circle cx="8.5" cy="9.5" r="1.7"/></g>
+      <g id="hp-icon-image-mountains" data-layer="mountains"><path d="m4.5 17 4.8-4.2 3.8 3 2.7-2.2 3.9 3.4"/></g>
+</svg>

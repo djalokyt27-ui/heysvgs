@@ -1,0 +1,33 @@
+/* Helpdesk Cool — helpdesk-cool (HeySVGs UI theme)
+   Live demo: styles/helpdesk-cool.html · Agent brief: docs/styles/helpdesk-cool.md
+   Signature: Space Grotesk / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="helpdesk-cool" data-btn="soft" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="helpdesk-cool"] {
+  --k-bg: #F3F8FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #102A43;
+  --k-accent: #2B6CB0;
+  --k-accent-2: #38B2AC;
+  --k-radius: 16px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #66788a;
+  --k-accent-3: #ED8936;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #102A43;
+  --k-field-bg: #fbfdff;
+  --k-line: #cfd7e1;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c6cfd933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2B6CB059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

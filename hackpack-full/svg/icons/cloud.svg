@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="cloud-title cloud-desc" data-hackpack="2.0.0" data-asset="icons/cloud">
+  <title id="cloud-title">Cloud — Hackpack icon</title>
+  <desc id="cloud-desc">A soft cloud outline for storage, sync, and hosting. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="cloud-cloud" data-layer="cloud"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.2a4.7 4.7 0 0 1-.8 9.3H7Z"/></g>
+</svg>

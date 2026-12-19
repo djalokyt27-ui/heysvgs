@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HeySVGs — 1,200 SVGs · 150 UI Themes · 22 3D Models · API + MCP</title>
+  <meta name="description" content="HeySVGs v3: a unified, agent-ready design library — 1,200 animated SVGs, 150 complete UI themes, 22 ComfyUI-generated textured 3D models (GLB), bundled fonts and guides, with a unified JSON API and an MCP server for AI agents." />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-view="library">
+  <a class="skip-link" href="#grid">Skip to SVGs</a>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ───────────────────────────── Top bar ───────────────────────────── -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#library" data-view-link="library" aria-label="HeySVGs — SVGs home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="brand-g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6366f1" /><stop offset=".55" stop-color="#22d3ee" /><stop offset="1" stop-color="#f472b6" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#brand-g)" />
+          <path class="brand-spark" d="M32 11 Q35 29 53 32 Q35 35 32 53 Q29 35 11 32 Q29 29 32 11Z" fill="#fff" />
+        </svg>
+        <span class="brand-text">Hey<span>SVGs</span></span>
+        <span class="brand-ver">v3.0</span>
+      </a>
+
+      <nav class="view-nav" aria-label="Resource groups">
+        <button class="view-tab active" type="button" data-view="library" aria-current="page">SVGs <span class="vn" id="navCount">1007</span></button>
+        <button class="view-tab" type="button" data-view="themes">UI Themes <span class="vn">150</span></button>
+        <button class="view-tab" type="button" data-view="models">3D Models <span class="vn">22</span></button>
+        <button class="view-tab" type="button" data-view="more">Docs &amp; Tools</button>
+      </nav>
+
+      <label class="search" for="searchInput" id="searchBox">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.3-4.3" /></svg>
+        <input id="searchInput" type="search" placeholder="Search 1,200 SVGs — “rocket”, “chart”, “cat”…" autocomplete="off" spellcheck="false" />
+        <kbd>/</kbd>
+      </label>
+
+      <div class="top-actions">
+        <a class="pill-btn pill-primary" href="../heysvgs-pack.zip" download title="Download the whole pack — SVGs, UI themes, 3D models, docs, fonts, MCP server">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" /></svg>
+          <span>Pack .zip</span>
+        </a>
+        <button id="pauseBtn" class="pill-btn" type="button" aria-pressed="false" title="Pause or play all animations (CSS + SMIL + 3D rotation)">
+          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.6" height="14" rx="1.2" /><rect x="13.4" y="5" width="3.6" height="14" rx="1.2" /></svg>
+          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>
+          <span>Pause</span>
+        </button>
+        <button id="surfaceBtn" class="pill-btn" type="button" title="Switch preview surface between light and dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.5-.04-1-.12-1.5A7 7 0 0 1 12 3z" /></svg>
+          <span>Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ═════════════════════════════ SVGs VIEW ═════════════════════════════ -->
+    <section id="view-library" class="view">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> v3.0 · SVGs + UI Themes + 3D Models · unified API · MCP server · zero dependencies</div>
+          <h1>1,200 animated SVGs that <span class="grad-text">agents can restyle.</span></h1>
+          <p>Characters, buttons, loaders, UI pieces, icons, illustrations, backgrounds, badges, logo marks, scenes, creatures, motion loops and backdrops — two collections in one gallery. Click any card to restyle it live, then copy or download the SVG. Everything is also available through the API and MCP server.</p>
+        </div>
+        <div class="stats" id="stats"></div>
+      </section>
+
+      <nav class="tabs" id="tabs" aria-label="SVG categories"></nav>
+
+      <section class="results-bar" id="library">
+        <div class="results-title">
+          <h2 id="catTitle">All SVGs</h2>
+          <p id="catDesc">Every asset in the bundle.</p>
+        </div>
+        <div class="toolbar">
+          <div class="seg" id="collectionSeg" role="group" aria-label="Collection filter">
+            <button type="button" data-collection="all" class="active">All</button>
+            <button type="button" data-collection="heysvgs">HeySVGs</button>
+            <button type="button" data-collection="hackpack">Hackpack</button>
+          </div>
+          <label class="sort-wrap" for="sortSel">
+            <span>Sort</span>
+            <select id="sortSel">
+              <option value="curated">Curated</option>
+              <option value="az">Name A → Z</option>
+              <option value="za">Name Z → A</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <div class="chips-row" id="chipsRow" aria-label="Quick searches"></div>
+
+      <div class="grid-meta">
+        <span id="resultCount" class="count-chip">0 items</span>
+        <span id="activeFilter" class="filter-note"></span>
+      </div>
+
+      <section id="grid" class="grid" aria-live="polite"></section>
+
+      <div id="emptyState" class="empty" hidden>
+        <div class="empty-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.3-4.3" /></svg>
+        </div>
+        <h3>No SVGs match that search</h3>
+        <p>Try a different keyword or one of these popular searches:</p>
+        <div class="empty-chips" id="emptyChips"></div>
+        <button id="clearSearchBtn" class="ghost-btn" type="button">Clear all filters</button>
+      </div>
+
+      <div class="load-more-wrap">
+        <button id="loadMoreBtn" class="load-more" type="button" hidden>Load more</button>
+        <p id="loadMoreInfo" class="load-info"></p>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════ UI THEMES VIEW ═════════════════════════════ -->
+    <section id="view-themes" class="view" hidden>
+      <div class="page-head">
+        <div class="eyebrow"><span class="pulse-dot cyan"></span> UI Themes · 150 complete styles · live component labs · token CSS + agent briefs</div>
+        <h2>150 complete UI themes. <span class="grad-text">One component kit.</span></h2>
+        <p>Every theme is a standalone, dependency-free page built from the same 8 live components — buttons, forms, toggles, tabs, cards, alerts, progress and more — restyled purely through design tokens. Preview them below, open the live demo, grab the token CSS, or read the agent brief.</p>
+        <div class="style-legend">
+          <span class="legend-chip"><code>styles/kit.css</code> · <code>kit.js</code> · <code>site.css</code></span>
+          <span class="legend-chip"><code>themes/&lt;slug&gt;.css</code> · <code>themes/all-themes.css</code></span>
+          <span class="legend-chip">Bricolage Grotesque · DM Sans · JetBrains Mono <em>bundled offline</em></span>
+          <span class="legend-chip"><code>--k-bg</code> <code>--k-surface</code> <code>--k-ink</code> <code>--k-accent</code> <code>--k-accent-2</code> <code>--k-radius</code></span>
+        </div>
+      </div>
+      <div class="grid-meta">
+        <span id="styleCount" class="count-chip">150 themes</span>
+        <span id="styleFilterNote" class="filter-note"></span>
+      </div>
+      <div id="styleGrid" class="style-grid"></div>
+      <div id="styleEmpty" class="empty" hidden>
+        <h3>No themes match that search</h3>
+        <p>Try “dark”, “brutalist”, “pastel”, “terminal” or clear the search.</p>
+        <button id="clearStyleSearch" class="ghost-btn" type="button">Clear search</button>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════ 3D MODELS VIEW ═════════════════════════════ -->
+    <section id="view-models" class="view" hidden>
+      <div class="page-head">
+        <div class="eyebrow"><span class="pulse-dot amber"></span> 3D Models · 22 ComfyUI-generated textured GLB files · glTF 2.0 · live WebGL preview</div>
+        <h2>3D models that <span class="grad-text">ship in one file.</span></h2>
+        <p>Procedurally generated, low-poly glTF 2.0 binary (<code>.glb</code>) models — primitives, extruded icon shapes and composed objects. Every model includes positions, normals, indices and PBR materials. Drag to rotate in the inspector, download the GLB, or fetch them through the API and MCP.</p>
+        <div class="style-legend">
+          <span class="legend-chip"><code>models3d/&lt;id&gt;.glb</code> · Y-up · 0.6–2 units</span>
+          <span class="legend-chip">three.js · <code>&lt;model-viewer&gt;</code> · Babylon.js · Blender</span>
+          <span class="legend-chip">API <code>/models-3d.json</code> · MCP <code>get_3d_model</code></span>
+        </div>
+      </div>
+      <div class="chips-row" id="modelChips" aria-label="3D categories"></div>
+      <div class="grid-meta">
+        <span id="modelCount" class="count-chip">0 models</span>
+        <span id="modelFilterNote" class="filter-note"></span>
+      </div>
+      <div id="modelGrid" class="grid model-grid"></div>
+      <div id="modelEmpty" class="empty" hidden>
+        <h3>No 3D models match that search</h3>
+        <p>Try “star”, “gem”, “rocket”, “sphere” or clear the search.</p>
+        <button id="clearModelSearch" class="ghost-btn" type="button">Clear search</button>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════ DOCS & TOOLS VIEW ═════════════════════════════ -->
+    <section id="view-more" class="view" hidden>
+      <div class="page-head">
+        <div class="eyebrow"><span class="pulse-dot pink"></span> Docs &amp; Tools · unified API · MCP server · CLI · fonts · guides</div>
+        <h2>Build with HeySVGs. <span class="grad-text">Ship faster.</span></h2>
+        <p>Everything in the bundle is plain SVG, GLB, CSS and a little vanilla JavaScript — no build step, no framework, no dependencies. Here is everything you need to drop resources into a product, restyle them, or hand the whole library to an AI agent through the API or MCP.</p>
+      </div>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-kicker">01 · Quick start</span>
+          <h3>Use an SVG in seconds</h3>
+          <p>Every file in <code>svg/</code> is standalone. Use it as an <code>&lt;img&gt;</code> for default colours, or inline it and set CSS custom properties to restyle it.</p>
+          <pre class="guide-code"><code>&lt;!-- default colours, zero setup --&gt;
+&lt;img src="svg/hp-anim-rocket-launch.svg" width="160" alt=""&gt;
+
+&lt;!-- inline + tokens (HeySVGs assets) --&gt;
+&lt;svg style="--svg-primary:#0EA5E9; --svg-accent:#F472B6; --svg-speed:.8" …&gt;
+
+&lt;!-- inline + tokens (Hackpack assets) --&gt;
+&lt;svg style="--hp-accent:#1D6BFF; --hp-accent-2:#00B8A9; color:#E11D48" …&gt;</code></pre>
+          <div class="guide-links"><a href="#library" data-view-link="library">Browse SVGs →</a><a href="../README.md">README.md</a></div>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">02 · UI Themes</span>
+          <h3>150 themes, one token contract</h3>
+          <p>Link <code>styles/kit.css</code> + <code>styles/kit.js</code>, then set the six <code>--k-*</code> tokens on <code>&lt;body data-style="&lt;slug&gt;"&gt;</code> (or import <code>themes/&lt;slug&gt;.css</code>). Each theme ships a live 8-component lab and a detailed agent brief.</p>
+          <pre class="guide-code"><code>:root {
+  --k-bg: #F5F1E2;      --k-surface: #FFFFFF;
+  --k-ink: #111111;     --k-accent: #C8FF2E;
+  --k-accent-2: #FF6B3D; --k-radius: 6px;
+}</code></pre>
+          <div class="guide-links"><a href="#themes" data-view-link="themes">Browse 150 UI themes →</a><a href="../docs/UI-STYLES.md">UI-STYLES.md</a></div>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">03 · 3D Models</span>
+          <h3>GLB models built for the web</h3>
+          <p>22 textured <code>.glb</code> files with PBR materials and normals. Drop them into three.js, <code>&lt;model-viewer&gt;</code>, Babylon.js or Blender — or ask an agent for one via MCP.</p>
+          <pre class="guide-code"><code>import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+new GLTFLoader().load('models3d/model-star.glb', (gltf) =&gt; {
+  scene.add(gltf.scene);            // Y-up, ~2 units wide
+});
+
+&lt;model-viewer src="models3d/model-star.glb"
+  auto-rotate camera-controls&gt;&lt;/model-viewer&gt;</code></pre>
+          <div class="guide-links"><a href="#models" data-view-link="models">Browse 22 3D models →</a><a href="../models-3d.json">models-3d.json</a></div>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">04 · MCP server</span>
+          <h3>Let any AI agent use the library</h3>
+          <p>Local stdio server (<code>node runtime/mcp-server.mjs</code>) or remote HTTP endpoint (<code>POST /mcp</code>). 8 tools, 60+ resources and 3 prompts cover search, fetching, customising, themes, 3D models, palettes and guides.</p>
+          <pre class="guide-code"><code>// mcp.json — local (stdio)
+{ "mcpServers": { "heysvgs": {
+    "command": "node",
+    "args": ["D:/games/heysvgs/runtime/mcp-server.mjs"] } } }
+
+// remote (HTTP) — Cloudflare / Vercel / local server
+{ "mcpServers": { "heysvgs-remote": {
+    "type": "http", "url": "https://YOUR-DEPLOYMENT/mcp" } } }</code></pre>
+          <div class="guide-links"><a href="../docs/MCP.md">docs/MCP.md</a><a href="../mcp.example.json">mcp.example.json</a><a href="../openapi.json">openapi.json</a></div>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">05 · Unified API</span>
+          <h3>One JSON catalog for everything</h3>
+          <p><code>GET /api</code> returns resource groups, counts, 1,200 SVGs with source, 150 UI themes, 22 3D models, fonts, guides, palettes and endpoints — CORS enabled. Lighter static indexes are available per resource type.</p>
+          <pre class="guide-code"><code>GET /api                 # unified catalog (svgs + themes + models + …)
+GET /svg/index.json      # SVG manifest (metadata only)
+GET /ui-themes.json      # 150 UI themes: tokens, fonts, css, brief
+GET /models-3d.json      # 12 GLB models: bounds, tris, materials
+GET /openapi.json        # OpenAPI 3.1 specification
+POST /mcp                # MCP over HTTP (JSON-RPC 2.0)</code></pre>
+          <div class="guide-links"><a href="../api.json">api.json</a><a href="../ui-themes.json">ui-themes.json</a><a href="../models-3d.json">models-3d.json</a></div>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">06 · CLI</span>
+          <h3>Search, export &amp; convert from the terminal</h3>
+          <p>Zero-dependency Node scripts. <code>get</code> maps token names onto whichever system the asset uses; <code>theme</code> prints a theme's CSS and brief; <code>model</code> exports GLB files; <code>mcp</code> launches the server.</p>
+          <pre class="guide-code"><code>node tools/cli.mjs list
+node tools/cli.mjs search rocket --type all --limit 8
+node tools/cli.mjs get char-astro-coral --tokens primary=#0EA5E9 --speed .8 --out hero.svg
+node tools/cli.mjs get hp-ill-launch-day --palette ocean --out launch.svg
+node tools/cli.mjs themes              # 150 UI themes
+node tools/cli.mjs theme neobrutalist  # CSS + agent brief
+node tools/cli.mjs models              # 22 3D models
+node tools/cli.mjs model model-star --out star.glb
+node tools/cli.mjs mcp --selftest</code></pre>
+          <div class="guide-links"><a href="../AGENTS.md">AGENTS.md</a><a href="../llms.txt">llms.txt</a></div>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">07 · Tokens &amp; palettes</span>
+          <h3>Three token systems, one palette set</h3>
+          <div class="token-tables">
+            <div>
+              <h4>SVGs <code>--svg-*</code></h4>
+              <table class="mini-table">
+                <tr><td><code>--svg-primary</code></td><td>Main brand colour</td></tr>
+                <tr><td><code>--svg-secondary</code></td><td>Soft tint / panels</td></tr>
+                <tr><td><code>--svg-accent</code></td><td>Pop colour, CTAs, stars</td></tr>
+                <tr><td><code>--svg-ink</code> <code>--svg-surface</code></td><td>Outlines / backdrop tint</td></tr>
+                <tr><td><code>--svg-speed</code></td><td>Duration multiplier</td></tr>
+              </table>
+            </div>
+            <div>
+              <h4>Hackpack <code>--hp-*</code></h4>
+              <table class="mini-table">
+                <tr><td><code>--hp-accent</code></td><td>Primary brand colour</td></tr>
+                <tr><td><code>--hp-accent-2</code></td><td>Warm secondary accent</td></tr>
+                <tr><td><code>--hp-accent-3</code></td><td>Tertiary pop accent</td></tr>
+                <tr><td><code>--hp-ink</code> <code>--hp-surface</code></td><td>Outlines / light fills</td></tr>
+                <tr><td><code>sky pink yellow mint lilac</code></td><td>Decorative fills</td></tr>
+                <tr><td><code>color</code></td><td>currentColor icons</td></tr>
+              </table>
+            </div>
+          </div>
+          <p class="guide-note">UI themes use <code>--k-bg</code>, <code>--k-surface</code>, <code>--k-ink</code>, <code>--k-accent</code>, <code>--k-accent-2</code>, <code>--k-radius</code>. Each asset's <code>tokens</code> / <code>hpTokens</code> array in <code>svg/index.json</code> lists exactly what it uses. 14 built-in palettes are available via the CLI (<code>--palette</code>), API and MCP.</p>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-kicker">08 · For AI agents &amp; downloads</span>
+          <h3>Designed to be edited by agents</h3>
+          <p>Every file carries a <code>&lt;title&gt;</code>, <code>&lt;desc&gt;</code>, globally unique prefixed ids, and (for Hackpack assets) named <code>data-layer</code> groups with live, editable text. Point an agent at <code>AGENTS.md</code>, wire up the MCP server, and use this prompt for edits:</p>
+          <pre class="guide-code"><code>Keep the SVG pure vector — no raster images, no external URLs,
+no scripts. Preserve viewBox, title, desc, ids and data-layer
+names. Reuse the asset's token variables (--svg-* or --hp-*)
+instead of hard-coding colours. Return the complete, valid SVG
+plus a short list of what changed.</code></pre>
+          <div class="guide-links"><a href="../heysvgs-pack.zip" download>Download pack .zip</a><a href="../AGENTS.md">AGENTS.md</a><a href="../llms.txt">llms.txt</a><a href="../docs/MCP.md">docs/MCP.md</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>HeySVGs v3.0</strong> · 1,200 SVGs · 150 UI themes · 22 3D models · unified API · MCP server · 0 dependencies</p>
+      <p>Built with <code>node tools/build.mjs</code> · <a href="../README.md">README</a> · <a href="../AGENTS.md">AGENTS.md</a> · <a href="../docs/MCP.md">MCP guide</a> · <a href="../api.json">API</a> · <a href="../heysvgs-pack.zip" download>Download pack</a></p>
+    </div>
+  </footer>
+
+  <!-- ───────────────────────────── Inspector drawer ───────────────────────────── -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="dwName" aria-hidden="true">
+    <div class="drawer-head">
+      <div class="drawer-title">
+        <div class="drawer-crumb"><span id="dwCat" class="crumb-cat">—</span><span class="crumb-sep">·</span><span id="dwCollection" class="crumb-col">—</span></div>
+        <h3 id="dwName">—</h3>
+        <p id="dwId" class="mono">—</p>
+      </div>
+      <div class="drawer-head-actions">
+        <button id="dwPrev" class="icon-btn" type="button" title="Previous asset (←)" aria-label="Previous asset">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <button id="dwNext" class="icon-btn" type="button" title="Next asset (→)" aria-label="Next asset">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+        <button id="drawerClose" class="icon-btn" type="button" aria-label="Close inspector" title="Close (Esc)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="drawer-body">
+      <div id="dwStage" class="stage stage-light">
+        <div id="dwPreview" class="stage-preview"></div>
+        <div class="stage-tools">
+          <div class="seg seg-dark" id="bgSeg" role="group" aria-label="Preview background">
+            <button type="button" data-bg="light" class="active">Light</button>
+            <button type="button" data-bg="dark">Dark</button>
+            <button type="button" data-bg="grid">Grid</button>
+          </div>
+          <span class="stage-info">
+            <span id="dwMotion" class="motion-chip">CSS</span>
+            <span id="dwDims" class="mono dims">—</span>
+          </span>
+        </div>
+      </div>
+      <p id="dwDragHint" class="stage-hint" hidden>Drag the model to rotate it.</p>
+
+      <p id="dwDesc" class="drawer-desc"></p>
+      <div id="dwTags" class="tag-row"></div>
+
+      <section class="panel" id="modelPanel" hidden>
+        <div class="panel-head">
+          <h4>Model details</h4>
+          <span class="mono">glTF 2.0 binary</span>
+        </div>
+        <div id="modelStats" class="model-stats"></div>
+        <div id="modelMaterials" class="material-row"></div>
+        <p class="hint">Low-poly GLB with positions, normals, indices and PBR materials. Works with three.js <code>GLTFLoader</code>, <code>&lt;model-viewer&gt;</code>, Babylon.js, Blender and any glTF 2.0 viewer.</p>
+      </section>
+
+      <section class="panel" id="themePanel">
+        <div class="panel-head">
+          <h4>Quick themes</h4>
+          <span class="hint-inline">one click, mapped to this asset's tokens</span>
+        </div>
+        <div id="themeRow" class="theme-row"></div>
+      </section>
+
+      <section class="panel" id="tokensPanel">
+        <div class="panel-head">
+          <h4 id="tokenHeading">Colour tokens</h4>
+          <button id="resetTokens" class="link-btn" type="button">Reset all</button>
+        </div>
+        <div id="tokenList" class="token-list"></div>
+        <p class="hint" id="tokenHint"></p>
+      </section>
+
+      <section class="panel" id="speedPanel">
+        <div class="panel-head">
+          <h4>Animation speed</h4>
+          <span class="mono" id="speedLabel">1.00×</span>
+        </div>
+        <input id="speedRange" class="range" type="range" min="0.25" max="2.5" step="0.05" value="1" aria-label="Animation speed multiplier" />
+        <div class="range-ends"><span>0.25× faster</span><span>1× normal</span><span>2.5× slower</span></div>
+      </section>
+
+      <section class="panel note-panel" id="smilPanel" hidden>
+        <h4>SMIL motion loop</h4>
+        <p class="hint" style="margin-top:6px">This Hackpack asset animates with native SVG <code>&lt;animate&gt;</code> elements, so it also plays inside <code>&lt;img&gt;</code> tags with no JavaScript. Pause it with <code>svg.pauseAnimations()</code>. The speed slider applies to CSS-animated HeySVGs assets.</p>
+      </section>
+
+      <section class="panel" id="layersPanel" hidden>
+        <div class="panel-head">
+          <h4>Editable layers</h4>
+          <span class="mono" id="layersCount">—</span>
+        </div>
+        <div id="layerList" class="layer-list"></div>
+        <p class="hint">Every group carries a <code>data-layer</code> name. Open the file in Figma, Illustrator or Inkscape — or hand it to an agent — to edit individual parts.</p>
+      </section>
+
+      <section class="panel code-panel">
+        <div class="panel-head">
+          <h4 id="codeHeading">Code</h4>
+          <div class="seg seg-dark" id="codeSeg" role="group" aria-label="Code format">
+            <button type="button" data-code="svg" class="active">SVG</button>
+            <button type="button" data-code="css">CSS tokens</button>
+          </div>
+        </div>
+        <div class="code-box"><code id="dwCode"></code></div>
+        <div class="action-row">
+          <button id="copySvgBtn" class="primary-btn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15" /></svg>
+            <span id="copySvgLabel">Copy SVG</span>
+          </button>
+          <button id="downloadBtn" class="ghost-btn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5L16.5 11M5 20h14" /></svg>
+            <span id="downloadLabel">Download</span>
+          </button>
+          <button id="copyPromptBtn" class="ghost-btn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" /></svg>
+            Copy agent prompt
+          </button>
+        </div>
+        <p class="hint" id="usageHint"></p>
+      </section>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="inline-data.js"></script>
+  <script src="viewer3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

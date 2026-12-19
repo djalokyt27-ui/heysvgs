@@ -1,0 +1,33 @@
+/* Steampunk — steampunk (HeySVGs UI theme)
+   Live demo: styles/steampunk.html · Agent brief: docs/styles/steampunk.md
+   Signature: Fraunces / Libre Franklin / JetBrains Mono · buttons: stamp · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="steampunk" data-btn="stamp" data-pattern="paper" data-type="fraunces" on <body>. */
+[data-style="steampunk"] {
+  --k-bg: #1B1512;
+  --k-surface: #251C17;
+  --k-ink: #F3E3C3;
+  --k-accent: #D4A24C;
+  --k-accent-2: #9B2C2C;
+  --k-radius: 8px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #BBA588;
+  --k-accent-3: #6E8B74;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #251C17;
+  --k-card-fg: #F3E3C3;
+  --k-field-bg: #342c27;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 10px 26px rgba(0,0,0,0.45), inset 0 1px 0 rgba(212,162,76,0.25);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D4A24C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

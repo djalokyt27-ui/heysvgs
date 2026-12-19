@@ -1,0 +1,33 @@
+/* Jellybean — jellybean (HeySVGs UI theme)
+   Live demo: styles/jellybean.html · Agent brief: docs/styles/jellybean.md
+   Signature: Fredoka / DM Sans / JetBrains Mono · buttons: orb · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="jellybean" data-btn="orb" data-pattern="confetti" data-type="fredoka" on <body>. */
+[data-style="jellybean"] {
+  --k-bg: #F5F0FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #2A1B4A;
+  --k-accent: #7C3AED;
+  --k-accent-2: #F472B6;
+  --k-radius: 28px;
+  --k-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #776c8f;
+  --k-accent-3: #34D399;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2A1B4A;
+  --k-field-bg: #fcfaff;
+  --k-line: #d5cee2;
+  --k-border-w: 1px;
+  --k-radius-sm: 22px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #ccc5db33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7C3AED59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

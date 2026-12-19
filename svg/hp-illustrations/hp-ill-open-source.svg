@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-open-source-title hp-ill-open-source-desc" data-hackpack="2.0.0" data-asset="illustrations/open-source" data-svg="hp-ill-open-source" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-open-source-title">Open source — Hackpack illustration</title>
+  <desc id="hp-ill-open-source-desc">A code window shows a colorful git commit graph with three branches, surrounded by contributor avatars, a pull request pill, and a star counter. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="hp-ill-open-source-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="hp-ill-open-source-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#E8F8F1"/>
+      <g id="hp-ill-open-source-scene" data-layer="scene" clip-path="url(#hp-ill-open-source-frame)">
+        <g id="hp-ill-open-source-background" data-layer="background">
+          <circle cx="270" cy="180" r="64" fill="var(--hp-mint, #9AF0C3)" opacity=".5"/>
+          <circle cx="34" cy="40" r="44" fill="var(--hp-accent-3, #D7FF3F)" opacity=".35"/>
+          <g fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="2.6" stroke-linecap="round" opacity=".45">
+            <path d="M34 44v10M29 49h10"/><path d="M292 26v10M287 31h10"/><path d="M286 132l7 7M293 132l-7 7"/>
+          </g>
+        </g>
+        <g id="hp-ill-open-source-graph-window" data-layer="graph-window">
+          <rect x="40" y="48" width="240" height="148" rx="16" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <path d="M40 64a16 16 0 0 1 16-16h208a16 16 0 0 1 16 16v16H40V64Z" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <g id="hp-ill-open-source-window-dots" data-layer="window-dots">
+            <circle cx="58" cy="64" r="3.5" fill="var(--hp-pink, #FF9ECF)"/><circle cx="70" cy="64" r="3.5" fill="var(--hp-yellow, #FFD84D)"/><circle cx="82" cy="64" r="3.5" fill="var(--hp-mint, #9AF0C3)"/>
+          </g>
+          <g id="hp-ill-open-source-branch-label" data-layer="branch-label">
+            <rect x="196" y="55" width="66" height="18" rx="9" fill="var(--hp-accent-3, #D7FF3F)"/>
+            <circle cx="207" cy="64" r="3" fill="var(--hp-ink, #1A1724)"/>
+            <text x="234" y="68" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="10.5" font-weight="600" fill="var(--hp-ink, #1A1724)">main</text>
+          </g>
+          <g id="hp-ill-open-source-grid-lines" data-layer="grid-lines" stroke="var(--hp-ink, #1A1724)" stroke-width="1.5" opacity=".08">
+            <path d="M64 92H256M64 116H256M64 140H256M64 164H256"/>
+          </g>
+          <g id="hp-ill-open-source-branch-lines" data-layer="branch-lines" fill="none" stroke-linecap="round">
+            <path d="M72 128 H246" stroke="var(--hp-accent, #6C4DFF)" stroke-width="6"/>
+            <path d="M104 128 C120 128 112 92 132 92 H196 C214 92 206 128 224 128" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="6"/>
+            <path d="M146 128 C148 146 140 160 162 164 H198" stroke="var(--hp-sky, #8FD3FF)" stroke-width="6"/>
+          </g>
+          <g id="hp-ill-open-source-main-commits" data-layer="main-commits">
+            <circle cx="72" cy="128" r="11" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+            <circle cx="72" cy="128" r="4" fill="var(--hp-accent, #6C4DFF)"/>
+            <circle cx="104" cy="128" r="11" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+            <circle cx="104" cy="128" r="4" fill="var(--hp-accent, #6C4DFF)"/>
+            <circle cx="146" cy="128" r="11" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+            <circle cx="146" cy="128" r="4" fill="var(--hp-accent, #6C4DFF)"/>
+            <circle cx="186" cy="128" r="11" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+            <circle cx="186" cy="128" r="4" fill="var(--hp-accent, #6C4DFF)"/>
+            <circle cx="224" cy="128" r="11" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+            <circle cx="224" cy="128" r="4" fill="var(--hp-accent, #6C4DFF)"/>
+            <circle cx="246" cy="128" r="11" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+            <circle cx="246" cy="128" r="4" fill="var(--hp-accent, #6C4DFF)"/>
+          </g>
+          <g id="hp-ill-open-source-feature-commits" data-layer="feature-commits">
+            <circle cx="134" cy="92" r="10" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <circle cx="166" cy="92" r="10" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <circle cx="198" cy="92" r="10" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M160 88l4 4-4 4M172 88l-4 4 4 4" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g id="hp-ill-open-source-hotfix-commits" data-layer="hotfix-commits">
+            <circle cx="162" cy="164" r="10" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <circle cx="198" cy="164" r="10" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M194 160l8 8M202 160l-8 8" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+          <g id="hp-ill-open-source-legend" data-layer="legend" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="9" font-weight="600">
+            <circle cx="62" cy="178" r="4.5" fill="var(--hp-accent, #6C4DFF)"/><text x="71" y="181" fill="var(--hp-ink, #1A1724)" opacity=".6">main</text>
+            <circle cx="112" cy="178" r="4.5" fill="var(--hp-accent-2, #FF7A45)"/><text x="121" y="181" fill="var(--hp-ink, #1A1724)" opacity=".6">feat</text>
+            <circle cx="158" cy="178" r="4.5" fill="var(--hp-sky, #8FD3FF)"/><text x="167" y="181" fill="var(--hp-ink, #1A1724)" opacity=".6">fix</text>
+          </g>
+        </g>
+        <g id="hp-ill-open-source-pr-pill" data-layer="pr-pill" transform="rotate(-4 68 44)">
+          <rect x="26" y="28" width="84" height="32" rx="16" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <g fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.6" stroke-linecap="round">
+            <circle cx="44" cy="38" r="3"/><circle cx="44" cy="51" r="3"/><circle cx="58" cy="44" r="3"/>
+            <path d="M44 41v7"/><path d="M47 38h5a3 3 0 0 1 3 3v0"/>
+          </g>
+          <text x="68" y="48.5" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="11.5" font-weight="600" fill="var(--hp-surface, #FFFDF7)">PR #42</text>
+        </g>
+        <g id="hp-ill-open-source-star-counter" data-layer="star-counter" transform="rotate(5 266 36)">
+          <rect x="232" y="20" width="70" height="32" rx="16" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <path d="M247 29l2.4 4.8 5.3.8-3.8 3.7.9 5.3-4.8-2.5-4.7 2.5.9-5.3-3.9-3.7 5.3-.8L247 29Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2" stroke-linejoin="round"/>
+          <text x="276" y="41" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="11.5" font-weight="600" fill="var(--hp-ink, #1A1724)">2.4k</text>
+        </g>
+        <g id="hp-ill-open-source-contributors" data-layer="contributors">
+          <circle cx="56" cy="154" r="16" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="76" cy="168" r="16" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="52" cy="180" r="16" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <g fill="var(--hp-surface, #FFFDF7)">
+            <circle cx="50" cy="152" r="2.4"/><circle cx="62" cy="152" r="2.4"/>
+            <circle cx="70" cy="166" r="2.4"/><circle cx="82" cy="166" r="2.4"/>
+            <circle cx="46" cy="178" r="2.4"/><circle cx="58" cy="178" r="2.4"/>
+          </g>
+          <g fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.2" stroke-linecap="round">
+            <path d="M52 158c2 2 4 2 6 0"/><path d="M72 172c2 2 4 2 6 0"/><path d="M48 184c2 2 4 2 6 0"/>
+          </g>
+        </g>
+        <g id="hp-ill-open-source-decorations" data-layer="decorations">
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(292 76) rotate(8)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(26 112) rotate(-6)"/>
+          <circle cx="298" cy="164" r="5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+        </g>
+      </g>
+      <rect id="hp-ill-open-source-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

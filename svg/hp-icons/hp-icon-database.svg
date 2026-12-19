@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-database-title hp-icon-database-desc" data-hackpack="2.0.0" data-asset="icons/database" data-svg="hp-icon-database" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-database-title">Database — Hackpack icon</title>
+  <desc id="hp-icon-database-desc">A stacked three-tier database cylinder. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-database-top" data-layer="top"><ellipse cx="12" cy="5.5" rx="8" ry="3"/></g>
+      <g id="hp-icon-database-tiers" data-layer="tiers">
+        <path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+        <path d="M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+      </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-debug-mode-title hp-ill-debug-mode-desc" data-hackpack="2.0.0" data-asset="illustrations/debug-mode" data-svg="hp-ill-debug-mode" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-debug-mode-title">Debug mode — Hackpack illustration</title>
+  <desc id="hp-ill-debug-mode-desc">A smiling bug sits inside a giant magnifying glass in front of a terminal window, with a warning sign and a fixed label. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="hp-ill-debug-mode-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="hp-ill-debug-mode-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#FFECE4"/>
+      <g id="hp-ill-debug-mode-scene" data-layer="scene" clip-path="url(#hp-ill-debug-mode-frame)">
+        <g id="hp-ill-debug-mode-background-dots" data-layer="background-dots" fill="var(--hp-accent-2, #FF7A45)" opacity=".22">
+          <circle cx="26" cy="30" r="2"/><circle cx="46" cy="30" r="2"/><circle cx="66" cy="30" r="2"/><circle cx="86" cy="30" r="2"/>
+          <circle cx="26" cy="50" r="2"/><circle cx="46" cy="50" r="2"/><circle cx="66" cy="50" r="2"/><circle cx="86" cy="50" r="2"/>
+          <circle cx="252" cy="184" r="2"/><circle cx="272" cy="184" r="2"/><circle cx="292" cy="184" r="2"/>
+          <circle cx="252" cy="200" r="2"/><circle cx="272" cy="200" r="2"/><circle cx="292" cy="200" r="2"/>
+        </g>
+        <circle cx="186" cy="104" r="78" fill="var(--hp-yellow, #FFD84D)" opacity=".32"/>
+        <g id="hp-ill-debug-mode-terminal" data-layer="terminal" transform="rotate(-5 108 96)">
+          <rect x="30" y="40" width="156" height="110" rx="13" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="46" cy="56" r="3.5" fill="var(--hp-pink, #FF9ECF)"/><circle cx="58" cy="56" r="3.5" fill="var(--hp-yellow, #FFD84D)"/><circle cx="70" cy="56" r="3.5" fill="var(--hp-mint, #9AF0C3)"/>
+          <g id="hp-ill-debug-mode-terminal-lines" data-layer="terminal-lines" stroke-linecap="round">
+            <path d="M44 76l8 7-8 7" fill="none" stroke="var(--hp-mint, #9AF0C3)" stroke-width="3.2" stroke-linejoin="round"/>
+            <rect x="60" y="77" width="54" height="7" rx="3.5" fill="var(--hp-surface, #FFFDF7)" opacity=".9"/>
+            <rect x="52" y="94" width="30" height="7" rx="3.5" fill="var(--hp-accent-3, #D7FF3F)"/>
+            <rect x="88" y="94" width="50" height="7" rx="3.5" fill="var(--hp-accent-2, #FF7A45)"/>
+            <rect x="52" y="110" width="66" height="7" rx="3.5" fill="var(--hp-sky, #8FD3FF)"/>
+            <rect x="52" y="126" width="26" height="7" rx="3.5" fill="var(--hp-accent, #6C4DFF)"/>
+            <rect x="84" y="124" width="9" height="11" rx="2" fill="var(--hp-surface, #FFFDF7)"/>
+          </g>
+        </g>
+        <g id="hp-ill-debug-mode-magnifier" data-layer="magnifier">
+          <g id="hp-ill-debug-mode-handle" data-layer="handle">
+            <path d="M230 146 L274 192" stroke="var(--hp-ink, #1A1724)" stroke-width="16" stroke-linecap="round"/>
+            <path d="M230 146 L274 192" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <g id="hp-ill-debug-mode-lens" data-layer="lens">
+            <circle cx="186" cy="104" r="56" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="6"/>
+            <circle cx="186" cy="104" r="45" fill="var(--hp-sky, #8FD3FF)" opacity=".28"/>
+            <path d="M148 86 A44 44 0 0 1 172 64" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+          </g>
+          <g id="hp-ill-debug-mode-bug" data-layer="bug">
+            <g id="hp-ill-debug-mode-bug-legs" data-layer="bug-legs" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linecap="round">
+              <path d="M162 100 L146 92"/><path d="M160 112 L142 112"/><path d="M162 124 L146 134"/>
+              <path d="M210 100 L226 92"/><path d="M212 112 L230 112"/><path d="M210 124 L226 134"/>
+            </g>
+            <g id="hp-ill-debug-mode-bug-antennae" data-layer="bug-antennae" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linecap="round">
+              <path d="M176 84 C171 74 164 74 160 66"/>
+              <path d="M196 84 C201 74 208 74 212 66"/>
+            </g>
+            <circle cx="158" cy="64" r="4.5" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+            <circle cx="214" cy="64" r="4.5" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+            <rect x="164" y="84" width="44" height="58" rx="22" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M186 86 V140" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" opacity=".4"/>
+            <circle cx="178" cy="102" r="7" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+            <circle cx="196" cy="102" r="7" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+            <circle cx="179" cy="103" r="2.6" fill="var(--hp-ink, #1A1724)"/><circle cx="197" cy="103" r="2.6" fill="var(--hp-ink, #1A1724)"/>
+            <path d="M179 120 C183 125 190 125 194 120" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g id="hp-ill-debug-mode-warning-sign" data-layer="warning-sign" transform="rotate(8 269 54)">
+          <path d="M269 28 L298 80 H240 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linejoin="round"/>
+          <path d="M269 46 V62" stroke="var(--hp-ink, #1A1724)" stroke-width="4.4" stroke-linecap="round"/>
+          <circle cx="269" cy="71" r="2.8" fill="var(--hp-ink, #1A1724)"/>
+        </g>
+        <g id="hp-ill-debug-mode-fixed-pill" data-layer="fixed-pill">
+          <rect x="30" y="168" width="104" height="32" rx="16" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="48" cy="184" r="9" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M43.5 184l3.2 3.2 5.8-6.2" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="64" y="189" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="13" font-weight="600" letter-spacing="1" fill="var(--hp-ink, #1A1724)">FIXED</text>
+        </g>
+        <g id="hp-ill-debug-mode-decorations" data-layer="decorations">
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(126 176) rotate(8)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(294 112) rotate(-6)"/>
+          <path d="M156 196 C164 190 172 190 178 196" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </g>
+      <rect id="hp-ill-debug-mode-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

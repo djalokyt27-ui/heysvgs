@@ -1,0 +1,33 @@
+/* Fintech Trust — fintech-trust (HeySVGs UI theme)
+   Live demo: styles/fintech-trust.html · Agent brief: docs/styles/fintech-trust.md
+   Signature: Bricolage Grotesque / DM Sans / Space Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="fintech-trust" data-btn="soft" data-pattern="grid" data-type="bricolage-grotesque" on <body>. */
+[data-style="fintech-trust"] {
+  --k-bg: #F0F7FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #0C2340;
+  --k-accent: #1565C0;
+  --k-accent-2: #00A896;
+  --k-radius: 14px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #637489;
+  --k-accent-3: #F4B400;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0C2340;
+  --k-field-bg: #fafcff;
+  --k-line: #ccd5e0;
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c2cdd933;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #1565C059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

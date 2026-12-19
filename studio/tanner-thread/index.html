@@ -1,0 +1,414 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanner &amp; Thread — Leather Goods Workshop</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HERO: Full-bleed leather texture with brass-stamped wordmark & top nav -->
+    <header class="relative bg-espresso text-cream-stitch overflow-hidden border-b-2 border-brass">
+      <!-- Full-bleed leather texture -->
+      <img src="./assets/img-1.png" alt="Rich dark cognac and espresso full-grain vegetable-tanned leather texture" class="absolute inset-0 w-full h-full object-cover opacity-55">
+      <!-- Warm espresso gradient scrim for legible contrast -->
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso/85 via-espresso/60 to-espresso/90" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+        <!-- Top Navigation Bar -->
+        <nav aria-label="Primary navigation" class="py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md border-b border-dashed border-cream-stitch/30">
+          <!-- Brass-Stamped Wordmark -->
+          <a href="#" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs border border-brass bg-espresso-elevated/90 rounded-sm shadow-inner focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass">
+            <span class="w-1.5 h-1.5 rounded-full bg-brass" aria-hidden="true"></span>
+            <span class="font-headline text-title-md tracking-widest uppercase text-brass" data-design-text-token="title-md">Tanner &amp; Thread</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-brass" aria-hidden="true"></span>
+          </a>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg md:gap-gutter-xl">
+            <a href="#product-shelf" class="font-body text-label-lg uppercase tracking-wider text-cream-stitch hover:text-brass transition-colors duration-state-change" data-design-text-token="label-lg">Goods</a>
+            <a href="#workshop-process" class="font-body text-label-lg uppercase tracking-wider text-cream-stitch hover:text-brass transition-colors duration-state-change" data-design-text-token="label-lg">Process</a>
+            <a href="#atelier-story" class="font-body text-label-lg uppercase tracking-wider text-cream-stitch hover:text-brass transition-colors duration-state-change" data-design-text-token="label-lg">Atelier</a>
+            <a href="#materials-panel" class="font-body text-label-lg uppercase tracking-wider text-cream-stitch hover:text-brass transition-colors duration-state-change" data-design-text-token="label-lg">Materials</a>
+            <a href="#care-guide" class="font-body text-label-lg uppercase tracking-wider text-cream-stitch hover:text-brass transition-colors duration-state-change" data-design-text-token="label-lg">Care Guide</a>
+          </div>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="py-section md:py-gutter-2xl md:my-gutter-xl max-w-3xl flex flex-col items-start gap-gutter-lg">
+          <!-- Brass-stamped workshop mark -->
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs border border-dashed border-brass/70 bg-espresso/75 rounded-sm">
+            <span class="font-mono text-label-sm uppercase tracking-widest text-brass" data-design-text-token="label-sm">Est. 2011 · Portland Leather Bench</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-cream-stitch text-balance">Made by hand, meant for decades</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-cream-stitch/90 max-w-prose text-pretty">Small-batch bags and bridle belts cut from full-grain vegetable-tanned hides, saddle-stitched with waxed linen, and fitted in solid cast brass.</p>
+
+          <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-lg">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#product-shelf" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-brass text-espresso rounded border border-cream-stitch/40 font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-cream-stitch focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream-stitch">
+              <span data-design-text-token="label-lg">Shop the Bench</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#workshop-process" class="font-mono text-label-sm uppercase tracking-wider text-cream-stitch underline underline-offset-4 decoration-brass hover:text-brass transition-colors duration-state-change" data-design-text-token="label-sm">See How We Build</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cream-stitching bottom rule -->
+      <div class="relative z-10 border-t border-dashed border-cream-stitch/40 h-gutter-xs" aria-hidden="true"></div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 1: Product Shelf (Bags & Belts with Prices) -->
+      <section id="product-shelf" class="py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm uppercase tracking-widest text-light-primary" data-design-text-token="label-sm">Bench Shelf · Current Run</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Bags &amp; Bridle Belts</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Built to order in numbered batches. Each piece is stamped with its maker mark and hide lot.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Product 1: Satchel -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#product-satchel" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="aspect-[4/3] bg-light-surface-container w-full overflow-hidden">
+                <img src="./assets/img-2.png" alt="No. 4 Bridle Satchel in warm cognac leather with solid brass buckles" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">No. 4 Bridle Satchel</h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$420</span>
+                  </header>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Cognac 9 oz English bridle hide, solid cast brass roller buckles, cream linen stitch.
+                  </p>
+                </div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary" data-design-text-token="label-sm">View Piece →</span>
+              </div>
+            </a>
+
+            <!-- Product 2: Weekender -->
+            <a href="#product-weekender" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="aspect-[4/3] bg-light-surface-container w-full overflow-hidden">
+                <img src="./assets/img-3.png" alt="Cascade Weekender duffel bag in deep espresso leather" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Cascade Weekender</h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$640</span>
+                  </header>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Espresso full-grain steerhide, rolled handles, solid brass #10 tooth zipper.
+                  </p>
+                </div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary" data-design-text-token="label-sm">View Piece →</span>
+              </div>
+            </a>
+
+            <!-- Product 3: Bridle Belt -->
+            <a href="#product-belt" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="aspect-[4/3] bg-light-surface-container w-full overflow-hidden">
+                <img src="./assets/img-4.png" alt="Garrison Bridle Belt coiled with sand-cast brass buckle" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Garrison Bridle Belt</h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$115</span>
+                  </header>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    11 oz chestnut harness strap, sand-cast brass buckle, hand-peened copper rivets.
+                  </p>
+                </div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary" data-design-text-token="label-sm">View Piece →</span>
+              </div>
+            </a>
+
+            <!-- Product 4: Field Tote -->
+            <a href="#product-tote" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="aspect-[4/3] bg-light-surface-container w-full overflow-hidden">
+                <img src="./assets/img-5.png" alt="Willamette Field Tote in warm cognac leather with riveted straps" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Willamette Field Tote</h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$345</span>
+                  </header>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Unlined 8 oz cognac shoulder leather, gusseted base, hand-burnished top edge.
+                  </p>
+                </div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary" data-design-text-token="label-sm">View Piece →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Workshop Process Strip (Cut, Stitch, Edge) -->
+      <section id="workshop-process" class="py-section bg-light-surface-container-low border-y border-dashed border-light-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-mono text-label-sm uppercase tracking-widest text-light-primary" data-design-text-token="label-sm">Three Bench Stages</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Cut, Stitch, Edge</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              No die-press shortcuts or lockstitch machines. Every strap and gusset passes through three unhurried hands-on stages.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Stage 1: Cut -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="aspect-[4/3] bg-light-surface-container-high w-full">
+                <img src="./assets/img-6.png" alt="Craftsman hand-cutting thick cognac leather with a brass-ferrule head knife" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">I · Cut</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hand-Clicked from the Bend</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  We inspect each hide for grain tightness and cut panels by hand with a traditional head knife, leaving natural range marks where they belong.
+                </p>
+              </div>
+            </article>
+
+            <!-- Stage 2: Stitch -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="aspect-[4/3] bg-light-surface-container-high w-full">
+                <img src="./assets/img-7.png" alt="Two harness needles saddle-stitching espresso leather with waxed cream linen thread" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">II · Stitch</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Two-Needle Saddle Stitch</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Waxed cream French linen thread passes in a figure-eight through every awl hole. Even if a single loop wears through, the seam holds fast.
+                </p>
+              </div>
+            </article>
+
+            <!-- Stage 3: Edge -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full">
+              <div class="aspect-[4/3] bg-light-surface-container-high w-full">
+                <img src="./assets/img-8.png" alt="Leatherworker burnishing a beveled cognac strap edge with beeswax and wood slicker" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">III · Edge</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Beeswax &amp; Boxwood Burnish</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Exposed edges are beveled, sanded through four grits, and slicked with raw beeswax until sealed against moisture and fraying.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Atelier Story Split with Founder Portrait -->
+      <section id="atelier-story" class="py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+            <!-- Portrait Frame -->
+            <div class="lg:col-span-5">
+              <figure class="p-gutter-sm bg-light-surface-container border border-dashed border-light-outline rounded">
+                <div class="aspect-[3/4] w-full overflow-hidden rounded-sm bg-light-surface-container-high">
+                  <img src="./assets/img-9.png" alt="Arthur Pendelton, founder and master leatherworker of Tanner &amp; Thread, in the Portland workshop" class="w-full h-full object-cover">
+                </div>
+                <figcaption class="pt-gutter-md px-gutter-xs flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Arthur Pendelton · Founder</span>
+                  <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">Bench No. 01</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- Story Copy -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <span class="font-mono text-label-sm uppercase tracking-widest text-light-primary" data-design-text-token="label-sm">The Atelier · Portland, Oregon</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                A quiet bench built around repair, not replacement
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Tanner &amp; Thread started in 2011 with two stitching horses, a salvaged cast-iron skiver, and a single rule: never use a material that cannot be repaired forty years from now.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+                Today our three-person workshop still answers the door on NW 11th Avenue. Bring in a satchel with a worn handle or a belt needing an extra notch, and we will re-stitch or re-burnish it on the same bench where it was made.
+              </p>
+
+              <div class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center gap-gutter-2xl">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">15 yrs</span>
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Workshop Heritage</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">Lifetime</span>
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Stitch &amp; Rivet Guarantee</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Materials Panel (Vegetable-Tanned Hides & Brass Hardware) -->
+      <section id="materials-panel" class="py-section bg-espresso text-cream-stitch border-y border-brass">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+            <!-- Materials Copy -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm uppercase tracking-widest text-brass" data-design-text-token="label-sm">Raw Stock &amp; Foundry</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-cream-stitch text-balance" data-design-text-token="headline-lg">
+                  Honest hides and solid brass that age together
+                </h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-lg">
+                <div class="p-gutter-lg bg-espresso-elevated border border-dashed border-brass/60 rounded flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg text-brass" data-design-text-token="title-lg">Vegetable-Tanned Hides</h3>
+                    <span class="font-mono text-label-sm text-cream-stitch/80" data-design-text-token="label-sm">8–11 oz Full-Grain</span>
+                  </div>
+                  <p class="font-body text-body-md text-cream-stitch/90 text-pretty" data-design-text-token="body-md">
+                    Pit-tanned for six weeks with oak bark, chestnut, and mimosa extracts. Free of synthetic topcoats so sunlight, rain, and handling build a deep amber patina.
+                  </p>
+                </div>
+
+                <div class="p-gutter-lg bg-espresso-elevated border border-dashed border-brass/60 rounded flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg text-brass" data-design-text-token="title-lg">Solid Cast Brass Hardware</h3>
+                    <span class="font-mono text-label-sm text-cream-stitch/80" data-design-text-token="label-sm">Sand-Cast &amp; Unplated</span>
+                  </div>
+                  <p class="font-body text-body-md text-cream-stitch/90 text-pretty" data-design-text-token="body-md">
+                    Buckles, D-rings, and snap hooks cast in solid yellow brass alongside hand-peened #9 copper rivets—never zinc alloy, never plated, never brittle.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Materials Photo -->
+            <div class="lg:col-span-6">
+              <div class="p-gutter-sm border border-brass/50 bg-espresso-elevated rounded">
+                <div class="aspect-[4/3] w-full overflow-hidden rounded-sm">
+                  <img src="./assets/img-10.png" alt="Rolled vegetable-tanned cognac and espresso hides beside solid cast brass buckles and cream linen thread" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Care Guide Teaser -->
+      <section id="care-guide" class="py-section bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-dashed border-light-outline rounded p-gutter-xl md:p-gutter-2xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md max-w-2xl">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm uppercase tracking-widest text-light-primary" data-design-text-token="label-sm">Care Guide · Field Manual</span>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Keep the hide supple for thirty winters</h2>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Vegetable-tanned leather thrives on simple habits: brush off dust with horsehair, let damp straps dry away from radiators, and rub in a thin coat of beeswax balm twice a year.
+              </p>
+            </div>
+
+            <footer class="flex flex-col sm:flex-row items-start sm:items-center gap-gutter-md shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <a href="#care-manual" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded font-body text-label-lg uppercase tracking-wider border border-brass transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass">
+                <span data-design-text-token="label-lg">Read the Care Guide</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-espresso text-cream-stitch border-t-2 border-brass">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-dashed border-cream-stitch/25">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center self-start gap-gutter-sm px-gutter-md py-gutter-xs border border-brass bg-espresso-elevated rounded-sm">
+              <span class="font-headline text-title-md tracking-widest uppercase text-brass" data-design-text-token="title-md">Tanner &amp; Thread</span>
+            </div>
+            <p class="font-body text-body-sm text-cream-stitch/80 max-w-sm text-pretty" data-design-text-token="body-sm">
+              418 NW 11th Ave, Portland, Oregon 97209<br>
+              Workshop open Tuesday–Saturday, 10:00–17:30
+            </p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-label-sm uppercase tracking-widest text-brass" data-design-text-token="label-sm">Goods</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-cream-stitch/90">
+              <li><a href="#product-shelf" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Satchels &amp; Totes</a></li>
+              <li><a href="#product-shelf" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Bridle Belts</a></li>
+              <li><a href="#product-shelf" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Weekenders</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-label-sm uppercase tracking-widest text-brass" data-design-text-token="label-sm">Workshop</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-cream-stitch/90">
+              <li><a href="#workshop-process" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Cut, Stitch, Edge</a></li>
+              <li><a href="#atelier-story" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Our Portland Bench</a></li>
+              <li><a href="#materials-panel" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Hides &amp; Cast Brass</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-label-sm uppercase tracking-widest text-brass" data-design-text-token="label-sm">Care &amp; Repair</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-cream-stitch/90">
+              <li><a href="#care-guide" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Leather Care Guide</a></li>
+              <li><a href="#atelier-story" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Lifetime Re-Stitching</a></li>
+              <li><a href="#care-guide" class="hover:text-brass transition-colors duration-state-change" data-design-text-token="body-sm">Beeswax Balm</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-label-sm text-cream-stitch/75" data-design-text-token="label-sm">© 2026 Tanner &amp; Thread Leatherworks</span>
+          <span class="font-mono text-label-sm text-brass" data-design-text-token="label-sm">Hand-Stamped · Bench Made in Oregon</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

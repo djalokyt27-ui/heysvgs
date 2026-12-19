@@ -1,0 +1,33 @@
+/* Plush Pastel — plush-pastel (HeySVGs UI theme)
+   Live demo: styles/plush-pastel.html · Agent brief: docs/styles/plush-pastel.md
+   Signature: Fredoka / Baloo 2 / JetBrains Mono · buttons: pill · pattern: confetti
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="plush-pastel" data-btn="pill" data-pattern="confetti" data-type="fredoka" on <body>. */
+[data-style="plush-pastel"] {
+  --k-bg: #FDF2F8;
+  --k-surface: #FFFFFF;
+  --k-ink: #3D2B3A;
+  --k-accent: #EC4899;
+  --k-accent-2: #A78BFA;
+  --k-radius: 24px;
+  --k-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-body: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #867782;
+  --k-accent-3: #6EE7B7;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #3D2B3A;
+  --k-field-bg: #fefafd;
+  --k-line: #ded2da;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d7cad233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #EC489959;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

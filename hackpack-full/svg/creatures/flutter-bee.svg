@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="flutter-bee-title flutter-bee-desc" data-hackpack="2.0.0" data-asset="creatures/flutter-bee">
+  <title id="flutter-bee-title">Flutter bee — Hackpack creature</title>
+  <desc id="flutter-bee-desc">A chubby striped bee with two sky-blue wings, a tiny stinger, and a happy face. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="flutter-bee-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-yellow, #FFD84D)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="flutter-bee-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="flutter-bee-wings" data-layer="wings">
+        <ellipse cx="84" cy="74" rx="34" ry="24" fill="var(--hp-sky, #8FD3FF)" opacity=".85" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" transform="rotate(-28 84 74)"/>
+        <ellipse cx="156" cy="74" rx="34" ry="24" fill="var(--hp-sky, #8FD3FF)" opacity=".85" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" transform="rotate(28 156 74)"/>
+      </g>
+      <g id="flutter-bee-stinger" data-layer="stinger"><path d="M184 150l20 6-16 14Z" fill="var(--hp-ink, #1A1724)"/></g>
+      <g id="flutter-bee-body" data-layer="body">
+        <ellipse cx="114" cy="148" rx="62" ry="52" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M148 100c8 28 8 68-6 92M170 110c4 22 2 52-8 72" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="14"/>
+        <ellipse cx="114" cy="190" rx="40" ry="14" fill="var(--hp-surface, #FFFDF7)" opacity=".45"/>
+      </g>
+      <g id="flutter-bee-antennae" data-layer="antennae" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round">
+        <path d="M92 100c-6-18-2-32 8-38"/><path d="M116 98c2-18 10-28 20-30"/>
+        <circle cx="100" cy="62" r="6" fill="var(--hp-pink, #FF9ECF)"/><circle cx="136" cy="68" r="6" fill="var(--hp-pink, #FF9ECF)"/>
+      </g>
+      <g id="flutter-bee-face" data-layer="face">
+        <g><ellipse cx="88" cy="140" rx="7.5" ry="8.4" fill="var(--hp-ink, #1A1724)"/><circle cx="90.55" cy="137.3" r="2.4" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="128" cy="140" rx="7.5" ry="8.4" fill="var(--hp-ink, #1A1724)"/><circle cx="130.55" cy="137.3" r="2.4" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="72" cy="156" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="144" cy="156" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M98 160c6 8 14 8 20 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="flutter-bee-sparkles" data-layer="sparkles"><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(44 116) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(200 92) rotate(10)"/></g>
+</svg>

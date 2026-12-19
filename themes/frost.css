@@ -1,0 +1,33 @@
+/* Frost minimal — frost (HeySVGs UI theme)
+   Live demo: styles/frost.html · Agent brief: docs/styles/frost.md
+   Signature: Libre Baskerville / Libre Franklin / Space Mono · buttons: editorial · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="frost" data-btn="editorial" data-pattern="rules" data-type="libre-baskerville" on <body>. */
+[data-style="frost"] {
+  --k-bg: #F2F7FD;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F172A;
+  --k-accent: #2563EB;
+  --k-accent-2: #06B6D4;
+  --k-radius: 16px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #5B6B82;
+  --k-accent-3: #6366F1;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #fafcfe;
+  --k-line: #ced3db;
+  --k-border-w: 1px;
+  --k-radius-sm: 10px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 34px rgba(37,99,235,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

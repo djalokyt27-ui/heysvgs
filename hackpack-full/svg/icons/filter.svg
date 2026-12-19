@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="filter-title filter-desc" data-hackpack="2.0.0" data-asset="icons/filter">
+  <title id="filter-title">Filter — Hackpack icon</title>
+  <desc id="filter-desc">A funnel for filtering lists, search results, and tables. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="filter-funnel" data-layer="funnel"><path d="M4 5h16l-6.2 7.3v5.9L10.2 20v-7.7L4 5Z"/></g>
+</svg>

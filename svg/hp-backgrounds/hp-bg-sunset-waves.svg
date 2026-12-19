@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="hp-bg-sunset-waves-title hp-bg-sunset-waves-desc" data-hackpack="2.0.0" data-asset="backgrounds/sunset-waves" data-svg="hp-bg-sunset-waves" data-category="hp-backgrounds" data-collection="hackpack" data-motion="none">
+  <title id="hp-bg-sunset-waves-title">Sunset waves — Hackpack background</title>
+  <desc id="hp-bg-sunset-waves-desc">A warm sunset gradient with a large sun, tiny birds, a paper boat, and five layered waves rolling in cream, orange, pink, violet, and ink. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs>
+      <linearGradient id="hp-bg-sunset-waves-sunset-sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFE9BE"/>
+        <stop offset=".42" stop-color="#FFC07C"/>
+        <stop offset=".76" stop-color="var(--hp-accent-2, #FF7A45)"/>
+        <stop offset="1" stop-color="var(--hp-accent-2, #FF7A45)"/>
+      </linearGradient>
+      <radialGradient id="hp-bg-sunset-waves-sun-glow" cx=".5" cy=".5" r=".5">
+        <stop offset=".45" stop-color="var(--hp-surface, #FFFDF7)" stop-opacity=".7"/><stop offset="1" stop-color="var(--hp-surface, #FFFDF7)" stop-opacity="0"/>
+      </radialGradient></defs>
+  <g id="hp-bg-sunset-waves-base" data-layer="base">
+        <rect width="1200" height="800" fill="url(#hp-bg-sunset-waves-sunset-sky)"/>
+      </g>
+      <g id="hp-bg-sunset-waves-sun" data-layer="sun">
+        <circle cx="600" cy="330" r="270" fill="url(#hp-bg-sunset-waves-sun-glow)" opacity=".7"/>
+        <circle cx="600" cy="330" r="186" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.5" stroke-dasharray="4 16" opacity=".65"/>
+        <circle cx="600" cy="330" r="146" fill="var(--hp-surface, #FFFDF7)" opacity=".92"/>
+        <circle cx="600" cy="330" r="116" fill="none" stroke="var(--hp-yellow, #FFD84D)" stroke-width="3" opacity=".7"/>
+      </g>
+      <g id="hp-bg-sunset-waves-sky-details" data-layer="sky-details">
+        <g fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round" opacity=".7">
+          <path d="M172 176 C184 164 196 164 208 176 C220 164 232 164 244 176"/>
+          <path d="M884 134 C894 124 904 124 914 134 C924 124 934 124 944 134"/>
+          <path d="M256 270 C264 262 272 262 280 270 C288 262 296 262 304 270"/>
+        </g>
+        <g fill="var(--hp-ink, #1A1724)" opacity=".4">
+          <circle cx="78" cy="92" r="4"/><circle cx="356" cy="64" r="3"/><circle cx="1042" cy="84" r="4"/><circle cx="1128" cy="196" r="3"/>
+          <circle cx="764" cy="66" r="3"/><circle cx="434" cy="184" r="2.6"/><circle cx="1006" cy="258" r="2.6"/><circle cx="82" cy="302" r="3"/>
+        </g>
+        <path d="M1086 106 L1090.7 117.3 L1102 122 L1090.7 126.7 L1086 138 L1081.3 126.7 L1070 122 L1081.3 117.3 Z" fill="var(--hp-surface, #FFFDF7)" opacity=".85"/>
+        <path d="M122 212 L125.5 220.5 L134 224 L125.5 227.5 L122 236 L118.5 227.5 L110 224 L118.5 220.5 Z" fill="var(--hp-surface, #FFFDF7)" opacity=".8"/>
+        <path d="M806 186 L809 193 L816 196 L809 199 L806 206 L803 199 L796 196 L803 193 Z" fill="var(--hp-ink, #1A1724)" opacity=".45"/>
+      </g>
+      <g id="hp-bg-sunset-waves-waves" data-layer="waves">
+        <g id="hp-bg-sunset-waves-wave-one" data-layer="wave-one">
+          <path d="M0 498 C140 432 252 464 376 506 C500 548 592 470 718 470 C842 470 936 538 1054 520 C1122 508 1170 484 1200 490 V800 H0 Z" fill="#FFD08A"/>
+          <path d="M0 498 C140 432 252 464 376 506 C430 525 478 525 524 506" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        </g>
+        <g id="hp-bg-sunset-waves-wave-two" data-layer="wave-two">
+          <path d="M0 562 C122 522 240 500 360 550 C482 600 600 530 722 530 C862 530 962 600 1082 570 C1142 555 1180 542 1200 546 V800 H0 Z" fill="var(--hp-accent-2, #FF7A45)"/>
+          <path d="M28 556 C136 524 242 512 348 548" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+        </g>
+        <g id="hp-bg-sunset-waves-boat" data-layer="boat">
+          <path d="M842 552 H906 L892 570 H858 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M874 552 V520 L896 546 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M874 552 V528 L858 546 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M830 574 C838 578 846 578 854 574 M898 576 C906 580 916 580 924 576" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+        </g>
+        <g id="hp-bg-sunset-waves-wave-three" data-layer="wave-three">
+          <path d="M0 622 C140 582 262 590 390 632 C520 674 622 592 762 602 C902 612 1000 670 1110 642 C1150 630 1180 622 1200 626 V800 H0 Z" fill="var(--hp-pink, #FF9ECF)"/>
+          <path d="M0 622 C120 588 230 588 344 618" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <g id="hp-bg-sunset-waves-wave-four" data-layer="wave-four">
+          <path d="M0 692 C122 652 252 650 382 692 C522 736 652 660 792 672 C912 684 1032 732 1142 712 C1162 708 1184 704 1200 706 V800 H0 Z" fill="var(--hp-accent, #6C4DFF)"/>
+          <path d="M0 692 C110 660 220 656 332 680" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+        </g>
+        <g id="hp-bg-sunset-waves-wave-five" data-layer="wave-five">
+          <path d="M0 750 C180 712 342 742 522 762 C702 782 862 722 1032 744 C1112 754 1172 762 1200 754 V800 H0 Z" fill="var(--hp-ink, #1A1724)"/>
+          <path d="M0 750 C150 720 290 734 432 754" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        </g>
+      </g>
+      <g id="hp-bg-sunset-waves-spray" data-layer="spray">
+        <g fill="var(--hp-surface, #FFFDF7)">
+          <circle cx="504" cy="620" r="5" opacity=".8"/><circle cx="526" cy="608" r="3" opacity=".65"/><circle cx="1022" cy="630" r="5" opacity=".8"/>
+          <circle cx="1046" cy="644" r="3" opacity=".6"/><circle cx="248" cy="690" r="4" opacity=".6"/><circle cx="764" cy="732" r="4" opacity=".5"/>
+        </g>
+        <g fill="var(--hp-yellow, #FFD84D)">
+          <circle cx="370" cy="704" r="7"/><circle cx="340" cy="696" r="4"/><circle cx="940" cy="710" r="6"/><circle cx="974" cy="698" r="3.5"/>
+        </g>
+      </g>
+</svg>

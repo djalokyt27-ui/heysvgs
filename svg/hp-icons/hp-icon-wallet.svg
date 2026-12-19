@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-wallet-title hp-icon-wallet-desc" data-hackpack="2.0.0" data-asset="icons/wallet" data-svg="hp-icon-wallet" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-wallet-title">Wallet — Hackpack icon</title>
+  <desc id="hp-icon-wallet-desc">A folded wallet with a card slot and a button clasp. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-wallet-wallet" data-layer="wallet"><path d="M4 7V6a2 2 0 0 1 2-2h11v3"/><rect x="3" y="7" width="18" height="13" rx="3"/></g><g id="hp-icon-wallet-clasp" data-layer="clasp"><path d="M21 12.5h-3.5a2 2 0 0 0 0 4H21"/></g>
+</svg>

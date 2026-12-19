@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="coffee-break-title coffee-break-desc" data-hackpack="2.0.0" data-asset="illustrations/coffee-break">
+  <title id="coffee-break-title">Coffee break — Hackpack illustration</title>
+  <desc id="coffee-break-desc">A large orange mug with a lightning bolt, curling steam, a saucer, a cookie, and a tiny take-five pill. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="coffee-break-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="coffee-break-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#FFF1E3"/>
+      <g id="coffee-break-scene" data-layer="scene" clip-path="url(#coffee-break-frame)">
+        <g id="coffee-break-background" data-layer="background">
+          <circle cx="48" cy="44" r="56" fill="var(--hp-yellow, #FFD84D)" opacity=".62"/>
+          <circle cx="286" cy="178" r="58" fill="var(--hp-pink, #FF9ECF)" opacity=".38"/>
+          <g fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="2" stroke-dasharray="3 9" opacity=".35">
+            <circle cx="160" cy="118" r="94"/>
+          </g>
+        </g>
+        <g id="coffee-break-steam" data-layer="steam" fill="none" stroke-linecap="round">
+          <path d="M124 66 C108 48 136 38 124 18" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+          <path d="M160 64 C142 44 172 34 158 12" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+          <path d="M196 66 C180 48 208 38 196 20" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+        </g>
+        <g id="coffee-break-take-five-pill" data-layer="take-five-pill" transform="rotate(5 264 50)">
+          <rect x="232" y="34" width="66" height="32" rx="16" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <text x="265" y="55" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="12" font-weight="600" fill="var(--hp-ink, #1A1724)">take 5</text>
+        </g>
+        <g id="coffee-break-saucer" data-layer="saucer">
+          <ellipse cx="156" cy="196" rx="102" ry="17" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+          <path d="M76 196 C104 205 208 205 236 196" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2" opacity=".25" stroke-linecap="round"/>
+        </g>
+        <g id="coffee-break-mug" data-layer="mug">
+          <g id="coffee-break-handle" data-layer="handle" fill="none" stroke-linecap="round">
+            <path d="M218 104 H236 C266 104 266 156 236 156 H212" stroke="var(--hp-ink, #1A1724)" stroke-width="16"/>
+            <path d="M218 104 H236 C266 104 266 156 236 156 H212" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="8"/>
+          </g>
+          <path d="M92 84 H220 L211 178 C210 190 200 199 188 199 H124 C112 199 102 190 101 178 Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linejoin="round"/>
+          <path d="M101 146 C126 158 186 158 212 146 L210 162 C184 172 128 172 102 162 Z" fill="var(--hp-surface, #FFFDF7)" opacity=".4"/>
+          <ellipse cx="156" cy="84" rx="64" ry="16" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+          <ellipse cx="156" cy="86" rx="51" ry="10.5" fill="var(--hp-ink, #1A1724)"/>
+          <path d="M124 86 C134 81 150 81 164 82" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+          <g id="coffee-break-mug-bolt" data-layer="mug-bolt">
+            <circle cx="156" cy="128" r="24" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M160 112 L147 130 H156 L152 145 L168 124 H158 L160 112 Z" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-ink, #1A1724)" stroke-width="2" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <g id="coffee-break-cookie" data-layer="cookie" transform="rotate(10 272 172)">
+          <circle cx="272" cy="172" r="26" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+          <path d="M255 158a20 20 0 0 1 10-7" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3.4" stroke-linecap="round" opacity=".8"/>
+          <g fill="var(--hp-ink, #1A1724)">
+            <circle cx="262" cy="163" r="3.5"/><circle cx="280" cy="162" r="3"/><circle cx="268" cy="180" r="3.5"/><circle cx="285" cy="182" r="3"/><circle cx="256" cy="176" r="2.5"/>
+          </g>
+        </g>
+        <g id="coffee-break-decorations" data-layer="decorations">
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(66 94) rotate(8)"/>
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(256 100) rotate(-8)"/>
+          <path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-surface, #FFFDF7)" transform="translate(76 150) rotate(6)"/>
+          <path d="M62 182v10M57 187h10" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+        </g>
+      </g>
+      <rect id="coffee-break-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

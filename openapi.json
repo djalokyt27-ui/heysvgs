@@ -1,0 +1,812 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "HeySVGs Unified API",
+    "version": "3.6.0",
+    "summary": "One catalog for SVGs, UI themes, Stitch Studio full-page designs, 3D models, fonts, guides and tools — plus an MCP endpoint for AI agents.",
+    "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,399 animated/editable SVGs, 150 UI themes, 30 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
+    "license": {
+      "name": "MIT",
+      "url": "https://opensource.org/licenses/MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "/",
+      "description": "Current deployment (static files + /api + /mcp)"
+    }
+  ],
+  "paths": {
+    "/api": {
+      "get": {
+        "operationId": "getCatalog",
+        "summary": "Unified catalog: resourceTypes, counts, SVG items (with source), UI themes, 3D models, fonts, guides, downloads, endpoints",
+        "responses": {
+          "200": {
+            "description": "Unified catalog JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api.json": {
+      "get": {
+        "operationId": "getCatalogStatic",
+        "summary": "Same unified catalog as a static file (served without CORS headers by plain static hosts)",
+        "responses": {
+          "200": {
+            "description": "Unified catalog JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/svg/index.json": {
+      "get": {
+        "operationId": "getSvgManifest",
+        "summary": "SVG metadata manifest (no SVG source)",
+        "responses": {
+          "200": {
+            "description": "Manifest",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/ui-themes.json": {
+      "get": {
+        "operationId": "listUiThemes",
+        "summary": "UI theme index: tokens, fonts, radius, live page, CSS and brief paths, kit description",
+        "responses": {
+          "200": {
+            "description": "UI themes",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/studio/studio.json": {
+      "get": {
+        "operationId": "listStudioDesigns",
+        "summary": "Stitch Studio index: 10 full-page Google Stitch designs with category, design family, fonts, palette, page + thumbnail URLs",
+        "responses": {
+          "200": {
+            "description": "Stitch Studio designs",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/studio/{slug}/index.html": {
+      "get": {
+        "operationId": "getStudioDesignPage",
+        "summary": "Self-contained full-page Stitch Studio design (HTML + compiled style.css + local fonts/images)",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "HTML",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/models-3d.json": {
+      "get": {
+        "operationId": "listModels3d",
+        "summary": "3D model index: dimensions, triangle/vertex counts, materials, tags, GLB paths",
+        "responses": {
+          "200": {
+            "description": "3D models",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "operationId": "getOpenApi",
+        "summary": "This OpenAPI 3.1 document",
+        "responses": {
+          "200": {
+            "description": "OpenAPI document",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "operationId": "mcpRpc",
+        "summary": "MCP (Model Context Protocol) JSON-RPC 2.0 endpoint — initialize, tools/list, tools/call, resources/list, resources/read, prompts/list, prompts/get",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JsonRpcRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JsonRpcResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "operationId": "mcpInfo",
+        "summary": "MCP endpoint information (transport, tools, prompts, stdio alternative)",
+        "responses": {
+          "200": {
+            "description": "Info",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/svg/{category}/{id}.svg": {
+      "get": {
+        "operationId": "getSvgFile",
+        "summary": "Raw SVG file",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "SVG",
+            "content": {
+              "image/svg+xml": {}
+            }
+          }
+        }
+      }
+    },
+    "/styles/{slug}.html": {
+      "get": {
+        "operationId": "getUiThemePage",
+        "summary": "Live UI theme demo page (8-component lab)",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "HTML",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/themes/{slug}.css": {
+      "get": {
+        "operationId": "getUiThemeCss",
+        "summary": "UI theme token CSS file",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "CSS",
+            "content": {
+              "text/css": {}
+            }
+          }
+        }
+      }
+    },
+    "/blocks/index.json": {
+      "get": {
+        "operationId": "listBlocks",
+        "summary": "Hackathon page blocks index: 18 theme-aware blocks + starter landing page with HTML markup",
+        "responses": {
+          "200": {
+            "description": "Blocks index",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/fonts/index.json": {
+      "get": {
+        "operationId": "getFontCatalog",
+        "summary": "Web Font Library catalog: 3643 unique families from Google Fonts, Fontsource, Fontshare and Font Library with categories, licences, weights, source links and preview metadata (no font binaries)",
+        "responses": {
+          "200": {
+            "description": "Font catalog",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WebFontCatalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/fonts.html": {
+      "get": {
+        "operationId": "getFontLibraryPage",
+        "summary": "Interactive Font Library page: live text previews, context-aware web page previews, CSS snippets and agent hand-off prompts for every font",
+        "responses": {
+          "200": {
+            "description": "HTML page",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/blocks/blocks.css": {
+      "get": {
+        "operationId": "getBlocksCss",
+        "summary": "Blocks stylesheet (theme-aware via --k-* tokens, data-btn, data-pattern, data-type)",
+        "responses": {
+          "200": {
+            "description": "CSS",
+            "content": {
+              "text/css": {}
+            }
+          }
+        }
+      }
+    },
+    "/docs/HACKATHON-KIT.md": {
+      "get": {
+        "operationId": "getHackathonKit",
+        "summary": "Hackathon playbook (markdown): 10-step path, judging rubric map, copy formulas, timeline, templates",
+        "responses": {
+          "200": {
+            "description": "Markdown",
+            "content": {
+              "text/markdown": {}
+            }
+          }
+        }
+      }
+    },
+    "/models3d/{id}.glb": {
+      "get": {
+        "operationId": "getModel3dFile",
+        "summary": "glTF 2.0 binary 3D model",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "GLB",
+            "content": {
+              "model/gltf-binary": {}
+            }
+          }
+        }
+      }
+    },
+    "/heysvgs-pack.zip": {
+      "get": {
+        "operationId": "downloadPack",
+        "summary": "Complete downloadable pack (SVGs, themes, 3D models, docs, fonts, runtime, gallery)",
+        "responses": {
+          "200": {
+            "description": "ZIP archive",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Catalog": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "counts": {
+            "type": "object"
+          },
+          "resourceTypes": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "tokens": {
+            "type": "object"
+          },
+          "hpTokens": {
+            "type": "object"
+          },
+          "palettes": {
+            "type": "object"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "uiThemes": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "studio": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "hackathon": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "webFonts": {
+            "type": "object"
+          },
+          "models3d": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "fonts": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "guides": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "downloads": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "endpoints": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "name",
+          "version",
+          "items",
+          "uiThemes",
+          "studio",
+          "blocks",
+          "models3d"
+        ]
+      },
+      "StudioDesign": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "number": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "product": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "categoryId": {
+            "type": "string"
+          },
+          "categoryLabel": {
+            "type": "string"
+          },
+          "designFamily": {
+            "type": "string"
+          },
+          "tagline": {
+            "type": "string"
+          },
+          "fonts": {
+            "type": "string"
+          },
+          "palette": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "url": {
+            "type": "string"
+          },
+          "thumb": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "slug",
+          "name",
+          "category",
+          "designFamily",
+          "url",
+          "thumb"
+        ]
+      },
+      "WebFontCatalog": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "generated": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "sourceEntries": {
+            "type": "integer"
+          },
+          "multiSource": {
+            "type": "integer"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "families": {
+                  "type": "integer"
+                },
+                "unique": {
+                  "type": "integer"
+                },
+                "preview": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "licenseGroups": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "fonts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/WebFont"
+            }
+          }
+        },
+        "required": [
+          "count",
+          "sources",
+          "fonts"
+        ]
+      },
+      "WebFont": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "licenseName": {
+            "type": "string"
+          },
+          "licenseGroup": {
+            "type": "string"
+          },
+          "variable": {
+            "type": "boolean"
+          },
+          "weights": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "styles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "subsets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "designers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "preview": {
+            "type": "string"
+          },
+          "popularity": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "added": {
+            "type": "string"
+          },
+          "updated": {
+            "type": "string"
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "blurb": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "category",
+          "license",
+          "preview",
+          "sources"
+        ]
+      },
+      "JsonRpcRequest": {
+        "type": "object",
+        "required": [
+          "jsonrpc",
+          "method"
+        ],
+        "properties": {
+          "jsonrpc": {
+            "const": "2.0"
+          },
+          "id": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "method": {
+            "type": "string"
+          },
+          "params": {
+            "type": "object"
+          }
+        }
+      },
+      "JsonRpcResponse": {
+        "type": "object",
+        "properties": {
+          "jsonrpc": {
+            "const": "2.0"
+          },
+          "id": {},
+          "result": {
+            "type": "object"
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "integer"
+              },
+              "message": {
+                "type": "string"
+              },
+              "data": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-mcp": {
+    "http": {
+      "url": "/mcp",
+      "transport": "JSON-RPC 2.0 over HTTP POST (Streamable HTTP compatible, JSON responses, CORS enabled)"
+    },
+    "stdio": {
+      "command": "node",
+      "args": [
+        "runtime/mcp-server.mjs"
+      ],
+      "env": {
+        "HEYSVGS_API": "optional URL of a remote /api catalog instead of local files"
+      }
+    },
+    "tools": [
+      "list_resources",
+      "search_assets",
+      "get_svg",
+      "customize_svg",
+      "get_ui_theme",
+      "get_studio_design",
+      "get_block",
+      "get_3d_model",
+      "search_fonts",
+      "get_font",
+      "list_palettes",
+      "get_guide"
+    ],
+    "resources": [
+      "heysvgs://svg/{id}",
+      "heysvgs://theme/{slug}",
+      "heysvgs://studio/{slug}",
+      "heysvgs://model/{id}",
+      "heysvgs://guide/{id}",
+      "heysvgs://catalog"
+    ],
+    "prompts": [
+      "use-svg",
+      "build-ui-theme",
+      "use-3d-model"
+    ]
+  }
+}

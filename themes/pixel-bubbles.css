@@ -1,0 +1,33 @@
+/* Pixel Bubbles — pixel-bubbles (HeySVGs UI theme)
+   Live demo: styles/pixel-bubbles.html · Agent brief: docs/styles/pixel-bubbles.md
+   Signature: Libre Franklin / Libre Franklin / Space Mono · buttons: pill · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pixel-bubbles" data-btn="pill" data-pattern="grid" data-type="libre-franklin" on <body>. */
+[data-style="pixel-bubbles"] {
+  --k-bg: #EEF7FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #0B1E33;
+  --k-accent: #1A73E8;
+  --k-accent-2: #34A853;
+  --k-radius: 26px;
+  --k-display: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #617081;
+  --k-accent-3: #FBBC04;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0B1E33;
+  --k-field-bg: #f9fcff;
+  --k-line: #cad4de;
+  --k-border-w: 1px;
+  --k-radius-sm: 20px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c1ccd633;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #1A73E859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

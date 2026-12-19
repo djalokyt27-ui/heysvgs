@@ -1,0 +1,33 @@
+/* Cassette — cassette (HeySVGs UI theme)
+   Live demo: styles/cassette.html · Agent brief: docs/styles/cassette.md
+   Signature: Anton / DM Sans / JetBrains Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cassette" data-btn="pill" data-pattern="dots" data-type="anton" on <body>. */
+[data-style="cassette"] {
+  --k-bg: #1E1A17;
+  --k-surface: #2A2420;
+  --k-ink: #F5E6C8;
+  --k-accent: #F2B134;
+  --k-accent-2: #E4572E;
+  --k-radius: 8px;
+  --k-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #aca18c;
+  --k-accent-3: #4CB963;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #2A2420;
+  --k-card-fg: #F5E6C8;
+  --k-field-bg: #393330;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #F2B13459;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

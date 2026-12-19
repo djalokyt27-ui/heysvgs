@@ -1,0 +1,15 @@
+/* Neo-brutalist — neobrutalist (HeySVGs UI theme)
+   Live demo: styles/neobrutalist.html · Agent brief: docs/styles/neobrutalist.md
+   Signature: Archivo Black / Space Grotesk / Space Mono · buttons: brutal · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="neobrutalist" data-btn="brutal" data-pattern="grid" data-type="archivo-black" on <body>. */
+[data-style="neobrutalist"] {
+  --k-bg: #F5F1E2;
+  --k-surface: #FFFFFF;
+  --k-ink: #111111;
+  --k-accent: #C8FF2E;
+  --k-accent-2: #FF6B3D;
+  --k-radius: 6px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

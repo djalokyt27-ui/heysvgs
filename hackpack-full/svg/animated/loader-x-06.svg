@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="loader-x-06-title loader-x-06-desc" data-hackpack="2.0.0" data-asset="animated/loader-x-06">
+  <title id="loader-x-06-title">Typing cursor — Hackpack animated SVG</title>
+  <desc id="loader-x-06-desc">An animated typing cursor loader that loops forever without JavaScript. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="loader-x-06-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-mint, #9AF0C3)" opacity=".22"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      <g id="loader-x-06-text" data-layer="text">
+        <text x="40" y="130" font-family="'JetBrains Mono', monospace" font-size="48" font-weight="600" fill="var(--hp-ink, #1A1724)">loading</text>
+        <rect x="178" y="92" width="6" height="46" fill="var(--hp-accent, #6C4DFF)">
+          <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+</svg>

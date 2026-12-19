@@ -1,0 +1,33 @@
+/* Alabaster — alabaster (HeySVGs UI theme)
+   Live demo: styles/alabaster.html · Agent brief: docs/styles/alabaster.md
+   Signature: Libre Baskerville / Manrope / Space Mono · buttons: lux · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="alabaster" data-btn="lux" data-pattern="none" data-type="libre-baskerville" on <body>. */
+[data-style="alabaster"] {
+  --k-bg: #FBFBF9;
+  --k-surface: #FFFFFF;
+  --k-ink: #1E1E1E;
+  --k-accent: #B48A5A;
+  --k-accent-2: #2C2C2C;
+  --k-radius: 8px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #727271;
+  --k-accent-3: #D9C7B0;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1E1E1E;
+  --k-field-bg: #fefefd;
+  --k-line: #d8d8d6;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #cfcfcd33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B48A5A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

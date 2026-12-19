@@ -1,0 +1,33 @@
+/* Studio Dark — studio-dark (HeySVGs UI theme)
+   Live demo: styles/studio-dark.html · Agent brief: docs/styles/studio-dark.md
+   Signature: Manrope / Manrope / Space Mono · buttons: glitch · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="studio-dark" data-btn="glitch" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="studio-dark"] {
+  --k-bg: #121212;
+  --k-surface: #1C1C1C;
+  --k-ink: #F0F0F0;
+  --k-accent: #FF6B3D;
+  --k-accent-2: #FFD166;
+  --k-radius: 14px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a5a5a5;
+  --k-accent-3: #06D6A0;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C1C1C;
+  --k-card-fg: #F0F0F0;
+  --k-field-bg: #2c2c2c;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF6B3D59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

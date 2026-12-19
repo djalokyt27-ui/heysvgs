@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-layers-title hp-icon-layers-desc" data-hackpack="2.0.0" data-asset="icons/layers" data-svg="hp-icon-layers" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-layers-title">Layers — Hackpack icon</title>
+  <desc id="hp-icon-layers-desc">Three stacked diamonds for layers, design files, and stacks. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-layers-top-layer" data-layer="top-layer"><path d="M12 3 3 8l9 5 9-5-9-5Z"/></g>
+      <g id="hp-icon-layers-middle-layer" data-layer="middle-layer"><path d="m3 12.5 9 5 9-5"/></g>
+      <g id="hp-icon-layers-bottom-layer" data-layer="bottom-layer"><path d="m3 17 9 5 9-5"/></g>
+</svg>

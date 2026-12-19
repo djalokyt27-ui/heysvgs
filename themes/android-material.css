@@ -1,0 +1,33 @@
+/* Android Material — android-material (HeySVGs UI theme)
+   Live demo: styles/android-material.html · Agent brief: docs/styles/android-material.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: glass · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="android-material" data-btn="glass" data-pattern="dots" data-type="space-grotesk" on <body>. */
+[data-style="android-material"] {
+  --k-bg: #FEF7FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #1D1B20;
+  --k-accent: #6750A4;
+  --k-accent-2: #7D5260;
+  --k-radius: 24px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #736f75;
+  --k-accent-3: #386A20;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1D1B20;
+  --k-field-bg: #fffcff;
+  --k-line: #dad4db;
+  --k-border-w: 1px;
+  --k-radius-sm: 18px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d1cbd233;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #6750A459;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

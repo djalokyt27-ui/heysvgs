@@ -1,0 +1,33 @@
+/* Cyberpunk neon — cyberpunk (HeySVGs UI theme)
+   Live demo: styles/cyberpunk.html · Agent brief: docs/styles/cyberpunk.md
+   Signature: Orbitron / Manrope / Space Mono · buttons: glitch · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="cyberpunk" data-btn="glitch" data-pattern="scan" data-type="orbitron" on <body>. */
+[data-style="cyberpunk"] {
+  --k-bg: #05060A;
+  --k-surface: #0B0E17;
+  --k-ink: #F2F5FF;
+  --k-accent: #FF2E88;
+  --k-accent-2: #00E5FF;
+  --k-radius: 8px;
+  --k-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #8B93B8;
+  --k-accent-3: #B6FF3B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0B0E17;
+  --k-card-fg: #F2F5FF;
+  --k-field-bg: #1c1f27;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 0 0 1px rgba(0,229,255,0.25), 0 20px 60px rgba(255,46,136,0.18);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF2E8859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

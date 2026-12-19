@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROOVE — Brooklyn Vinyl Shop &amp; Listening Bar (est. 1974)</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Tactile 70s ink shadows and paper textures */
+    .ink-shadow { box-shadow: 4px 4px 0 #2A1810; }
+    .ink-shadow-lg { box-shadow: 6px 6px 0 #2A1810; }
+    .ink-shadow-sm { box-shadow: 2px 2px 0 #2A1810; }
+
+    .halftone-amber {
+      background-image: radial-gradient(#E59A24 1.5px, transparent 1.5px);
+      background-size: 12px 12px;
+    }
+    .halftone-ink {
+      background-image: radial-gradient(#2A1810 1px, transparent 1px);
+      background-size: 10px 10px;
+    }
+
+    @keyframes vinyl-spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-vinyl {
+      animation: vinyl-spin 10s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-vinyl { animation: none; }
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 28s linear infinite;
+    }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b-2 border-brown-ink">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin py-3 flex items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-full bg-light-primary border-2 border-brown-ink ink-shadow-sm flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">album</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-light-on-surface leading-none tracking-tight" data-design-text-token="title-lg">GROOVE</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Brooklyn, NY</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-6">
+          <a href="#new-arrivals" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">New Arrivals</a>
+          <a href="#staff-picks" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Staff Picks</a>
+          <a href="#turntable" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Turntables</a>
+          <a href="#listening-bar" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Listening Bar</a>
+          <a href="#events" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">DJ Nights</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button id="crate-counter-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-brown-ink ink-shadow-sm transition-transform duration-state-change ease-state-change hover:bg-light-secondary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span class="font-body text-label-lg tabular-nums" data-design-text-token="label-lg">Crate (<span id="crate-count">0</span>)</span>
+          </button>
+
+          <a href="#membership" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink ink-shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-glow">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Join Club</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden border-b-2 border-brown-ink bg-light-surface-container-low">
+        <!-- Subtle halftone corner accent -->
+        <div class="absolute inset-y-0 right-0 w-1/2 halftone-amber opacity-25 pointer-events-none" aria-hidden="true"></div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin py-12 lg:py-16 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- Left Copy Column -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-6">
+            <div class="flex flex-wrap items-center gap-3">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-brown-ink ink-shadow-sm -rotate-2 font-label text-label-sm uppercase">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">wb_sunny</span>
+                <span data-design-text-token="label-sm">est. 1974</span>
+              </span>
+
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-brown-ink font-label text-label-sm uppercase">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">248 Bedford Ave • Open Until 1 AM</span>
+              </span>
+            </div>
+
+            <!-- Marquee-Style Headline -->
+            <div class="bg-light-surface-container-lowest border-2 border-brown-ink rounded-lg p-6 md:p-8 ink-shadow-lg w-full">
+              <div class="flex items-center justify-between gap-2 pb-3 mb-4 border-b-2 border-brown-ink">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Now Spinning • Side A</span>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">33⅓ RPM Stereo</span>
+              </div>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Records, coffee &amp; needle drops</h1>
+            </div>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Independent crates of 70s soul, jazz-funk, and Japanese fusion by day; warm tube amps, pour-over espresso, and all-vinyl DJ sets after sundown in Williamsburg.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#new-arrivals" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink ink-shadow transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-glow">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">library_music</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Dig New Arrivals</span>
+              </a>
+
+              <a href="#listening-bar" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-brown-ink ink-shadow transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Visit Listening Bar</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Spinning Vinyl Record + Sunburst Illustration -->
+          <div class="lg:col-span-5 flex items-center justify-center relative py-4">
+            <div class="relative w-full max-w-md aspect-square flex items-center justify-center">
+              <!-- Sunburst Motif SVG -->
+              <svg viewBox="0 0 400 400" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
+                <g transform="translate(200,200)">
+                  <g fill="#E59A24" opacity="0.28">
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(0)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(22.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(45)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(67.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(90)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(112.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(135)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(157.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(180)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(202.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(225)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(247.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(270)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(292.5)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(315)"></polygon>
+                    <polygon points="0,0 -18,-195 18,-195" transform="rotate(337.5)"></polygon>
+                  </g>
+                </g>
+              </svg>
+
+              <!-- Spinning Vinyl Record SVG -->
+              <svg viewBox="0 0 360 360" class="w-80 h-80 md:w-96 md:h-96 animate-vinyl drop-shadow-md relative z-10" role="img" aria-label="Spinning GROOVE vinyl record illustration">
+                <!-- Outer Vinyl Disc -->
+                <circle cx="180" cy="180" r="168" fill="#2A1810" stroke="#2A1810" stroke-width="4"></circle>
+                <!-- Vinyl Grooves -->
+                <circle cx="180" cy="180" r="154" fill="none" stroke="#453027" stroke-width="1.5"></circle>
+                <circle cx="180" cy="180" r="140" fill="none" stroke="#39251D" stroke-width="1.2"></circle>
+                <circle cx="180" cy="180" r="126" fill="none" stroke="#453027" stroke-width="1.5"></circle>
+                <circle cx="180" cy="180" r="112" fill="none" stroke="#39251D" stroke-width="1.2"></circle>
+                <circle cx="180" cy="180" r="98" fill="none" stroke="#453027" stroke-width="1.5"></circle>
+                <circle cx="180" cy="180" r="84" fill="none" stroke="#39251D" stroke-width="1.2"></circle>
+                <!-- Warm Gloss Arc -->
+                <path d="M 60 110 A 138 138 0 0 1 180 42" fill="none" stroke="#7A5E52" stroke-width="3" stroke-linecap="round" opacity="0.5"></path>
+                <path d="M 300 250 A 138 138 0 0 1 180 318" fill="none" stroke="#7A5E52" stroke-width="3" stroke-linecap="round" opacity="0.5"></path>
+                <!-- Center Label (Burnt Orange & Warm Amber) -->
+                <circle cx="180" cy="180" r="62" fill="#C84B18" stroke="#2A1810" stroke-width="3"></circle>
+                <path d="M 118 180 A 62 62 0 0 1 242 180 Z" fill="#E59A24" stroke="#2A1810" stroke-width="2"></path>
+                <text x="180" y="156" text-anchor="middle" fill="#2A1810" font-family="Fraunces, serif" font-weight="800" font-size="18">GROOVE</text>
+                <text x="180" y="206" text-anchor="middle" fill="#FFFDF7" font-family="Source Code Pro, monospace" font-weight="600" font-size="10">BROOKLYN • 1974</text>
+                <text x="180" y="221" text-anchor="middle" fill="#FFFDF7" font-family="Source Code Pro, monospace" font-weight="600" font-size="9">SIDE A • 33⅓ RPM</text>
+                <!-- Spindle Hole -->
+                <circle cx="180" cy="180" r="8" fill="#FBF5E8" stroke="#2A1810" stroke-width="2.5"></circle>
+              </svg>
+
+              <!-- Sticker Badge Overlay -->
+              <div class="absolute bottom-4 right-2 md:right-6 z-20 rotate-3 bg-light-surface-container-lowest border-2 border-brown-ink rounded-md px-3.5 py-2 ink-shadow-sm">
+                <span class="block font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Fresh Pressing</span>
+                <span class="block font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">400+ New LPs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ticker Marquee Strip -->
+        <div class="border-t-2 border-brown-ink bg-light-primary text-light-on-primary py-2.5 overflow-hidden">
+          <div class="marquee-track font-label text-label-md uppercase tracking-wider">
+            <span class="mx-6">★ NEW ARRIVALS EVERY FRIDAY</span>
+            <span class="mx-6">★ ESPRESSO &amp; POUR-OVER BAR</span>
+            <span class="mx-6">★ KLIPSCHORN ANALOG SOUND</span>
+            <span class="mx-6">★ WE BUY USED VINYL COLLECTIONS</span>
+            <span class="mx-6">★ 248 BEDFORD AVE, BROOKLYN</span>
+            <span class="mx-6">★ NEW ARRIVALS EVERY FRIDAY</span>
+            <span class="mx-6">★ ESPRESSO &amp; POUR-OVER BAR</span>
+            <span class="mx-6">★ KLIPSCHORN ANALOG SOUND</span>
+            <span class="mx-6">★ WE BUY USED VINYL COLLECTIONS</span>
+            <span class="mx-6">★ 248 BEDFORD AVE, BROOKLYN</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals Crate-Digging Grid -->
+      <section id="new-arrivals" class="py-16 border-b-2 border-brown-ink bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase mb-3" data-design-text-token="label-sm">Fresh in the Bins</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">New Arrivals</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Ultrasonically cleaned, play-graded, and sleeved in archival poly. Tap any record to drop it into your crate.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Album Card 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-4 p-4 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+              <div class="flex flex-col gap-3">
+                <div class="relative aspect-square rounded-md border-2 border-brown-ink overflow-hidden bg-light-surface-container">
+                  <img src="./assets/img-1.png" alt="Sunburst Jazz album cover by Roy Ayers Ubiquity" class="w-full h-full object-cover">
+                  <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Jazz-Funk</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mystic Voyage</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Roy Ayers Ubiquity</p>
+                </div>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <div>
+                  <span class="block font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$34.00</span>
+                  <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">1975 OG • VG+</span>
+                </div>
+                <button type="button" class="crate-add-btn px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink font-body text-label-lg transition-transform duration-state-change hover:-translate-y-0.5" data-album="Mystic Voyage">
+                  <span data-design-text-token="label-lg">Crate It</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Album Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-4 p-4 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+              <div class="flex flex-col gap-3">
+                <div class="relative aspect-square rounded-md border-2 border-brown-ink overflow-hidden bg-light-surface-container">
+                  <img src="./assets/img-2.png" alt="Velvet Garden album cover by Shuggie Otis" class="w-full h-full object-cover">
+                  <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Psych Soul</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Inspiration Info</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Shuggie Otis</p>
+                </div>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <div>
+                  <span class="block font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$42.00</span>
+                  <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">1974 Epic • NM</span>
+                </div>
+                <button type="button" class="crate-add-btn px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink font-body text-label-lg transition-transform duration-state-change hover:-translate-y-0.5" data-album="Inspiration Info">
+                  <span data-design-text-token="label-lg">Crate It</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Album Card 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-4 p-4 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+              <div class="flex flex-col gap-3">
+                <div class="relative aspect-square rounded-md border-2 border-brown-ink overflow-hidden bg-light-surface-container">
+                  <img src="./assets/img-3.png" alt="Sunset Highway album cover by Casiopea" class="w-full h-full object-cover">
+                  <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">City Pop</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mint Jams</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Casiopea</p>
+                </div>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <div>
+                  <span class="block font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$58.00</span>
+                  <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">JPN Press • OBI</span>
+                </div>
+                <button type="button" class="crate-add-btn px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink font-body text-label-lg transition-transform duration-state-change hover:-translate-y-0.5" data-album="Mint Jams">
+                  <span data-design-text-token="label-lg">Crate It</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Album Card 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-4 p-4 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+              <div class="flex flex-col gap-3">
+                <div class="relative aspect-square rounded-md border-2 border-brown-ink overflow-hidden bg-light-surface-container">
+                  <img src="./assets/img-4.png" alt="Echo Chamber Dub album cover by King Tubby" class="w-full h-full object-cover">
+                  <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Roots Dub</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dub from the Roots</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">King Tubby</p>
+                </div>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <div>
+                  <span class="block font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">$29.00</span>
+                  <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">180g Reissue • Mint</span>
+                </div>
+                <button type="button" class="crate-add-btn shrink-0 whitespace-nowrap px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink font-body text-label-lg transition-transform duration-state-change hover:-translate-y-0.5" data-album="Dub from the Roots">
+                  <span data-design-text-token="label-lg">Crate It</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Staff Picks & Turntable Spotlight (2-Column Editorial Split) -->
+      <section class="py-16 border-b-2 border-brown-ink bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Staff Picks List (5 cols) -->
+          <div id="staff-picks" class="lg:col-span-5 flex flex-col gap-6">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-brown-ink font-label text-label-sm uppercase mb-3" data-design-text-token="label-sm">Clerk Recommends</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Staff Picks</h2>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <!-- Staff Pick 1 -->
+              <article class="p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Picked by Marcus</span>
+                  <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">$28.00</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Clube da Esquina — Milton Nascimento</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Sun-drenched Brazilian folk-psych from &#39;72. Put this on with a cortado and let Side B wash over you.&#34;
+                </p>
+              </article>
+
+              <!-- Staff Pick 2 -->
+              <article class="p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Picked by Elena</span>
+                  <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">$36.00</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Journey in Satchidananda — Alice Coltrane</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Harp, oud, and Cecil McBee&#39;s upright bass. Our go-to late-night opener when the tube amps warm up.&#34;
+                </p>
+              </article>
+
+              <!-- Staff Pick 3 -->
+              <article class="p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Picked by Devon</span>
+                  <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">$26.00</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Expansions — Lonnie Liston Smith</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Fender Rhodes heaven. That title track never fails to get the whole listening room nodding.&#34;
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Turntable Spotlight Product (7 cols) -->
+          <div id="turntable" class="lg:col-span-7">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-6 md:p-8 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow-lg flex flex-col gap-6">
+              <header class="flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <span class="inline-block px-3 py-1 rounded-full bg-light-primary/10 text-light-primary border border-brown-ink font-label text-label-sm uppercase mb-2" data-design-text-token="label-sm">Turntable Spotlight • Bench Restored</span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Thorens TD-160 Walnut Edition</h2>
+                </div>
+                <div class="text-right">
+                  <span class="block font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">$895.00</span>
+                  <span class="block font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">1-Year Shop Warranty</span>
+                </div>
+              </header>
+
+              <div class="relative rounded-md border-2 border-brown-ink overflow-hidden bg-light-surface-container">
+                <img src="./assets/img-5.png" alt="Restored 1970s walnut-plinth turntable with brushed aluminum tonearm" class="w-full h-72 md:h-80 object-cover">
+                <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-brown-ink rotate-2 font-label text-label-sm uppercase" data-design-text-token="label-sm">Audition in Shop</span>
+              </div>
+
+              <!-- Specs Grid -->
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 p-4 rounded-md bg-light-surface-container-low border-2 border-brown-ink">
+                <div>
+                  <span class="block font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Drive System</span>
+                  <span class="block font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Belt-Drive Subchassis</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Platter</span>
+                  <span class="block font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">3.2 kg Zinc Alloy</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Tonearm</span>
+                  <span class="block font-body text-body-md text-light-on-surface" data-design-text-token="body-md">TP-16 Gimballed</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Cartridge</span>
+                  <span class="block font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Nagaoka MP-110</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Speeds</span>
+                  <span class="block font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">33⅓ &amp; 45 RPM</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Plinth</span>
+                  <span class="block font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Oiled American Walnut</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+                  Recapped motor board, fresh silicone damping, and custom solid walnut plinth crafted in Red Hook.
+                </p>
+                <a href="#listening-bar" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink ink-shadow-sm transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">headphones</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Book Listening Demo</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Listening Bar Section with Hours & Photo -->
+      <section id="listening-bar" class="py-16 border-b-2 border-brown-ink bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 relative">
+            <div class="rounded-lg border-2 border-brown-ink ink-shadow-lg overflow-hidden bg-light-surface-container">
+              <img src="./assets/img-6.png" alt="Inside GROOVE Brooklyn vinyl listening bar with warm amber pendant lights, tube amps, and espresso counter" class="w-full h-80 md:h-96 object-cover">
+            </div>
+            <div class="absolute -bottom-4 left-4 md:left-6 px-4 py-2 rounded-md bg-light-secondary-container text-light-on-secondary-container border-2 border-brown-ink ink-shadow-sm -rotate-1">
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Espresso by Day • Natural Wine &amp; Amari by Night</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <span class="inline-flex w-fit items-center gap-2 px-3 py-1 rounded-full bg-light-surface-container-low border border-brown-ink font-label text-label-sm uppercase text-light-on-surface" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              The Listening Bar
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Pull up a stool by the horns</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Behind the record bins sits our 22-seat hi-fi bar. We pull single-origin espresso until 5 PM, then switch to skin-contact wines, Japanese highballs, and deep album sides played start to finish.
+            </p>
+
+            <!-- Hours Card -->
+            <div class="p-5 rounded-lg bg-light-surface-container-low border-2 border-brown-ink ink-shadow-sm flex flex-col gap-3">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Shop &amp; Bar Hours</span>
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Walk-ins Welcome</span>
+              </div>
+              <dl class="grid grid-cols-1 gap-2 font-body text-body-md">
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Tue – Thu</dt>
+                  <dd class="font-label text-label-md text-light-on-surface tabular-nums">11:00 AM – 10:00 PM</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Fri – Sat</dt>
+                  <dd class="font-label text-label-md text-light-on-surface tabular-nums">11:00 AM – 1:00 AM</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Sunday</dt>
+                  <dd class="font-label text-label-md text-light-on-surface tabular-nums">12:00 PM – 8:00 PM</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Monday</dt>
+                  <dd class="font-label text-label-md text-light-outline">Closed for Crate Digging</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Events Calendar Strip (Upcoming DJ Nights) -->
+      <section id="events" class="py-16 border-b-2 border-brown-ink bg-light-surface-container">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-light-primary/10 text-light-primary border border-brown-ink font-label text-label-sm uppercase mb-3" data-design-text-token="label-sm">All-Vinyl Sessions</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Upcoming DJ Nights</h2>
+            </div>
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">No Cover Before 10 PM • Two Rotary Mixers</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+            <!-- Event 1 -->
+            <article class="h-full p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase tabular-nums" data-design-text-token="label-sm">FRI DEC 18</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">9 PM – LATE</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">DJ Marisol</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Brazilian MPB, samba-soul &amp; cosmic boogie 45s.</p>
+              </div>
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Rotaries + Dual 1200s</span>
+            </article>
+
+            <!-- Event 2 -->
+            <article class="h-full p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase tabular-nums" data-design-text-token="label-sm">SAT DEC 19</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">9 PM – 1 AM</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Theo &amp; Wax Collective</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Deep Loft classics, Philly soul &amp; early disco edits.</p>
+              </div>
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Guest Selector</span>
+            </article>
+
+            <!-- Event 3 -->
+            <article class="h-full p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-sm bg-light-tertiary-container text-light-on-tertiary-container border border-brown-ink font-label text-label-sm uppercase tabular-nums" data-design-text-token="label-sm">SUN DEC 20</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">4 PM – 8 PM</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Deep Album Sunday</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Full-album playback: Stevie Wonder&#39;s Songs in the Key of Life.</p>
+              </div>
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Guided Listening</span>
+            </article>
+
+            <!-- Event 4 -->
+            <article class="h-full p-5 rounded-lg bg-light-surface-container-lowest border-2 border-brown-ink ink-shadow flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-brown-ink font-label text-label-sm uppercase tabular-nums" data-design-text-token="label-sm">THU DEC 24</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">8 PM – LATE</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kenji Sato</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tokyo jazz-kissaten rarities &amp; 70s fusion grooves.</p>
+              </div>
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">All-Japanese Wax</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Card Section -->
+      <section id="membership" class="py-16 bg-light-surface relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 md:px-page-margin">
+          <div class="rounded-xl bg-light-secondary-container border-2 border-brown-ink ink-shadow-lg p-6 md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative overflow-hidden">
+            <div class="lg:col-span-7 flex flex-col gap-4 relative z-10">
+              <span class="inline-flex w-fit px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-brown-ink font-label text-label-sm uppercase" data-design-text-token="label-sm">Wax &amp; Pour Club</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-secondary-container text-balance" data-design-text-token="headline-lg">Get first dibs on Friday crates &amp; free Saturday pour-overs</h2>
+              <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-secondary-container">
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+                  <span>10% off every used LP, 45, and hi-fi accessory in the shop</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+                  <span>24-hour early access to Japanese imports and rare groove drops</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+                  <span>Priority booth seating at the listening bar on weekend nights</span>
+                </li>
+              </ul>
+              <div class="pt-2">
+                <button id="join-club-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary border-2 border-brown-ink ink-shadow transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">card_membership</span>
+                  <span class="font-body text-label-lg tabular-nums" data-design-text-token="label-lg">Join Wax &amp; Pour — $18/mo</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Tactile Physical Membership Card Mockup -->
+            <div class="lg:col-span-5 relative z-10">
+              <div class="rounded-lg bg-light-inverse-surface text-light-inverse-on-surface border-2 border-brown-ink ink-shadow p-6 rotate-1 flex flex-col justify-between gap-6">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <span class="block font-display text-headline-md leading-none" data-design-text-token="headline-md">GROOVE</span>
+                    <span class="block font-label text-label-sm uppercase text-light-secondary-container mt-1" data-design-text-token="label-sm">Member Pass • est. 1974</span>
+                  </div>
+                  <span class="material-symbols-outlined text-headline-lg text-light-secondary-container" aria-hidden="true">album</span>
+                </div>
+                <div class="border-t border-light-outline pt-4 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="block font-label text-label-sm uppercase text-light-outline-variant" data-design-text-token="label-sm">Brooklyn, NY</span>
+                    <span class="block font-label text-label-md tabular-nums" data-design-text-token="label-md">NO. 074-1974</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm uppercase" data-design-text-token="label-sm">VIP Crate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t-2 border-brown-ink py-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-light-primary border-2 border-cream-paper flex items-center justify-center text-light-on-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">album</span>
+            </span>
+            <span class="font-display text-headline-md" data-design-text-token="headline-md">GROOVE</span>
+          </div>
+          <p class="font-body text-body-md text-light-outline-variant max-w-sm text-pretty" data-design-text-token="body-md">
+            Independent vinyl records, restored hi-fi turntables, and late-night espresso &amp; listening in Williamsburg since 1974.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase text-light-secondary-container" data-design-text-token="label-sm">Visit the Shop</span>
+          <p class="font-body text-body-md" data-design-text-token="body-md">248 Bedford Ave, Brooklyn, NY 11249</p>
+          <p class="font-label text-label-md text-light-outline-variant tabular-nums" data-design-text-token="label-md">(718) 555-0174 • hello@groovebk.com</p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase text-light-secondary-container" data-design-text-token="label-sm">Explore</span>
+          <nav aria-label="Footer" class="flex flex-col gap-1.5 font-body text-body-md">
+            <a href="#new-arrivals" class="hover:text-light-secondary-container transition-colors">New Arrivals</a>
+            <a href="#staff-picks" class="hover:text-light-secondary-container transition-colors">Staff Picks</a>
+            <a href="#turntable" class="hover:text-light-secondary-container transition-colors">Turntable Spotlight</a>
+            <a href="#listening-bar" class="hover:text-light-secondary-container transition-colors">Listening Bar</a>
+            <a href="#events" class="hover:text-light-secondary-container transition-colors">DJ Nights</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin mt-10 pt-6 border-t border-light-on-surface-variant flex flex-wrap items-center justify-between gap-4 font-label text-label-sm text-light-outline-variant">
+        <span>© 1974–2026 GROOVE RECORDS &amp; LISTENING BAR BROOKLYN</span>
+        <span>KEEP THE NEEDLE ON THE WAX</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Minimal interactive crate feedback -->
+  <div id="crate-toast" hidden class="fixed bottom-6 right-6 z-40 px-4 py-3 rounded-lg bg-light-inverse-surface text-light-inverse-on-surface border-2 border-brown-ink ink-shadow flex items-center gap-2 font-body text-body-md" role="status" aria-live="polite">
+    <span class="material-symbols-outlined text-light-secondary-container" aria-hidden="true">album</span>
+    <span id="crate-toast-text">Added to your crate</span>
+  </div>
+
+  <script>
+    (function () {
+      var countEl = document.getElementById('crate-count');
+      var toastEl = document.getElementById('crate-toast');
+      var toastText = document.getElementById('crate-toast-text');
+      var count = 0;
+      var timer = null;
+
+      function showToast(msg) {
+        if (!toastEl || !toastText) return;
+        toastText.textContent = msg;
+        toastEl.hidden = false;
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(function () {
+          toastEl.hidden = true;
+        }, 2200);
+      }
+
+      document.querySelectorAll('.crate-add-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          count += 1;
+          if (countEl) countEl.textContent = String(count);
+          var album = btn.getAttribute('data-album') || 'Record';
+          showToast('Dropped "' + album + '" into your crate');
+        });
+      });
+
+      var joinBtn = document.getElementById('join-club-btn');
+      if (joinBtn) {
+        joinBtn.addEventListener('click', function () {
+          showToast('Wax & Pour Club pass reserved at the counter!');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

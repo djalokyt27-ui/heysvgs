@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="frog-hop-title frog-hop-desc" data-hackpack="2.0.0" data-asset="animated/frog-hop">
+  <title id="frog-hop-title">Frog hop — Hackpack animated SVG</title>
+  <desc id="frog-hop-desc">A mint frog hopping in place with squashing cheeks, a landing shadow, and lifting arms. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="frog-hop-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-mint, #9AF0C3)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="frog-hop-shadow" data-layer="shadow"><ellipse cx="100" cy="168" rx="46" ry="9" fill="var(--hp-ink, #1A1724)" opacity=".16"><animate attributeName="rx" values="46;28;46;46" keyTimes="0;.36;.72;1" dur="1.5s" repeatCount="indefinite"/></ellipse></g>
+      <g id="frog-hop-frog" data-layer="frog">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -42;0 0;0 0" keyTimes="0;.36;.72;1" dur="1.5s" repeatCount="indefinite" calcMode="spline" keySplines=".3 0 .6 1;.4 0 .7 1;0 0 1 1"/>
+        <g id="frog-hop-legs" data-layer="legs">
+          <path d="M50 140c-14-4-22 4-22 14 0 8 8 14 22 10" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M150 140c14-4 22 4 22 14 0 8-8 14-22 10" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        </g>
+        <g id="frog-hop-body" data-layer="body">
+          <ellipse cx="100" cy="122" rx="60" ry="44" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+          <ellipse cx="100" cy="102" rx="44" ry="34" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+          <ellipse cx="100" cy="136" rx="32" ry="20" fill="var(--hp-surface, #FFFDF7)" opacity=".75"/>
+          <ellipse cx="86" cy="158" rx="15" ry="7" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+          <ellipse cx="114" cy="158" rx="15" ry="7" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+        </g>
+        <g id="frog-hop-eyes" data-layer="eyes">
+          <circle cx="76" cy="72" r="20" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+          <circle cx="124" cy="72" r="20" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+          <g><g><ellipse cx="78" cy="74" rx="7" ry="8.049999999999999" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.86;0.9;0.9400000000000001;1" dur="3.6s" repeatCount="indefinite"/></ellipse><circle cx="80.38" cy="71.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g></g><g><g><ellipse cx="122" cy="74" rx="7" ry="8.049999999999999" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.86;0.9;0.9400000000000001;1" dur="3.6s" repeatCount="indefinite"/></ellipse><circle cx="124.38" cy="71.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g></g>
+          <path d="M64 70a16 16 0 0 1 12-16M112 70a16 16 0 0 1 12-16" fill="none" stroke="var(--hp-mint, #9AF0C3)" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <g id="frog-hop-face" data-layer="face">
+          <path d="M76 112c14 18 34 18 48 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.8" stroke-linecap="round"/>
+          <ellipse cx="52" cy="102" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="148" cy="102" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        </g>
+      </g>
+      <g id="frog-hop-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(162 46) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(38 54) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin=".5s" repeatCount="indefinite"/></g>
+</svg>

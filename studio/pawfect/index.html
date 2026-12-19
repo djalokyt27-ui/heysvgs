@@ -1,0 +1,678 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAWFECT — Find your new best friend</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .paw-filled { font-variation-settings: 'FILL' 1, 'wght' 600; }
+    .heart-filled { font-variation-settings: 'FILL' 1, 'wght' 600; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-butter-container selection:text-on-butter-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm sm:gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-full">
+          <span class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg paw-filled" aria-hidden="true">pets</span>
+          </span>
+          <span class="font-display text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">PAWFECT</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#adoptable-pets" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Adopt</a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">How it works</a>
+          <a href="#happy-tails" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Happy tails</a>
+          <a href="#foster" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Foster</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm sm:gap-gutter-md shrink-0">
+          <button type="button" id="nav-favorites-btn" aria-label="Saved favorite pets" class="relative inline-flex items-center gap-gutter-xs px-gutter-sm sm:px-gutter-md py-gutter-sm rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface shadow-sm hover:bg-coral-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-primary heart-filled" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-md text-on-surface hidden sm:inline" data-design-text-token="label-md">Saved</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" id="favorites-count" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">1</span>
+            </span>
+          </button>
+
+          <a href="#adoptable-pets" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md shadow-md hover:bg-primary-container hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Browse pets</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-page-margin pt-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <!-- Left Copy + Search Bar -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-mint-container text-on-mint-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm">
+                <span class="material-symbols-outlined text-label-md paw-filled" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-sm">420+ pets ready for loving homes</span>
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Find your new best friend
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Meet vaccinated, foster-raised dogs and cats near you. Filter by personality, book a cozy playdate, and bring home a tail-wagging companion.
+            </p>
+
+            <!-- Search Bar with Species, Age, Location Filters & Chunky Primary Button -->
+            <form id="pet-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="bg-surface-container-lowest rounded-xl lg:rounded-full p-gutter-sm shadow-lg border-2 border-outline-variant grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 items-center gap-gutter-sm">
+              <!-- Species Filter -->
+              <div class="lg:col-span-3 flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-low">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">pets</span>
+                <label for="filter-species" class="sr-only">Species</label>
+                <select id="filter-species" class="w-full bg-transparent border-none font-label text-label-md text-on-surface focus:ring-0 py-gutter-xs pr-gutter-lg cursor-pointer">
+                  <option value="all">All species</option>
+                  <option value="dog">Dogs</option>
+                  <option value="cat">Cats</option>
+                </select>
+              </div>
+
+              <!-- Age Filter -->
+              <div class="lg:col-span-3 flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-low">
+                <span class="material-symbols-outlined text-title-md text-butter" aria-hidden="true">cake</span>
+                <label for="filter-age" class="sr-only">Age</label>
+                <select id="filter-age" class="w-full bg-transparent border-none font-label text-label-md text-on-surface focus:ring-0 py-gutter-xs pr-gutter-lg cursor-pointer">
+                  <option value="all">Any age</option>
+                  <option value="baby">Puppy / Kitten</option>
+                  <option value="young">Young (1–3 yrs)</option>
+                  <option value="adult">Adult (3+ yrs)</option>
+                </select>
+              </div>
+
+              <!-- Location Filter -->
+              <div class="lg:col-span-3 flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-low">
+                <span class="material-symbols-outlined text-title-md text-mint" aria-hidden="true">location_on</span>
+                <label for="filter-location" class="sr-only">Location</label>
+                <input id="filter-location" type="text" placeholder="Austin, TX" class="w-full bg-transparent border-none font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0 py-gutter-xs">
+              </div>
+
+              <!-- Chunky Primary Button -->
+              <div class="lg:col-span-3">
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg shadow-md hover:bg-primary-container hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+                  <span data-design-text-token="label-lg">Find match</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Hero Illustration + Sticker Badges -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative bg-butter-container rounded-xl p-gutter-md shadow-lg border-4 border-surface-container-lowest overflow-hidden">
+              <img src="./assets/img-inline.png" alt="Rounded illustration of a happy golden puppy and smiling ginger cat" class="w-full h-80 md:h-96 object-cover rounded-lg">
+            </div>
+
+            <!-- Sticker Badge Top-Left -->
+            <div class="absolute -top-3 -left-2 bg-mint-container text-on-mint-container px-gutter-md py-gutter-sm rounded-full border-2 border-surface-container-lowest shadow-md -rotate-3 flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">favorite</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Foster-loved</span>
+            </div>
+
+            <!-- Sticker Badge Bottom-Right -->
+            <div class="absolute -bottom-3 right-4 bg-coral-container text-on-coral-container px-gutter-md py-gutter-sm rounded-full border-2 border-surface-container-lowest shadow-md rotate-2 flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">98% happy matches</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Adoptable Pet Cards Grid -->
+      <section id="adoptable-pets" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Pets waiting to meet you
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Tap the heart on any friend to save them to your shortlist.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Quick species filter">
+            <button type="button" data-quick-filter="all" class="quick-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md shadow-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-md">All pets</span>
+            </button>
+            <button type="button" data-quick-filter="dog" class="quick-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md hover:bg-butter-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Dogs</span>
+            </button>
+            <button type="button" data-quick-filter="cat" class="quick-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-md hover:bg-mint-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Cats</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="pet-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Pet Card 1: Barnaby -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-species="dog" data-age="young" data-location="austin" class="pet-card h-full bg-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-outline-variant flex flex-col gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change ease-state-change">
+            <div class="relative rounded-lg overflow-hidden bg-surface-container h-60">
+              <img src="./assets/img-1.png" alt="Barnaby the Golden Retriever Mix" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-mint-container text-on-mint-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm" data-design-text-token="label-sm">
+                Kid-friendly
+              </span>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favorite Barnaby" aria-pressed="true" class="fav-btn absolute top-3 right-3 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-primary border border-outline-variant shadow-sm hover:scale-110 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg heart-filled" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <header class="flex items-start justify-between gap-gutter-sm px-gutter-xs">
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Barnaby</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Golden Retriever Mix</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2 yrs</span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant px-gutter-xs flex-1" data-design-text-token="body-md">
+              Sunny, gentle walker who greets every neighbor with a soft toy.
+            </p>
+
+            <footer class="px-gutter-xs pt-gutter-xs">
+              <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-full bg-coral-container text-on-coral-container font-label text-label-md hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Meet Barnaby</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Pet Card 2: Mochi -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-species="cat" data-age="young" data-location="austin" class="pet-card h-full bg-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-outline-variant flex flex-col gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change ease-state-change">
+            <div class="relative rounded-lg overflow-hidden bg-surface-container h-60">
+              <img src="./assets/img-2.png" alt="Mochi the Fluffy Calico cat" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-butter-container text-on-butter-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm" data-design-text-token="label-sm">
+                Cuddle bug
+              </span>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favorite Mochi" aria-pressed="false" class="fav-btn absolute top-3 right-3 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant shadow-sm hover:text-primary hover:scale-110 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <header class="flex items-start justify-between gap-gutter-sm px-gutter-xs">
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Mochi</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Fluffy Calico</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">1 yr</span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant px-gutter-xs flex-1" data-design-text-token="body-md">
+              Loves sunlit windowsills, soft chin scratches, and afternoon naps.
+            </p>
+
+            <footer class="px-gutter-xs pt-gutter-xs">
+              <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-full bg-coral-container text-on-coral-container font-label text-label-md hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Meet Mochi</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Pet Card 3: Biscuit -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-species="dog" data-age="adult" data-location="round rock" class="pet-card h-full bg-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-outline-variant flex flex-col gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change ease-state-change">
+            <div class="relative rounded-lg overflow-hidden bg-surface-container h-60">
+              <img src="./assets/img-3.png" alt="Biscuit the Pembroke Welsh Corgi" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-coral-container text-on-coral-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm" data-design-text-token="label-sm">
+                Playful
+              </span>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favorite Biscuit" aria-pressed="false" class="fav-btn absolute top-3 right-3 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant shadow-sm hover:text-primary hover:scale-110 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <header class="flex items-start justify-between gap-gutter-sm px-gutter-xs">
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Biscuit</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Pembroke Corgi</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3 yrs</span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant px-gutter-xs flex-1" data-design-text-token="body-md">
+              Expert ball-chaser with big ears and an even bigger smile.
+            </p>
+
+            <footer class="px-gutter-xs pt-gutter-xs">
+              <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-full bg-coral-container text-on-coral-container font-label text-label-md hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Meet Biscuit</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Pet Card 4: Olive -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-species="cat" data-age="baby" data-location="austin" class="pet-card h-full bg-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-outline-variant flex flex-col gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change ease-state-change">
+            <div class="relative rounded-lg overflow-hidden bg-surface-container h-60">
+              <img src="./assets/img-4.png" alt="Olive the Tuxedo Kitten" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-mint-container text-on-mint-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm" data-design-text-token="label-sm">
+                Curious
+              </span>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favorite Olive" aria-pressed="false" class="fav-btn absolute top-3 right-3 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant shadow-sm hover:text-primary hover:scale-110 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <header class="flex items-start justify-between gap-gutter-sm px-gutter-xs">
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Olive</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Tuxedo Kitten</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">4 mos</span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant px-gutter-xs flex-1" data-design-text-token="body-md">
+              Tiny tuxedo explorer who purrs the second you pick her up.
+            </p>
+
+            <footer class="px-gutter-xs pt-gutter-xs">
+              <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-full bg-coral-container text-on-coral-container font-label text-label-md hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Meet Olive</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Pet Card 5: Waffles -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-species="dog" data-age="adult" data-location="cedar park" class="pet-card h-full bg-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-outline-variant flex flex-col gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change ease-state-change">
+            <div class="relative rounded-lg overflow-hidden bg-surface-container h-60">
+              <img src="./assets/img-5.png" alt="Waffles the Terrier Mix" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-butter-container text-on-butter-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm" data-design-text-token="label-sm">
+                House-trained
+              </span>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favorite Waffles" aria-pressed="false" class="fav-btn absolute top-3 right-3 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant shadow-sm hover:text-primary hover:scale-110 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <header class="flex items-start justify-between gap-gutter-sm px-gutter-xs">
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Waffles</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Terrier Mix</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">4 yrs</span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant px-gutter-xs flex-1" data-design-text-token="body-md">
+              Calm porch-lounger who gets along wonderfully with other dogs.
+            </p>
+
+            <footer class="px-gutter-xs pt-gutter-xs">
+              <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-full bg-coral-container text-on-coral-container font-label text-label-md hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Meet Waffles</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Pet Card 6: Peaches -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-species="cat" data-age="young" data-location="austin" class="pet-card h-full bg-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-outline-variant flex flex-col gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change ease-state-change">
+            <div class="relative rounded-lg overflow-hidden bg-surface-container h-60">
+              <img src="./assets/img-6.png" alt="Peaches the Orange Tabby cat" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-coral-container text-on-coral-container border-2 border-surface-container-lowest shadow-sm font-label text-label-sm" data-design-text-token="label-sm">
+                Gentle soul
+              </span>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Favorite Peaches" aria-pressed="false" class="fav-btn absolute top-3 right-3 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant shadow-sm hover:text-primary hover:scale-110 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <header class="flex items-start justify-between gap-gutter-sm px-gutter-xs">
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Peaches</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Orange Tabby</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2 yrs</span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant px-gutter-xs flex-1" data-design-text-token="body-md">
+              Sweet bookworm companion who loves quiet evenings on the couch.
+            </p>
+
+            <footer class="px-gutter-xs pt-gutter-xs">
+              <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-full bg-coral-container text-on-coral-container font-label text-label-md hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Meet Peaches</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+
+        <p id="no-results-msg" hidden class="text-center font-body text-body-lg text-on-surface-variant py-gutter-xl">
+          No pets matched those filters—try selecting &#34;All species&#34; or clearing your location.
+        </p>
+      </section>
+
+      <!-- How Adoption Works 3-Step Strip -->
+      <section id="how-it-works" class="max-w-7xl mx-auto px-page-margin py-gutter-xl">
+        <div class="bg-surface-container-low rounded-xl p-gutter-xl border border-outline-variant">
+          <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              How adoption works
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Three joyful steps from your first search to a warm welcome home.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Step 1 -->
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-outline-variant flex flex-col items-center text-center gap-gutter-md h-full">
+              <div class="w-16 h-16 rounded-full bg-coral-container text-on-coral-container flex items-center justify-center border-2 border-surface-container-lowest shadow-sm">
+                <span class="material-symbols-outlined text-headline-md paw-filled" aria-hidden="true">search</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Browse &amp; favorite</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Filter local dogs and cats by age and lifestyle, and save the ones who steal your heart.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-outline-variant flex flex-col items-center text-center gap-gutter-md h-full">
+              <div class="w-16 h-16 rounded-full bg-butter-container text-on-butter-container flex items-center justify-center border-2 border-surface-container-lowest shadow-sm">
+                <span class="material-symbols-outlined text-headline-md paw-filled" aria-hidden="true">calendar_month</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Meet &amp; greet</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Chat with their foster family and schedule a relaxed park walk or cozy living-room visit.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-outline-variant flex flex-col items-center text-center gap-gutter-md h-full">
+              <div class="w-16 h-16 rounded-full bg-mint-container text-on-mint-container flex items-center justify-center border-2 border-surface-container-lowest shadow-sm">
+                <span class="material-symbols-outlined text-headline-md paw-filled" aria-hidden="true">home</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Bring them home</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Finish a quick adoption check-in and head home with starter food, records, and support.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Happy-Tails Testimonials with Paw Ratings -->
+      <section id="happy-tails" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Happy tails from new families
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Real stories from adopters who found their match on PAWFECT.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Testimonial 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest rounded-xl p-gutter-lg shadow-md border border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs text-primary" aria-label="5 out of 5 paws">
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant flex-1 text-pretty" data-design-text-token="body-md">
+              &#34;The foster notes were spot on. We met Milo on Saturday morning and by Sunday night he was snoring happily on our couch.&#34;
+            </p>
+            <header class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <div>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Maya &amp; Milo</h3>
+                <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Adopted 4 months ago</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-butter-container text-on-butter-container font-label text-label-sm" data-design-text-token="label-sm">Dog match</span>
+            </header>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest rounded-xl p-gutter-lg shadow-md border border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs text-primary" aria-label="5 out of 5 paws">
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant flex-1 text-pretty" data-design-text-token="body-md">
+              &#34;As first-time cat parents, having a video chat with Cleo&#39;s foster mom made everything feel effortless and reassuring.&#34;
+            </p>
+            <header class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <div>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Devon &amp; Cleo</h3>
+                <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Adopted 2 months ago</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-mint-container text-on-mint-container font-label text-label-sm" data-design-text-token="label-sm">Cat match</span>
+            </header>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest rounded-xl p-gutter-lg shadow-md border border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs text-primary" aria-label="5 out of 5 paws">
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant flex-1 text-pretty" data-design-text-token="body-md">
+              &#34;PAWFECT paired our kids with Poppy, a gentle senior pup who loves backyard picnics as much as we do.&#34;
+            </p>
+            <header class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <div>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Priya &amp; Poppy</h3>
+                <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Adopted 6 months ago</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-coral-container text-on-coral-container font-label text-label-sm" data-design-text-token="label-sm">Family match</span>
+            </header>
+          </article>
+        </div>
+      </section>
+
+      <!-- Foster Call-To-Action Banner -->
+      <section id="foster" class="max-w-7xl mx-auto px-page-margin pb-section">
+        <div class="bg-butter-container rounded-xl p-gutter-xl shadow-lg border-2 border-surface-container-lowest grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl overflow-hidden">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface shadow-sm font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-md text-primary paw-filled" aria-hidden="true">volunteer_activism</span>
+              <span data-design-text-token="label-sm">Supplies &amp; vet care covered</span>
+            </span>
+
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-butter-container text-balance" data-design-text-token="headline-lg">
+              Not ready to adopt? Open your home to foster!
+            </h2>
+
+            <p class="font-body text-body-lg text-on-butter-container max-w-prose text-pretty" data-design-text-token="body-lg">
+              Even two weeks of cozy sofa time helps a rescue pet decompress and shine for their forever family. We provide food, crates, and 24/7 vet support.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg shadow-md hover:bg-primary-container hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Start fostering</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <img src="./assets/img-7.png" alt="Smiling foster volunteer hugging a happy rescue dog on a cozy sofa" class="w-full h-64 md:h-72 object-cover rounded-lg border-4 border-surface-container-lowest shadow-md">
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md paw-filled" aria-hidden="true">pets</span>
+            </span>
+            <span class="font-display text-headline-md text-on-surface" data-design-text-token="headline-md">PAWFECT</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-md">
+            Connecting foster-loved dogs and cats with joyful forever homes across Texas.
+          </p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Adopt</h3>
+          <a href="#adoptable-pets" class="font-body text-body-md text-on-surface-variant hover:text-primary transition-colors">Dogs</a>
+          <a href="#adoptable-pets" class="font-body text-body-md text-on-surface-variant hover:text-primary transition-colors">Cats</a>
+          <a href="#how-it-works" class="font-body text-body-md text-on-surface-variant hover:text-primary transition-colors">Adoption guide</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Get involved</h3>
+          <a href="#foster" class="font-body text-body-md text-on-surface-variant hover:text-primary transition-colors">Foster a pet</a>
+          <a href="#happy-tails" class="font-body text-body-md text-on-surface-variant hover:text-primary transition-colors">Happy tails</a>
+          <a href="#foster" class="font-body text-body-md text-on-surface-variant hover:text-primary transition-colors">Volunteer</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Contact</h3>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">hello@pawfect.org</p>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Austin, TX • Open Tue–Sun</p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-label text-label-sm text-on-surface-variant text-balance" data-design-text-token="label-sm">
+          © 2026 PAWFECT Pet Adoption. Made with love for rescue pets.
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#top" class="font-label text-label-sm text-on-surface-variant hover:text-primary">Privacy</a>
+          <a href="#top" class="font-label text-label-sm text-on-surface-variant hover:text-primary">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const favCountEl = document.querySelector('#favorites-count span');
+      const favButtons = document.querySelectorAll('.fav-btn');
+      const quickFilterBtns = document.querySelectorAll('.quick-filter-btn');
+      const searchForm = document.getElementById('pet-search-form');
+      const speciesSelect = document.getElementById('filter-species');
+      const ageSelect = document.getElementById('filter-age');
+      const locationInput = document.getElementById('filter-location');
+      const petCards = document.querySelectorAll('.pet-card');
+      const noResultsMsg = document.getElementById('no-results-msg');
+
+      function updateFavCount() {
+        let count = 0;
+        favButtons.forEach((btn) => {
+          if (btn.getAttribute('aria-pressed') === 'true') count += 1;
+        });
+        if (favCountEl) favCountEl.textContent = String(count);
+      }
+
+      favButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const isPressed = btn.getAttribute('aria-pressed') === 'true';
+          const next = !isPressed;
+          btn.setAttribute('aria-pressed', String(next));
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (next) {
+            btn.classList.remove('text-on-surface-variant');
+            btn.classList.add('text-primary');
+            if (icon) icon.classList.add('heart-filled');
+          } else {
+            btn.classList.remove('text-primary');
+            btn.classList.add('text-on-surface-variant');
+            if (icon) icon.classList.remove('heart-filled');
+          }
+          updateFavCount();
+        });
+      });
+
+      function applyFilters(species, age, location) {
+        let visibleCount = 0;
+        const loc = (location || '').trim().toLowerCase();
+        petCards.forEach((card) => {
+          const cardSpecies = card.getAttribute('data-species');
+          const cardAge = card.getAttribute('data-age');
+          const cardLoc = (card.getAttribute('data-location') || '').toLowerCase();
+
+          const matchSpecies = species === 'all' || cardSpecies === species;
+          const matchAge = age === 'all' || cardAge === age;
+          const matchLoc = !loc || cardLoc.includes(loc);
+
+          if (matchSpecies && matchAge && matchLoc) {
+            card.hidden = false;
+            visibleCount += 1;
+          } else {
+            card.hidden = true;
+          }
+        });
+        if (noResultsMsg) noResultsMsg.hidden = visibleCount > 0;
+      }
+
+      function setActiveQuickFilter(species) {
+        quickFilterBtns.forEach((btn) => {
+          const active = btn.getAttribute('data-quick-filter') === species;
+          if (active) {
+            btn.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+            btn.classList.add('bg-primary', 'text-on-primary');
+          } else {
+            btn.classList.remove('bg-primary', 'text-on-primary');
+            btn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+          }
+        });
+      }
+
+      quickFilterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const species = btn.getAttribute('data-quick-filter') || 'all';
+          if (speciesSelect) speciesSelect.value = species;
+          setActiveQuickFilter(species);
+          applyFilters(species, ageSelect ? ageSelect.value : 'all', locationInput ? locationInput.value : '');
+        });
+      });
+
+      if (searchForm) {
+        searchForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const species = speciesSelect ? speciesSelect.value : 'all';
+          const age = ageSelect ? ageSelect.value : 'all';
+          const loc = locationInput ? locationInput.value : '';
+          setActiveQuickFilter(species);
+          applyFilters(species, age, loc);
+          const petsSection = document.getElementById('adoptable-pets');
+          if (petsSection) petsSection.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

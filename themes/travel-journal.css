@@ -1,0 +1,33 @@
+/* Travel Journal — travel-journal (HeySVGs UI theme)
+   Live demo: styles/travel-journal.html · Agent brief: docs/styles/travel-journal.md
+   Signature: DM Serif Display / Libre Baskerville / JetBrains Mono · buttons: underline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="travel-journal" data-btn="underline" data-pattern="grid" data-type="dm-serif-display" on <body>. */
+[data-style="travel-journal"] {
+  --k-bg: #F4FAF7;
+  --k-surface: #FFFFFF;
+  --k-ink: #12372A;
+  --k-accent: #0F766E;
+  --k-accent-2: #F59E0B;
+  --k-radius: 12px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #688178;
+  --k-accent-3: #2563EB;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #12372A;
+  --k-field-bg: #fbfdfc;
+  --k-line: #d0dbd6;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c7d3ce33;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0F766E59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

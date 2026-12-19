@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-pudding-dog-title hp-creature-pudding-dog-desc" data-hackpack="2.0.0" data-asset="creatures/pudding-dog" data-svg="hp-creature-pudding-dog" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-pudding-dog-title">Pudding dog — Hackpack creature</title>
+  <desc id="hp-creature-pudding-dog-desc">A golden puppy with long floppy ears, a cream muzzle, and a happy tongue out. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-pudding-dog-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-yellow, #FFD84D)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-pudding-dog-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-pudding-dog-ears" data-layer="ears">
+        <path d="M74 104C48 100 36 122 40 150c4 24 22 30 32 12 6-12 4-38 2-58Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M166 104c26-4 38 18 34 46-4 24-22 30-32 12-6-12-4-38-2-58Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-pudding-dog-body" data-layer="body">
+        <path d="M120 72c38 0 64 28 64 64 0 42-28 70-64 70s-64-28-64-70c0-36 26-64 64-64Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M84 198c2-7 9-11 16-10M156 198c-2-7-9-11-16-10" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-pudding-dog-muzzle" data-layer="muzzle">
+        <ellipse cx="120" cy="160" rx="34" ry="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="120" cy="150" rx="10" ry="7.5" fill="var(--hp-ink, #1A1724)"/>
+        <path d="M120 158v8" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M120 166c0 12 14 16 18 6 2-5 0-10-4-12Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-pudding-dog-face" data-layer="face">
+        <g><ellipse cx="96" cy="128" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="98.38" cy="125.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="144" cy="128" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="146.38" cy="125.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="78" cy="150" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="162" cy="150" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M90 116c4-4 10-4 13 0M137 116c4-4 10-4 13 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-pudding-dog-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(194 70) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(44 108) rotate(12)"/></g>
+</svg>

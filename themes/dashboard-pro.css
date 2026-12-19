@@ -1,0 +1,33 @@
+/* Dashboard Pro — dashboard-pro (HeySVGs UI theme)
+   Live demo: styles/dashboard-pro.html · Agent brief: docs/styles/dashboard-pro.md
+   Signature: Manrope / Manrope / Space Mono · buttons: pill · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="dashboard-pro" data-btn="pill" data-pattern="dots" data-type="manrope" on <body>. */
+[data-style="dashboard-pro"] {
+  --k-bg: #111827;
+  --k-surface: #1F2937;
+  --k-ink: #F9FAFB;
+  --k-accent: #38BDF8;
+  --k-accent-2: #A78BFA;
+  --k-radius: 12px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #aaadb3;
+  --k-accent-3: #34D399;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1F2937;
+  --k-card-fg: #F9FAFB;
+  --k-field-bg: #2f3845;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #38BDF859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

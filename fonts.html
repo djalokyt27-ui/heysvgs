@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Font Library — 3,643 free fonts to preview, style &amp; prompt | Hackpack × HeySVGs</title>
+  <meta name="description" content="Preview every free font on your own words. 3,643 real font families from Google Fonts, Fontsource, Fontshare and Font Library — live web previews in real page contexts, favorites, copy-ready CSS and an agent hand-off prompt for every font.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hackpack × HeySVGs">
+  <meta property="og:title" content="Font Library — preview 3,643 free fonts in a real web page">
+  <meta property="og:description" content="Type your text, pick a role (hero title, heading, body, button, nav, poster, landing page…), and preview every font using the real webfont from its official catalog. Copy CSS, favorites, or an agent-ready prompt.">
+  <meta property="og:url" content="https://ui.djalokyt27.workers.dev/fonts.html">
+  <meta property="og:image" content="https://ui.djalokyt27.workers.dev/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F6F2E8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/pack-fonts.css">
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body class="fl-body">
+  <a class="fl-skip" href="#fl-main">Skip to the font library</a>
+
+  <header class="fl-top">
+    <div class="fl-top-in">
+      <a class="fl-brand" href="index.html" aria-label="Hackpack × HeySVGs home">
+        <span class="fl-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13.2 1.8 4 13.4h6.1L8.9 22.2 20 9.6h-6.4l-.4-7.8Z" fill="#D7FF3F"/></svg>
+        </span>
+        <span class="fl-brand-text">hackpack <small>/svg</small></span>
+      </a>
+      <nav class="fl-nav" aria-label="Main navigation">
+        <a href="index.html#library">The pack</a>
+        <a href="index.html#styles">UI styles</a>
+        <a href="index.html#blocks">Blocks</a>
+        <a href="index.html#models">3D models</a>
+        <a class="is-active" href="fonts.html" aria-current="page">Fonts</a>
+        <a href="index.html#hackathon">Hackathon Kit</a>
+        <a href="index.html#tools">Toolkit</a>
+        <a href="index.html#agents">API + MCP</a>
+      </nav>
+      <div class="fl-top-actions">
+        <button class="fl-btn fl-btn-ghost" id="fl-copy-mcp" type="button" title="Copy the master prompt that makes any AI agent install and verify the HeySVGs MCP server — including search_fonts and get_font">Copy MCP prompt</button>
+        <a class="fl-btn fl-btn-ink" href="index.html#agents">MCP docs ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="fl-main">
+    <section class="fl-hero">
+      <div class="fl-wrap">
+        <p class="fl-kicker"><span></span> Font Library · <b data-stat="fonts">3,643</b> families · 4 free catalogs · no fonts re-hosted</p>
+        <h1>Try every font on <span class="fl-hl">your own words.</span></h1>
+        <p class="fl-lede">Type or paste your text, choose what it is for — a hero title, body copy, a button, a poster, a whole landing page — and preview <strong>all <span data-stat="fonts">3,643</span> font families</strong> with their <strong>real webfonts</strong>, streamed live from the official catalog CDNs. No fake approximations, no capped subset. When one clicks, preview it inside a real page and copy an agent-ready prompt that tells your AI exactly which font, weight, stack and licence to use.</p>
+        <div class="fl-source-cards" id="fl-source-cards" aria-label="Font sources — click to filter"></div>
+        <div class="fl-hero-stats" aria-label="Catalog stats">
+          <div><b data-stat="fonts">3,643</b><span>unique families</span></div>
+          <div><b data-stat="entries">5,825</b><span>catalog entries merged</span></div>
+          <div><b data-stat="multi">2,007</b><span>found on 2+ sites</span></div>
+          <div><b data-stat="sources">4</b><span>official free sources</span></div>
+        </div>
+        <p class="fl-provenance">How this is honest: this page stores only metadata. Every preview loads the real font file from <strong>Google Fonts</strong>, <strong>Fontsource / jsDelivr</strong>, <strong>Fontshare</strong> or <strong>Font Library</strong> using their official webfont CSS endpoints — the same files their own sites serve. Each card links to the font’s source page and licence, and nothing is copied into this site’s pack.</p>
+      </div>
+    </section>
+
+    <section class="fl-studio" aria-label="Font preview controls">
+      <div class="fl-wrap">
+        <div class="fl-deck">
+          <div class="fl-deck-main">
+            <label class="fl-label" for="fl-text">Your text — type or paste anything</label>
+            <textarea id="fl-text" class="fl-textarea" rows="2" spellcheck="false" maxlength="600" placeholder="Type or paste your headline, tagline, paragraph, button label…">Make something people remember.</textarea>
+            <div class="fl-deck-row">
+              <div class="fl-field fl-field-wide">
+                <label class="fl-label" for="fl-context">Show it as</label>
+                <select id="fl-context" class="fl-select"></select>
+              </div>
+              <div class="fl-field">
+                <label class="fl-label" for="fl-weight">Weight <output id="fl-weight-out">800</output></label>
+                <select id="fl-weight" class="fl-select">
+                  <option value="100">100 · Thin</option>
+                  <option value="200">200 · ExtraLight</option>
+                  <option value="300">300 · Light</option>
+                  <option value="400">400 · Regular</option>
+                  <option value="500">500 · Medium</option>
+                  <option value="600">600 · SemiBold</option>
+                  <option value="700">700 · Bold</option>
+                  <option value="800" selected>800 · ExtraBold</option>
+                  <option value="900">900 · Black</option>
+                </select>
+              </div>
+              <div class="fl-field">
+                <label class="fl-label" for="fl-size">Size <output id="fl-size-out">64px</output></label>
+                <input id="fl-size" class="fl-range" type="range" min="14" max="140" step="1" value="64">
+              </div>
+              <div class="fl-field">
+                <label class="fl-label" for="fl-tracking">Tracking <output id="fl-tracking-out">-0.02em</output></label>
+                <input id="fl-tracking" class="fl-range" type="range" min="-6" max="20" step="1" value="-2">
+              </div>
+              <div class="fl-field">
+                <span class="fl-label">Preview canvas</span>
+                <div class="fl-seg" id="fl-theme" role="group" aria-label="Preview theme">
+                  <button type="button" class="is-active" data-theme="light" aria-pressed="true">Light</button>
+                  <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fl-deck-hint">
+            <b>No font cap.</b> All <span data-stat="fonts">3,643</span> families are searchable and previewable. Fonts load lazily as cards scroll into view — scroll, filter or search to explore the whole library. Press <kbd>/</kbd> to search.
+          </div>
+        </div>
+
+        <div class="fl-filters" aria-label="Filter fonts">
+          <div class="fl-search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+            <input id="fl-search" class="fl-search" type="search" placeholder="Search 3,643 fonts, designers, licences, sources… (try “serif”, “display”, “Playfair”, “OFL”)" autocomplete="off" spellcheck="false">
+            <button id="fl-search-clear" class="fl-search-clear" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+          <div class="fl-filter-row">
+            <div class="fl-pills" id="fl-cats" role="group" aria-label="Category filters"></div>
+          </div>
+          <div class="fl-filter-row fl-filter-row-2">
+            <div class="fl-pills" id="fl-source-pills" role="group" aria-label="Source filters"></div>
+            <div class="fl-filter-tools">
+              <label class="fl-inline-select"><span>Licence</span><select id="fl-license" class="fl-select fl-select-sm"></select></label>
+              <label class="fl-inline-select"><span>Sort</span><select id="fl-sort" class="fl-select fl-select-sm">
+                <option value="popular">Most popular</option>
+                <option value="az">Name A → Z</option>
+                <option value="za">Name Z → A</option>
+                <option value="newest">Newest first</option>
+                <option value="random">Shuffle</option>
+              </select></label>
+              <label class="fl-check"><input type="checkbox" id="fl-variable"><span>Variable only</span></label>
+              <button type="button" class="fl-btn fl-btn-ghost fl-btn-sm" id="fl-fav-filter" aria-pressed="false">★ Favorites <span id="fl-fav-count">0</span></button>
+              <button type="button" class="fl-btn fl-btn-ghost fl-btn-sm" id="fl-random">Surprise me</button>
+              <button type="button" class="fl-btn fl-btn-ghost fl-btn-sm" id="fl-reset">Reset filters</button>
+            </div>
+          </div>
+          <div class="fl-result-bar">
+            <p id="fl-summary" aria-live="polite">Loading the font catalog…</p>
+            <span id="fl-loaded-note"></span>
+          </div>
+        </div>
+
+        <div id="fl-loading" class="fl-loading" aria-live="polite">
+          <div class="fl-loading-head"><span class="fl-spinner" aria-hidden="true"></span><div><b>Loading the complete font catalog…</b><small>Fetching metadata for every free family from Google Fonts, Fontsource, Fontshare and Font Library.</small></div></div>
+          <div class="fl-skeleton-grid">
+            <div class="fl-skeleton-card"></div><div class="fl-skeleton-card"></div><div class="fl-skeleton-card"></div><div class="fl-skeleton-card"></div>
+          </div>
+        </div>
+        <div id="fl-error" class="fl-error" hidden></div>
+        <div id="fl-empty" class="fl-empty" hidden></div>
+        <div id="fl-grid" class="fl-grid" data-theme="light" aria-live="off"></div>
+        <div class="fl-more-wrap">
+          <button id="fl-more" class="fl-btn fl-btn-lime fl-btn-lg" type="button" hidden>Show more fonts</button>
+          <div id="fl-sentinel" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fl-explainer">
+      <div class="fl-wrap fl-explainer-grid">
+        <div>
+          <p class="fl-kicker"><span></span> Real fonts, real previews</p>
+          <h2>Not screenshots. Not invented stand-ins.</h2>
+          <p>Every card is styled with the <strong>actual font family</strong> loaded from the site that publishes it. Google Fonts and Fontsource serve woff2 via their CSS APIs; Fontshare serves the Indian Type Foundry’s free fonts; Font Library serves its community OFL/GPL/CC library. We only store metadata and link back to each source page, licence and download.</p>
+        </div>
+        <div class="fl-steps">
+          <div><b>01</b><h3>Type once</h3><p>Your text instantly updates every visible card and the full page preview.</p></div>
+          <div><b>02</b><h3>Pick the job</h3><p>Hero title, section heading, body, button, nav, card, quote, logo, code, poster, article, price or full landing page.</p></div>
+          <div><b>03</b><h3>Preview the page</h3><p>Open any font in a realistic page composition with your exact copy, light/dark and mobile/desktop widths.</p></div>
+          <div><b>04</b><h3>Hand it to your agent</h3><p>Copy a precise prompt with font family, weights, CSS/embed code, fallbacks, licence, role and QA steps — your agent knows exactly what to build.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fl-footer">
+    <div class="fl-wrap fl-footer-in">
+      <div>
+        <a class="fl-brand" href="index.html"><span class="fl-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.2 1.8 4 13.4h6.1L8.9 22.2 20 9.6h-6.4l-.4-7.8Z" fill="#D7FF3F"/></svg></span><span class="fl-brand-text">hackpack <small>/svg</small></span></a>
+        <p>Font Library · <span data-stat="fonts">3,643</span> families from Google Fonts, Fontsource, Fontshare and Font Library. Metadata only — every preview streams from the official source. Licences remain with their authors.</p>
+      </div>
+      <div class="fl-footer-links">
+        <a href="fonts/index.json" target="_blank" rel="noopener">Font catalog JSON</a>
+        <a href="docs/FONT-LIBRARY.md" target="_blank" rel="noopener">Font Library docs</a>
+        <a href="docs/MCP.md" target="_blank" rel="noopener">MCP guide</a>
+        <a href="docs/INSTALL-MCP.md" target="_blank" rel="noopener">Master install prompt</a>
+        <a href="index.html">Back to HeySVGs</a>
+      </div>
+    </div>
+    <div class="fl-wrap fl-footer-bottom"><span>© 2026 Hackpack × HeySVGs.</span><span>Font previews are loaded on demand from official catalogs · no font binaries stored here.</span></div>
+  </footer>
+
+  <!-- Full web page preview dialog -->
+  <dialog class="fl-dialog fl-dialog-page" id="fl-preview-dialog" aria-labelledby="fl-pd-title">
+    <div class="fl-dialog-shell">
+      <header class="fl-dialog-head">
+        <div class="fl-dialog-heading">
+          <span class="fl-dialog-kicker" id="fl-pd-badges">Page preview</span>
+          <h2 id="fl-pd-title">Font name</h2>
+          <p id="fl-pd-meta"></p>
+        </div>
+        <div class="fl-dialog-head-actions">
+          <div class="fl-seg" id="fl-pd-theme" role="group" aria-label="Page preview theme">
+            <button type="button" class="is-active" data-pd-theme="light" aria-pressed="true">Light</button>
+            <button type="button" data-pd-theme="dark" aria-pressed="false">Dark</button>
+          </div>
+          <div class="fl-seg" id="fl-pd-device" role="group" aria-label="Page preview width">
+            <button type="button" class="is-active" data-pd-device="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" data-pd-device="mobile" aria-pressed="false">Mobile</button>
+          </div>
+          <button type="button" class="fl-icon-btn" id="fl-pd-close" aria-label="Close page preview">×</button>
+        </div>
+      </header>
+      <div class="fl-dialog-bar">
+        <label class="fl-inline-select"><span>Role</span><select id="fl-pd-context" class="fl-select fl-select-sm"></select></label>
+        <span class="fl-dialog-note" id="fl-pd-note"></span>
+      </div>
+      <div class="fl-page-frame-wrap" id="fl-page-frame-wrap"><iframe id="fl-page-frame" title="Live web page preview of the selected font"></iframe></div>
+      <footer class="fl-dialog-foot">
+        <button type="button" class="fl-btn fl-btn-ink" id="fl-pd-prompt">Copy agent prompt →</button>
+        <button type="button" class="fl-btn fl-btn-lime" id="fl-pd-css">Copy CSS</button>
+        <a class="fl-btn fl-btn-ghost" id="fl-pd-source" href="#" target="_blank" rel="noopener">Open source ↗</a>
+        <button type="button" class="fl-btn fl-btn-ghost" id="fl-pd-open">Open full page ↗</button>
+        <button type="button" class="fl-btn fl-btn-ghost" id="fl-pd-copy-mcp">Copy MCP install prompt</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Agent prompt dialog -->
+  <dialog class="fl-dialog fl-dialog-prompt" id="fl-prompt-dialog" aria-labelledby="fl-qd-title">
+    <div class="fl-dialog-shell">
+      <header class="fl-dialog-head">
+        <div class="fl-dialog-heading">
+          <span class="fl-dialog-kicker">Agent hand-off prompt</span>
+          <h2 id="fl-qd-title">Font name</h2>
+          <p id="fl-qd-sub">Paste this into your AI coding agent — it explains exactly which font, role, weight, CSS and licence to use.</p>
+        </div>
+        <button type="button" class="fl-icon-btn" id="fl-qd-close" aria-label="Close agent prompt">×</button>
+      </header>
+      <div class="fl-prompt-body">
+        <textarea id="fl-prompt-text" class="fl-prompt-text" readonly spellcheck="false" aria-label="Agent prompt"></textarea>
+      </div>
+      <footer class="fl-dialog-foot">
+        <button type="button" class="fl-btn fl-btn-ink" id="fl-prompt-copy">Copy agent prompt</button>
+        <button type="button" class="fl-btn fl-btn-lime" id="fl-prompt-mcp">Copy MCP install prompt</button>
+        <button type="button" class="fl-btn fl-btn-ghost" id="fl-prompt-open-preview">Back to page preview</button>
+        <a class="fl-btn fl-btn-ghost" id="fl-prompt-source" href="#" target="_blank" rel="noopener">Open font source ↗</a>
+      </footer>
+    </div>
+  </dialog>
+
+  <div class="fl-toast" id="fl-toast" role="status" aria-live="polite"></div>
+  <noscript><div class="fl-noscript">The Font Library needs JavaScript to filter 3,643 fonts and load previews on demand. You can still browse the raw catalog at <a href="fonts/index.json">fonts/index.json</a>.</div></noscript>
+  <script src="fonts.js"></script>
+</body>
+</html>

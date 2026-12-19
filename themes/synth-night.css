@@ -1,0 +1,33 @@
+/* Synth Night — synth-night (HeySVGs UI theme)
+   Live demo: styles/synth-night.html · Agent brief: docs/styles/synth-night.md
+   Signature: Space Mono / Space Mono / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="synth-night" data-btn="neon" data-pattern="grid" data-type="space-mono" on <body>. */
+[data-style="synth-night"] {
+  --k-bg: #120A2B;
+  --k-surface: #1C1040;
+  --k-ink: #FDF4FF;
+  --k-accent: #FF4FD8;
+  --k-accent-2: #22D3EE;
+  --k-radius: 14px;
+  --k-display: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #ada4b7;
+  --k-accent-3: #FDE047;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #1C1040;
+  --k-card-fg: #FDF4FF;
+  --k-field-bg: #2c214d;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF4FD859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

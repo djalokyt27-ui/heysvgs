@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-gem-title hp-icon-gem-desc" data-hackpack="2.0.0" data-asset="icons/gem" data-svg="hp-icon-gem" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-gem-title">Gem — Hackpack icon</title>
+  <desc id="hp-icon-gem-desc">A faceted diamond gem with a flat top and bright inner lines. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-gem-gem" data-layer="gem"><path d="M7 4h10l4 5-9 11L3 9l4-5Z"/><path d="M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5"/></g>
+</svg>

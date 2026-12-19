@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-axolotl-annie-title hp-creature-axolotl-annie-desc" data-hackpack="2.0.0" data-asset="creatures/axolotl-annie" data-svg="hp-creature-axolotl-annie" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-axolotl-annie-title">Axolotl Annie — Hackpack creature</title>
+  <desc id="hp-creature-axolotl-annie-desc">A pink axolotl with feathery gills, wide-set eyes, a curved tail, and a big gentle smile. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-axolotl-annie-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-pink, #FF9ECF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-axolotl-annie-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-axolotl-annie-gills" data-layer="gills">
+        <path d="M62 96 28 72M60 116 22 116M64 136 32 160" stroke="var(--hp-ink, #1A1724)" stroke-width="16" stroke-linecap="round"/>
+        <path d="M62 96 28 72M60 116 22 116M64 136 32 160" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M178 96l34-24M180 116l38 0M176 136l32 24" stroke="var(--hp-ink, #1A1724)" stroke-width="16" stroke-linecap="round"/>
+        <path d="M178 96l34-24M180 116l38 0M176 136l32 24" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="8" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-axolotl-annie-tail" data-layer="tail">
+        <path d="M166 170c26 4 38 22 34 40-22 2-40-6-50-24" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M176 178c14 4 22 14 22 26" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+      </g>
+      <g id="hp-creature-axolotl-annie-body" data-layer="body">
+        <ellipse cx="120" cy="146" rx="80" ry="62" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="120" cy="168" rx="46" ry="34" fill="var(--hp-surface, #FFFDF7)" opacity=".6"/>
+        <ellipse cx="90" cy="200" rx="16" ry="9" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="150" cy="200" rx="16" ry="9" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="hp-creature-axolotl-annie-face" data-layer="face">
+        <g><ellipse cx="88" cy="128" rx="8" ry="8.96" fill="var(--hp-ink, #1A1724)"/><circle cx="90.72" cy="125.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="152" cy="128" rx="8" ry="8.96" fill="var(--hp-ink, #1A1724)"/><circle cx="154.72" cy="125.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="68" cy="146" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="172" cy="146" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M96 154c12 16 36 16 48 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.8" stroke-linecap="round"/>
+        <circle cx="108" cy="122" r="2" fill="var(--hp-ink, #1A1724)"/><circle cx="132" cy="122" r="2" fill="var(--hp-ink, #1A1724)"/>
+      </g>
+      <g id="hp-creature-axolotl-annie-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(196 66) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(44 176) rotate(12)"/></g>
+</svg>

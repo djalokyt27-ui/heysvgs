@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="circuit-board-title circuit-board-desc" data-hackpack="2.0.0" data-asset="backgrounds/circuit-board">
+  <title id="circuit-board-title">Circuit board — Hackpack background</title>
+  <desc id="circuit-board-desc">A dark indigo circuit board with glowing lime traces, a large processor chip, solder pads, and a plus-mark grid. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs>
+      <linearGradient id="circuit-board-board" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#201547"/><stop offset="1" stop-color="#120D2C"/>
+      </linearGradient>
+      <pattern id="circuit-board-plus-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+        <path d="M32 27V37M27 32H37" stroke="var(--hp-surface, #FFFDF7)" stroke-width="1.6" opacity=".14"/>
+      </pattern>
+      <radialGradient id="circuit-board-pad-glow" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="var(--hp-accent-3, #D7FF3F)" stop-opacity=".55"/><stop offset="1" stop-color="var(--hp-accent-3, #D7FF3F)" stop-opacity="0"/>
+      </radialGradient></defs>
+  <g id="circuit-board-base" data-layer="base">
+        <rect width="1200" height="800" fill="url(#circuit-board-board)"/>
+        <rect width="1200" height="800" fill="url(#circuit-board-plus-grid)"/>
+        <circle cx="140" cy="120" r="280" fill="var(--hp-accent, #6C4DFF)" opacity=".22"/>
+        <circle cx="1080" cy="700" r="300" fill="var(--hp-accent-2, #FF7A45)" opacity=".12"/>
+      </g>
+      <g id="circuit-board-traces" data-layer="traces" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g id="circuit-board-traces-left" data-layer="traces-left">
+          <path d="M-20 120 H150 L216 186 H358 L408 136 H520" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4.5"/>
+          <path d="M64 -20 V64 L126 126 H282 L332 76 H452" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".3"/>
+          <path d="M-20 314 H92 L166 388 V510 L206 550 H320" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".28"/>
+          <path d="M44 470 H148 L220 542 V642 H356 L392 606" stroke="var(--hp-accent, #6C4DFF)" stroke-width="4.5" opacity=".9"/>
+          <path d="M240 820 V716 L300 656 H430" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="4" opacity=".8"/>
+          <path d="M560 60 H660 L720 120 V176" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3.2" opacity=".8"/>
+          <path d="M0 688 H68 L122 742 H228" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".25"/>
+        </g>
+        <g id="circuit-board-traces-right" data-layer="traces-right">
+          <path d="M880 300 H796 L750 254 V158 H622" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4.5"/>
+          <path d="M880 380 H752 L704 428 V560 L668 596 H580" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".28"/>
+          <path d="M1140 320 H1220" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4.5"/>
+          <path d="M1140 400 H1184 L1220 436" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".3"/>
+          <path d="M1140 460 H1192 V560 L1152 600 H1060" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="4" opacity=".85"/>
+          <path d="M980 520 V604 L928 656 H814" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".28"/>
+          <path d="M1030 520 V674 L982 722 H902" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4" opacity=".85"/>
+          <path d="M700 176 H738 L784 222 V270" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3.6" opacity=".8"/>
+          <path d="M1110 190 H1220" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3" opacity=".25"/>
+        </g>
+      </g>
+      <g id="circuit-board-components" data-layer="components">
+        <g id="circuit-board-small-chip" data-layer="small-chip">
+          <rect x="66" y="522" width="104" height="82" rx="12" fill="#2B1D5A" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3"/>
+          <rect x="84" y="540" width="68" height="46" rx="6" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="2" opacity=".5"/>
+          <path d="M96 593h44" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+          <g stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3" stroke-linecap="round">
+            <path d="M70 610v24M90 610v24M110 610v24M130 610v24M150 610v24"/>
+            <path d="M170 544h24M170 564h24M170 584h24"/>
+          </g>
+        </g>
+        <g id="circuit-board-processor" data-layer="processor">
+          <rect x="928" y="278" width="184" height="184" rx="24" fill="#2B1D5A" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4"/>
+          <rect x="952" y="302" width="136" height="136" rx="14" fill="#1B123F" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="2" opacity=".85"/>
+          <path d="M1020 332 L982 388 H1008 L996 434 L1044 374 H1014 L1020 332 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-linejoin="round"/>
+          <g fill="var(--hp-accent-3, #D7FF3F)">
+            <circle cx="944" cy="302" r="4"/><circle cx="1080" cy="302" r="4"/><circle cx="944" cy="438" r="4"/><circle cx="1080" cy="438" r="4"/>
+          </g>
+        </g>
+      </g>
+      <g id="circuit-board-pins" data-layer="pins" fill="none" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3.4" stroke-linecap="round">
+        <path d="M928 320 H888M928 360 H872M928 400 H888M928 440 H872"/>
+        <path d="M1112 320 H1152M1112 360 H1168M1112 400 H1152M1112 440 H1168"/>
+        <path d="M972 278 V238M1002 278 V222M1032 278 V238M1062 278 V222M1092 278 V238"/>
+        <path d="M972 462 V502M1002 462 V518M1032 462 V502M1062 462 V518M1092 462 V502"/>
+      </g>
+      <g id="circuit-board-nodes" data-layer="nodes">
+        <g fill="var(--hp-accent-3, #D7FF3F)">
+          <circle cx="520" cy="136" r="7"/><circle cx="320" cy="550" r="7"/><circle cx="880" cy="320" r="8"/>
+          <circle cx="880" cy="400" r="8"/><circle cx="880" cy="440" r="8"/><circle cx="1152" cy="320" r="7"/>
+          <circle cx="1152" cy="400" r="7"/><circle cx="1060" cy="600" r="7"/><circle cx="430" cy="656" r="6"/>
+          <circle cx="392" cy="606" r="6"/><circle cx="580" cy="596" r="6"/><circle cx="814" cy="656" r="6"/>
+          <circle cx="720" cy="176" r="6"/><circle cx="784" cy="270" r="6"/><circle cx="452" cy="76" r="6" fill="var(--hp-accent-2, #FF7A45)"/>
+        </g>
+        <g fill="var(--hp-accent-2, #FF7A45)">
+          <circle cx="356" cy="642" r="6"/><circle cx="902" cy="722" r="6"/><circle cx="1110" cy="190" r="6"/>
+        </g>
+        <g opacity=".45" fill="url(#circuit-board-pad-glow)">
+          <circle cx="880" cy="320" r="26"/><circle cx="880" cy="400" r="26"/><circle cx="880" cy="440" r="26"/>
+          <circle cx="1152" cy="320" r="24"/><circle cx="320" cy="550" r="24"/><circle cx="520" cy="136" r="24"/>
+        </g>
+      </g>
+      <g id="circuit-board-accents" data-layer="accents" fill="none" stroke-linecap="round">
+        <circle cx="152" cy="648" r="98" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3" opacity=".55"/>
+        <circle cx="152" cy="648" r="76" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3" stroke-dasharray="3 12" opacity=".7"/>
+        <circle cx="152" cy="648" r="20" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="3"/>
+        <path d="M1070 108 H1140 V178" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4"/>
+        <path d="M600 700v28M586 714h28" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="4.5"/>
+        <path d="M740 640v20M730 650h20" stroke="var(--hp-surface, #FFFDF7)" stroke-width="3.5" opacity=".5"/>
+        <circle cx="666" cy="252" r="9" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="3"/>
+      </g>
+</svg>

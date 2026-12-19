@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-coin-spin-title hp-anim-coin-spin-desc" data-hackpack="2.0.0" data-asset="animated/coin-spin" data-svg="hp-anim-coin-spin" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-coin-spin-title">Coin spin — Hackpack animated SVG</title>
+  <desc id="hp-anim-coin-spin-desc">A gold coin flipping on its vertical axis with a four-point sparkle and pulsing glow. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-coin-spin-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-yellow, #FFD84D)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="hp-anim-coin-spin-glow" data-layer="glow"><circle cx="100" cy="100" r="66" fill="var(--hp-yellow, #FFD84D)" opacity=".5"><animate attributeName="opacity" values=".2;.55;.2" dur="2s" repeatCount="indefinite"/></circle></g>
+      <g id="hp-anim-coin-spin-coin" data-layer="coin">
+        <g transform="translate(100 100)">
+          <g>
+            <animateTransform attributeName="transform" type="scale" values="1 1;.06 1;1 1" dur="2.4s" repeatCount="indefinite"/>
+            <circle r="54" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+            <circle r="42" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-dasharray="4 8" opacity=".5"/>
+            <path d="M0 -28 8 -8 28 0 8 8 0 28 -8 8 -28 0 -8 -8Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M-38 -22c5-10 14-18 25-21" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+          </g>
+        </g>
+      </g>
+      <g id="hp-anim-coin-spin-sparkles" data-layer="sparkles">
+        <path d="M0 -10 L2.6 -2.6 L10 0 L2.6 2.6 L0 10 L-2.6 2.6 L-10 0 L-2.6 -2.6 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(160 50) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" begin="0s" repeatCount="indefinite"/>
+        <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(40 64) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin=".5s" repeatCount="indefinite"/>
+        <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-surface, #FFFDF7)" transform="translate(158 148) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" begin=".9s" repeatCount="indefinite"/>
+      </g>
+</svg>

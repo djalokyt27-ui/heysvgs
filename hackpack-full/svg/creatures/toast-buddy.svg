@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="toast-buddy-title toast-buddy-desc" data-hackpack="2.0.0" data-asset="creatures/toast-buddy">
+  <title id="toast-buddy-title">Toast buddy — Hackpack creature</title>
+  <desc id="toast-buddy-desc">A smiling slice of toast with a golden crust, a melting butter square, and stubby arms. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="toast-buddy-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-yellow, #FFD84D)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="toast-buddy-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="toast-buddy-arms" data-layer="arms" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round">
+        <path d="M62 140c-18-4-28-16-28-30M178 140c18-4 28-16 28-30"/>
+      </g>
+      <g id="toast-buddy-body" data-layer="body">
+        <path d="M66 84c0-22 22-34 54-34s54 12 54 34c14 4 22 16 22 30 0 10-6 18-14 22v46c0 14-12 22-24 22H82c-12 0-24-8-24-22v-46c-8-4-14-12-14-22 0-14 8-26 22-30Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M74 86c0-16 18-26 46-26s46 10 46 26c12 4 18 14 18 24 0 8-6 14-14 16v44c0 10-8 16-16 16H86c-8 0-16-6-16-16v-44c-8-2-14-8-14-16 0-10 6-20 18-24Z" fill="var(--hp-yellow, #FFD84D)"/>
+      </g>
+      <g id="toast-buddy-butter" data-layer="butter">
+        <rect x="98" y="64" width="44" height="30" rx="6" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" transform="rotate(-8 120 79)"/>
+        <rect x="106" y="68" width="38" height="26" rx="5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" transform="rotate(-8 125 81)"/>
+      </g>
+      <g id="toast-buddy-face" data-layer="face">
+        <g><ellipse cx="100" cy="136" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="102.38" cy="133.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="140" cy="136" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="142.38" cy="133.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="82" cy="152" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="158" cy="152" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M108 152c8 8 16 8 24 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="toast-buddy-feet" data-layer="feet">
+        <ellipse cx="94" cy="206" rx="16" ry="8" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <ellipse cx="146" cy="206" rx="16" ry="8" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+      </g>
+      <g id="toast-buddy-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(198 74) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(42 104) rotate(12)"/></g>
+</svg>

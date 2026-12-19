@@ -1,0 +1,33 @@
+/* Claymorphism — claymorphism (HeySVGs UI theme)
+   Live demo: styles/claymorphism.html · Agent brief: docs/styles/claymorphism.md
+   Signature: Manrope / Manrope / JetBrains Mono · buttons: glass · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="claymorphism" data-btn="glass" data-pattern="grid" data-type="manrope" on <body>. */
+[data-style="claymorphism"] {
+  --k-bg: #EEF0FF;
+  --k-surface: #F7F8FF;
+  --k-ink: #2B2350;
+  --k-accent: #7C5CFF;
+  --k-accent-2: #FF7EB6;
+  --k-radius: 28px;
+  --k-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #625A8C;
+  --k-accent-3: #38D6C4;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F8FF;
+  --k-card-fg: #2B2350;
+  --k-field-bg: #f4f5ff;
+  --k-line: #cfcfe3;
+  --k-border-w: 1px;
+  --k-radius-sm: 22px;
+  --k-radius-pill: 999px;
+  --k-shadow: 10px 10px 22px rgba(94,86,160,0.22), -8px -8px 20px rgba(255,255,255,0.9), inset 0 2px 2px rgba(255,255,255,0.75);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #7C5CFF59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

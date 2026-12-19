@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="mochi-cat-title mochi-cat-desc" data-hackpack="2.0.0" data-asset="creatures/mochi-cat">
+  <title id="mochi-cat-title">Mochi cat — Hackpack creature</title>
+  <desc id="mochi-cat-desc">A round lilac cat with pointed ears, whiskers, a swishing tail, and soft blush cheeks. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="mochi-cat-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-lilac, #CFC5FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="mochi-cat-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="mochi-cat-tail" data-layer="tail" fill="none" stroke-linecap="round">
+        <path d="M176 186c28 6 42-12 34-32" stroke="var(--hp-ink, #1A1724)" stroke-width="24"/>
+        <path d="M176 186c28 6 42-12 34-32" stroke="var(--hp-lilac, #CFC5FF)" stroke-width="14"/>
+      </g>
+      <g id="mochi-cat-ears" data-layer="ears">
+        <path d="M68 96 58 46c-1-6 5-9 10-6l34 22Z" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M172 96l10-50c1-6-5-9-10-6l-34 22Z" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M70 82 65 58l20 13Z" fill="var(--hp-pink, #FF9ECF)"/>
+        <path d="M170 82l5-24-20 13Z" fill="var(--hp-pink, #FF9ECF)"/>
+      </g>
+      <g id="mochi-cat-body" data-layer="body">
+        <path d="M120 76c36 0 62 26 62 62 0 42-28 68-62 68s-62-26-62-68c0-36 26-62 62-62Z" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M86 196c2-8 8-12 14-12s12 4 14 12M126 196c2-8 8-12 14-12s12 4 14 12" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="mochi-cat-face" data-layer="face">
+        <g><ellipse cx="98" cy="134" rx="7.5" ry="8.4" fill="var(--hp-ink, #1A1724)"/><circle cx="100.55" cy="131.3" r="2.4" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="142" cy="134" rx="7.5" ry="8.4" fill="var(--hp-ink, #1A1724)"/><circle cx="144.55" cy="131.3" r="2.4" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="80" cy="152" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="160" cy="152" rx="11" ry="6" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M114 147h12l-6 7Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M120 154c0 6-5 8-9 7M120 154c0 6 5 8 9 7" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M56 140h18M58 152l17-4M184 140h-18M182 152l-17-4" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linecap="round"/>
+      </g>
+      <g id="mochi-cat-sparkles" data-layer="sparkles"><path d="M0 -9 L2.34 -2.34 L9 0 L2.34 2.34 L0 9 L-2.34 2.34 L-9 0 L-2.34 -2.34 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(198 62) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(44 100) rotate(15)"/></g>
+</svg>

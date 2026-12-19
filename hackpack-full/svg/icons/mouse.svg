@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="mouse-title mouse-desc" data-hackpack="2.0.0" data-asset="icons/mouse">
+  <title id="mouse-title">Mouse — Hackpack icon</title>
+  <desc id="mouse-desc">A rounded computer mouse with a scroll line between two buttons. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="mouse-mouse" data-layer="mouse"><rect x="6.5" y="2.5" width="11" height="19" rx="5.5"/><path d="M12 6v3.5M6.5 10.5h11"/></g>
+</svg>

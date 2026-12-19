@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="arrow-right-title arrow-right-desc" data-hackpack="2.0.0" data-asset="icons/arrow-right">
+  <title id="arrow-right-title">Arrow right — Hackpack icon</title>
+  <desc id="arrow-right-desc">A long right-pointing arrow for next steps and links. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="arrow-right-shaft" data-layer="shaft"><path d="M4 12h16"/></g>
+      <g id="arrow-right-head" data-layer="head"><path d="m13 5 7 7-7 7"/></g>
+</svg>

@@ -1,0 +1,33 @@
+/* Pixel Arcade — pixel (HeySVGs UI theme)
+   Live demo: styles/pixel.html · Agent brief: docs/styles/pixel.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="pixel" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="pixel"] {
+  --k-bg: #0B1020;
+  --k-surface: #121A33;
+  --k-ink: #E6FFF4;
+  --k-accent: #3DF08A;
+  --k-accent-2: #FFD23F;
+  --k-radius: 0px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #8FB8AE;
+  --k-accent-3: #FF5C8A;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #121A33;
+  --k-card-fg: #E6FFF4;
+  --k-field-bg: #232a41;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #0A3D2A, 0 0 22px rgba(61,240,138,0.22);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #3DF08A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

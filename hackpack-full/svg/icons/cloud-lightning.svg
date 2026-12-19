@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="cloud-lightning-title cloud-lightning-desc" data-hackpack="2.0.0" data-asset="icons/cloud-lightning">
+  <title id="cloud-lightning-title">Cloud lightning — Hackpack icon</title>
+  <desc id="cloud-lightning-desc">A small cloud with a sharp zigzag bolt for outages and storms. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="cloud-lightning-cloud" data-layer="cloud"><path d="M7 13.5a4.2 4.2 0 0 1-.4-8.4 5.6 5.6 0 0 1 10.8 1.4A3.8 3.8 0 0 1 17.5 13.5H7Z"/></g><g id="cloud-lightning-bolt" data-layer="bolt"><path d="m12.5 15.5-2.5 4h3.5l-1 4M13 15.5l2-2"/></g>
+</svg>

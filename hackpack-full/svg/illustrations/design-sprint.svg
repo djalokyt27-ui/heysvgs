@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="design-sprint-title design-sprint-desc" data-hackpack="2.0.0" data-asset="illustrations/design-sprint">
+  <title id="design-sprint-title">Design sprint — Hackpack illustration</title>
+  <desc id="design-sprint-desc">A tall mobile wireframe stands beside an editable bezier curve, control handles, a color palette card, and typography swatches. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="design-sprint-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="design-sprint-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#F8EEFF"/>
+      <g id="design-sprint-scene" data-layer="scene" clip-path="url(#design-sprint-frame)">
+        <g id="design-sprint-background" data-layer="background">
+          <circle cx="244" cy="120" r="86" fill="var(--hp-lilac, #CFC5FF)" opacity=".55"/>
+          <g fill="var(--hp-accent, #6C4DFF)" opacity=".2">
+            <circle cx="24" cy="28" r="2"/><circle cx="40" cy="28" r="2"/><circle cx="56" cy="28" r="2"/><circle cx="72" cy="28" r="2"/>
+            <circle cx="24" cy="44" r="2"/><circle cx="40" cy="44" r="2"/><circle cx="56" cy="44" r="2"/><circle cx="72" cy="44" r="2"/>
+            <circle cx="24" cy="60" r="2"/><circle cx="40" cy="60" r="2"/><circle cx="56" cy="60" r="2"/><circle cx="72" cy="60" r="2"/>
+          </g>
+        </g>
+        <g id="design-sprint-phone" data-layer="phone">
+          <rect x="54" y="32" width="110" height="170" rx="22" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5"/>
+          <rect x="63" y="51" width="92" height="134" rx="13" fill="#F5F1FF" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+          <rect x="94" y="40" width="30" height="6" rx="3" fill="var(--hp-ink, #1A1724)"/>
+          <g id="design-sprint-wireframe" data-layer="wireframe">
+            <rect x="72" y="61" width="42" height="9" rx="4.5" fill="var(--hp-ink, #1A1724)"/>
+            <circle cx="142" cy="65.5" r="5.5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2"/>
+            <g id="design-sprint-hero-placeholder" data-layer="hero-placeholder">
+              <rect x="72" y="78" width="74" height="42" rx="8" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+              <circle cx="90" cy="91" r="6" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2"/>
+              <path d="M76 112l16-14 12 10 10-8 18 14" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <rect x="72" y="128" width="52" height="8" rx="4" fill="var(--hp-accent, #6C4DFF)"/>
+            <rect x="72" y="141" width="36" height="6" rx="3" fill="var(--hp-ink, #1A1724)" opacity=".25"/>
+            <g id="design-sprint-mini-cards" data-layer="mini-cards">
+              <rect x="72" y="154" width="34" height="22" rx="6" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2"/>
+              <rect x="112" y="154" width="34" height="22" rx="6" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2"/>
+              <path d="M79 163h20M79 168h12M119 163h20M119 168h12" stroke="var(--hp-ink, #1A1724)" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+            </g>
+          </g>
+        </g>
+        <g id="design-sprint-type-badge" data-layer="type-badge" transform="rotate(8 266 48)">
+          <circle cx="266" cy="48" r="27" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+          <text x="266" y="57" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="25" font-weight="800" fill="var(--hp-ink, #1A1724)">Aa</text>
+        </g>
+        <g id="design-sprint-sticky-note" data-layer="sticky-note" transform="rotate(-9 32 168)">
+          <rect x="26" y="148" width="58" height="42" rx="5" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <path d="M36 161h32M36 169h24M36 177h30" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+        <g id="design-sprint-bezier" data-layer="bezier">
+          <g id="design-sprint-handles" data-layer="handles" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2" stroke-dasharray="2 5" stroke-linecap="round">
+            <path d="M181 134 L203 100"/><path d="M232 95 L218 127"/>
+          </g>
+          <path id="design-sprint-curve" data-layer="curve" d="M180 134 C196 110 210 122 228 94" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="5" stroke-linecap="round"/>
+          <g id="design-sprint-anchor-points" data-layer="anchor-points">
+            <rect x="174" y="129" width="11" height="11" rx="2" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+            <rect x="223" y="88" width="11" height="11" rx="2" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          </g>
+          <g id="design-sprint-control-points" data-layer="control-points">
+            <circle cx="203" cy="100" r="5" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+            <circle cx="218" cy="127" r="5" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+          </g>
+          <g id="design-sprint-pen-cursor" data-layer="pen-cursor">
+            <path d="M238 82 L248 104 L239 101 L234 110 Z" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <g id="design-sprint-palette-card" data-layer="palette-card" transform="rotate(5 250 168)">
+          <rect x="208" y="146" width="86" height="46" rx="13" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="226" cy="169" r="9" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+          <circle cx="248" cy="169" r="9" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+          <circle cx="270" cy="169" r="9" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4"/>
+          <path d="M217 169l3.2 3.2 5.8-6.2" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g id="design-sprint-decorations" data-layer="decorations">
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(186 54) rotate(8)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(252 116) rotate(-8)"/>
+          <path d="M198 182v10M193 187h10" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+        </g>
+      </g>
+      <rect id="design-sprint-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

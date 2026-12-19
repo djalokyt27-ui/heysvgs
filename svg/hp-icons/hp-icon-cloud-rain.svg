@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-cloud-rain-title hp-icon-cloud-rain-desc" data-hackpack="2.0.0" data-asset="icons/cloud-rain" data-svg="hp-icon-cloud-rain" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-cloud-rain-title">Cloud rain — Hackpack icon</title>
+  <desc id="hp-icon-cloud-rain-desc">A soft cloud with three slanted raindrops falling below it. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-cloud-rain-cloud" data-layer="cloud"><path d="M7 15.5a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.5A4 4 0 0 1 18 15.5H7Z"/></g><g id="hp-icon-cloud-rain-drops" data-layer="drops"><path d="M8 18.5 7 21M12 18.5 11 21M16 18.5 15 21"/></g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="first-commit-title first-commit-desc" data-hackpack="2.0.0" data-asset="badges/first-commit">
+  <title id="first-commit-title">First commit — Hackpack badge</title>
+  <desc id="first-commit-desc">A pink rosette stamp with a git branch icon and FIRST COMMIT lettering. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Text stays editable.</desc>
+  <g id="first-commit-badge" data-layer="badge">
+        <path id="first-commit-shadow" data-layer="shadow" d="M92.7 11.1 L101.2 21.5 L114.3 18.5 L119.1 31.1 L132.5 32.3 L133.2 45.7 L145.6 51 L142.2 64 L152.3 72.8 L145 84.1 L151.9 95.7 L141.5 104.2 L144.5 117.3 L131.9 122.1 L130.7 135.5 L117.3 136.2 L112 148.6 L99 145.2 L90.2 155.3 L78.9 148 L67.3 154.9 L58.8 144.5 L45.7 147.5 L40.9 134.9 L27.5 133.7 L26.8 120.3 L14.4 115 L17.8 102 L7.7 93.2 L15 81.9 L8.1 70.3 L18.5 61.8 L15.5 48.7 L28.1 43.9 L29.3 30.5 L42.7 29.8 L48 17.4 L61 20.8 L69.8 10.7 L81.1 18 Z" fill="var(--hp-ink, #1A1724)" opacity=".9"/>
+        <g id="first-commit-rosette" data-layer="rosette">
+          <path d="M92.7 6.1 L101.2 16.5 L114.3 13.5 L119.1 26.1 L132.5 27.3 L133.2 40.7 L145.6 46 L142.2 59 L152.3 67.8 L145 79.1 L151.9 90.7 L141.5 99.2 L144.5 112.3 L131.9 117.1 L130.7 130.5 L117.3 131.2 L112 143.6 L99 140.2 L90.2 150.3 L78.9 143 L67.3 149.9 L58.8 139.5 L45.7 142.5 L40.9 129.9 L27.5 128.7 L26.8 115.3 L14.4 110 L17.8 97 L7.7 88.2 L15 76.9 L8.1 65.3 L18.5 56.8 L15.5 43.7 L28.1 38.9 L29.3 25.5 L42.7 24.8 L48 12.4 L61 15.8 L69.8 5.7 L81.1 13 Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="80" cy="78" r="55" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+          <circle cx="80" cy="78" r="49" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="2" stroke-dasharray="3 5"/>
+        </g>
+        <g id="first-commit-git-icon" data-layer="git-icon" transform="translate(10 -4) scale(.85)">
+          <path d="M68 53 V76 M94 56 C94 66 88 68 80 69 C72 70 68 73 68 78" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="68" cy="48" r="6.5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="68" cy="81" r="6.5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+          <circle cx="94" cy="52" r="6.5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+        </g>
+        <g id="first-commit-label" data-layer="label">
+          <text x="80" y="90.5" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="18" font-weight="800" letter-spacing="1.4" fill="var(--hp-ink, #1A1724)">FIRST</text>
+          <text x="80" y="106.5" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="18" font-weight="800" letter-spacing="0.7" fill="var(--hp-ink, #1A1724)">COMMIT</text>
+          <text x="80" y="121.5" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="7.6" font-weight="600" letter-spacing="0.2" fill="var(--hp-ink, #1A1724)">hello world</text>
+        </g>
+        <g id="first-commit-sparkles" data-layer="sparkles">
+          <path d="M22 26 L23.8 32.2 L30 34 L23.8 35.8 L22 42 L20.2 35.8 L14 34 L20.2 32.2 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M138 111 L139.6 116.4 L145 118 L139.6 119.6 L138 125 L136.4 119.6 L131 118 L136.4 116.4 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <circle cx="140" cy="30" r="4" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+        </g>
+      </g>
+</svg>

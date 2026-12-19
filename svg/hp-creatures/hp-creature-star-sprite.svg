@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-star-sprite-title hp-creature-star-sprite-desc" data-hackpack="2.0.0" data-asset="creatures/star-sprite" data-svg="hp-creature-star-sprite" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-star-sprite-title">Star sprite — Hackpack creature</title>
+  <desc id="hp-creature-star-sprite-desc">A soft yellow five-point star with a sleepy happy face, star dust, and a gentle glow. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-star-sprite-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-yellow, #FFD84D)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-star-sprite-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-star-sprite-glow" data-layer="glow"><circle cx="120" cy="122" r="84" fill="var(--hp-yellow, #FFD84D)" opacity=".3"/></g>
+      <g id="hp-creature-star-sprite-star" data-layer="star">
+        <path d="M120.0 46.0L142.3 93.3L194.2 99.9L156.1 135.7L165.8 187.1L120.0 162.0L74.2 187.1L83.9 135.7L45.8 99.9L97.7 93.3Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M120.0 68.0L135.9 102.2L173.3 106.7L145.7 132.3L152.9 169.3L120.0 151.0L87.1 169.3L94.3 132.3L66.7 106.7L104.1 102.2Z" fill="var(--hp-accent-3, #D7FF3F)" opacity=".55"/>
+      </g>
+      <g id="hp-creature-star-sprite-face" data-layer="face">
+        <g><ellipse cx="101" cy="120" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="103.38" cy="117.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="139" cy="120" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="141.38" cy="117.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="84" cy="136" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="156" cy="136" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M110 136c6 7 14 7 20 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-star-sprite-dust" data-layer="dust">
+        <path d="M0 -10 L2.6 -2.6 L10 0 L2.6 2.6 L0 10 L-2.6 2.6 L-10 0 L-2.6 -2.6 Z" fill="var(--hp-lilac, #CFC5FF)" transform="translate(46 74) rotate(-10)"/><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(196 86) rotate(14)"/><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(54 168) rotate(8)"/><path d="M0 -9 L2.34 -2.34 L9 0 L2.34 2.34 L0 9 L-2.34 2.34 L-9 0 L-2.34 -2.34 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(188 172) rotate(0)"/>
+        <circle cx="38" cy="122" r="3.5" fill="var(--hp-accent-3, #D7FF3F)"/><circle cx="204" cy="130" r="3" fill="var(--hp-sky, #8FD3FF)"/>
+      </g>
+</svg>

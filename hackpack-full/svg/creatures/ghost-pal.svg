@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="ghost-pal-title ghost-pal-desc" data-hackpack="2.0.0" data-asset="creatures/ghost-pal">
+  <title id="ghost-pal-title">Ghost pal — Hackpack creature</title>
+  <desc id="ghost-pal-desc">A friendly little ghost with raised arms, a wavy hem, big sparkly eyes, and a happy open smile. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="ghost-pal-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-lilac, #CFC5FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="ghost-pal-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="ghost-pal-arms" data-layer="arms">
+        <path d="M64 132c-22-8-30-28-20-44" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="24" stroke-linecap="round"/>
+        <path d="M64 132c-22-8-30-28-20-44" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="14" stroke-linecap="round"/>
+        <path d="M176 132c22-8 30-28 20-44" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="24" stroke-linecap="round"/>
+        <path d="M176 132c22-8 30-28 20-44" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="14" stroke-linecap="round"/>
+      </g>
+      <g id="ghost-pal-body" data-layer="body">
+        <path d="M120 58c38 0 64 28 64 68v68l-16-12-16 12-16-12-16 12-16-12-16 12-16-12-16 12v-68c0-40 26-68 64-68Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M74 84c8-14 22-22 40-22" fill="none" stroke="var(--hp-lilac, #CFC5FF)" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+      </g>
+      <g id="ghost-pal-face" data-layer="face">
+        <g><ellipse cx="98" cy="126" rx="8.5" ry="9.520000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="100.89" cy="122.94" r="2.72" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="142" cy="126" rx="8.5" ry="9.520000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="144.89" cy="122.94" r="2.72" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="78" cy="146" rx="12" ry="6.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="162" cy="146" rx="12" ry="6.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M104 148c8 16 24 16 32 0Z" fill="var(--hp-ink, #1A1724)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M112 156c4 6 12 6 16 0" fill="var(--hp-pink, #FF9ECF)"/>
+      </g>
+      <g id="ghost-pal-sparkles" data-layer="sparkles"><path d="M0 -9 L2.34 -2.34 L9 0 L2.34 2.34 L0 9 L-2.34 2.34 L-9 0 L-2.34 -2.34 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(198 66) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(42 92) rotate(12)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(196 190) rotate(0)"/></g>
+</svg>

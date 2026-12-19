@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="award-title award-desc" data-hackpack="2.0.0" data-asset="icons/award">
+  <title id="award-title">Award — Hackpack icon</title>
+  <desc id="award-desc">A round medal with two ribbon tails for awards and ranks. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="award-medal" data-layer="medal"><circle cx="12" cy="9" r="5.5"/><circle cx="12" cy="9" r="2"/></g>
+      <g id="award-ribbons" data-layer="ribbons"><path d="M8.5 13.5 7 21l5-2.5 5 2.5-1.5-7.5"/></g>
+</svg>

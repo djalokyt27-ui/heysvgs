@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KILN &amp; CLAY — Artisanal Ceramics Studio, Oaxaca</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-terracotta-paper text-on-terracotta-paper font-body antialiased selection:bg-clay-red selection:text-on-clay-red">
+
+  <!-- Tactile SVG Paper Grain Overlay (no gradients, no data URI) -->
+  <svg class="pointer-events-none fixed inset-0 w-full h-full opacity-[0.05] z-50" aria-hidden="true">
+    <filter id="oaxaca-paper-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#oaxaca-paper-grain)"></rect>
+  </svg>
+
+  <!-- 1440px Editorial Studio Shell -->
+  <div class="max-w-[1440px] mx-auto min-h-[1024px] grid grid-cols-1 lg:grid-cols-[232px_1fr] border-x border-kraft-border bg-terracotta-paper" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Vertical Studio Sidebar -->
+    <aside class="min-h-[1024px] border-b lg:border-b-0 lg:border-r border-espresso-brown p-gutter-xl flex flex-col justify-between gap-gutter-xl bg-terracotta-paper" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Stacked Wordmark -->
+        <a href="#top" class="group block border-b border-espresso-brown pb-gutter-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-espresso-brown">
+          <div class="flex flex-col leading-none">
+            <span class="font-display text-headline-lg text-espresso-brown tracking-tight" data-design-text-token="headline-lg">KILN</span>
+            <span class="font-display italic text-headline-md text-deep-clay -my-1" data-design-text-token="headline-md">&amp;</span>
+            <span class="font-display text-headline-lg text-espresso-brown tracking-tight" data-design-text-token="headline-lg">CLAY</span>
+          </div>
+          <p class="mt-gutter-sm font-mono text-label-sm uppercase tracking-widest text-muted-earth text-balance" data-design-text-token="label-sm">
+            Oaxaca · MX
+          </p>
+        </a>
+
+        <!-- Studio Navigation -->
+        <nav aria-label="Studio sections" class="flex flex-col gap-gutter-sm">
+          <a href="#shelf" class="flex items-center justify-between py-gutter-xs font-body text-body-md text-espresso-brown border-b border-transparent hover:border-espresso-brown transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Vessel Shelf</span>
+            <span class="font-mono text-label-sm text-muted-earth" data-design-text-token="label-sm">01</span>
+          </a>
+          <a href="#wheel-sessions" class="flex items-center justify-between py-gutter-xs font-body text-body-md text-espresso-brown border-b border-transparent hover:border-espresso-brown transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Wheel Sessions</span>
+            <span class="font-mono text-label-sm text-muted-earth" data-design-text-token="label-sm">02</span>
+          </a>
+          <a href="#studio-quote" class="flex items-center justify-between py-gutter-xs font-body text-body-md text-espresso-brown border-b border-transparent hover:border-espresso-brown transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Kiln Notes</span>
+            <span class="font-mono text-label-sm text-muted-earth" data-design-text-token="label-sm">03</span>
+          </a>
+        </nav>
+
+        <!-- Active Kiln Indicator -->
+        <div class="bg-oat border border-espresso-brown rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Kiln firing today" class="inline-block w-2.5 h-2.5 rounded-full bg-clay-red border border-espresso-brown shrink-0"></span>
+            <span class="font-mono text-label-sm uppercase text-espresso-brown" data-design-text-token="label-sm">Kiln Firing</span>
+          </div>
+          <p class="font-body text-body-md text-muted-earth" data-design-text-token="body-md">
+            Batch 048 cooling until Thursday morning.
+          </p>
+        </div>
+      </div>
+
+      <!-- Opening Hours & Address -->
+      <div class="border-t border-espresso-brown pt-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-deep-clay" data-design-text-token="label-sm">Opening Hours</span>
+          <dl class="flex flex-col gap-gutter-xs font-mono text-label-sm text-espresso-brown tabular-nums">
+            <div class="flex justify-between gap-gutter-sm">
+              <dt data-design-text-token="label-sm">Tue – Fri</dt>
+              <dd data-design-text-token="label-sm">10:00 – 18:00</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm">
+              <dt data-design-text-token="label-sm">Saturday</dt>
+              <dd data-design-text-token="label-sm">09:00 – 15:00</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm text-muted-earth">
+              <dt data-design-text-token="label-sm">Sun – Mon</dt>
+              <dd data-design-text-token="label-sm">Closed</dd>
+            </div>
+          </dl>
+        </div>
+
+        <address class="not-italic font-body text-body-md text-muted-earth border-t border-kraft-border pt-gutter-sm">
+          <span data-design-text-token="body-md">Macedonio Alcalá 412<br>Centro, 68000 Oaxaca</span>
+        </address>
+      </div>
+    </aside>
+
+    <!-- Main Editorial Canvas -->
+    <main id="top" class="min-w-0 flex flex-col">
+
+      <!-- Asymmetric Collage Hero -->
+      <section class="relative px-page-margin pt-section pb-section border-b border-espresso-brown">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Rotated Paper Note + Hand-Drawn Arrow + CTA -->
+          <div class="lg:col-span-6 relative flex flex-col items-start gap-gutter-lg z-10">
+
+            <!-- Studio Dispatch Eyebrow -->
+            <span class="font-mono text-label-sm uppercase tracking-widest text-muted-earth" data-design-text-token="label-sm">
+              Artisanal Ceramics Studio &amp; Shop
+            </span>
+
+            <!-- Rotated Paper Note with Deckled Edge -->
+            <div class="relative -rotate-2 bg-oat border border-espresso-brown p-gutter-xl max-w-lg">
+              <!-- Sage Tape Strip at Top -->
+              <div class="absolute -top-3 left-10 w-24 h-5 bg-sage border border-espresso-brown rotate-1" aria-hidden="true"></div>
+
+              <!-- Deckled Bottom Edge SVG -->
+              <svg class="w-full h-3 absolute -bottom-2.5 left-0 text-oat" viewBox="0 0 400 12" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,0 L400,0 L400,6 L382,10 L360,4 L338,11 L312,5 L288,10 L260,3 L232,11 L204,5 L178,10 L148,4 L120,11 L92,5 L64,10 L34,4 L12,9 L0,5 Z" fill="currentColor" stroke="#3B2A20" stroke-width="1"></path>
+              </svg>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-espresso-brown text-balance">
+                Made slowly, for slow mornings
+              </h1>
+              <p class="mt-gutter-md font-body text-body-lg text-muted-earth text-pretty max-w-prose" data-design-text-token="body-lg">
+                Wheel-thrown stoneware and hand-coiled vessels shaped from red Oaxaca valley clay, fired in small wood-and-gas batches.
+              </p>
+            </div>
+
+            <!-- Hand-Drawn Arrow + Hero Actions Row -->
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#shelf" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm bg-clay-red text-on-clay-red border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-clay focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-espresso-brown">
+                <span data-design-text-token="label-lg">Explore Batch 048</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#wheel-sessions" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm bg-oat text-on-oat border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-paper-shadow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-espresso-brown">
+                <span data-design-text-token="label-lg">Book a wheel session</span>
+              </a>
+
+              <!-- Small Hand-Drawn Ink Arrow pointing toward the arched potter photo -->
+              <svg class="hidden lg:block w-28 h-14 text-espresso-brown -mt-6 ml-gutter-sm" viewBox="0 0 120 60" fill="none" aria-hidden="true">
+                <path d="M6,44 C34,42 66,30 104,16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-dasharray="1 0"></path>
+                <path d="M94,10 L108,15 L99,27" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right Column: Arched Photo of Potter's Hands + Hand-Stamped Circular Badge -->
+          <div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-[440px]">
+
+              <!-- Hand-Stamped Circular Badge 'Small batch · No. 048' -->
+              <div class="absolute -top-6 -left-8 z-20 w-32 h-32 rotate-6 bg-terracotta-paper rounded-full border-2 border-dashed border-clay-red flex flex-col items-center justify-center p-gutter-sm text-center" aria-label="Small batch No. 048">
+                <div class="w-full h-full rounded-full border border-clay-red flex flex-col items-center justify-center px-gutter-xs">
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-deep-clay" data-design-text-token="label-sm">Small batch</span>
+                  <span class="my-0.5 w-8 h-px bg-clay-red" aria-hidden="true"></span>
+                  <span class="font-display italic text-headline-sm text-espresso-brown leading-none" data-design-text-token="headline-sm">No. 048</span>
+                  <span class="mt-0.5 font-mono text-label-sm uppercase tracking-widest text-muted-earth" data-design-text-token="label-sm">Oaxaca</span>
+                </div>
+              </div>
+
+              <!-- Arched Potter's Hands Frame -->
+              <figure class="bg-oat border border-espresso-brown rounded-t-arch rounded-b-sm p-gutter-md">
+                <div class="overflow-hidden rounded-t-arch rounded-b-sm border border-espresso-brown bg-paper-shadow">
+                  <img src="./assets/img-1.jpg" alt="Potter&#39;s hands shaping wet terracotta clay on a spinning wheel in warm Oaxaca morning light" class="w-full h-[460px] object-cover">
+                </div>
+                <figcaption class="mt-gutter-sm flex items-center justify-between gap-gutter-md px-gutter-xs">
+                  <span class="font-mono text-label-sm text-muted-earth" data-design-text-token="label-sm">Fig. 01 — Morning throwing, Courtyard Wheel 2</span>
+                  <span class="font-mono text-label-sm text-deep-clay" data-design-text-token="label-sm">RAW TERRACOTTA</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Horizontal Shelf of Product Cards (Mugs, Bowls, Vases) with Paper Tags and Prices -->
+      <section id="shelf" class="px-page-margin py-section border-b border-espresso-brown">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-mono text-label-sm uppercase tracking-widest text-deep-clay" data-design-text-token="label-sm">From the Kiln Shelf</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-espresso-brown mt-gutter-xs" data-design-text-token="headline-lg">
+              Batch 048 Vessels
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-muted-earth max-w-md" data-design-text-token="body-md">
+            Each vessel is thrown or coiled to order and stamped on the foot. Claim directly from the studio shelf.
+          </p>
+        </div>
+
+        <!-- Horizontal Studio Shelf (not a generic e-commerce grid) -->
+        <div class="relative">
+          <div class="flex gap-gutter-xl overflow-x-auto pt-4 pb-gutter-lg items-stretch">
+
+            <!-- Product Card 1: Mug -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative shrink-0 w-[290px] bg-oat text-on-oat border border-espresso-brown rounded-sm p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <!-- Hanging Paper Price Tag -->
+              <div class="absolute -top-3 right-4 z-10 bg-terracotta-paper border border-espresso-brown rounded-sm px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs rotate-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-espresso-brown" aria-hidden="true"></span>
+                <span class="font-mono text-mono-md text-espresso-brown tabular-nums font-bold" data-design-text-token="mono-md">$38</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden border border-kraft-border rounded-sm bg-paper-shadow">
+                  <img src="./assets/img-2.jpg" alt="Oaxaca Speckled Mug with warm oat ash glaze and raw terracotta base" class="w-full h-48 object-cover">
+                </div>
+                <header class="flex flex-col gap-gutter-xs border-b border-kraft-border pb-gutter-sm">
+                  <span class="font-mono text-label-sm uppercase text-muted-earth" data-design-text-token="label-sm">Mug · 320 ml</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Oaxaca Speckled Mug</h3>
+                </header>
+                <p class="font-body text-body-md text-muted-earth" data-design-text-token="body-md">
+                  Wheel-thrown stoneware with iron-flecked oat glaze and unglazed foot.
+                </p>
+              </div>
+
+              <button type="button" onclick="claimVessel(this)" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                <span data-design-text-token="label-lg">Claim vessel</span>
+              </button>
+            </article>
+
+            <!-- Product Card 2: Bowl -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative shrink-0 w-[290px] bg-oat text-on-oat border border-espresso-brown rounded-sm p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <!-- Hanging Paper Price Tag -->
+              <div class="absolute -top-3 right-4 z-10 bg-sage border border-espresso-brown rounded-sm px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs -rotate-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-espresso-brown" aria-hidden="true"></span>
+                <span class="font-mono text-mono-md text-on-sage tabular-nums font-bold" data-design-text-token="mono-md">$54</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden border border-kraft-border rounded-sm bg-paper-shadow">
+                  <img src="./assets/img-3.jpg" alt="Sage Celadon Grain Bowl with muted green interior glaze and raw clay rim" class="w-full h-48 object-cover">
+                </div>
+                <header class="flex flex-col gap-gutter-xs border-b border-kraft-border pb-gutter-sm">
+                  <span class="font-mono text-label-sm uppercase text-muted-earth" data-design-text-token="label-sm">Bowl · 18 cm</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Sage Celadon Bowl</h3>
+                </header>
+                <p class="font-body text-body-md text-muted-earth" data-design-text-token="body-md">
+                  Deep breakfast and broth bowl finished in wood-ash sage celadon.
+                </p>
+              </div>
+
+              <button type="button" onclick="claimVessel(this)" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                <span data-design-text-token="label-lg">Claim vessel</span>
+              </button>
+            </article>
+
+            <!-- Product Card 3: Vase -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative shrink-0 w-[290px] bg-oat text-on-oat border border-espresso-brown rounded-sm p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <!-- Hanging Paper Price Tag -->
+              <div class="absolute -top-3 right-4 z-10 bg-terracotta-paper border border-espresso-brown rounded-sm px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs rotate-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-espresso-brown" aria-hidden="true"></span>
+                <span class="font-mono text-mono-md text-espresso-brown tabular-nums font-bold" data-design-text-token="mono-md">$68</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden border border-kraft-border rounded-sm bg-paper-shadow">
+                  <img src="./assets/img-4.jpg" alt="Tall Coiled Terracotta Vase with organic hand-built texture" class="w-full h-48 object-cover">
+                </div>
+                <header class="flex flex-col gap-gutter-xs border-b border-kraft-border pb-gutter-sm">
+                  <span class="font-mono text-label-sm uppercase text-muted-earth" data-design-text-token="label-sm">Vase · 28 cm</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Coiled Terracotta Vase</h3>
+                </header>
+                <p class="font-body text-body-md text-muted-earth" data-design-text-token="body-md">
+                  Hand-coiled red valley clay burnished with river stone for dried stems.
+                </p>
+              </div>
+
+              <button type="button" onclick="claimVessel(this)" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                <span data-design-text-token="label-lg">Claim vessel</span>
+              </button>
+            </article>
+
+            <!-- Product Card 4: Espresso Mug -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative shrink-0 w-[290px] bg-oat text-on-oat border border-espresso-brown rounded-sm p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <!-- Hanging Paper Price Tag -->
+              <div class="absolute -top-3 right-4 z-10 bg-terracotta-paper border border-espresso-brown rounded-sm px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs -rotate-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-espresso-brown" aria-hidden="true"></span>
+                <span class="font-mono text-mono-md text-espresso-brown tabular-nums font-bold" data-design-text-token="mono-md">$32</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="overflow-hidden border border-kraft-border rounded-sm bg-paper-shadow">
+                  <img src="./assets/img-2.jpg" alt="Cortado Cup in raw terracotta and speckled oat glaze" class="w-full h-48 object-cover object-bottom">
+                </div>
+                <header class="flex flex-col gap-gutter-xs border-b border-kraft-border pb-gutter-sm">
+                  <span class="font-mono text-label-sm uppercase text-muted-earth" data-design-text-token="label-sm">Mug · 180 ml</span>
+                  <h3 class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Cortado Morning Cup</h3>
+                </header>
+                <p class="font-body text-body-md text-muted-earth" data-design-text-token="body-md">
+                  Handleless espresso tumbler shaped for warm palms and slow pours.
+                </p>
+              </div>
+
+              <button type="button" onclick="claimVessel(this)" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                <span data-design-text-token="label-lg">Claim vessel</span>
+              </button>
+            </article>
+
+          </div>
+
+          <!-- Physical Shelf Ledge Line -->
+          <div class="h-2 bg-paper-shadow border-y border-espresso-brown" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Quote Strip in Italic Serif -->
+      <section id="studio-quote" class="bg-sage text-on-sage border-b border-espresso-brown px-page-margin py-section">
+        <div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+          <blockquote class="font-display italic text-headline-lg-mobile lg:text-headline-lg text-on-sage text-balance" data-design-text-token="headline-lg">
+            “Clay remembers every pause of the hand; fire only seals what patience began.”
+          </blockquote>
+          <cite class="not-italic font-mono text-label-sm uppercase tracking-widest text-on-sage" data-design-text-token="label-sm">
+            — Elena Morales, Founder &amp; Potter · Oaxaca Studio
+          </cite>
+        </div>
+      </section>
+
+      <!-- Book a Wheel Session Card + Class Schedule List -->
+      <section id="wheel-sessions" class="px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Editorial Context -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm uppercase tracking-widest text-deep-clay" data-design-text-token="label-sm">Courtyard Workshops</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-espresso-brown text-balance" data-design-text-token="headline-lg">
+              Sit at the wheel under the jacaranda
+            </h2>
+            <p class="font-body text-body-md text-muted-earth text-pretty max-w-prose" data-design-text-token="body-md">
+              We keep classes to six wheels so everyone has room to center, fail gently, and learn the feel of local red clay. Clay, tools, and bisque firing are included.
+            </p>
+            <div class="border-l-2 border-clay-red pl-gutter-md py-gutter-xs">
+              <p class="font-mono text-label-sm text-espresso-brown" data-design-text-token="label-sm">
+                Finished pieces are glazed in your choice of oat ash or sage celadon and ready in 14 days.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: 'Book a wheel session' Card with Class Schedule List -->
+          <div class="lg:col-span-7">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative bg-oat text-on-oat border border-espresso-brown rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+              <!-- Deckled Top Edge Accent -->
+              <svg class="w-full h-3 absolute -top-2.5 left-0 text-oat" viewBox="0 0 600 12" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,12 L600,12 L600,6 L575,2 L548,8 L518,3 L490,9 L458,2 L428,8 L395,3 L362,9 L330,2 L298,8 L266,3 L234,9 L202,2 L170,8 L138,3 L106,9 L74,2 L42,8 L18,3 L0,7 Z" fill="currentColor" stroke="#3B2A20" stroke-width="1"></path>
+              </svg>
+
+              <header class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-espresso-brown pb-gutter-md">
+                <div>
+                  <h3 class="font-headline text-headline-md text-espresso-brown" data-design-text-token="headline-md">Book a wheel session</h3>
+                  <p class="font-body text-body-md text-muted-earth" data-design-text-token="body-md">December courtyard schedule · 6 wheels max</p>
+                </div>
+                <span class="font-mono text-label-sm uppercase text-deep-clay" data-design-text-token="label-sm">$45 / session</span>
+              </header>
+
+              <!-- Class Schedule List -->
+              <ul class="flex flex-col divide-y divide-kraft-border">
+                <li class="py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-muted-earth tabular-nums" data-design-text-token="label-sm">Thu, Dec 18 · 10:00 – 12:30</span>
+                    <span class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Morning Wheel Throwing</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-md">
+                    <!-- COMPONENT: badge-status -->
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-sage text-on-sage border border-espresso-brown rounded-sm font-mono text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">2 seats left</span>
+                    </span>
+                    <button type="button" onclick="reserveSeat(this)" class="px-gutter-md py-gutter-xs bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                      <span data-design-text-token="label-lg">Reserve</span>
+                    </button>
+                  </div>
+                </li>
+
+                <li class="py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-muted-earth tabular-nums" data-design-text-token="label-sm">Fri, Dec 19 · 15:00 – 17:30</span>
+                    <span class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Hand-Building &amp; Coiling</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-md">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-sage text-on-sage border border-espresso-brown rounded-sm font-mono text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">4 seats left</span>
+                    </span>
+                    <button type="button" onclick="reserveSeat(this)" class="px-gutter-md py-gutter-xs bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                      <span data-design-text-token="label-lg">Reserve</span>
+                    </button>
+                  </div>
+                </li>
+
+                <li class="py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-muted-earth tabular-nums" data-design-text-token="label-sm">Sat, Dec 20 · 09:30 – 12:30</span>
+                    <span class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Oaxaca Clay &amp; Ash Glaze Lab</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-md">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-sage text-on-sage border border-espresso-brown rounded-sm font-mono text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">1 seat left</span>
+                    </span>
+                    <button type="button" onclick="reserveSeat(this)" class="px-gutter-md py-gutter-xs bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                      <span data-design-text-token="label-lg">Reserve</span>
+                    </button>
+                  </div>
+                </li>
+
+                <li class="py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-muted-earth tabular-nums" data-design-text-token="label-sm">Tue, Dec 23 · 16:00 – 18:00</span>
+                    <span class="font-headline text-headline-sm text-espresso-brown" data-design-text-token="headline-sm">Open Studio Wheel Practice</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-md">
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-sage text-on-sage border border-espresso-brown rounded-sm font-mono text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">3 seats left</span>
+                    </span>
+                    <button type="button" onclick="reserveSeat(this)" class="px-gutter-md py-gutter-xs bg-terracotta-paper text-espresso-brown border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change hover:bg-clay-red hover:text-on-clay-red">
+                      <span data-design-text-token="label-lg">Reserve</span>
+                    </button>
+                  </div>
+                </li>
+              </ul>
+
+              <footer class="pt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md border-t border-espresso-brown">
+                <span class="font-mono text-label-sm text-muted-earth" data-design-text-token="label-sm">Private group sessions available on Mondays</span>
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="reserveSeat(this)" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-clay-red text-on-clay-red border border-espresso-brown rounded-sm font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-clay focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-espresso-brown">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">calendar_today</span>
+                  <span data-design-text-token="label-lg">Book a wheel session</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    function claimVessel(btn) {
+      var label = btn.querySelector('[data-design-text-token]');
+      if (!label) return;
+      if (btn.dataset.claimed === 'true') {
+        btn.dataset.claimed = 'false';
+        label.textContent = 'Claim vessel';
+        btn.classList.remove('bg-sage', 'text-on-sage');
+        btn.classList.add('bg-terracotta-paper', 'text-espresso-brown');
+      } else {
+        btn.dataset.claimed = 'true';
+        label.textContent = 'Held for you';
+        btn.classList.remove('bg-terracotta-paper', 'text-espresso-brown');
+        btn.classList.add('bg-sage', 'text-on-sage');
+      }
+    }
+
+    function reserveSeat(btn) {
+      var label = btn.querySelector('[data-design-text-token]');
+      if (!label) return;
+      if (btn.dataset.reserved === 'true') {
+        btn.dataset.reserved = 'false';
+        label.textContent = btn.getAttribute('data-component-id') === 'button-with-icon' ? 'Book a wheel session' : 'Reserve';
+      } else {
+        btn.dataset.reserved = 'true';
+        label.textContent = 'Seat held';
+      }
+    }
+  </script>
+
+
+</body></html>

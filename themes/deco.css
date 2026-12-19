@@ -1,0 +1,33 @@
+/* Art Deco — deco (HeySVGs UI theme)
+   Live demo: styles/deco.html · Agent brief: docs/styles/deco.md
+   Signature: DM Serif Display / Manrope / JetBrains Mono · buttons: editorial · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="deco" data-btn="editorial" data-pattern="grain" data-type="dm-serif-display" on <body>. */
+[data-style="deco"] {
+  --k-bg: #0E1A17;
+  --k-surface: #132420;
+  --k-ink: #F7EFD9;
+  --k-accent: #D9B45B;
+  --k-accent-2: #1F6F5C;
+  --k-radius: 4px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #BFB393;
+  --k-accent-3: #F3D9A4;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #132420;
+  --k-card-fg: #F7EFD9;
+  --k-field-bg: #243330;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 40px rgba(0,0,0,0.4);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D9B45B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

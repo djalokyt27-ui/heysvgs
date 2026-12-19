@@ -1,0 +1,669 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulseboard — Overview</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex bg-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Slim Left Sidebar -->
+    <aside class="w-56 shrink-0 min-h-[1024px] bg-surface border-r border-outline-variant flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-md flex flex-col gap-gutter-xl">
+        <!-- Pulseboard Logo -->
+        <a href="#overview" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-primary text-on-primary shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M2.5 11.5H6L8.5 5L11.5 15L14 9.5H17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Pulseboard</span>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="flex flex-col gap-gutter-xs">
+          <a href="#overview" aria-current="page" class="flex items-center gap-gutter-sm px-3 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md text-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a href="#funnels" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">filter_alt</span>
+            <span data-design-text-token="label-lg">Funnels</span>
+          </a>
+          <a href="#retention" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">donut_large</span>
+            <span data-design-text-token="label-lg">Retention</span>
+          </a>
+          <a href="#segments" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg">Segments</span>
+          </a>
+          <a href="#reports" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg">Reports</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Workspace Indicator -->
+      <div class="p-gutter-md border-t border-outline-variant">
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <div class="flex flex-col">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Acme Product</span>
+            <span class="font-body text-label-sm text-outline" data-design-text-token="label-sm">Production · US-East</span>
+          </div>
+          <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Shell -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Bar -->
+      <header class="h-16 bg-surface border-b border-outline-variant px-gutter-xl flex items-center justify-between gap-gutter-md shrink-0">
+        <!-- Search Field -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-80">
+          <span class="material-symbols-outlined text-body-md text-outline absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input id="global-search" type="search" aria-label="Search events, segments, or reports" placeholder="Search events, segments, reports..." class="w-full pl-9 pr-gutter-md py-2 rounded bg-surface-container-low border border-outline-variant text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change ease-state-change">
+        </form>
+
+        <!-- Right Controls: Notification Bell & User Avatar -->
+        <div class="flex items-center gap-gutter-md">
+          <div class="relative">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="View notifications" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline-variant text-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-surface-container-low hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">notifications</span>
+            </button>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span>
+          </div>
+
+          <button type="button" aria-label="Account menu for Claire Bennett" class="flex items-center gap-gutter-sm pl-1 pr-2 py-1 rounded-full hover:bg-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">CB</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Claire Bennett</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Content -->
+      <main class="flex-1 p-gutter-xl max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Page Header -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Overview</h1>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Real-time product usage, activation funnel, and revenue health.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-surface border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Export CSV</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 KPI Stat Cards -->
+        <section aria-label="Key performance indicators" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- KPI 1: Active users -->
+          <article data-component-id="card-kpi" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Active users</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+12.4%</span>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">24.8k</span>
+              <svg class="w-20 h-8 text-primary shrink-0" viewBox="0 0 80 32" fill="none" aria-hidden="true">
+                <polyline points="2,26 15,23 28,24 41,15 54,17 67,10 78,5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+          </article>
+
+          <!-- KPI 2: Conversion rate -->
+          <article data-component-id="card-kpi" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Conversion rate</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+0.6%</span>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">4.2%</span>
+              <svg class="w-20 h-8 text-primary shrink-0" viewBox="0 0 80 32" fill="none" aria-hidden="true">
+                <polyline points="2,24 15,25 28,19 41,21 54,13 67,11 78,8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+          </article>
+
+          <!-- KPI 3: MRR -->
+          <article data-component-id="card-kpi" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">MRR</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+8.1%</span>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">$68k</span>
+              <svg class="w-20 h-8 text-primary shrink-0" viewBox="0 0 80 32" fill="none" aria-hidden="true">
+                <polyline points="2,27 15,24 28,21 41,18 54,14 67,10 78,4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+          </article>
+
+          <!-- KPI 4: Churn -->
+          <article data-component-id="card-kpi" data-component-type="card" data-component-variant="outlined" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Churn</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">-0.3%</span>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">1.8%</span>
+              <svg class="w-20 h-8 text-outline shrink-0" viewBox="0 0 80 32" fill="none" aria-hidden="true">
+                <polyline points="2,8 15,11 28,10 41,17 54,19 67,23 78,25" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+          </article>
+        </section>
+
+        <!-- Main Grid: Primary Analytics Column + Right Rail -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left / Primary Column (8 cols) -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+            <!-- Weekly Active Users Line Chart -->
+            <section data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+              <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Weekly active users</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    <span id="wau-summary" class="tabular-nums">24,840 unique accounts · +12.4% vs prior period</span>
+                  </p>
+                </div>
+
+                <!-- Date Range Filter -->
+                <div role="group" aria-label="Date range filter" class="inline-flex items-center p-1 rounded bg-surface-container-low border border-outline-variant gap-1">
+                  <button type="button" data-range="7d" class="range-btn px-3 py-1 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-md">7D</span>
+                  </button>
+                  <button type="button" data-range="30d" aria-pressed="true" class="range-btn px-3 py-1 rounded-sm font-label text-label-md bg-surface text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-md">30D</span>
+                  </button>
+                  <button type="button" data-range="90d" class="range-btn px-3 py-1 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-md">90D</span>
+                  </button>
+                </div>
+              </header>
+
+              <!-- SVG Chart -->
+              <div class="w-full">
+                <svg id="wau-chart" viewBox="0 0 720 220" class="w-full h-56 overflow-visible" role="img" aria-label="Weekly active users trend line chart">
+                  <defs>
+                    <linearGradient id="wau-area-grad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.16"></stop>
+                      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.0"></stop>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Horizontal Grid Lines -->
+                  <g class="text-outline-variant" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3">
+                    <line x1="44" y1="20" x2="708" y2="20"></line>
+                    <line x1="44" y1="70" x2="708" y2="70"></line>
+                    <line x1="44" y1="120" x2="708" y2="120"></line>
+                    <line x1="44" y1="170" x2="708" y2="170"></line>
+                  </g>
+
+                  <!-- Y-axis Labels -->
+                  <g class="fill-outline font-label text-label-sm tabular-nums" font-size="12">
+                    <text x="34" y="24" text-anchor="end">30k</text>
+                    <text x="34" y="74" text-anchor="end">20k</text>
+                    <text x="34" y="124" text-anchor="end">10k</text>
+                    <text x="34" y="174" text-anchor="end">0</text>
+                  </g>
+
+                  <!-- Area + Line -->
+                  <path id="wau-area" d="M 44 128 L 138 118 L 233 102 L 328 108 L 423 82 L 518 68 L 613 54 L 708 38 L 708 170 L 44 170 Z" fill="url(#wau-area-grad)"></path>
+                  <path id="wau-line" d="M 44 128 L 138 118 L 233 102 L 328 108 L 423 82 L 518 68 L 613 54 L 708 38" fill="none" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+                  <!-- Data Points -->
+                  <g id="wau-dots" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5">
+                    <circle cx="44" cy="128" r="4"></circle>
+                    <circle cx="138" cy="118" r="4"></circle>
+                    <circle cx="233" cy="102" r="4"></circle>
+                    <circle cx="328" cy="108" r="4"></circle>
+                    <circle cx="423" cy="82" r="4"></circle>
+                    <circle cx="518" cy="68" r="4"></circle>
+                    <circle cx="613" cy="54" r="4"></circle>
+                    <circle cx="708" cy="38" r="4.5"></circle>
+                  </g>
+
+                  <!-- X-axis Labels -->
+                  <g id="wau-x-labels" class="fill-outline font-label text-label-sm tabular-nums" font-size="12">
+                    <text x="44" y="198" text-anchor="start">Nov 20</text>
+                    <text x="138" y="198" text-anchor="middle">Nov 24</text>
+                    <text x="233" y="198" text-anchor="middle">Nov 28</text>
+                    <text x="328" y="198" text-anchor="middle">Dec 02</text>
+                    <text x="423" y="198" text-anchor="middle">Dec 06</text>
+                    <text x="518" y="198" text-anchor="middle">Dec 10</text>
+                    <text x="613" y="198" text-anchor="middle">Dec 14</text>
+                    <text x="708" y="198" text-anchor="end">Dec 18</text>
+                  </g>
+                </svg>
+              </div>
+            </section>
+
+            <!-- Conversion Funnel Section -->
+            <section data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Conversion funnel</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Self-serve onboarding to paid workspace</p>
+                </div>
+                <span class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">Overall: 4.2%</span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md">
+                <!-- Step 1 -->
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">1. Visited pricing page</span>
+                    <div class="flex items-center gap-gutter-md tabular-nums">
+                      <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">48,200</span>
+                      <span class="font-label text-label-md text-on-surface w-12 text-right" data-design-text-token="label-md">100%</span>
+                    </div>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+                    <div class="h-full rounded-full bg-primary" style="width: 100%;"></div>
+                  </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">2. Started 14-day trial</span>
+                    <div class="flex items-center gap-gutter-md tabular-nums">
+                      <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">14,942</span>
+                      <span class="font-label text-label-md text-on-surface w-12 text-right" data-design-text-token="label-md">31.0%</span>
+                    </div>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+                    <div class="h-full rounded-full bg-primary opacity-85" style="width: 31%;"></div>
+                  </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">3. Connected SDK or warehouse</span>
+                    <div class="flex items-center gap-gutter-md tabular-nums">
+                      <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">8,676</span>
+                      <span class="font-label text-label-md text-on-surface w-12 text-right" data-design-text-token="label-md">18.0%</span>
+                    </div>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+                    <div class="h-full rounded-full bg-primary opacity-75" style="width: 18%;"></div>
+                  </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">4. Invited team member</span>
+                    <div class="flex items-center gap-gutter-md tabular-nums">
+                      <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">4,338</span>
+                      <span class="font-label text-label-md text-on-surface w-12 text-right" data-design-text-token="label-md">9.0%</span>
+                    </div>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+                    <div class="h-full rounded-full bg-primary opacity-65" style="width: 9%;"></div>
+                  </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">5. Upgraded to Pro plan</span>
+                    <div class="flex items-center gap-gutter-md tabular-nums">
+                      <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2,024</span>
+                      <span class="font-label text-label-md text-on-surface w-12 text-right" data-design-text-token="label-md">4.2%</span>
+                    </div>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+                    <div class="h-full rounded-full bg-primary opacity-55" style="width: 4.2%;"></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Recent Events Table -->
+            <section class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recent events</h2>
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Live stream</span>
+              </header>
+
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto border border-outline-variant rounded-md bg-surface">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-surface-container-low border-b border-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">
+                        <span data-design-text-token="label-md">Event</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">
+                        <span data-design-text-token="label-md">User</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">
+                        <span data-design-text-token="label-md">Workspace</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">
+                        <span data-design-text-token="label-md">Status</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant text-right">
+                        <span data-design-text-token="label-md">Time</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-outline-variant">
+                    <tr class="transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+                      <td class="px-gutter-md py-3 font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="mono-sm">workspace.upgraded</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface-variant whitespace-nowrap">
+                        <span data-design-text-token="body-sm">maya.chen@acme.io</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="body-sm">Acme Corp</span>
+                      </td>
+                      <td class="px-gutter-md py-3 whitespace-nowrap">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span data-design-text-token="label-sm">Processed</span>
+                        </span>
+                      </td>
+                      <td class="px-gutter-md py-3 text-right font-body text-body-sm text-on-surface-variant tabular-nums whitespace-nowrap">
+                        <span data-design-text-token="body-sm">2m ago</span>
+                      </td>
+                    </tr>
+                    <tr class="transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+                      <td class="px-gutter-md py-3 font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="mono-sm">funnel.exported</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface-variant whitespace-nowrap">
+                        <span data-design-text-token="body-sm">liam.patel@northstar.dev</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="body-sm">Northstar</span>
+                      </td>
+                      <td class="px-gutter-md py-3 whitespace-nowrap">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span data-design-text-token="label-sm">Processed</span>
+                        </span>
+                      </td>
+                      <td class="px-gutter-md py-3 text-right font-body text-body-sm text-on-surface-variant tabular-nums whitespace-nowrap">
+                        <span data-design-text-token="body-sm">11m ago</span>
+                      </td>
+                    </tr>
+                    <tr class="transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+                      <td class="px-gutter-md py-3 font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="mono-sm">sdk.token_rotated</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface-variant whitespace-nowrap">
+                        <span data-design-text-token="body-sm">sofia.rossi@verve.co</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="body-sm">Verve</span>
+                      </td>
+                      <td class="px-gutter-md py-3 whitespace-nowrap">
+                        <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                          <span data-design-text-token="label-sm">Pending</span>
+                        </span>
+                      </td>
+                      <td class="px-gutter-md py-3 text-right font-body text-body-sm text-on-surface-variant tabular-nums whitespace-nowrap">
+                        <span data-design-text-token="body-sm">24m ago</span>
+                      </td>
+                    </tr>
+                    <tr class="transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+                      <td class="px-gutter-md py-3 font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="mono-sm">webhook.delivery_failed</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface-variant whitespace-nowrap">
+                        <span data-design-text-token="body-sm">david.kim@kestrel.ai</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="body-sm">Kestrel AI</span>
+                      </td>
+                      <td class="px-gutter-md py-3 whitespace-nowrap">
+                        <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                          <span data-design-text-token="label-sm">Failed</span>
+                        </span>
+                      </td>
+                      <td class="px-gutter-md py-3 text-right font-body text-body-sm text-on-surface-variant tabular-nums whitespace-nowrap">
+                        <span data-design-text-token="body-sm">41m ago</span>
+                      </td>
+                    </tr>
+                    <tr class="transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+                      <td class="px-gutter-md py-3 font-mono text-mono-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="mono-sm">segment.created</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface-variant whitespace-nowrap">
+                        <span data-design-text-token="body-sm">elena.vance@lattice.io</span>
+                      </td>
+                      <td class="px-gutter-md py-3 font-body text-body-sm text-on-surface whitespace-nowrap">
+                        <span data-design-text-token="body-sm">Lattice</span>
+                      </td>
+                      <td class="px-gutter-md py-3 whitespace-nowrap">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span data-design-text-token="label-sm">Processed</span>
+                        </span>
+                      </td>
+                      <td class="px-gutter-md py-3 text-right font-body text-body-sm text-on-surface-variant tabular-nums whitespace-nowrap">
+                        <span data-design-text-token="body-sm">1h ago</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Rail (4 cols) -->
+          <aside class="lg:col-span-4 flex flex-col gap-gutter-lg" aria-label="Insights rail">
+
+            <!-- Retention Donut Chart Card -->
+            <section data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Cohort retention</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Day-30 account health</p>
+                </div>
+              </header>
+
+              <!-- Donut SVG -->
+              <div class="flex items-center justify-center py-2">
+                <div class="relative w-44 h-44 flex items-center justify-center">
+                  <svg viewBox="0 0 160 160" class="w-full h-full -rotate-90" role="img" aria-label="Cohort retention donut chart: 64% retained, 22% at risk, 14% churned">
+                    <circle cx="80" cy="80" r="60" fill="none" stroke="#F1F5F9" stroke-width="18"></circle>
+                    <!-- Retained: 64% of 377 = 241.3 -->
+                    <circle cx="80" cy="80" r="60" fill="none" stroke="#4F46E5" stroke-width="18" stroke-dasharray="241.3 377" stroke-dashoffset="0" stroke-linecap="butt"></circle>
+                    <!-- At-risk: 22% of 377 = 82.9 -->
+                    <circle cx="80" cy="80" r="60" fill="none" stroke="#0284C7" stroke-width="18" stroke-dasharray="82.9 377" stroke-dashoffset="-241.3" stroke-linecap="butt"></circle>
+                    <!-- Churned: 14% of 377 = 52.8 -->
+                    <circle cx="80" cy="80" r="60" fill="none" stroke="#CBD5E1" stroke-width="18" stroke-dasharray="52.8 377" stroke-dashoffset="-324.2" stroke-linecap="butt"></circle>
+                  </svg>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                    <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">64%</span>
+                    <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Retained</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Legend -->
+              <ul class="flex flex-col gap-gutter-sm border-t border-outline-variant pt-gutter-md">
+                <li class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="w-2.5 h-2.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Active &amp; retained</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">64% · 15.9k</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="w-2.5 h-2.5 rounded-full bg-tertiary shrink-0" aria-hidden="true"></span>
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Low engagement</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">22% · 5.4k</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="w-2.5 h-2.5 rounded-full bg-surface-container-highest shrink-0" aria-hidden="true"></span>
+                    <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Churned</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">14% · 3.5k</span>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Top Pages List Card -->
+            <section data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Top pages</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Unique views in last 30 days</p>
+                </div>
+              </header>
+
+              <ul class="divide-y divide-outline-variant">
+                <li class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-0.5 min-w-0">
+                    <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">/dashboard/overview</span>
+                    <span class="font-body text-label-sm text-outline" data-design-text-token="label-sm">Avg. 4m 12s</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums shrink-0" data-design-text-token="label-md">18.4k</span>
+                </li>
+                <li class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-0.5 min-w-0">
+                    <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">/funnels/checkout-flow</span>
+                    <span class="font-body text-label-sm text-outline" data-design-text-token="label-sm">Avg. 3m 45s</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums shrink-0" data-design-text-token="label-md">11.2k</span>
+                </li>
+                <li class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-0.5 min-w-0">
+                    <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">/settings/billing</span>
+                    <span class="font-body text-label-sm text-outline" data-design-text-token="label-sm">Avg. 2m 18s</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums shrink-0" data-design-text-token="label-md">7.9k</span>
+                </li>
+                <li class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-0.5 min-w-0">
+                    <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">/onboarding/connect-sdk</span>
+                    <span class="font-body text-label-sm text-outline" data-design-text-token="label-sm">Avg. 5m 04s</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums shrink-0" data-design-text-token="label-md">6.1k</span>
+                </li>
+                <li class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-0.5 min-w-0">
+                    <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">/reports/weekly-digest</span>
+                    <span class="font-body text-label-sm text-outline" data-design-text-token="label-sm">Avg. 1m 52s</span>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface tabular-nums shrink-0" data-design-text-token="label-md">4.3k</span>
+                </li>
+              </ul>
+            </section>
+
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Date Range Switcher -->
+  <script>
+    (function () {
+      var datasets = {
+        '7d': {
+          summary: '24,840 unique accounts · +4.8% vs prior 7 days',
+          points: [[44, 72], [138, 66], [233, 60], [328, 64], [423, 52], [518, 48], [613, 42], [708, 36]],
+          labels: ['Dec 11', 'Dec 12', 'Dec 13', 'Dec 14', 'Dec 15', 'Dec 16', 'Dec 17', 'Dec 18']
+        },
+        '30d': {
+          summary: '24,840 unique accounts · +12.4% vs prior period',
+          points: [[44, 128], [138, 118], [233, 102], [328, 108], [423, 82], [518, 68], [613, 54], [708, 38]],
+          labels: ['Nov 20', 'Nov 24', 'Nov 28', 'Dec 02', 'Dec 06', 'Dec 10', 'Dec 14', 'Dec 18']
+        },
+        '90d': {
+          summary: '61,420 unique accounts · +28.6% vs prior quarter',
+          points: [[44, 152], [138, 144], [233, 132], [328, 118], [423, 104], [518, 86], [613, 62], [708, 32]],
+          labels: ['Sep 20', 'Oct 02', 'Oct 15', 'Oct 28', 'Nov 10', 'Nov 23', 'Dec 06', 'Dec 18']
+        }
+      };
+
+      var buttons = document.querySelectorAll('.range-btn');
+      var lineEl = document.getElementById('wau-line');
+      var areaEl = document.getElementById('wau-area');
+      var dotsEl = document.getElementById('wau-dots');
+      var labelsEl = document.getElementById('wau-x-labels');
+      var summaryEl = document.getElementById('wau-summary');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-range');
+          var data = datasets[key];
+          if (!data) return;
+
+          buttons.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              b.classList.add('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+              b.classList.remove('text-on-surface-variant');
+            } else {
+              b.classList.remove('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+              b.classList.add('text-on-surface-variant');
+            }
+          });
+
+          summaryEl.textContent = data.summary;
+          var linePath = data.points.map(function (pt, i) {
+            return (i === 0 ? 'M ' : 'L ') + pt[0] + ' ' + pt[1];
+          }).join(' ');
+          var areaPath = linePath + ' L 708 170 L 44 170 Z';
+
+          lineEl.setAttribute('d', linePath);
+          areaEl.setAttribute('d', areaPath);
+
+          var circles = dotsEl.querySelectorAll('circle');
+          data.points.forEach(function (pt, i) {
+            if (circles[i]) {
+              circles[i].setAttribute('cx', pt[0]);
+              circles[i].setAttribute('cy', pt[1]);
+            }
+          });
+
+          var texts = labelsEl.querySelectorAll('text');
+          data.labels.forEach(function (lbl, i) {
+            if (texts[i]) texts[i].textContent = lbl;
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

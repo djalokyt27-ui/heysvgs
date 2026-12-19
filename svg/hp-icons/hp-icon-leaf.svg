@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-leaf-title hp-icon-leaf-desc" data-hackpack="2.0.0" data-asset="icons/leaf" data-svg="hp-icon-leaf" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-leaf-title">Leaf — Hackpack icon</title>
+  <desc id="hp-icon-leaf-desc">A single fresh leaf with a curved midrib and a short stem. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-leaf-blade" data-layer="blade"><path d="M5 19C4 11 9 5 20 4c0 11-6 16-14 15Z"/></g><g id="hp-icon-leaf-vein" data-layer="vein"><path d="M5 19c3-4 7-8 12-11M11 14.5c0-1.8.6-3.2 1.8-4.2M13.5 12c1.6 0 3-.5 4-1.5"/></g>
+</svg>

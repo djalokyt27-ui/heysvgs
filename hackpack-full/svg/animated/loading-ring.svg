@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="loading-ring-title loading-ring-desc" data-hackpack="2.0.0" data-asset="animated/loading-ring">
+  <title id="loading-ring-title">Loading ring — Hackpack animated SVG</title>
+  <desc id="loading-ring-desc">A violet arc that spins around a pulsing star to show a loading state. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="loading-ring-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-lilac, #CFC5FF)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="loading-ring-ring" data-layer="ring">
+        <circle cx="100" cy="100" r="58" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="16"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="1.3s" repeatCount="indefinite"/>
+          <circle cx="100" cy="100" r="58" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="16" stroke-linecap="round" stroke-dasharray="100 265"/>
+        </g>
+        <circle cx="100" cy="100" r="58" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="4 10" opacity=".35"/>
+      </g>
+      <g id="loading-ring-center" data-layer="center">
+        <g transform="translate(100 100)">
+          <g>
+            <animateTransform attributeName="transform" type="scale" values=".88;1.08;.88" dur="1.3s" repeatCount="indefinite"/>
+            <path d="M0 -26 7 -7 26 0 7 7 0 26 -7 7 -26 0 -7 -7Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linejoin="round"/>
+          </g>
+        </g>
+      </g>
+</svg>

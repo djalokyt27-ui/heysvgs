@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="receipt-title receipt-desc" data-hackpack="2.0.0" data-asset="icons/receipt">
+  <title id="receipt-title">Receipt — Hackpack icon</title>
+  <desc id="receipt-desc">A paper receipt with a zigzag bottom and three printed lines. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="receipt-paper" data-layer="paper"><path d="M6 3h12v18l-2.5-1.8L13 21l-2.5-1.8L8 21l-2-1.8V3Z"/></g><g id="receipt-lines" data-layer="lines"><path d="M9 8h6M9 12h6M9 16h4"/></g>
+</svg>

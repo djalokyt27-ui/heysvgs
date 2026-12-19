@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-bug-title hp-icon-bug-desc" data-hackpack="2.0.0" data-asset="icons/bug" data-svg="hp-icon-bug" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-bug-title">Bug — Hackpack icon</title>
+  <desc id="hp-icon-bug-desc">A friendly bug with antennae and six legs for debugging. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-bug-bug" data-layer="bug">
+        <rect x="7" y="8" width="10" height="12" rx="5"/>
+        <path d="M9.5 8a2.5 2.5 0 0 1 5 0"/>
+        <path d="M12 9v10"/>
+      </g>
+      <g id="hp-icon-bug-antennae" data-layer="antennae"><path d="M9.5 6 8 3.5"/><path d="m14.5 6 1.5-2.5"/></g>
+      <g id="hp-icon-bug-legs" data-layer="legs">
+        <path d="M7 11H4"/><path d="M7 15H3.5"/><path d="m8.5 18-2.5 2"/>
+        <path d="M17 11h3"/><path d="M17 15h3.5"/><path d="m15.5 18 2.5 2"/>
+      </g>
+</svg>

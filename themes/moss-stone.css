@@ -1,0 +1,33 @@
+/* Moss & Stone — moss-stone (HeySVGs UI theme)
+   Live demo: styles/moss-stone.html · Agent brief: docs/styles/moss-stone.md
+   Signature: Fraunces / DM Sans / JetBrains Mono · buttons: orb · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="moss-stone" data-btn="orb" data-pattern="grain" data-type="fraunces" on <body>. */
+[data-style="moss-stone"] {
+  --k-bg: #F1F0E8;
+  --k-surface: #FFFFFF;
+  --k-ink: #262B22;
+  --k-accent: #5B6C4B;
+  --k-accent-2: #8C7A5B;
+  --k-radius: 10px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #73766d;
+  --k-accent-3: #B4532A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #262B22;
+  --k-field-bg: #fafaf7;
+  --k-line: #d1d0c8;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c8c9c033;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #5B6C4B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

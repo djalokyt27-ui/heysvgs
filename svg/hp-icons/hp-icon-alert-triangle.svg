@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-alert-triangle-title hp-icon-alert-triangle-desc" data-hackpack="2.0.0" data-asset="icons/alert-triangle" data-svg="hp-icon-alert-triangle" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-alert-triangle-title">Alert triangle — Hackpack icon</title>
+  <desc id="hp-icon-alert-triangle-desc">A warning triangle with an exclamation mark for cautions. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-alert-triangle-alert" data-layer="alert"><path d="M10.3 4.3 2.8 17.5A2 2 0 0 0 4.5 20.5h15a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0Z"/><path d="M12 9.5v4.5M12 17.3h.01"/></g>
+</svg>

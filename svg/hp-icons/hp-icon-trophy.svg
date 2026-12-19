@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-trophy-title hp-icon-trophy-desc" data-hackpack="2.0.0" data-asset="icons/trophy" data-svg="hp-icon-trophy" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-trophy-title">Trophy — Hackpack icon</title>
+  <desc id="hp-icon-trophy-desc">A two-handled trophy cup on a stem and base. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-trophy-cup" data-layer="cup"><path d="M8 4h8v5.5a4 4 0 0 1-8 0V4Z"/></g>
+      <g id="hp-icon-trophy-handles" data-layer="handles">
+        <path d="M8 6H4.5v2A3.5 3.5 0 0 0 8 11.5"/>
+        <path d="M16 6h3.5v2A3.5 3.5 0 0 1 16 11.5"/>
+      </g>
+      <g id="hp-icon-trophy-stem" data-layer="stem"><path d="M12 13.5V18"/><path d="M8.5 21h7"/><path d="M9.5 18h5v3"/></g>
+</svg>

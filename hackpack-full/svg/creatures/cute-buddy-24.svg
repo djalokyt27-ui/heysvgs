@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="cute-buddy-24-title cute-buddy-24-desc" data-hackpack="2.0.0" data-asset="creatures/cute-buddy-24">
+  <title id="cute-buddy-24-title">Cute buddy 24 — Hackpack creature</title>
+  <desc id="cute-buddy-24-desc">A generated cute character number 24 with a round body, bright eyes, blush cheeks, and a friendly expression. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="cute-buddy-24-body" data-layer="body"><path d="M110 58c40 0 74 30 70 74-4 40-30 68-70 68-40 0-68-28-68-70 0-42 28-72 68-72Z" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="6"/></g>
+    <g id="cute-buddy-24-face" data-layer="face"><ellipse cx="88" cy="118" rx="10" ry="13" fill="var(--hp-ink, #1A1724)"/><ellipse cx="132" cy="118" rx="10" ry="13" fill="var(--hp-ink, #1A1724)"/><circle cx="90" cy="114" r="4" fill="var(--hp-surface, #FFFDF7)"/><circle cx="134" cy="114" r="4" fill="var(--hp-surface, #FFFDF7)"/><path d="M100 150h20" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="6" stroke-linecap="round"/></g>
+    <g id="cute-buddy-24-blush" data-layer="blush"><ellipse cx="74" cy="150" rx="13" ry="7" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/><ellipse cx="146" cy="150" rx="13" ry="7" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/></g>
+    <g id="cute-buddy-24-accessory" data-layer="accessory"><g id="cute-buddy-24-glasses" data-layer="glasses"><circle cx="88" cy="124" r="16" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/><circle cx="132" cy="124" r="16" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/><path d="M104 124h12" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/></g></g>
+    <g id="cute-buddy-24-feet" data-layer="feet"><ellipse cx="86" cy="196" rx="16" ry="9" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/><ellipse cx="134" cy="196" rx="16" ry="9" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/></g>
+</svg>

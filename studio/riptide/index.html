@@ -1,0 +1,641 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RIPTIDE — Skate Fast, Fall Hard | Venice Beach</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .spray-splatter {
+      background-image:
+        radial-gradient(circle at 14% 22%, rgba(255, 77, 0, 0.34) 0%, rgba(255, 77, 0, 0) 26%),
+        radial-gradient(circle at 86% 74%, rgba(182, 255, 0, 0.28) 0%, rgba(182, 255, 0, 0) 24%),
+        radial-gradient(circle at 52% 48%, rgba(242, 239, 233, 0.06) 0%, rgba(242, 239, 233, 0) 42%);
+    }
+    .zine-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(10, 10, 10, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(10, 10, 10, 0.07) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .condensed-slam {
+      transform-origin: left center;
+      display: inline-block;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="min-h-[1024px] bg-bone-white text-pitch-black font-body antialiased selection:bg-acid-green selection:text-pitch-black" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- TOP SITE HEADER -->
+  <header class="sticky top-0 z-40 bg-pitch-black text-bone-white border-b-2 border-bone-white">
+    <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="#top" class="font-display text-headline-md uppercase tracking-tight text-bone-white hover:text-acid-green transition-colors duration-state-change">
+          <span data-design-text-token="headline-md">RIPTIDE</span>
+        </a>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="hidden sm:inline-flex items-center justify-center px-gutter-sm py-gutter-xs bg-tape-amber text-pitch-black border-2 border-pitch-black font-label text-label-sm uppercase tracking-wider -rotate-2">
+          <span data-design-text-token="label-sm">VENICE BEACH, CA</span>
+        </span>
+      </div>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#decks" class="font-label text-label-md uppercase text-bone-white hover:text-safety-orange transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Decks</span>
+        </a>
+        <a href="#team" class="font-label text-label-md uppercase text-bone-white hover:text-acid-green transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Team</span>
+        </a>
+        <a href="#premiere" class="font-label text-label-md uppercase text-bone-white hover:text-safety-orange transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Video</span>
+        </a>
+        <a href="#hardware" class="font-label text-label-md uppercase text-bone-white hover:text-acid-green transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Hardware</span>
+        </a>
+        <a href="#events" class="font-label text-label-md uppercase text-bone-white hover:text-safety-orange transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Bowl Jam</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="bag-button" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs bg-acid-green text-pitch-black border-2 border-pitch-black font-label text-label-md uppercase hover:bg-safety-orange transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Bag</span>
+          <span id="bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-xs bg-pitch-black text-bone-white font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">0</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. HERO: FULL-BLEED PUNK ZINE COMPOSITION -->
+    <section class="relative bg-pitch-black text-bone-white border-b-4 border-pitch-black overflow-hidden spray-splatter">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+        <!-- Left: Massive Condensed Headline + Spray Tag + CTA -->
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg relative z-10">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="inline-block px-gutter-md py-gutter-xs bg-safety-orange text-pitch-black border-2 border-pitch-black font-label text-label-md uppercase -rotate-1 shadow-[4px_4px_0px_#F2EFE9]">
+              <span data-design-text-token="label-md">ISSUE #04 // CONCRETE &amp; SALT</span>
+            </span>
+            <span class="inline-block px-gutter-md py-gutter-xs bg-tape-amber text-pitch-black border-2 border-pitch-black font-label text-label-sm uppercase rotate-1">
+              <span data-design-text-token="label-sm">EST. VENICE PAVILION</span>
+            </span>
+          </div>
+
+          <h1 class="font-display text-display-xl-mobile md:text-display-xl uppercase text-bone-white text-balance tracking-tighter">
+            <span data-design-text-token="display-xl" class="condensed-slam">SKATE FAST,<br><span class="text-acid-green">FALL HARD.</span></span>
+          </h1>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            <span data-design-text-token="body-lg">Independent 7-ply maple pressed for Venice alleys, pool coping, and late-night boardwalk runs. Zero corporate polish.</span>
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a href="#decks" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-safety-orange text-pitch-black border-2 border-pitch-black font-label text-label-lg uppercase tracking-wider shadow-[4px_4px_0px_#B6FF00] hover:bg-acid-green hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none transition-transform duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Shop Now</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#premiere" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md bg-pitch-black text-bone-white border-2 border-bone-white font-label text-label-lg uppercase hover:bg-bone-white hover:text-pitch-black transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">play_circle</span>
+              <span data-design-text-token="label-lg">Watch Premiere</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Sticker-Collage of Skate Photos + Taped Labels -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative bg-dark-surface-container border-2 border-bone-white p-gutter-sm shadow-[8px_8px_0px_#FF4D00]">
+            <!-- Masking tape top -->
+            <div class="w-28 h-6 bg-tape-amber border-2 border-pitch-black mx-auto -mt-5 mb-gutter-xs -rotate-2 flex items-center justify-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-pitch-black uppercase">RAW 35MM</span>
+            </div>
+            <img src="./assets/img-1.png" alt="Venice Beach concrete skatepark bowl session at golden hour" class="w-full aspect-video object-cover border-2 border-pitch-black">
+
+            <!-- Cut-out Sticker Photo 1 -->
+            <div class="hidden sm:block w-40 bg-bone-white border-2 border-pitch-black p-gutter-xs -rotate-6 -mt-12 -ml-6 shadow-[4px_4px_0px_#0A0A0A]">
+              <img src="./assets/img-2.png" alt="Backside grind on concrete pool coping" class="w-full aspect-[3/4] object-cover border border-pitch-black">
+              <div class="pt-gutter-xs flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-pitch-black uppercase">COPING HIT</span>
+                <span class="w-3 h-3 bg-acid-green border border-pitch-black inline-block"></span>
+              </div>
+            </div>
+
+            <!-- Cut-out Sticker Photo 2 + Round Badge -->
+            <div class="hidden sm:flex items-end justify-end gap-gutter-md -mt-20 mr-2">
+              <div class="w-24 h-24 rounded-full bg-acid-green text-pitch-black border-2 border-pitch-black flex flex-col items-center justify-center text-center p-gutter-xs rotate-12 shadow-[4px_4px_0px_#0A0A0A]">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase leading-none">DROP 04</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase font-bold">OUT NOW</span>
+              </div>
+              <div class="w-36 bg-bone-white border-2 border-pitch-black p-gutter-xs rotate-3 shadow-[4px_4px_0px_#B6FF00]">
+                <img src="./assets/img-3.png" alt="Scuffed skate shoes mid-kickflip over Venice pavement" class="w-full aspect-square object-cover border border-pitch-black">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DECK DROP GRID -->
+    <section id="decks" class="bg-bone-white text-pitch-black py-section-lg border-b-4 border-pitch-black zine-grid-bg">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl border-b-4 border-pitch-black pb-gutter-lg">
+          <div>
+            <span class="inline-block px-gutter-sm py-gutter-xs bg-acid-green text-pitch-black border-2 border-pitch-black font-label text-label-sm uppercase mb-gutter-sm -rotate-1">
+              <span data-design-text-token="label-sm">LIMITED SCREENPRINT RUN</span>
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-pitch-black">
+              <span data-design-text-token="display-lg">DECK DROP 04</span>
+            </h2>
+          </div>
+          <p class="font-label text-label-md uppercase text-light-on-surface-variant">
+            <span data-design-text-token="label-md">7-PLY CANADIAN MAPLE • PRESSED IN VENICE</span>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Deck 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-md flex flex-col justify-between gap-gutter-md shadow-[6px_6px_0px_#0A0A0A]">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative bg-bone-white border-2 border-pitch-black p-gutter-sm">
+                <span class="inline-block px-gutter-sm py-gutter-xs bg-safety-orange text-pitch-black border border-pitch-black font-label text-label-sm uppercase mb-gutter-xs">
+                  <span data-design-text-token="label-sm">8.25&#34;</span>
+                </span>
+                <img src="./assets/img-4.png" alt="Concrete Shark 8.25 skateboard deck graphic" class="w-full aspect-[2/3] object-cover border border-pitch-black">
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm border-b-2 border-pitch-black pb-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Concrete Shark</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Medium Concave</p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg bg-acid-green text-pitch-black px-gutter-sm py-gutter-xs border-2 border-pitch-black tabular-nums">$68</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" data-add-deck="Concrete Shark ($68)" class="add-deck-btn w-full py-gutter-sm px-gutter-md bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-safety-orange hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Add Deck</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Deck 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-md flex flex-col justify-between gap-gutter-md shadow-[6px_6px_0px_#0A0A0A]">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative bg-bone-white border-2 border-pitch-black p-gutter-sm">
+                <span class="inline-block px-gutter-sm py-gutter-xs bg-acid-green text-pitch-black border border-pitch-black font-label text-label-sm uppercase mb-gutter-xs">
+                  <span data-design-text-token="label-sm">8.50&#34;</span>
+                </span>
+                <img src="./assets/img-5.png" alt="Burning Palms 8.50 skateboard deck graphic" class="w-full aspect-[2/3] object-cover border border-pitch-black">
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm border-b-2 border-pitch-black pb-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Burning Palms</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Deep Pool Shape</p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg bg-acid-green text-pitch-black px-gutter-sm py-gutter-xs border-2 border-pitch-black tabular-nums">$72</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" data-add-deck="Burning Palms ($72)" class="add-deck-btn w-full py-gutter-sm px-gutter-md bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-safety-orange hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Add Deck</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Deck 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-md flex flex-col justify-between gap-gutter-md shadow-[6px_6px_0px_#0A0A0A]">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative bg-bone-white border-2 border-pitch-black p-gutter-sm">
+                <span class="inline-block px-gutter-sm py-gutter-xs bg-tape-amber text-pitch-black border border-pitch-black font-label text-label-sm uppercase mb-gutter-xs">
+                  <span data-design-text-token="label-sm">8.00&#34;</span>
+                </span>
+                <img src="./assets/img-6.png" alt="High Voltage Ripper 8.00 skateboard deck graphic" class="w-full aspect-[2/3] object-cover border border-pitch-black">
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm border-b-2 border-pitch-black pb-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Volt Ripper</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Steep Street Pop</p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg bg-acid-green text-pitch-black px-gutter-sm py-gutter-xs border-2 border-pitch-black tabular-nums">$68</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" data-add-deck="Volt Ripper ($68)" class="add-deck-btn w-full py-gutter-sm px-gutter-md bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-safety-orange hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Add Deck</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Deck 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-md flex flex-col justify-between gap-gutter-md shadow-[6px_6px_0px_#0A0A0A]">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative bg-bone-white border-2 border-pitch-black p-gutter-sm">
+                <span class="inline-block px-gutter-sm py-gutter-xs bg-safety-orange text-pitch-black border border-pitch-black font-label text-label-sm uppercase mb-gutter-xs">
+                  <span data-design-text-token="label-sm">8.38&#34;</span>
+                </span>
+                <img src="./assets/img-7.png" alt="Zine Collage 8.38 skateboard deck graphic" class="w-full aspect-[2/3] object-cover border border-pitch-black">
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm border-b-2 border-pitch-black pb-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Alley Zine</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Twin Tail Sym</p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg bg-acid-green text-pitch-black px-gutter-sm py-gutter-xs border-2 border-pitch-black tabular-nums">$70</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" data-add-deck="Alley Zine ($70)" class="add-deck-btn w-full py-gutter-sm px-gutter-md bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-safety-orange hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Add Deck</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TEAM RIDER CARDS WITH POLAROIDS -->
+    <section id="team" class="bg-pitch-black text-bone-white py-section-lg border-b-4 border-pitch-black spray-splatter">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl border-b-2 border-bone-white pb-gutter-lg">
+          <div>
+            <span class="inline-block px-gutter-sm py-gutter-xs bg-safety-orange text-pitch-black border-2 border-pitch-black font-label text-label-sm uppercase mb-gutter-sm rotate-1">
+              <span data-design-text-token="label-sm">VENICE LOCALS ONLY</span>
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-bone-white">
+              <span data-design-text-token="display-lg">THE WRECKING CREW</span>
+            </h2>
+          </div>
+          <p class="font-label text-label-md uppercase text-acid-green">
+            <span data-design-text-token="label-md">SHOT ON 600 FILM // NO RETOUCHING</span>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Rider 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-bone-white text-pitch-black border-2 border-pitch-black p-gutter-md shadow-[8px_8px_0px_#FF4D00] -rotate-1 hover:rotate-0 transition-transform duration-state-change flex flex-col justify-between">
+            <div>
+              <div class="w-24 h-5 bg-tape-amber border-2 border-pitch-black mx-auto -mt-5 mb-gutter-sm rotate-2"></div>
+              <div class="aspect-square bg-pitch-black border-2 border-pitch-black mb-gutter-md overflow-hidden">
+                <img src="./assets/img-8.png" alt="Polaroid portrait of skater Milo Vance" class="w-full h-full object-cover">
+              </div>
+              <header class="mb-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Milo Vance</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">Goofy • Snake Run &amp; Coping</p>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                First one at the Venice pit at 6 AM. Known for frontside grinds over the deep-end channel.
+              </p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t-2 border-pitch-black flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-pitch-black">RIDES: 8.50&#34; PALMS</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-acid-green px-gutter-xs border border-pitch-black">PRO</span>
+            </div>
+          </article>
+
+          <!-- Rider 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-bone-white text-pitch-black border-2 border-pitch-black p-gutter-md shadow-[8px_8px_0px_#B6FF00] rotate-1 hover:rotate-0 transition-transform duration-state-change flex flex-col justify-between">
+            <div>
+              <div class="w-24 h-5 bg-tape-amber border-2 border-pitch-black mx-auto -mt-5 mb-gutter-sm -rotate-2"></div>
+              <div class="aspect-square bg-pitch-black border-2 border-pitch-black mb-gutter-md overflow-hidden">
+                <img src="./assets/img-9.png" alt="Polaroid portrait of skater Talia Cruz" class="w-full h-full object-cover">
+              </div>
+              <header class="mb-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Talia Cruz</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">Regular • Alley Gaps &amp; Stairs</p>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Filmed her entire Concrete Salt part in four nights under sodium streetlamps off Windward Ave.
+              </p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t-2 border-pitch-black flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-pitch-black">RIDES: 8.25&#34; SHARK</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-safety-orange px-gutter-xs border border-pitch-black">PRO</span>
+            </div>
+          </article>
+
+          <!-- Rider 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-bone-white text-pitch-black border-2 border-pitch-black p-gutter-md shadow-[8px_8px_0px_#FF4D00] -rotate-1 hover:rotate-0 transition-transform duration-state-change flex flex-col justify-between">
+            <div>
+              <div class="w-24 h-5 bg-tape-amber border-2 border-pitch-black mx-auto -mt-5 mb-gutter-sm rotate-1"></div>
+              <div class="aspect-square bg-pitch-black border-2 border-pitch-black mb-gutter-md overflow-hidden">
+                <img src="./assets/img-10.png" alt="Polaroid portrait of skater Kiko Reyes" class="w-full h-full object-cover">
+              </div>
+              <header class="mb-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Kiko Reyes</h3>
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">Goofy • Boardwalk Ledges</p>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Manual pad wizard and zine illustrator. Hand-draws every RIPTIDE deck graphic in his garage.
+              </p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t-2 border-pitch-black flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-pitch-black">RIDES: 8.38&#34; ZINE</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-acid-green px-gutter-xs border border-pitch-black">AM</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. VIDEO PREMIERE BANNER WITH PLAY BUTTON -->
+    <section id="premiere" class="relative bg-pitch-black text-bone-white border-b-4 border-pitch-black overflow-hidden">
+      <div class="relative min-h-[460px] flex items-center">
+        <img src="./assets/img-11.png" alt="Night street skate session still from Concrete Salt video" class="absolute inset-0 w-full h-full object-cover opacity-55">
+        <div class="absolute inset-0 bg-pitch-black/65"></div>
+
+        <div class="relative z-10 max-w-[1440px] w-full mx-auto px-gutter-lg md:px-page-margin py-section-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-dot -->
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Live premiere" class="inline-block w-3 h-3 rounded-full bg-acid-green border-2 border-pitch-black"></span>
+              <span class="px-gutter-sm py-gutter-xs bg-pitch-black text-acid-green border border-acid-green font-label text-label-sm uppercase">
+                <span data-design-text-token="label-sm">FULL-LENGTH VX1000 &amp; 16MM</span>
+              </span>
+            </div>
+
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-bone-white text-balance">
+              <span data-design-text-token="display-lg">CONCRETE SALT PREMIERE</span>
+            </h2>
+
+            <p class="font-body text-body-lg text-bone-white max-w-prose">
+              <span data-design-text-token="body-lg">38 minutes of raw Venice alleys, blown-out bearings, and midnight pool sessions. Screening live at the Windward Lot.</span>
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-lg bg-pitch-black/90 border-2 border-bone-white p-gutter-lg shadow-[6px_6px_0px_#B6FF00]">
+            <!-- COMPONENT: button-icon -->
+            <button id="play-premiere-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Play Concrete Salt premiere trailer" class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-acid-green text-pitch-black border-2 border-pitch-black shadow-[4px_4px_0px_#FF4D00] hover:bg-safety-orange hover:scale-105 transition-transform duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+            </button>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-acid-green">PLAY TRAILER</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-bone-white">02:45 • UNCUT REEL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inline Trailer Status Drawer (toggled on play) -->
+      <div id="premiere-drawer" hidden class="bg-safety-orange text-pitch-black border-t-2 border-pitch-black px-gutter-lg md:px-page-margin py-gutter-md">
+        <div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">movie</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">NOW BUFFERING: CONCRETE SALT (TEASER REEL) — DOORS OPEN OCT 19 @ 7PM</span>
+          </div>
+          <button id="close-premiere-btn" type="button" class="px-gutter-md py-gutter-xs bg-pitch-black text-bone-white font-label text-label-sm uppercase">
+            <span data-design-text-token="label-sm">Close Reel</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 'BUILT TO SHRED' HARDWARE FEATURE STRIP -->
+    <section id="hardware" class="bg-acid-green text-pitch-black border-b-4 border-pitch-black">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin py-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+          <div class="lg:col-span-4 border-b-2 lg:border-b-0 lg:border-r-2 border-pitch-black pb-gutter-md lg:pb-0 lg:pr-gutter-lg">
+            <span class="inline-block px-gutter-sm py-gutter-xs bg-pitch-black text-bone-white font-label text-label-sm uppercase mb-gutter-xs">
+              <span data-design-text-token="label-sm">HARDWARE SPEC</span>
+            </span>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-pitch-black">
+              <span data-design-text-token="headline-lg">BUILT TO SHRED</span>
+            </h2>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <div class="bg-bone-white border-2 border-pitch-black p-gutter-md shadow-[4px_4px_0px_#0A0A0A]">
+              <span class="material-symbols-outlined text-title-lg text-pitch-black mb-gutter-xs" aria-hidden="true">hardware</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-pitch-black">Hollow Trucks</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">149mm / 159mm Forged</p>
+            </div>
+            <div class="bg-bone-white border-2 border-pitch-black p-gutter-md shadow-[4px_4px_0px_#0A0A0A]">
+              <span class="material-symbols-outlined text-title-lg text-pitch-black mb-gutter-xs" aria-hidden="true">settings</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-pitch-black">Salt Bearings</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">ABEC-9 Sealed Steel</p>
+            </div>
+            <div class="bg-bone-white border-2 border-pitch-black p-gutter-md shadow-[4px_4px_0px_#0A0A0A]">
+              <span class="material-symbols-outlined text-title-lg text-pitch-black mb-gutter-xs" aria-hidden="true">album</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-pitch-black">101A Wheels</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">54mm Flatspot-Proof</p>
+            </div>
+            <div class="bg-bone-white border-2 border-pitch-black p-gutter-md shadow-[4px_4px_0px_#0A0A0A]">
+              <span class="material-symbols-outlined text-title-lg text-pitch-black mb-gutter-xs" aria-hidden="true">texture</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-pitch-black">Laser Grip</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">80-Grit Silicon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EVENTS CALENDAR FOR A BOWL JAM -->
+    <section id="events" class="bg-bone-white text-pitch-black py-section-lg border-b-4 border-pitch-black zine-grid-bg">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl border-b-4 border-pitch-black pb-gutter-lg">
+          <div>
+            <span class="inline-block px-gutter-sm py-gutter-xs bg-tape-amber text-pitch-black border-2 border-pitch-black font-label text-label-sm uppercase mb-gutter-sm -rotate-1">
+              <span data-design-text-token="label-sm">FREE ENTRY • ALL AGES</span>
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-pitch-black">
+              <span data-design-text-token="display-lg">VENICE BOWL JAM</span>
+            </h2>
+          </div>
+          <p class="font-label text-label-md uppercase text-light-on-surface-variant">
+            <span data-design-text-token="label-md">OCEAN FRONT WALK • OCTOBER 18–19</span>
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Event Row 1 -->
+          <div class="bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-lg shadow-[4px_4px_0px_#0A0A0A] grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <div class="md:col-span-3 flex items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs bg-safety-orange text-pitch-black border-2 border-pitch-black font-label text-label-md uppercase tabular-nums">
+                <span data-design-text-token="label-md">OCT 18 • 2:00 PM</span>
+              </span>
+            </div>
+            <div class="md:col-span-6">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Snake Run Qualifiers</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">$1,500 cash-for-tricks across the hip &amp; spine. Helmets optional for 18+.</p>
+            </div>
+            <div class="md:col-span-3 flex md:justify-end">
+              <button type="button" class="rsvp-btn px-gutter-lg py-gutter-sm bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-acid-green hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">RSVP Spot</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Event Row 2 -->
+          <div class="bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-lg shadow-[4px_4px_0px_#0A0A0A] grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <div class="md:col-span-3 flex items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs bg-acid-green text-pitch-black border-2 border-pitch-black font-label text-label-md uppercase tabular-nums">
+                <span data-design-text-token="label-md">OCT 18 • 5:30 PM</span>
+              </span>
+            </div>
+            <div class="md:col-span-6">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Deep End Best Line</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Open Pro/Am jam in the 11-foot pool. Live DJ + free deck giveaways.</p>
+            </div>
+            <div class="md:col-span-3 flex md:justify-end">
+              <button type="button" class="rsvp-btn px-gutter-lg py-gutter-sm bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-acid-green hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">RSVP Spot</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Event Row 3 -->
+          <div class="bg-light-surface-container-lowest border-2 border-pitch-black p-gutter-lg shadow-[4px_4px_0px_#0A0A0A] grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <div class="md:col-span-3 flex items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs bg-tape-amber text-pitch-black border-2 border-pitch-black font-label text-label-md uppercase tabular-nums">
+                <span data-design-text-token="label-md">OCT 19 • 7:00 PM</span>
+              </span>
+            </div>
+            <div class="md:col-span-6">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg uppercase text-pitch-black">Concrete Salt Premiere + Punk Set</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Alley projection at Windward Lot followed by live sets from local Venice bands.</p>
+            </div>
+            <div class="md:col-span-3 flex md:justify-end">
+              <button type="button" class="rsvp-btn px-gutter-lg py-gutter-sm bg-pitch-black text-bone-white border-2 border-pitch-black font-label text-label-md uppercase hover:bg-acid-green hover:text-pitch-black transition-colors duration-state-change">
+                <span data-design-text-token="label-md">RSVP Spot</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER WITH NEWSLETTER FORM -->
+  <footer class="bg-pitch-black text-bone-white py-section-lg">
+    <div class="max-w-[1440px] mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <span class="font-display text-display-lg-mobile md:text-display-lg uppercase text-bone-white">
+          <span data-design-text-token="display-lg">RIPTIDE</span>
+        </span>
+        <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+          <span data-design-text-token="body-md">1604 Ocean Front Walk, Venice, CA 90291. Open daily 10 AM – 8 PM or until the streetlights flicker on.</span>
+        </p>
+        <div class="flex flex-wrap gap-gutter-lg pt-gutter-sm">
+          <a href="#decks" class="font-label text-label-md uppercase text-bone-white hover:text-acid-green">
+            <span data-design-text-token="label-md">Decks</span>
+          </a>
+          <a href="#team" class="font-label text-label-md uppercase text-bone-white hover:text-acid-green">
+            <span data-design-text-token="label-md">Team</span>
+          </a>
+          <a href="#events" class="font-label text-label-md uppercase text-bone-white hover:text-acid-green">
+            <span data-design-text-token="label-md">Bowl Jam</span>
+          </a>
+          <a href="#hardware" class="font-label text-label-md uppercase text-bone-white hover:text-acid-green">
+            <span data-design-text-token="label-md">Hardware</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 bg-dark-surface-container border-2 border-bone-white p-gutter-lg shadow-[6px_6px_0px_#FF4D00]">
+        <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-acid-green mb-gutter-xs">JOIN THE ZINE LIST</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-bone-white mb-gutter-md">
+          Early access to small-batch deck drops, secret alley jams, and print zine mailouts.
+        </p>
+
+        <form id="newsletter-form" class="flex flex-col sm:flex-row items-stretch sm:items-end gap-gutter-md">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-bone-white">Email</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-pitch-black text-title-lg">mail</span>
+              <input id="newsletter-email" type="email" required placeholder="skater@venice.org" inputmode="email" class="w-full pl-12 pr-gutter-md py-gutter-sm bg-bone-white text-pitch-black border-2 border-pitch-black rounded-none font-body text-body-md placeholder:text-light-outline focus:border-acid-green focus:ring-0">
+            </div>
+          </label>
+
+          <button type="submit" class="px-gutter-xl py-gutter-sm bg-safety-orange text-pitch-black border-2 border-pitch-black font-label text-label-lg uppercase hover:bg-acid-green transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg">Subscribe</span>
+          </button>
+        </form>
+
+        <p id="newsletter-status" hidden data-design-text-token="label-md" class="font-label text-label-md uppercase text-acid-green mt-gutter-md">
+          YOU ARE ON THE LIST. SEE YOU AT THE BOWL.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var bagCount = 0;
+      var bagCountEl = document.getElementById('bag-count');
+      var addButtons = document.querySelectorAll('.add-deck-btn');
+      addButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          bagCountEl.querySelector('span').textContent = String(bagCount);
+          var label = btn.querySelector('span');
+          label.textContent = 'Added!';
+          setTimeout(function () {
+            label.textContent = 'Add Deck';
+          }, 900);
+        });
+      });
+
+      var playBtn = document.getElementById('play-premiere-btn');
+      var closeBtn = document.getElementById('close-premiere-btn');
+      var drawer = document.getElementById('premiere-drawer');
+      if (playBtn && drawer) {
+        playBtn.addEventListener('click', function () {
+          drawer.hidden = !drawer.hidden;
+        });
+      }
+      if (closeBtn && drawer) {
+        closeBtn.addEventListener('click', function () {
+          drawer.hidden = true;
+        });
+      }
+
+      document.querySelectorAll('.rsvp-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var span = btn.querySelector('span');
+          if (span.textContent === 'RSVP Spot') {
+            span.textContent = 'Spot Locked';
+            btn.classList.remove('bg-pitch-black', 'text-bone-white');
+            btn.classList.add('bg-acid-green', 'text-pitch-black');
+          } else {
+            span.textContent = 'RSVP Spot';
+            btn.classList.remove('bg-acid-green', 'text-pitch-black');
+            btn.classList.add('bg-pitch-black', 'text-bone-white');
+          }
+        });
+      });
+
+      var form = document.getElementById('newsletter-form');
+      var status = document.getElementById('newsletter-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.hidden = false;
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

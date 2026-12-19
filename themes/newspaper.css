@@ -1,0 +1,33 @@
+/* Newspaper — newspaper (HeySVGs UI theme)
+   Live demo: styles/newspaper.html · Agent brief: docs/styles/newspaper.md
+   Signature: Playfair Display / Libre Baskerville / Space Mono · buttons: editorial · pattern: rules
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="newspaper" data-btn="editorial" data-pattern="rules" data-type="playfair-display" on <body>. */
+[data-style="newspaper"] {
+  --k-bg: #F7F3EA;
+  --k-surface: #FBF8F1;
+  --k-ink: #141414;
+  --k-accent: #B91C1C;
+  --k-accent-2: #1F2937;
+  --k-radius: 2px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #57534E;
+  --k-accent-3: #A16207;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FBF8F1;
+  --k-card-fg: #141414;
+  --k-field-bg: #faf6ef;
+  --k-line: #d3cfc8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: none;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #B91C1C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

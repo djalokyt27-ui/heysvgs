@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="halftone-dots-title halftone-dots-desc" data-hackpack="2.0.0" data-asset="backgrounds/halftone-dots">
+  <title id="halftone-dots-title">Halftone dots — Hackpack background</title>
+  <desc id="halftone-dots-desc">A soft lilac backdrop where a violet dot screen fades toward the center, framed by a peach blob, a yellow disc, and a pink ring. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs>
+      <pattern id="halftone-dots-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+        <circle cx="12" cy="12" r="3.7" fill="var(--hp-accent, #6C4DFF)"/>
+      </pattern>
+      <radialGradient id="halftone-dots-fade" cx=".5" cy=".48" r=".72">
+        <stop offset=".18" stop-color="#fff" stop-opacity="0"/>
+        <stop offset=".56" stop-color="#fff" stop-opacity=".3"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+      </radialGradient>
+      <mask id="halftone-dots-dots-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="800">
+        <rect width="1200" height="800" fill="url(#halftone-dots-fade)"/>
+      </mask></defs>
+  <g id="halftone-dots-base" data-layer="base">
+        <rect width="1200" height="800" fill="#F5F1FF"/>
+      </g>
+      <g id="halftone-dots-large-shapes" data-layer="large-shapes">
+        <path d="M870 -40 C1010 20 1170 40 1240 160 C1280 250 1230 380 1110 410 C990 440 900 360 860 250 C820 140 800 20 870 -40 Z" fill="var(--hp-accent-2, #FF7A45)" opacity=".92"/>
+        <path d="M930 28 C1020 60 1130 100 1150 190" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+        <circle cx="96" cy="678" r="170" fill="var(--hp-yellow, #FFD84D)"/>
+        <circle cx="96" cy="678" r="120" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="10" opacity=".55"/>
+        <circle cx="1006" cy="660" r="104" fill="none" stroke="var(--hp-pink, #FF9ECF)" stroke-width="26"/>
+        <circle cx="1006" cy="660" r="60" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5"/>
+        <path d="M1006 628l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3 9-18Z" fill="var(--hp-surface, #FFFDF7)"/>
+      </g>
+      <g id="halftone-dots-halftone" data-layer="halftone" mask="url(#halftone-dots-dots-mask)">
+        <rect width="1200" height="800" fill="url(#halftone-dots-dots)"/>
+      </g>
+      <g id="halftone-dots-accents" data-layer="accents">
+        <rect x="80" y="96" width="196" height="128" rx="28" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" transform="rotate(-8 178 160)"/>
+        <rect x="110" y="124" width="78" height="16" rx="8" fill="var(--hp-accent, #6C4DFF)" transform="rotate(-8 178 160)"/>
+        <rect x="110" y="152" width="122" height="12" rx="6" fill="var(--hp-ink, #1A1724)" opacity=".2" transform="rotate(-8 178 160)"/>
+        <rect x="110" y="176" width="92" height="12" rx="6" fill="var(--hp-ink, #1A1724)" opacity=".2" transform="rotate(-8 178 160)"/>
+        <path d="M372 118 C398 78 440 82 438 118 C436 148 392 148 400 186 C406 214 454 210 476 178" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="9" stroke-linecap="round"/>
+        <path d="M378 598 L390 628 L420 640 L390 652 L378 682 L366 652 L336 640 L366 628 Z" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M820 74 L828.5 95.5 L850 104 L828.5 112.5 L820 134 L811.5 112.5 L790 104 L811.5 95.5 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M700 704v40M680 724h40" stroke="var(--hp-ink, #1A1724)" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="1058" cy="110" r="16" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+      </g>
+</svg>

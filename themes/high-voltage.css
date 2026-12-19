@@ -1,0 +1,33 @@
+/* High Voltage — high-voltage (HeySVGs UI theme)
+   Live demo: styles/high-voltage.html · Agent brief: docs/styles/high-voltage.md
+   Signature: Archivo Black / Space Grotesk / JetBrains Mono · buttons: sticker · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="high-voltage" data-btn="sticker" data-pattern="grid" data-type="archivo-black" on <body>. */
+[data-style="high-voltage"] {
+  --k-bg: #0B0B0B;
+  --k-surface: #171717;
+  --k-ink: #FAFAFA;
+  --k-accent: #D7FF3F;
+  --k-accent-2: #FF4D8D;
+  --k-radius: 14px;
+  --k-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a9a9a9;
+  --k-accent-3: #22D3EE;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #171717;
+  --k-card-fg: #FAFAFA;
+  --k-field-bg: #272727;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 8px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D7FF3F59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

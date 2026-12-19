@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-noodle-octopus-title hp-creature-noodle-octopus-desc" data-hackpack="2.0.0" data-asset="creatures/noodle-octopus" data-svg="hp-creature-noodle-octopus" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-noodle-octopus-title">Noodle octopus — Hackpack creature</title>
+  <desc id="hp-creature-noodle-octopus-desc">A pink octopus with a round head, six curly arms, and tiny suction dots on each arm. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-noodle-octopus-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-pink, #FF9ECF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-noodle-octopus-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-noodle-octopus-arms" data-layer="arms" fill="none" stroke-linecap="round">
+        <path d="M74 166c-26 10-36 34-22 44 12 8 26-2 22-14" stroke="var(--hp-ink, #1A1724)" stroke-width="26"/><path d="M74 166c-26 10-36 34-22 44 12 8 26-2 22-14" stroke="var(--hp-pink, #FF9ECF)" stroke-width="16"/>
+        <path d="M98 180c-10 22-6 40 8 42 12 2 18-10 10-18" stroke="var(--hp-ink, #1A1724)" stroke-width="26"/><path d="M98 180c-10 22-6 40 8 42 12 2 18-10 10-18" stroke="var(--hp-pink, #FF9ECF)" stroke-width="16"/>
+        <path d="M122 184c2 20 12 34 24 30 10-4 8-18 0-22" stroke="var(--hp-ink, #1A1724)" stroke-width="26"/><path d="M122 184c2 20 12 34 24 30 10-4 8-18 0-22" stroke="var(--hp-pink, #FF9ECF)" stroke-width="16"/>
+        <path d="M146 178c14 16 28 26 38 18 8-8 0-20-10-18" stroke="var(--hp-ink, #1A1724)" stroke-width="26"/><path d="M146 178c14 16 28 26 38 18 8-8 0-20-10-18" stroke="var(--hp-pink, #FF9ECF)" stroke-width="16"/>
+      </g>
+      <g id="hp-creature-noodle-octopus-body" data-layer="body">
+        <circle cx="120" cy="116" r="66" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M64 112c4-30 26-48 54-50" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="7" stroke-linecap="round" opacity=".65"/>
+      </g>
+      <g id="hp-creature-noodle-octopus-face" data-layer="face">
+        <g><ellipse cx="96" cy="116" rx="8" ry="8.96" fill="var(--hp-ink, #1A1724)"/><circle cx="98.72" cy="113.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="144" cy="116" rx="8" ry="8.96" fill="var(--hp-ink, #1A1724)"/><circle cx="146.72" cy="113.12" r="2.56" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="78" cy="138" rx="12" ry="6.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="162" cy="138" rx="12" ry="6.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M108 140c8 10 16 10 24 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="hp-creature-noodle-octopus-spots" data-layer="spots" fill="var(--hp-surface, #FFFDF7)" opacity=".8">
+        <circle cx="60" cy="188" r="3.5"/><circle cx="50" cy="200" r="3.5"/><circle cx="102" cy="200" r="3.5"/><circle cx="106" cy="212" r="3.5"/><circle cx="142" cy="202" r="3.5"/><circle cx="172" cy="192" r="3.5"/>
+      </g>
+      <g id="hp-creature-noodle-octopus-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-sky, #8FD3FF)" transform="translate(198 62) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(42 96) rotate(14)"/></g>
+</svg>

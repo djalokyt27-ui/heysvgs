@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-flame-title hp-icon-flame-desc" data-hackpack="2.0.0" data-asset="icons/flame" data-svg="hp-icon-flame" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-flame-title">Flame — Hackpack icon</title>
+  <desc id="hp-icon-flame-desc">A hot flame with a tall outer tongue and a small inner spark. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-flame-flame" data-layer="flame"><path d="M12 22c4 0 7-2.9 7-6.8 0-3.4-2.5-5.7-4.4-8C13.5 5.6 13 3.4 13 2c-2.2 1.8-3.7 4.4-3.4 7.2C8 8.6 6.4 7 6.2 4.8 4.9 7 5.6 11.4 7 14c-.7.9-2 2-2 3.7C5 20.7 8 22 12 22Z"/></g><g id="hp-icon-flame-spark" data-layer="spark"><path d="M12 18.5c1.7 0 3-1.2 3-2.9 0-1.5-1.1-2.5-2-3.6-.6 1.4-1.8 2.3-2.2 3.7-.3 1.5.4 2.8 1.2 2.8Z"/></g>
+</svg>

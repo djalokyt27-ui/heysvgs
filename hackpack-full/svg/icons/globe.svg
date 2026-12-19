@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="globe-title globe-desc" data-hackpack="2.0.0" data-asset="icons/globe">
+  <title id="globe-title">Globe — Hackpack icon</title>
+  <desc id="globe-desc">A globe with a meridian oval and equator for websites and regions. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="globe-outline" data-layer="outline"><circle cx="12" cy="12" r="9"/></g>
+      <g id="globe-meridian" data-layer="meridian"><ellipse cx="12" cy="12" rx="4" ry="9"/></g>
+      <g id="globe-equator" data-layer="equator"><path d="M3 12h18"/></g>
+</svg>

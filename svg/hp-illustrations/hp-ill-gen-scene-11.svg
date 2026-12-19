@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-gen-scene-11-title hp-ill-gen-scene-11-desc" data-hackpack="2.0.0" data-asset="illustrations/gen-scene-11" data-svg="hp-ill-gen-scene-11" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-gen-scene-11-title">Gen scene 11 — Hackpack illustration</title>
+  <desc id="hp-ill-gen-scene-11-desc">A generated abstract illustration number 11 with layered shapes, lines, and a calm composition. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-ill-gen-scene-11-backdrop" data-layer="backdrop"><rect x="16" y="16" width="288" height="188" rx="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/></g>
+    <g id="hp-ill-gen-scene-11-shapes" data-layer="shapes">
+      <circle cx="200" cy="100" r="16" fill="var(--hp-accent-3, #D7FF3F)" opacity=".85" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+      <rect x="150" y="100" width="70" height="40" rx="10" fill="var(--hp-mint, #9AF0C3)" opacity=".8" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+      <path d="M220 160 q20 -10 40 0 t40 0" fill="none" stroke="var(--hp-sky, #8FD3FF)" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="hp-ill-gen-scene-11-lines" data-layer="lines">
+      <path d="M32 180H288" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-dasharray="6 8" opacity=".4"/>
+      <path d="M32 32H120" stroke="var(--hp-accent-3, #D7FF3F)" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="hp-ill-gen-scene-11-accents" data-layer="accents">
+      <circle cx="260" cy="62" r="6" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+      <circle cx="278" cy="76" r="4" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+    </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-send-title hp-icon-send-desc" data-hackpack="2.0.0" data-asset="icons/send" data-svg="hp-icon-send" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-send-title">Send — Hackpack icon</title>
+  <desc id="hp-icon-send-desc">A paper plane pointing up and right for messages and submissions. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-send-plane" data-layer="plane"><path d="M21 3 10.5 13.5"/><path d="M21 3 14.5 21l-4-8-8-4L21 3Z"/></g>
+</svg>

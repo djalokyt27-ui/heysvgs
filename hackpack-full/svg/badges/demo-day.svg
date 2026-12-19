@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="demo-day-title demo-day-desc" data-hackpack="2.0.0" data-asset="badges/demo-day">
+  <title id="demo-day-title">Demo day — Hackpack badge</title>
+  <desc id="demo-day-desc">An orange notched event ticket with DEMO DAY lettering and a yellow star on the stub. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Text stays editable.</desc>
+  <defs><mask id="demo-day-ticket-mask"><rect width="160" height="160" fill="#fff"/><circle cx="10" cy="82" r="11" fill="#000"/><circle cx="150" cy="82" r="11" fill="#000"/></mask></defs>
+  <g id="demo-day-badge" data-layer="badge" transform="rotate(-4 80 80)">
+        <g id="demo-day-ticket-wrap" data-layer="ticket-wrap" mask="url(#demo-day-ticket-mask)">
+          <rect id="demo-day-shadow" data-layer="shadow" x="8" y="49" width="144" height="74" rx="16" fill="var(--hp-ink, #1A1724)"/>
+          <g id="demo-day-ticket" data-layer="ticket">
+            <rect x="8" y="43" width="144" height="74" rx="16" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+            <path d="M24 51 C42 47 62 47 82 47" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+          </g>
+        </g>
+        <g id="demo-day-stub" data-layer="stub">
+          <path d="M112 50 V110" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-dasharray="2 6" stroke-linecap="round"/>
+          <path d="M130 65 L133.8 74.8 L144.3 75.4 L136.1 82 L138.8 92.1 L130 86.4 L121.2 92.1 L123.9 82 L115.7 75.4 L126.2 74.8 Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+        </g>
+        <g id="demo-day-label" data-layer="label">
+          <text x="61" y="73" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="25" font-weight="800" letter-spacing="0.6" fill="var(--hp-ink, #1A1724)">DEMO</text>
+          <text x="61" y="98" text-anchor="middle" font-family="var(--hp-font-display, 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif)" font-size="25" font-weight="800" letter-spacing="2.2" fill="var(--hp-ink, #1A1724)">DAY</text>
+          <text x="61" y="110" text-anchor="middle" font-family="var(--hp-font-mono, 'JetBrains Mono', ui-monospace, monospace)" font-size="6.9" font-weight="600" letter-spacing="0.1" fill="var(--hp-ink, #1A1724)">press play · ship it</text>
+        </g>
+        <g id="demo-day-sparkles" data-layer="sparkles">
+          <path d="M26 19 L28 26 L35 28 L28 30 L26 37 L24 30 L17 28 L24 26 Z" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M138 23 L139.6 28.4 L145 30 L139.6 31.6 L138 37 L136.4 31.6 L131 30 L136.4 28.4 Z" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <circle cx="146" cy="132" r="4.5" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <circle cx="18" cy="138" r="4" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+        </g>
+      </g>
+</svg>

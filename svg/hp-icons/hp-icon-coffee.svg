@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-coffee-title hp-icon-coffee-desc" data-hackpack="2.0.0" data-asset="icons/coffee" data-svg="hp-icon-coffee" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-coffee-title">Coffee — Hackpack icon</title>
+  <desc id="hp-icon-coffee-desc">A hot coffee cup with a handle, saucer, and two steam curls. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-coffee-steam" data-layer="steam">
+        <path d="M8 3.5c-.8 1.2.8 1.8 0 3"/><path d="M12 3.5c-.8 1.2.8 1.8 0 3"/>
+      </g>
+      <g id="hp-icon-coffee-cup" data-layer="cup">
+        <path d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V8Z"/>
+        <path d="M16 9h1.5a3 3 0 0 1 0 6H16"/>
+      </g>
+      <g id="hp-icon-coffee-saucer" data-layer="saucer"><path d="M4 21h13"/></g>
+</svg>

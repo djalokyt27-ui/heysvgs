@@ -1,0 +1,33 @@
+/* Noir Gold — noir-gold (HeySVGs UI theme)
+   Live demo: styles/noir-gold.html · Agent brief: docs/styles/noir-gold.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: lux · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="noir-gold" data-btn="lux" data-pattern="grain" data-type="cormorant-garamond" on <body>. */
+[data-style="noir-gold"] {
+  --k-bg: #0B0B0B;
+  --k-surface: #151515;
+  --k-ink: #F7EFD9;
+  --k-accent: #D4AF37;
+  --k-accent-2: #B08D57;
+  --k-radius: 4px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a7a193;
+  --k-accent-3: #E5C07B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #151515;
+  --k-card-fg: #F7EFD9;
+  --k-field-bg: #252525;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D4AF3759;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

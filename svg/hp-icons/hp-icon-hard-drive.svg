@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-hard-drive-title hp-icon-hard-drive-desc" data-hackpack="2.0.0" data-asset="icons/hard-drive" data-svg="hp-icon-hard-drive" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-hard-drive-title">Hard drive — Hackpack icon</title>
+  <desc id="hp-icon-hard-drive-desc">A storage drive with an angled top and two status lights. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-hard-drive-drive" data-layer="drive"><rect x="2.5" y="13" width="19" height="7" rx="2.5"/><path d="M5.5 13 8 5.5h8L18.5 13"/></g><g id="hp-icon-hard-drive-lights" data-layer="lights"><path d="M6.5 16.5h.01M10 16.5h.01"/></g>
+</svg>

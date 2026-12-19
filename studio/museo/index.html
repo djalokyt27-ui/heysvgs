@@ -1,0 +1,580 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSEO Contemporary — Winter Season 2026</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes museoTicker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-museo-ticker {
+      display: flex;
+      width: max-content;
+      animation: museoTicker 32s linear infinite;
+    }
+    .animate-museo-ticker:hover {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-museo-ticker {
+        animation: none;
+      }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="font-display text-headline-md text-light-on-surface tracking-tighter uppercase">
+          <span data-design-text-token="headline-md">MUSEO</span>
+        </a>
+
+        <nav aria-label="Main menu" class="hidden md:block">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-gutter-xl">
+            <li>
+              <a href="#exhibitions" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Exhibitions</span>
+              </a>
+            </li>
+            <li>
+              <a href="#collection" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Collection</span>
+              </a>
+            </li>
+            <li>
+              <a href="#visit" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Visit</span>
+              </a>
+            </li>
+            <li>
+              <a href="#events" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Events</span>
+              </a>
+            </li>
+            <li>
+              <a href="#membership" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Membership</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="#visit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-none font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Tickets</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- Asymmetric Editorial Hero -->
+      <section class="bg-light-surface">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin pt-gutter-xl lg:pt-section pb-gutter-xl lg:pb-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+
+            <!-- Left Editorial Column -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg lg:pb-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 bg-light-primary rounded-none" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary tracking-widest">
+                  Winter season 2026
+                </span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">
+                Museo Contemporary
+              </h1>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg pt-gutter-md border-t border-light-outline-variant items-start">
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="sm:col-span-7 font-body text-body-lg text-light-on-surface-variant text-pretty">
+                  A winter program of brutalist sculpture, silver-gelatin photography, and kinetic spatial studies across three sunlit gallery wings.
+                </p>
+                <div class="sm:col-span-5 flex sm:justify-end">
+                  <!-- COMPONENT: button-secondary -->
+                  <a href="#exhibitions" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm bg-transparent text-light-on-surface border border-light-on-surface px-gutter-lg py-gutter-md rounded-none font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-inverse-surface hover:text-light-inverse-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-surface">
+                    <span data-design-text-token="label-lg">Explore Season</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Cropped Artwork Column -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container border border-light-outline-variant">
+                <img src="./assets/img-1.png" alt="Monumental cast-concrete and brushed-steel sculpture inside a sunlit gallery at MUSEO" class="w-full h-full object-cover object-center grayscale contrast-125">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">
+                  Fig. 01 · Atrium Installation
+                </span>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant tabular-nums">
+                  Wing I · Open Daily
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Exhibition Ticker -->
+        <div class="border-y border-light-outline-variant bg-light-surface-container-low overflow-hidden py-gutter-md" aria-label="Current and upcoming exhibitions ticker">
+          <div class="animate-museo-ticker">
+            <div class="flex items-center gap-gutter-xl pr-gutter-xl shrink-0">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Silence in Concrete · 14 Nov 2026 — 28 Mar 2027
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Afterimage: Silver Gelatin · 02 Dec 2026 — 18 Apr 2027
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Kinetic Equilibrium · 10 Jan — 04 May 2027
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Thursday Late Hours Until 21:00
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0" aria-hidden="true"></span>
+            </div>
+            <div class="flex items-center gap-gutter-xl pr-gutter-xl shrink-0" aria-hidden="true">
+              <span class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Silence in Concrete · 14 Nov 2026 — 28 Mar 2027
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0"></span>
+              <span class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Afterimage: Silver Gelatin · 02 Dec 2026 — 18 Apr 2027
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0"></span>
+              <span class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Kinetic Equilibrium · 10 Jan — 04 May 2027
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0"></span>
+              <span class="font-mono text-label-sm uppercase text-light-on-surface whitespace-nowrap tabular-nums">
+                Thursday Late Hours Until 21:00
+              </span>
+              <span class="inline-block w-1.5 h-1.5 bg-light-primary shrink-0"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Current Exhibitions -->
+      <section id="exhibitions" class="bg-light-surface py-section lg:py-section-lg">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">
+                On View Now
+              </span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Current Exhibitions
+              </h2>
+            </div>
+            <a href="#visit" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Exhibition Archive</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Large Editorial Cards Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <!-- Lead Wide Exhibition Card -->
+            <a href="#visit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-6 group flex flex-col justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border border-light-outline-variant">
+                  <img src="./assets/img-2.png" alt="Minimalist brutalist concrete gallery interior with diagonal daylight shafts" class="w-full h-full object-cover grayscale contrast-110 transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-md">
+                    <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary tabular-nums">
+                      14 Nov 2026 — 28 Mar 2027
+                    </span>
+                    <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">
+                      North Wing · Galleries 1–3
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">
+                    Silence in Concrete: Postwar Spatial Void
+                  </h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+                  Eighteen architectural casts, raw plaster reliefs, and daylight interventions examining weight, silence, and negative volume.
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Read Curatorial Essay</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </div>
+            </a>
+
+            <!-- Right Stacked Pair of Large Editorial Cards -->
+            <div class="lg:col-span-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-gutter-xl">
+              <a href="#visit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg items-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                <div class="sm:col-span-5 aspect-[4/3] w-full overflow-hidden bg-light-surface-container border border-light-outline-variant">
+                  <img src="./assets/img-3.png" alt="Black and white geometric shadow study on raw linen and travertine" class="w-full h-full object-cover grayscale contrast-125 transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </div>
+                <div class="sm:col-span-7 flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary tabular-nums">
+                    02 Dec 2026 — 18 Apr 2027
+                  </span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">
+                    Afterimage: Silver Gelatin
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Forty years of large-format monochrome contact prints and darkroom studies by Yuki Takahashi.
+                  </p>
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">
+                    East Wing · Gallery 4
+                  </span>
+                </div>
+              </a>
+
+              <a href="#visit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg items-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                <div class="sm:col-span-5 aspect-[4/3] w-full overflow-hidden bg-light-surface-container border border-light-outline-variant">
+                  <img src="./assets/img-4.png" alt="Suspended kinetic dark metal spheres and steel cables in museum atrium" class="w-full h-full object-cover grayscale contrast-115 transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </div>
+                <div class="sm:col-span-7 flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary tabular-nums">
+                    10 Jan — 04 May 2027
+                  </span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">
+                    Kinetic Equilibrium
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Suspended counterweights and tensioned steel pendulums calibrated to the museum&#39;s air currents.
+                  </p>
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">
+                    Sculpture Court · Level 02
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collection Highlight with Caption Block -->
+      <section id="collection" class="bg-light-surface-container-low border-y border-light-outline-variant py-section lg:py-section-lg">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="aspect-[3/4] max-w-lg mx-auto lg:mx-0 w-full overflow-hidden bg-light-surface border border-light-outline-variant">
+              <img src="./assets/img-5.png" alt="Carved basalt monolith sculpture on a white museum plinth" class="w-full h-full object-cover grayscale contrast-125">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">
+                Permanent Collection Highlight
+              </span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Untitled (Monolith IV)
+              </h2>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Carved from a single block of volcanic basalt, Marta Kowalska&#39;s 1974 monolith anchors the museum&#39;s permanent collection—balancing raw geological fracture against razor-sharp geometric planes.
+            </p>
+
+            <!-- Architectural Caption Block -->
+            <div class="bg-light-surface border border-light-outline-variant p-gutter-lg grid grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Artist &amp; Year</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Marta Kowalska, 1974</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Accession</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">ACC. 1974.082</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Medium</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Carved basalt &amp; cast iron</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Location</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Wing III · Room 3B</span>
+              </div>
+            </div>
+
+            <div>
+              <a href="#visit" class="inline-flex items-center gap-gutter-sm font-label text-label-lg uppercase tracking-wider text-light-on-surface border-b border-light-on-surface pb-gutter-xs hover:text-light-primary hover:border-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore 4,200+ Works in Archive</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit Info Panel (Hours, Tickets, Location) -->
+      <section id="visit" class="bg-light-surface py-section lg:py-section-lg">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">
+              Plan Your Visit
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Hours, Admission &amp; Location
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 border-y border-light-outline-variant divide-y md:divide-y-0 md:divide-x divide-light-outline-variant">
+            <!-- Hours -->
+            <div class="py-gutter-xl md:pr-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">schedule</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Gallery Hours</h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tue — Sun</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">10:00 — 18:00</span>
+                </li>
+                <li class="flex justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Thursday Late</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">10:00 — 21:00</span>
+                </li>
+                <li class="flex justify-between gap-gutter-md">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Monday</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">Closed</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Tickets -->
+            <div class="py-gutter-xl md:px-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">confirmation_number</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Timed Tickets</h3>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">General Admission</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">$22</span>
+                  </li>
+                  <li class="flex justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Students &amp; Seniors</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">$14</span>
+                  </li>
+                  <li class="flex justify-between gap-gutter-md">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Members &amp; Under 18</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">Free</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-none font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Book Timed Entry</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="py-gutter-xl md:pl-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">location_on</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Location</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  420 Mercer Street, Arts District<br>
+                  New York, NY 10013
+                </p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Step-free access across all three wings. Metro lines A/C/E to Canal St.
+                </p>
+              </div>
+              <div>
+                <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Directions &amp; Accessibility</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Events Calendar List -->
+      <section id="events" class="bg-light-surface pb-section lg:pb-section-lg">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">
+                Public Programs
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+                Winter Events Calendar
+              </h2>
+            </div>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">
+              December 2026 — January 2027
+            </span>
+          </div>
+
+          <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+            <li class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+              <span data-design-text-token="label-sm" class="md:col-span-3 font-mono text-label-sm uppercase text-light-primary tabular-nums">
+                Thu 18 Dec · 18:30
+              </span>
+              <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Curator&#39;s Walkthrough: Silence in Concrete</h3>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">With Chief Curator Elena Vance · North Wing</span>
+              </div>
+              <div class="md:col-span-3 flex md:justify-end">
+                <a href="#visit" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Reserve Seat</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </li>
+
+            <li class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+              <span data-design-text-token="label-sm" class="md:col-span-3 font-mono text-label-sm uppercase text-light-on-surface-variant tabular-nums">
+                Sat 20 Dec · 14:00
+              </span>
+              <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Darkroom Lecture: The Silver Gelatin Print</h3>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Yuki Takahashi in conversation · Auditorium A</span>
+              </div>
+              <div class="md:col-span-3 flex md:justify-end">
+                <a href="#visit" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Reserve Seat</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </li>
+
+            <li class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+              <span data-design-text-token="label-sm" class="md:col-span-3 font-mono text-label-sm uppercase text-light-on-surface-variant tabular-nums">
+                Sun 21 Dec · 16:00
+              </span>
+              <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Winter Solstice Sound &amp; Sculpture Performance</h3>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ensemble Resonance · Atrium Sculpture Court</span>
+              </div>
+              <div class="md:col-span-3 flex md:justify-end">
+                <a href="#visit" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Reserve Seat</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </li>
+
+            <li class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+              <span data-design-text-token="label-sm" class="md:col-span-3 font-mono text-label-sm uppercase text-light-on-surface-variant tabular-nums">
+                Thu 08 Jan · 19:00
+              </span>
+              <div class="md:col-span-6 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Members Preview: Kinetic Equilibrium</h3>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Early gallery access &amp; reception · Level 02</span>
+              </div>
+              <div class="md:col-span-3 flex md:justify-end">
+                <a href="#membership" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-wider text-light-primary hover:text-light-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Members Only</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Members Call-to-Action Band -->
+      <section id="membership" class="bg-light-inverse-surface text-light-inverse-on-surface py-section lg:py-section-lg">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-inverse-primary">
+              MUSEO Membership
+            </span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-inverse-on-surface text-balance">
+              Join the Museum, Support Contemporary Art
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-surface-dim max-w-prose text-pretty">
+              Members receive unlimited free admission, invitations to seasonal exhibition previews, private curator talks, and the annual MUSEO print monograph.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-none font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-inverse-primary">
+              <span data-design-text-token="label-lg">Become a Member</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Wordmark -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant pt-section pb-gutter-xl">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-section">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Visit</span>
+            <a href="#visit" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Hours &amp; Admission</span></a>
+            <a href="#visit" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Accessibility</span></a>
+            <a href="#visit" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Museum Café</span></a>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Program</span>
+            <a href="#exhibitions" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Current Exhibitions</span></a>
+            <a href="#collection" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Permanent Collection</span></a>
+            <a href="#events" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Events Calendar</span></a>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Institution</span>
+            <a href="#membership" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Membership</span></a>
+            <a href="#top" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Curatorial Team</span></a>
+            <a href="#top" class="font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"><span data-design-text-token="body-md">Press &amp; Archive</span></a>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Address</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">420 Mercer Street</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">New York, NY 10013</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">+1 (212) 555-0194</span>
+          </div>
+        </div>
+
+        <div class="pt-gutter-xl border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-lg">
+          <div data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface tracking-tighter leading-none uppercase">
+            MUSEO
+          </div>
+          <div class="flex items-center gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">
+              © 2026 MUSEO Contemporary
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

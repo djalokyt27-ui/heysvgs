@@ -1,0 +1,15 @@
+/* Editorial — editorial (HeySVGs UI theme)
+   Live demo: styles/editorial.html · Agent brief: docs/styles/editorial.md
+   Signature: DM Serif Display / Libre Baskerville / Space Mono · buttons: editorial · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="editorial" data-btn="editorial" data-pattern="paper" data-type="dm-serif-display" on <body>. */
+[data-style="editorial"] {
+  --k-bg: #FAF6EC;
+  --k-surface: #FFFDF8;
+  --k-ink: #16130E;
+  --k-accent: #C2402A;
+  --k-accent-2: #1E4D3B;
+  --k-radius: 0px;
+  --k-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

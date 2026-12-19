@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="heartbeat-title heartbeat-desc" data-hackpack="2.0.0" data-asset="animated/heartbeat">
+  <title id="heartbeat-title">Heartbeat — Hackpack animated SVG</title>
+  <desc id="heartbeat-desc">A pink heart that beats twice in a row while soft rings expand outward from it. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="heartbeat-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-pink, #FF9ECF)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="heartbeat-pulse" data-layer="pulse" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="6" stroke-linecap="round">
+        <circle cx="100" cy="104" r="52"><animate attributeName="r" values="52;78" dur="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="1.5s" repeatCount="indefinite"/></circle>
+        <circle cx="100" cy="104" r="52"><animate attributeName="r" values="52;78" dur="1.5s" begin=".5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="1.5s" begin=".5s" repeatCount="indefinite"/></circle>
+      </g>
+      <g id="heartbeat-heart" data-layer="heart">
+        <g transform="translate(100 104)">
+          <g>
+            <animateTransform attributeName="transform" type="scale" values="1;1.14;1;1.08;1" keyTimes="0;.16;.3;.42;1" dur="1.5s" repeatCount="indefinite"/>
+            <path d="M0 48C-38 22-66-2-66-28c0-20 15-34 35-34 14 0 24 6 31 17 7-11 17-17 31-17 20 0 35 14 35 34 0 26-28 50-66 76Z" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M-46 -34c4-10 14-16 24-14" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+            <g fill="var(--hp-ink, #1A1724)"><ellipse cx="-18" cy="-16" rx="6.5" ry="8"/><ellipse cx="18" cy="-16" rx="6.5" ry="8"/></g>
+            <circle cx="-15" cy="-20" r="2.4" fill="var(--hp-surface, #FFFDF7)"/><circle cx="21" cy="-20" r="2.4" fill="var(--hp-surface, #FFFDF7)"/>
+            <path d="M-12 6c8 9 16 9 24 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g id="heartbeat-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(162 46) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="2s" begin="0s" repeatCount="indefinite"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(38 52) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin=".5s" repeatCount="indefinite"/></g>
+</svg>

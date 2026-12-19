@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="rocket-title rocket-desc" data-hackpack="2.0.0" data-asset="icons/rocket">
+  <title id="rocket-title">Rocket — Hackpack icon</title>
+  <desc id="rocket-desc">A rocket with fins, a round window, and a small flame. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="rocket-body" data-layer="body">
+        <path d="M12 3c3 2.5 4.5 5.8 4.5 9.5L12 16l-4.5-3.5C7.5 8.8 9 5.5 12 3Z"/>
+        <circle cx="12" cy="9" r="1.7"/>
+      </g>
+      <g id="rocket-fins" data-layer="fins">
+        <path d="M7.7 11.5 4.5 14.5 5 18l3-1.5"/>
+        <path d="m16.3 11.5 3.2 3-.5 3.5-3-1.5"/>
+      </g>
+      <g id="rocket-flame" data-layer="flame"><path d="M10.5 16.5c0 2 .8 3.5 1.5 4.5.7-1 1.5-2.5 1.5-4.5"/></g>
+</svg>

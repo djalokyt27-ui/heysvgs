@@ -1,0 +1,33 @@
+/* Mint fresh — mint-fresh (HeySVGs UI theme)
+   Live demo: styles/mint-fresh.html · Agent brief: docs/styles/mint-fresh.md
+   Signature: Space Grotesk / Libre Franklin / Space Mono · buttons: underline · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="mint-fresh" data-btn="underline" data-pattern="none" data-type="space-grotesk" on <body>. */
+[data-style="mint-fresh"] {
+  --k-bg: #EAFBF4;
+  --k-surface: #FFFFFF;
+  --k-ink: #0C2B22;
+  --k-accent: #0D9488;
+  --k-accent-2: #22C55E;
+  --k-radius: 18px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #4E756A;
+  --k-accent-3: #F59E0B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0C2B22;
+  --k-field-bg: #f8fefb;
+  --k-line: #c6dad2;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 14px 32px rgba(13,148,136,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0D948859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "slug": "folder",
+    "file": "model-folder",
+    "name": "Folder",
+    "category": "productivity",
+    "desc": "Glossy violet 3D folder icon generated in ComfyUI with Qwen-Image 2.1 + Pixal3D / TRELLIS.2 — a friendly app-style object for files, projects and organisation.",
+    "tags": [
+      "folder",
+      "files",
+      "documents",
+      "projects",
+      "purple",
+      "violet",
+      "app-icon",
+      "productivity"
+    ],
+    "subject": "a cute glossy 3D folder icon, chunky rounded corners, soft purple and violet gradient plastic material"
+  },
+  {
+    "slug": "rocket",
+    "file": "model-rocket",
+    "name": "Rocket",
+    "category": "productivity",
+    "desc": "Chunky toy-like 3D rocket ship with a coral-red nose cone, white body, three fins and a blue porthole — for launches, fast shipping and startup heroes.",
+    "tags": [
+      "rocket",
+      "launch",
+      "startup",
+      "fast",
+      "ship",
+      "space",
+      "coral",
+      "hero"
+    ],
+    "subject": "a cute chunky 3D rocket ship with a rounded coral-red nose cone, white body, three rounded fins and a blue porthole window, facing forward and slightly up"
+  },
+  {
+    "slug": "cart",
+    "file": "model-cart",
+    "name": "Shopping Cart",
+    "category": "commerce",
+    "desc": "Lime-green 3D shopping cart with rounded handles and two little wheels — ideal for e-commerce, checkout and pricing sections.",
+    "tags": [
+      "cart",
+      "shopping",
+      "ecommerce",
+      "store",
+      "checkout",
+      "buy",
+      "lime",
+      "green"
+    ],
+    "subject": "a cute chunky 3D shopping cart with a lime-green basket, rounded purple handle and two small dark wheels"
+  },
+  {
+    "slug": "envelope",
+    "file": "model-envelope",
+    "name": "Mail Envelope",
+    "category": "communication",
+    "desc": "Sky-blue 3D envelope with a closed triangular flap and a pink heart seal — perfect for contact, newsletters, invites and messaging.",
+    "tags": [
+      "mail",
+      "email",
+      "envelope",
+      "message",
+      "contact",
+      "newsletter",
+      "blue",
+      "sky"
+    ],
+    "subject": "a cute chunky 3D mail envelope with a sky-blue body, a closed triangular flap and a small pink heart wax seal in the middle"
+  },
+  {
+    "slug": "shield",
+    "file": "model-shield",
+    "name": "Security Shield",
+    "category": "productivity",
+    "desc": "Violet 3D security shield with a lighter border and a white check mark — for trust badges, privacy, safety and verified plans.",
+    "tags": [
+      "shield",
+      "security",
+      "safe",
+      "privacy",
+      "trust",
+      "verified",
+      "purple",
+      "violet"
+    ],
+    "subject": "a cute chunky 3D security shield with a violet face, a lighter lilac border and a bold white check mark emblem raised in the center"
+  },
+  {
+    "slug": "lightbulb",
+    "file": "model-lightbulb",
+    "name": "Idea Lightbulb",
+    "category": "productivity",
+    "desc": "Warm glowing 3D lightbulb with a golden glass bulb and rounded blue screw base — for tips, ideas, features and onboarding.",
+    "tags": [
+      "lightbulb",
+      "idea",
+      "tips",
+      "insight",
+      "innovation",
+      "yellow",
+      "glow"
+    ],
+    "subject": "a cute chunky 3D lightbulb with a warm glowing yellow rounded glass bulb and a short blue screw base"
+  },
+  {
+    "slug": "bell",
+    "file": "model-bell",
+    "name": "Notification Bell",
+    "category": "communication",
+    "desc": "Golden-yellow 3D notification bell with a round clapper and top loop — for alerts, reminders, updates and announcements.",
+    "tags": [
+      "bell",
+      "notification",
+      "alert",
+      "reminder",
+      "ring",
+      "gold",
+      "yellow"
+    ],
+    "subject": "a cute chunky 3D notification bell with rounded golden-yellow dome body, a small round clapper underneath and a round ring loop on top"
+  },
+  {
+    "slug": "trophy",
+    "file": "model-trophy",
+    "name": "Trophy Cup",
+    "category": "commerce",
+    "desc": "Golden 3D trophy cup with two curved handles and a square pedestal — for pricing highlights, awards, leaderboards and achievements.",
+    "tags": [
+      "trophy",
+      "award",
+      "winner",
+      "prize",
+      "pricing",
+      "gold",
+      "achievement"
+    ],
+    "subject": "a cute chunky 3D golden trophy cup with two curved side handles and a small square pedestal base"
+  },
+  {
+    "slug": "chat",
+    "file": "model-chat",
+    "name": "Chat Bubble",
+    "category": "communication",
+    "desc": "Mint-green 3D chat bubble with a little tail and three white typing dots — for support, messaging, feedback and community sections.",
+    "tags": [
+      "chat",
+      "message",
+      "support",
+      "bubble",
+      "talk",
+      "mint",
+      "green"
+    ],
+    "subject": "a cute chunky 3D chat message bubble with a rounded mint-green body, a small rounded tail at the bottom left and three small white dots in the center"
+  },
+  {
+    "slug": "gift",
+    "file": "model-gift",
+    "name": "Gift Box",
+    "category": "commerce",
+    "desc": "Pink 3D gift box wrapped in a lime ribbon with a bow on top — for referrals, bonuses, free plans and festive promos.",
+    "tags": [
+      "gift",
+      "present",
+      "bonus",
+      "referral",
+      "reward",
+      "pink",
+      "party"
+    ],
+    "subject": "a cute chunky 3D gift box with a pink rounded cube body, a lime-green ribbon wrapped around it and a rounded bow on top"
+  },
+  {
+    "slug": "coffee",
+    "file": "model-coffee",
+    "name": "Coffee Cup",
+    "category": "lifestyle",
+    "desc": "Coral-red 3D takeaway coffee cup with a white lid and a side handle — for hackathon breaks, community and lifestyle touches.",
+    "tags": [
+      "coffee",
+      "cup",
+      "break",
+      "cafe",
+      "hackathon",
+      "coral",
+      "red"
+    ],
+    "subject": "a cute chunky 3D coffee mug with a rounded coral-red body, a white lid on top and a small handle on the right side"
+  },
+  {
+    "slug": "cloud",
+    "file": "model-cloud",
+    "name": "Cloud",
+    "category": "productivity",
+    "desc": "Puffy sky-blue 3D cloud with three rounded bumps — for cloud hosting, storage, weather and SaaS features.",
+    "tags": [
+      "cloud",
+      "storage",
+      "hosting",
+      "weather",
+      "saas",
+      "sky",
+      "blue"
+    ],
+    "subject": "a cute chunky 3D cloud with a soft puffy sky-blue rounded shape made of three overlapping bumps"
+  },
+  {
+    "slug": "smartphone",
+    "file": "model-smartphone",
+    "name": "Smartphone",
+    "category": "devices",
+    "desc": "Glossy coral-red 3D smartphone with a sky-blue screen and three app tiles — for mobile app landing pages, device showcases and feature sections.",
+    "tags": [
+      "smartphone",
+      "phone",
+      "mobile",
+      "iphone",
+      "android",
+      "device",
+      "app"
+    ],
+    "subject": "a cute chunky 3D smartphone with a glossy coral-red rounded body, a large sky-blue screen with three small rounded app icons in a row and a tiny camera bump on the back"
+  },
+  {
+    "slug": "laptop",
+    "file": "model-laptop",
+    "name": "Laptop",
+    "category": "devices",
+    "desc": "Chunky silver 3D laptop opened at an angle with a violet screen showing colorful app tiles — for SaaS heroes, developer tools and portfolio sites.",
+    "tags": [
+      "laptop",
+      "computer",
+      "macbook",
+      "device",
+      "saas",
+      "screen",
+      "work"
+    ],
+    "subject": "a cute chunky 3D laptop computer opened at a slight angle, smooth silver-white body, a glowing violet screen showing three colorful rounded app tiles and a chunky rounded keyboard base"
+  },
+  {
+    "slug": "headphones",
+    "file": "model-headphones",
+    "name": "Headphones",
+    "category": "devices",
+    "desc": "Mint-green and lilac 3D over-ear headphones — for music, podcast, gaming and audio product pages.",
+    "tags": [
+      "headphones",
+      "audio",
+      "music",
+      "podcast",
+      "device",
+      "mint",
+      "wearable"
+    ],
+    "subject": "a cute chunky 3D pair of over-ear headphones with a rounded mint-green headband and soft lilac rounded earcups"
+  },
+  {
+    "slug": "gamepad",
+    "file": "model-gamepad",
+    "name": "Game Controller",
+    "category": "devices",
+    "desc": "Sky-blue 3D game controller with a yellow D-pad and pink buttons — for gaming, arcade, interactive demos and fun 404 pages.",
+    "tags": [
+      "gamepad",
+      "controller",
+      "game",
+      "gaming",
+      "console",
+      "device",
+      "play"
+    ],
+    "subject": "a cute chunky 3D video game controller with a rounded sky-blue body, a yellow cross-shaped D-pad on the left, two small pink round buttons on the right and two small joysticks"
+  },
+  {
+    "slug": "camera",
+    "file": "model-camera",
+    "name": "Camera",
+    "category": "devices",
+    "desc": "Navy 3D compact camera with a glossy cyan lens and yellow shutter button — for photography, galleries, portfolios and social apps.",
+    "tags": [
+      "camera",
+      "photo",
+      "photography",
+      "lens",
+      "device",
+      "gallery"
+    ],
+    "subject": "a cute chunky 3D compact camera with a rounded dark navy body, a big glossy cyan lens ring with a dark center, a small yellow shutter button on top and a tiny white flash"
+  },
+  {
+    "slug": "smartwatch",
+    "file": "model-smartwatch",
+    "name": "Smartwatch",
+    "category": "devices",
+    "desc": "Coral-pink 3D smartwatch with a mint screen showing a heart — for health, fitness, wearable and notification features.",
+    "tags": [
+      "watch",
+      "smartwatch",
+      "wearable",
+      "health",
+      "fitness",
+      "ios",
+      "device"
+    ],
+    "subject": "a cute chunky 3D smartwatch with a rounded coral-pink square face, a bright mint-green screen showing a small white heart icon and a matching coral-pink strap loop"
+  },
+  {
+    "slug": "creditcard",
+    "file": "model-creditcard",
+    "name": "Credit Card",
+    "category": "finance",
+    "desc": "Glossy violet 3D credit card with a gold chip and contactless mark — for checkout, payments, fintech and pricing pages.",
+    "tags": [
+      "credit",
+      "card",
+      "payment",
+      "finance",
+      "fintech",
+      "checkout",
+      "money"
+    ],
+    "subject": "a cute chunky 3D credit card with rounded corners, a glossy violet-to-purple gradient surface, a small gold chip on the left, a white contactless symbol and a short white stripe near the top"
+  },
+  {
+    "slug": "padlock",
+    "file": "model-padlock",
+    "name": "Padlock",
+    "category": "finance",
+    "desc": "Golden 3D padlock with a silver shackle — for security, privacy, passwords and trusted-plan sections.",
+    "tags": [
+      "lock",
+      "padlock",
+      "security",
+      "privacy",
+      "safe",
+      "gold",
+      "password"
+    ],
+    "subject": "a cute chunky 3D padlock with a rounded golden-yellow body, a thick silver shackle loop on top and a small dark keyhole in the center"
+  },
+  {
+    "slug": "globe",
+    "file": "model-globe",
+    "name": "Globe",
+    "category": "symbols",
+    "desc": "Sky-blue 3D globe with green continents and a golden meridian arc — for global, languages, travel, internet and worldwide sections.",
+    "tags": [
+      "globe",
+      "world",
+      "earth",
+      "global",
+      "travel",
+      "language",
+      "planet"
+    ],
+    "subject": "a cute chunky 3D globe on a small stand with bright sky-blue oceans, rounded green continents and a golden curved meridian arc around the side"
+  },
+  {
+    "slug": "crown",
+    "file": "model-crown",
+    "name": "Crown",
+    "category": "symbols",
+    "desc": "Glossy golden 3D crown with jewel tips — for premium plans, leaderboards, awards and luxury branding.",
+    "tags": [
+      "crown",
+      "king",
+      "premium",
+      "luxury",
+      "award",
+      "winner",
+      "gold"
+    ],
+    "subject": "a cute chunky 3D royal crown with a glossy golden band, five rounded points tipped with small pink and blue jewels and a soft red velvet inside"
+  }
+]

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="cute-buddy-39-title cute-buddy-39-desc" data-hackpack="2.0.0" data-asset="creatures/cute-buddy-39">
+  <title id="cute-buddy-39-title">Cute buddy 39 — Hackpack creature</title>
+  <desc id="cute-buddy-39-desc">A generated cute character number 39 with a round body, bright eyes, blush cheeks, and a friendly expression. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="cute-buddy-39-body" data-layer="body"><path d="M110 58c40 0 74 30 70 74-4 40-30 68-70 68-40 0-68-28-68-70 0-42 28-72 68-72Z" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="6"/></g>
+    <g id="cute-buddy-39-face" data-layer="face"><circle cx="88" cy="118" r="11" fill="var(--hp-ink, #1A1724)"/><circle cx="132" cy="118" r="11" fill="var(--hp-ink, #1A1724)"/><circle cx="91" cy="115" r="4" fill="var(--hp-surface, #FFFDF7)"/><circle cx="135" cy="115" r="4" fill="var(--hp-surface, #FFFDF7)"/><path d="M95 156c12-10 22-10 30 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="6" stroke-linecap="round"/></g>
+    <g id="cute-buddy-39-blush" data-layer="blush"><ellipse cx="74" cy="150" rx="13" ry="7" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/><ellipse cx="146" cy="150" rx="13" ry="7" fill="var(--hp-pink, #FF9ECF)" opacity=".8"/></g>
+    <g id="cute-buddy-39-accessory" data-layer="accessory"><g id="cute-buddy-39-glasses" data-layer="glasses"><circle cx="88" cy="124" r="16" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/><circle cx="132" cy="124" r="16" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/><path d="M104 124h12" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/></g></g>
+    <g id="cute-buddy-39-feet" data-layer="feet"><ellipse cx="86" cy="196" rx="16" ry="9" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/><ellipse cx="134" cy="196" rx="16" ry="9" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/></g>
+</svg>

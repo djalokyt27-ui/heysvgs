@@ -1,0 +1,33 @@
+/* Hacker Green — hacker-green (HeySVGs UI theme)
+   Live demo: styles/hacker-green.html · Agent brief: docs/styles/hacker-green.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: bevel · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="hacker-green" data-btn="bevel" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="hacker-green"] {
+  --k-bg: #060B08;
+  --k-surface: #0C1410;
+  --k-ink: #B8FFD0;
+  --k-accent: #00FF88;
+  --k-accent-2: #7CFFB2;
+  --k-radius: 4px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7bac8c;
+  --k-accent-3: #FFCC00;
+  --k-on-accent: #0B0B0F;
+  --k-card-bg: #0C1410;
+  --k-card-fg: #B8FFD0;
+  --k-field-bg: #1d2421;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #00FF8859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

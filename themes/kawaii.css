@@ -1,0 +1,15 @@
+/* Kawaii pastel — kawaii (HeySVGs UI theme)
+   Live demo: styles/kawaii.html · Agent brief: docs/styles/kawaii.md
+   Signature: Baloo 2 / Fredoka / Space Mono · buttons: orb · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="kawaii" data-btn="orb" data-pattern="dots" data-type="baloo-2" on <body>. */
+[data-style="kawaii"] {
+  --k-bg: #FFF3F8;
+  --k-surface: #FFFFFF;
+  --k-ink: #3B2A44;
+  --k-accent: #FF7EB6;
+  --k-accent-2: #A78BFA;
+  --k-radius: 28px;
+  --k-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --k-body: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

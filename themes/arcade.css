@@ -1,0 +1,15 @@
+/* Retro arcade — arcade (HeySVGs UI theme)
+   Live demo: styles/arcade.html · Agent brief: docs/styles/arcade.md
+   Signature: Press Start 2P / Space Mono / Space Mono · buttons: bevel · pattern: scan
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="arcade" data-btn="bevel" data-pattern="scan" data-type="press-start-2p" on <body>. */
+[data-style="arcade"] {
+  --k-bg: #160B2E;
+  --k-surface: #241046;
+  --k-ink: #FFF2D6;
+  --k-accent: #FFE45E;
+  --k-accent-2: #FF4FA3;
+  --k-radius: 0px;
+  --k-display: 'Press Start 2P', 'Space Mono', ui-monospace, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

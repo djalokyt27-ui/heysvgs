@@ -1,0 +1,580 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EIGHT BIT ARCADE — Press Start to Play Forever</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  <style>
+    [hidden] { display: none !important; }
+
+    /* Global subtle CRT scanline overlay */
+    .crt-scanlines {
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0px,
+        rgba(0, 0, 0, 0) 2px,
+        rgba(0, 0, 0, 0.28) 2px,
+        rgba(0, 0, 0, 0.28) 4px
+      );
+    }
+
+    /* CRT monitor curved vignette + phosphor glow (only permitted gradient) */
+    .crt-vignette {
+      background: radial-gradient(
+        ellipse at center,
+        rgba(57, 255, 20, 0.04) 45%,
+        rgba(14, 6, 26, 0.45) 82%,
+        rgba(0, 0, 0, 0.88) 100%
+      );
+      box-shadow: inset 0 0 36px rgba(0, 240, 255, 0.18), inset 0 0 18px rgba(0, 0, 0, 0.9);
+    }
+
+    /* Chunky hard-edged pixel shadows & button bevels */
+    .pixel-btn-shadow {
+      box-shadow: 4px 4px 0px #000000, inset 3px 3px 0px rgba(255, 255, 255, 0.35), inset -3px -3px 0px rgba(0, 0, 0, 0.45);
+    }
+    .pixel-btn-shadow:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px #000000, inset 2px 2px 0px rgba(0, 0, 0, 0.45);
+    }
+
+    .pixel-panel-shadow {
+      box-shadow: 6px 6px 0px #000000;
+    }
+
+    .pixel-card-shadow {
+      box-shadow: 4px 4px 0px #000000;
+    }
+
+    .pixel-text-shadow {
+      text-shadow: 4px 4px 0px #000000;
+    }
+
+    @keyframes arcade-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.88; }
+    }
+    .animate-arcade-blink {
+      animation: arcade-blink 1s steps(2, start) infinite;
+    }
+
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 22s linear infinite;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Full-viewport non-interactive scanline overlay -->
+  <div class="crt-scanlines pointer-events-none fixed inset-0 z-50" aria-hidden="true"></div>
+
+  <div class="min-h-[1024px] flex flex-col justify-between relative z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- TOP HUD BAR -->
+    <header class="w-full bg-surface-container border-b-4 border-outline-variant sticky top-0 z-40">
+      <div class="max-w-[1440px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-lg">
+
+        <!-- Brand Mark -->
+        <a href="#top" class="flex items-center gap-gutter-md group focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary">
+          <div class="bg-primary text-on-primary border-2 border-surface-container p-gutter-xs pixel-card-shadow">
+            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="6" y="2" width="4" height="4"></rect>
+              <rect x="7" y="6" width="2" height="4"></rect>
+              <rect x="3" y="10" width="10" height="4"></rect>
+              <rect x="2" y="12" width="12" height="2"></rect>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-primary tracking-wider" data-design-text-token="headline-md">EIGHT BIT ARCADE</span>
+            <span class="font-body text-body-sm text-tertiary" data-design-text-token="body-sm">INDIE STUDIO // EST. 1989</span>
+          </div>
+        </a>
+
+        <!-- HUD Readouts: 1UP, HIGH SCORE, CREDITS, PIXEL HEARTS -->
+        <div class="flex flex-wrap items-center gap-gutter-xl">
+          <div class="flex flex-col items-start">
+            <span class="font-label text-label-md text-secondary uppercase" data-design-text-token="label-md">1UP</span>
+            <span id="hud-score" class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">0042800</span>
+          </div>
+
+          <div class="flex flex-col items-start">
+            <span class="font-label text-label-md text-amber uppercase" data-design-text-token="label-md">HIGH SCORE</span>
+            <span class="font-mono text-mono-md text-tertiary tabular-nums" data-design-text-token="mono-md">0984500</span>
+          </div>
+
+          <div class="flex flex-col items-start">
+            <span class="font-label text-label-md text-primary uppercase" data-design-text-token="label-md">CREDITS</span>
+            <span id="hud-credits" class="font-mono text-mono-md text-amber tabular-nums" data-design-text-token="mono-md">03</span>
+          </div>
+
+          <!-- Pixel Heart Row -->
+          <div class="flex flex-col items-start gap-gutter-xs" aria-label="Player lives: 3 of 4 hearts">
+            <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">LIVES</span>
+            <div class="flex items-center gap-gutter-xs">
+              <!-- Full Heart 1 -->
+              <svg width="20" height="18" viewBox="0 0 11 10" fill="none" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="1" y="1" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="7" y="1" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="0" y="2" width="5" height="3" fill="#FF2E97"></rect>
+                <rect x="6" y="2" width="5" height="3" fill="#FF2E97"></rect>
+                <rect x="1" y="3" width="9" height="3" fill="#FF2E97"></rect>
+                <rect x="2" y="6" width="7" height="2" fill="#FF2E97"></rect>
+                <rect x="4" y="8" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="2" y="2" width="1" height="1" fill="#F8EDFF"></rect>
+              </svg>
+              <!-- Full Heart 2 -->
+              <svg width="20" height="18" viewBox="0 0 11 10" fill="none" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="1" y="1" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="7" y="1" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="0" y="2" width="5" height="3" fill="#FF2E97"></rect>
+                <rect x="6" y="2" width="5" height="3" fill="#FF2E97"></rect>
+                <rect x="1" y="3" width="9" height="3" fill="#FF2E97"></rect>
+                <rect x="2" y="6" width="7" height="2" fill="#FF2E97"></rect>
+                <rect x="4" y="8" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="2" y="2" width="1" height="1" fill="#F8EDFF"></rect>
+              </svg>
+              <!-- Full Heart 3 -->
+              <svg width="20" height="18" viewBox="0 0 11 10" fill="none" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="1" y="1" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="7" y="1" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="0" y="2" width="5" height="3" fill="#FF2E97"></rect>
+                <rect x="6" y="2" width="5" height="3" fill="#FF2E97"></rect>
+                <rect x="1" y="3" width="9" height="3" fill="#FF2E97"></rect>
+                <rect x="2" y="6" width="7" height="2" fill="#FF2E97"></rect>
+                <rect x="4" y="8" width="3" height="2" fill="#FF2E97"></rect>
+                <rect x="2" y="2" width="1" height="1" fill="#F8EDFF"></rect>
+              </svg>
+              <!-- Empty Heart 4 -->
+              <svg width="20" height="18" viewBox="0 0 11 10" fill="none" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="1" y="1" width="3" height="1" fill="#4F4065"></rect>
+                <rect x="7" y="1" width="3" height="1" fill="#4F4065"></rect>
+                <rect x="0" y="2" width="1" height="3" fill="#4F4065"></rect>
+                <rect x="10" y="2" width="1" height="3" fill="#4F4065"></rect>
+                <rect x="4" y="2" width="3" height="1" fill="#4F4065"></rect>
+                <rect x="1" y="5" width="1" height="2" fill="#4F4065"></rect>
+                <rect x="9" y="5" width="1" height="2" fill="#4F4065"></rect>
+                <rect x="2" y="7" width="2" height="1" fill="#4F4065"></rect>
+                <rect x="7" y="7" width="2" height="1" fill="#4F4065"></rect>
+                <rect x="4" y="8" width="3" height="1" fill="#4F4065"></rect>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="top" class="max-w-[1440px] w-full mx-auto px-page-margin py-section flex flex-col gap-section">
+
+      <!-- HERO: GAME CABINET SCREEN -->
+      <section aria-label="Arcade Cabinet Hero" class="bg-surface-container border-4 border-tertiary rounded-none p-gutter-xl pixel-panel-shadow">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Hero Left: Pixel Title, Player Select, Start Button -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm bg-surface-container-high border-2 border-secondary px-gutter-md py-gutter-xs">
+              <span class="font-label text-label-md text-secondary animate-arcade-blink" data-design-text-token="label-md">● CABINET #08 ONLINE</span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-primary uppercase pixel-text-shadow text-balance">PRESS START TO PLAY FOREVER</h1>
+
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Original 8-bit &amp; 16-bit arcade builds forged by an independent pixel-art studio. Pick your mode, drop a virtual token, and lock your initials onto the global board.
+            </p>
+
+            <!-- Player Select Controls -->
+            <div class="flex flex-col gap-gutter-sm w-full">
+              <span class="font-label text-label-md text-amber uppercase" data-design-text-token="label-md">PLAYER SELECT</span>
+              <div class="flex flex-wrap items-center gap-gutter-md" role="group" aria-label="Player mode selection">
+                <button type="button" data-player-mode="1P" class="player-mode-btn bg-tertiary text-on-tertiary border-4 border-surface-container rounded-none px-gutter-lg py-gutter-sm font-label text-label-md uppercase pixel-card-shadow cursor-pointer" aria-pressed="true">
+                  <span data-design-text-token="label-md">▶ 1P SOLO</span>
+                </button>
+                <button type="button" data-player-mode="2P" class="player-mode-btn bg-surface-container-high text-on-surface border-4 border-outline rounded-none px-gutter-lg py-gutter-sm font-label text-label-md uppercase pixel-card-shadow cursor-pointer hover:border-secondary" aria-pressed="false">
+                  <span data-design-text-token="label-md">2P CO-OP</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <button id="btn-press-start" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="bg-primary text-on-primary border-4 border-surface-container rounded-none px-gutter-lg py-gutter-md font-label text-label-lg uppercase tracking-wider pixel-btn-shadow transition-transform duration-button-press ease-button-press hover:bg-tertiary hover:text-on-tertiary focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary cursor-pointer inline-flex items-center gap-gutter-sm">
+                <span data-design-text-token="label-lg">PRESS START</span>
+              </button>
+
+              <!-- COMPONENT: button-with-icon -->
+              <button id="btn-insert-coin" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="bg-amber text-on-amber border-4 border-surface-container rounded-none px-gutter-lg py-gutter-md font-label text-label-lg uppercase tracking-wider pixel-btn-shadow transition-transform duration-button-press ease-button-press hover:bg-secondary hover:text-on-secondary focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary cursor-pointer inline-flex items-center gap-gutter-sm">
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="5" y="2" width="6" height="2"></rect>
+                  <rect x="3" y="4" width="10" height="8"></rect>
+                  <rect x="5" y="12" width="6" height="2"></rect>
+                  <rect x="7" y="5" width="2" height="6" fill="#FFB000"></rect>
+                </svg>
+                <span data-design-text-token="label-lg">INSERT COIN</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hero Right: Framed CRT Monitor with Space Shooter Scene & Curved Vignette -->
+          <div class="lg:col-span-6">
+            <div class="bg-surface-container-high border-4 border-outline p-gutter-lg pixel-panel-shadow">
+              <!-- Monitor Bezel Header -->
+              <div class="flex items-center justify-between pb-gutter-md">
+                <span class="font-label text-label-md text-tertiary uppercase" data-design-text-token="label-md">CRT-240P // STARBLAZER DX</span>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-block w-3 h-3 bg-primary border border-surface-container" aria-hidden="true"></span>
+                  <span class="inline-block w-3 h-3 bg-secondary border border-surface-container" aria-hidden="true"></span>
+                  <span class="inline-block w-3 h-3 bg-amber border border-surface-container" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- CRT Screen Tube -->
+              <div class="relative border-4 border-surface-container bg-surface-container overflow-hidden">
+                <img src="./assets/img-1.jpg" alt="16-bit pixel-art space shooter boss battle inside CRT monitor" class="w-full aspect-[4/3] object-cover block">
+                <!-- Curved CRT Vignette & Scanline Overlay -->
+                <div class="crt-vignette crt-scanlines pointer-events-none absolute inset-0" aria-hidden="true"></div>
+                <!-- CRT Overlay Status -->
+                <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between pointer-events-none">
+                  <span class="bg-surface-container border-2 border-primary px-gutter-sm py-gutter-xs font-label text-label-md text-primary" data-design-text-token="label-md">WAVE 04</span>
+                  <span class="bg-surface-container border-2 border-amber px-gutter-sm py-gutter-xs font-label text-label-md text-amber animate-arcade-blink" data-design-text-token="label-md">DEMO PLAY</span>
+                </div>
+              </div>
+
+              <!-- Monitor Control Strip -->
+              <div class="flex items-center justify-between pt-gutter-md">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">60.0 FPS // RGB SCART</span>
+                <span id="crt-pilot-readout" class="font-label text-label-md text-primary uppercase" data-design-text-token="label-md">PILOT: REX-8</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- INSERT COIN: CHARACTER SELECT ROW OF FOUR PIXEL AVATARS -->
+      <section aria-label="Insert Coin Character Select" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b-4 border-outline-variant pb-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-amber uppercase" data-design-text-token="headline-lg">INSERT COIN // CHARACTER SELECT</h2>
+          </div>
+          <span class="font-label text-label-md text-tertiary uppercase" data-design-text-token="label-md">4 FIGHTERS READY</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- Fighter 1: REX-8 -->
+          <div role="button" tabindex="0" data-fighter="REX-8" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="fighter-card bg-surface-container border-4 border-primary rounded-none p-gutter-md pixel-card-shadow flex flex-col justify-between gap-gutter-md cursor-pointer focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-primary uppercase" data-design-text-token="label-md">P1 READY</span>
+                <span class="font-mono text-mono-md text-amber tabular-nums" data-design-text-token="mono-md">01</span>
+              </div>
+              <div class="border-4 border-surface-container-high bg-surface-container-high overflow-hidden">
+                <img src="./assets/img-2.jpg" alt="REX-8 pixel-art cyber knight portrait" class="w-full aspect-square object-cover block">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">REX-8</h3>
+                <p class="font-body text-body-sm text-tertiary" data-design-text-token="body-sm">CYBER KNIGHT</p>
+              </header>
+              <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Heavy plasma shield &amp; twin wave beam.</p>
+            </div>
+            <div class="flex items-center justify-between border-t-2 border-outline-variant pt-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">PWR 5</span>
+              <span class="font-label text-label-md text-primary" data-design-text-token="label-md">SPD 3</span>
+            </div>
+          </div>
+
+          <!-- Fighter 2: NOVA-X -->
+          <div role="button" tabindex="0" data-fighter="NOVA-X" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="fighter-card bg-surface-container border-4 border-outline rounded-none p-gutter-md pixel-card-shadow flex flex-col justify-between gap-gutter-md cursor-pointer hover:border-secondary focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-secondary uppercase" data-design-text-token="label-md">SELECT</span>
+                <span class="font-mono text-mono-md text-amber tabular-nums" data-design-text-token="mono-md">02</span>
+              </div>
+              <div class="border-4 border-surface-container-high bg-surface-container-high overflow-hidden">
+                <img src="./assets/img-3.jpg" alt="NOVA-X pixel-art starfighter pilot portrait" class="w-full aspect-square object-cover block">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-secondary" data-design-text-token="title-lg">NOVA-X</h3>
+                <p class="font-body text-body-sm text-amber" data-design-text-token="body-sm">STAR PILOT</p>
+              </header>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Hyper-dash thrusters &amp; homing missiles.</p>
+            </div>
+            <div class="flex items-center justify-between border-t-2 border-outline-variant pt-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">PWR 4</span>
+              <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">SPD 5</span>
+            </div>
+          </div>
+
+          <!-- Fighter 3: VOLT-0 -->
+          <div role="button" tabindex="0" data-fighter="VOLT-0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="fighter-card bg-surface-container border-4 border-outline rounded-none p-gutter-md pixel-card-shadow flex flex-col justify-between gap-gutter-md cursor-pointer hover:border-tertiary focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-tertiary uppercase" data-design-text-token="label-md">SELECT</span>
+                <span class="font-mono text-mono-md text-amber tabular-nums" data-design-text-token="mono-md">03</span>
+              </div>
+              <div class="border-4 border-surface-container-high bg-surface-container-high overflow-hidden">
+                <img src="./assets/arcade-art.jpg" alt="VOLT-0 pixel-art robot mage portrait" class="w-full aspect-square object-cover block">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-tertiary" data-design-text-token="title-lg">VOLT-0</h3>
+                <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">ARCADE MAGE</p>
+              </header>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Chain-lightning arc &amp; score multiplier.</p>
+            </div>
+            <div class="flex items-center justify-between border-t-2 border-outline-variant pt-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">PWR 5</span>
+              <span class="font-label text-label-md text-tertiary" data-design-text-token="label-md">SPD 4</span>
+            </div>
+          </div>
+
+          <!-- Fighter 4: BIT-KAI -->
+          <div role="button" tabindex="0" data-fighter="BIT-KAI" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="fighter-card bg-surface-container border-4 border-outline rounded-none p-gutter-md pixel-card-shadow flex flex-col justify-between gap-gutter-md cursor-pointer hover:border-amber focus-visible:outline focus-visible:outline-4 focus-visible:outline-tertiary h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-amber uppercase" data-design-text-token="label-md">SELECT</span>
+                <span class="font-mono text-mono-md text-amber tabular-nums" data-design-text-token="mono-md">04</span>
+              </div>
+              <div class="border-4 border-surface-container-high bg-surface-container-high overflow-hidden">
+                <img src="./assets/img-4.jpg" alt="BIT-KAI pixel-art ninja portrait" class="w-full aspect-square object-cover block">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-amber" data-design-text-token="title-lg">BIT-KAI</h3>
+                <p class="font-body text-body-sm text-secondary" data-design-text-token="body-sm">PIXEL NINJA</p>
+              </header>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Rapid shuriken burst &amp; tiny hitbox.</p>
+            </div>
+            <div class="flex items-center justify-between border-t-2 border-outline-variant pt-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">PWR 3</span>
+              <span class="font-label text-label-md text-amber" data-design-text-token="label-md">SPD 5</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- LEADERBOARD TABLE WITH MONOSPACE RANKS -->
+      <section aria-label="Arcade Leaderboard" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b-4 border-outline-variant pb-gutter-md">
+          <h2 class="font-headline text-headline-lg text-tertiary uppercase" data-design-text-token="headline-lg">HIGH SCORES // HALL OF FAME</h2>
+          <span class="font-label text-label-md text-primary uppercase" data-design-text-token="label-md">VERIFIED 1CC RUNS</span>
+        </div>
+
+        <!-- COMPONENT: table-standard -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full bg-surface-container border-4 border-tertiary rounded-none pixel-panel-shadow overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b-4 border-outline-variant bg-surface-container-high">
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-amber uppercase">
+                  <span data-design-text-token="label-md">RANK</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-tertiary uppercase">
+                  <span data-design-text-token="label-md">PLAYER</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-secondary uppercase">
+                  <span data-design-text-token="label-md">CABINET</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase">
+                  <span data-design-text-token="label-md">STAGE</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-primary uppercase text-right">
+                  <span data-design-text-token="label-md">SCORE</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y-2 divide-outline-variant">
+              <tr class="hover:bg-surface-container-high">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-amber tabular-nums">
+                  <span data-design-text-token="mono-md">#01</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">KAI_8BIT</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant">
+                  <span data-design-text-token="body-md">STARBLAZER DX</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-tertiary tabular-nums">
+                  <span data-design-text-token="mono-md">ALL-12</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                  <span data-design-text-token="mono-md">0,984,500</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container-high">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums">
+                  <span data-design-text-token="mono-md">#02</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">NOVA_99</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant">
+                  <span data-design-text-token="body-md">STARBLAZER DX</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-tertiary tabular-nums">
+                  <span data-design-text-token="mono-md">STG-11</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                  <span data-design-text-token="mono-md">0,871,200</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container-high">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-tertiary tabular-nums">
+                  <span data-design-text-token="mono-md">#03</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">REX_ZERO</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant">
+                  <span data-design-text-token="body-md">NEON DRIFT 16</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-tertiary tabular-nums">
+                  <span data-design-text-token="mono-md">ALL-08</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                  <span data-design-text-token="mono-md">0,749,900</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container-high">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-md">#04</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">PIXEL_V</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant">
+                  <span data-design-text-token="body-md">DUNGEON BYTE</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-tertiary tabular-nums">
+                  <span data-design-text-token="mono-md">FLR-09</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                  <span data-design-text-token="mono-md">0,632,450</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container-high">
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-md">#05</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">CHIPTUNE</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant">
+                  <span data-design-text-token="body-md">STARBLAZER DX</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-tertiary tabular-nums">
+                  <span data-design-text-token="mono-md">STG-08</span>
+                </td>
+                <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                  <span data-design-text-token="mono-md">0,518,000</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- MARQUEE TICKER & FOOTER -->
+    <footer class="w-full bg-surface-container border-t-4 border-secondary">
+      <!-- Marquee Ticker -->
+      <div class="w-full overflow-hidden border-b-4 border-outline-variant bg-surface-container-high py-gutter-md" aria-label="Arcade Marquee">
+        <div class="animate-marquee flex items-center gap-gutter-xl whitespace-nowrap">
+          <span class="font-headline text-headline-md text-amber uppercase" data-design-text-token="headline-md">NEW GAME+ / HIGH SCORES / JOIN THE GUILD</span>
+          <span class="font-headline text-headline-md text-secondary uppercase" aria-hidden="true">★</span>
+          <span class="font-headline text-headline-md text-primary uppercase" aria-hidden="true">NEW GAME+ / HIGH SCORES / JOIN THE GUILD</span>
+          <span class="font-headline text-headline-md text-tertiary uppercase" aria-hidden="true">★</span>
+          <span class="font-headline text-headline-md text-amber uppercase" aria-hidden="true">NEW GAME+ / HIGH SCORES / JOIN THE GUILD</span>
+          <span class="font-headline text-headline-md text-secondary uppercase" aria-hidden="true">★</span>
+          <span class="font-headline text-headline-md text-primary uppercase" aria-hidden="true">NEW GAME+ / HIGH SCORES / JOIN THE GUILD</span>
+          <span class="font-headline text-headline-md text-tertiary uppercase" aria-hidden="true">★</span>
+        </div>
+      </div>
+
+      <div class="max-w-[1440px] mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 1989–2026 EIGHT BIT ARCADE STUDIO. ALL RIGHTS RESERVED.</span>
+        <span class="font-label text-label-md text-tertiary uppercase" data-design-text-token="label-md">FREE PLAY // NO QUARTERS REQUIRED</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var creditsEl = document.getElementById('hud-credits');
+      var scoreEl = document.getElementById('hud-score');
+      var pilotReadout = document.getElementById('crt-pilot-readout');
+      var credits = 3;
+      var score = 42800;
+
+      // Insert Coin increments credits
+      var coinBtn = document.getElementById('btn-insert-coin');
+      if (coinBtn && creditsEl) {
+        coinBtn.addEventListener('click', function () {
+          credits = Math.min(99, credits + 1);
+          creditsEl.textContent = String(credits).padStart(2, '0');
+        });
+      }
+
+      // Press Start bumps 1UP score
+      var startBtn = document.getElementById('btn-press-start');
+      if (startBtn && scoreEl) {
+        startBtn.addEventListener('click', function () {
+          if (credits > 0) {
+            credits -= 1;
+            creditsEl.textContent = String(credits).padStart(2, '0');
+            score += 1000;
+            scoreEl.textContent = String(score).padStart(7, '0');
+          }
+        });
+      }
+
+      // Player Mode Toggle (1P / 2P)
+      var modeBtns = document.querySelectorAll('.player-mode-btn');
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          modeBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.className = 'player-mode-btn bg-surface-container-high text-on-surface border-4 border-outline rounded-none px-gutter-lg py-gutter-sm font-label text-label-md uppercase pixel-card-shadow cursor-pointer hover:border-secondary';
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.className = 'player-mode-btn bg-tertiary text-on-tertiary border-4 border-surface-container rounded-none px-gutter-lg py-gutter-sm font-label text-label-md uppercase pixel-card-shadow cursor-pointer';
+        });
+      });
+
+      // Character Select Cards
+      var fighterCards = document.querySelectorAll('.fighter-card');
+      fighterCards.forEach(function (card) {
+        function selectFighter() {
+          fighterCards.forEach(function (c) {
+            c.classList.remove('border-primary');
+            c.classList.add('border-outline');
+          });
+          card.classList.remove('border-outline');
+          card.classList.add('border-primary');
+          var name = card.getAttribute('data-fighter');
+          if (pilotReadout && name) {
+            pilotReadout.textContent = 'PILOT: ' + name;
+          }
+        }
+        card.addEventListener('click', selectFighter);
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectFighter();
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

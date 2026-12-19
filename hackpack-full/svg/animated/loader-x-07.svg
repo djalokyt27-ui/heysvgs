@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="loader-x-07-title loader-x-07-desc" data-hackpack="2.0.0" data-asset="animated/loader-x-07">
+  <title id="loader-x-07-title">Progress sweep — Hackpack animated SVG</title>
+  <desc id="loader-x-07-desc">An animated progress sweep loader that loops forever without JavaScript. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="loader-x-07-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-lilac, #CFC5FF)" opacity=".22"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      <g id="loader-x-07-track" data-layer="track"><rect x="30" y="92" width="140" height="16" rx="8" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/></g>
+      <g id="loader-x-07-fill" data-layer="fill">
+        <rect x="30" y="92" width="40" height="16" rx="8" fill="var(--hp-accent, #6C4DFF)">
+          <animate attributeName="width" values="0;140;0" dur="2s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+</svg>

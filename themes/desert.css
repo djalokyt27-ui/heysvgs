@@ -1,0 +1,33 @@
+/* Desert — desert (HeySVGs UI theme)
+   Live demo: styles/desert.html · Agent brief: docs/styles/desert.md
+   Signature: Fraunces / DM Sans / JetBrains Mono · buttons: orb · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="desert" data-btn="orb" data-pattern="grain" data-type="fraunces" on <body>. */
+[data-style="desert"] {
+  --k-bg: #F7EFE2;
+  --k-surface: #FFFBF5;
+  --k-ink: #33200F;
+  --k-accent: #C2410C;
+  --k-accent-2: #D97706;
+  --k-radius: 20px;
+  --k-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #735A45;
+  --k-accent-3: #0F766E;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFBF5;
+  --k-card-fg: #33200F;
+  --k-field-bg: #fcf7ee;
+  --k-line: #d8cec0;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(120,72,30,0.14);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #C2410C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

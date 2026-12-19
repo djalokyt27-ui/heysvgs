@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="grid-paper-title grid-paper-desc" data-hackpack="2.0.0" data-asset="backgrounds/grid-paper">
+  <title id="grid-paper-title">Grid paper — Hackpack background</title>
+  <desc id="grid-paper-desc">A warm off-white sheet with fine and bold grid lines, soft color washes, crop marks, and a few geometric accents at the edges. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs>
+      <pattern id="grid-paper-grid-minor" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M40 0H0V40" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="1" opacity=".08"/>
+      </pattern>
+      <pattern id="grid-paper-grid-major" width="200" height="200" patternUnits="userSpaceOnUse">
+        <path d="M200 0H0V200" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="1.6" opacity=".13"/>
+      </pattern>
+      <radialGradient id="grid-paper-wash-one" cx=".14" cy=".12" r=".7">
+        <stop offset="0" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity=".2"/><stop offset="1" stop-color="var(--hp-accent, #6C4DFF)" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="grid-paper-wash-two" cx=".9" cy=".94" r=".62">
+        <stop offset="0" stop-color="var(--hp-yellow, #FFD84D)" stop-opacity=".42"/><stop offset="1" stop-color="var(--hp-yellow, #FFD84D)" stop-opacity="0"/>
+      </radialGradient></defs>
+  <g id="grid-paper-base" data-layer="base">
+        <rect width="1200" height="800" fill="var(--hp-surface, #FFFDF7)"/>
+        <rect width="1200" height="800" fill="url(#grid-paper-wash-one)"/>
+        <rect width="1200" height="800" fill="url(#grid-paper-wash-two)"/>
+      </g>
+      <g id="grid-paper-grid" data-layer="grid">
+        <rect width="1200" height="800" fill="url(#grid-paper-grid-minor)"/>
+        <rect width="1200" height="800" fill="url(#grid-paper-grid-major)"/>
+        <path d="M200 0V80M300 0V40M500 0V80M700 0V40M900 0V80M1100 0V40" stroke="var(--hp-ink, #1A1724)" stroke-width="2" opacity=".18"/>
+        <path d="M0 200H80M0 400H40M0 600H80M1200 200H1120M1200 400H1160M1200 600H1120" stroke="var(--hp-ink, #1A1724)" stroke-width="2" opacity=".18"/>
+      </g>
+      <g id="grid-paper-shapes" data-layer="shapes">
+        <circle cx="1040" cy="118" r="210" fill="var(--hp-accent, #6C4DFF)" opacity=".07"/>
+        <circle cx="1040" cy="118" r="190" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3" opacity=".55"/>
+        <circle cx="1040" cy="118" r="132" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="2.5" stroke-dasharray="4 14" opacity=".55"/>
+        <rect x="1010" y="596" width="150" height="140" rx="30" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" transform="rotate(-12 1085 666)"/>
+        <path d="M1062.8 634.5 L1073.3 653.2 L1094.5 649.9 L1079.9 665.7 L1089.6 684.8 L1070.1 675.8 L1054.8 691 L1057.4 669.6 L1038.3 659.8 L1059.4 655.7 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linejoin="round" transform="rotate(-12 1085 666)"/>
+        <circle cx="106" cy="646" r="108" fill="var(--hp-accent-2, #FF7A45)" opacity=".9"/>
+        <circle cx="106" cy="646" r="138" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 12" opacity=".45"/>
+        <path d="M42 742 C62 720 42 692 68 672 C84 660 104 668 108 682" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M64 26 H146 V74 H96 V108" fill="none" stroke="var(--hp-pink, #FF9ECF)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="grid-paper-marks" data-layer="marks" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round">
+        <path d="M40 70V40H70M1130 40H1160V70M40 730V760H70M1130 760H1160V730" opacity=".6"/>
+        <g opacity=".4">
+          <path d="M600 372V388M592 380H608"/>
+          <path d="M400 220V232M394 226H406"/>
+          <path d="M820 580V592M814 586H826"/>
+        </g>
+        <circle cx="200" cy="400" r="7" fill="var(--hp-surface, #FFFDF7)"/>
+        <path d="M200 388V412M188 400H212" opacity=".55"/>
+        <circle cx="1000" cy="400" r="7" fill="var(--hp-surface, #FFFDF7)"/>
+        <path d="M1000 388V412M988 400H1012" opacity=".55"/>
+      </g>
+      <g id="grid-paper-accents" data-layer="accents">
+        <path d="M760 90l12 24 26 4-19 18 5 26-24-13-24 13 5-26-19-18 26-4 12-24Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="820" cy="716" r="12" fill="var(--hp-accent, #6C4DFF)"/>
+        <circle cx="862" cy="700" r="6" fill="var(--hp-accent, #6C4DFF)"/>
+        <circle cx="350" cy="132" r="9" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6"/>
+      </g>
+</svg>

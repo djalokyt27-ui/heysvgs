@@ -1,0 +1,33 @@
+/* Slate — slate (HeySVGs UI theme)
+   Live demo: styles/slate.html · Agent brief: docs/styles/slate.md
+   Signature: Space Grotesk / Manrope / JetBrains Mono · buttons: soft · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="slate" data-btn="soft" data-pattern="grid" data-type="space-grotesk" on <body>. */
+[data-style="slate"] {
+  --k-bg: #EEF2F6;
+  --k-surface: #FFFFFF;
+  --k-ink: #0F172A;
+  --k-accent: #2563EB;
+  --k-accent-2: #0F766E;
+  --k-radius: 12px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #556579;
+  --k-accent-3: #64748B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #0F172A;
+  --k-field-bg: #f9fafc;
+  --k-line: #cacfd5;
+  --k-border-w: 1px;
+  --k-radius-sm: 6px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 12px 28px rgba(15,23,42,0.10);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #2563EB59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

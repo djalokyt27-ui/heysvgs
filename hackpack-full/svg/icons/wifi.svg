@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="wifi-title wifi-desc" data-hackpack="2.0.0" data-asset="icons/wifi">
+  <title id="wifi-title">Wifi — Hackpack icon</title>
+  <desc id="wifi-desc">Three curved signal arcs above a dot for wireless connection. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="wifi-waves" data-layer="waves"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.8 16a4.5 4.5 0 0 1 6.4 0"/></g><g id="wifi-dot" data-layer="dot"><circle cx="12" cy="19.5" r="1.2" fill="currentColor" stroke="none"/></g>
+</svg>

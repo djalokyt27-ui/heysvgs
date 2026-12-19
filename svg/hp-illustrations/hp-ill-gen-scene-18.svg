@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-gen-scene-18-title hp-ill-gen-scene-18-desc" data-hackpack="2.0.0" data-asset="illustrations/gen-scene-18" data-svg="hp-ill-gen-scene-18" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-gen-scene-18-title">Gen scene 18 — Hackpack illustration</title>
+  <desc id="hp-ill-gen-scene-18-desc">A generated abstract illustration number 18 with layered shapes, lines, and a calm composition. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-ill-gen-scene-18-backdrop" data-layer="backdrop"><rect x="16" y="16" width="288" height="188" rx="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/></g>
+    <g id="hp-ill-gen-scene-18-shapes" data-layer="shapes">
+      <circle cx="240" cy="70" r="24" fill="var(--hp-accent-2, #FF7A45)" opacity=".85" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+      <rect x="180" y="80" width="60" height="50" rx="10" fill="var(--hp-yellow, #FFD84D)" opacity=".8" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+      <path d="M210 160 q20 0 40 0 t40 0" fill="none" stroke="var(--hp-lilac, #CFC5FF)" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="hp-ill-gen-scene-18-lines" data-layer="lines">
+      <path d="M32 180H288" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-dasharray="6 8" opacity=".4"/>
+      <path d="M32 32H120" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="hp-ill-gen-scene-18-accents" data-layer="accents">
+      <circle cx="244" cy="74" r="6" fill="var(--hp-lilac, #CFC5FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+      <circle cx="262" cy="88" r="4" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+    </g>
+</svg>

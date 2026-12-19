@@ -1,0 +1,33 @@
+/* High contrast — high-contrast (HeySVGs UI theme)
+   Live demo: styles/high-contrast.html · Agent brief: docs/styles/high-contrast.md
+   Signature: Bebas Neue / Manrope / Space Mono · buttons: solid · pattern: dots
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="high-contrast" data-btn="solid" data-pattern="dots" data-type="bebas-neue" on <body>. */
+[data-style="high-contrast"] {
+  --k-bg: #FFFFFF;
+  --k-surface: #F7F7F7;
+  --k-ink: #0A0A0A;
+  --k-accent: #0033CC;
+  --k-accent-2: #C2001B;
+  --k-radius: 4px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #3F3F46;
+  --k-accent-3: #0A0A0A;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #F7F7F7;
+  --k-card-fg: #0A0A0A;
+  --k-field-bg: #fafafa;
+  --k-line: #d8d8d8;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 4px 4px 0 #0A0A0A;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0033CC59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

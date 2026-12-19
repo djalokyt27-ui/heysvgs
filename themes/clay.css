@@ -1,0 +1,15 @@
+/* Claymorphism — clay (HeySVGs UI theme)
+   Live demo: styles/clay.html · Agent brief: docs/styles/clay.md
+   Signature: Space Grotesk / Manrope / Space Mono · buttons: pill · pattern: mesh
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="clay" data-btn="pill" data-pattern="mesh" data-type="space-grotesk" on <body>. */
+[data-style="clay"] {
+  --k-bg: #E9E6FF;
+  --k-surface: #FFFFFF;
+  --k-ink: #241E5C;
+  --k-accent: #FF6B4A;
+  --k-accent-2: #F59E0B;
+  --k-radius: 32px;
+  --k-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}

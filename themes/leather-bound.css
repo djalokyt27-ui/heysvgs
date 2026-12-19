@@ -1,0 +1,33 @@
+/* Leather Bound — leather-bound (HeySVGs UI theme)
+   Live demo: styles/leather-bound.html · Agent brief: docs/styles/leather-bound.md
+   Signature: Libre Baskerville / Space Grotesk / Space Mono · buttons: organic · pattern: grain
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="leather-bound" data-btn="organic" data-pattern="grain" data-type="libre-baskerville" on <body>. */
+[data-style="leather-bound"] {
+  --k-bg: #211713;
+  --k-surface: #2E211A;
+  --k-ink: #F5E7CF;
+  --k-accent: #D9A05B;
+  --k-accent-2: #9B2C2C;
+  --k-radius: 10px;
+  --k-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #ada08f;
+  --k-accent-3: #6E8B74;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #2E211A;
+  --k-card-fg: #F5E7CF;
+  --k-field-bg: #3d312a;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #D9A05B59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

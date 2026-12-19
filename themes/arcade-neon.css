@@ -1,0 +1,33 @@
+/* Arcade Neon — arcade-neon (HeySVGs UI theme)
+   Live demo: styles/arcade-neon.html · Agent brief: docs/styles/arcade-neon.md
+   Signature: Space Mono / Space Mono / JetBrains Mono · buttons: neon · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="arcade-neon" data-btn="neon" data-pattern="grid" data-type="space-mono" on <body>. */
+[data-style="arcade-neon"] {
+  --k-bg: #050510;
+  --k-surface: #0E0E24;
+  --k-ink: #F7F7FF;
+  --k-accent: #FF2E88;
+  --k-accent-2: #2EF2FF;
+  --k-radius: 10px;
+  --k-display: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-body: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #a5a5ae;
+  --k-accent-3: #FFE66D;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #0E0E24;
+  --k-card-fg: #F7F7FF;
+  --k-field-bg: #1f1f33;
+  --k-line: rgba(255,255,255,0.16);
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px rgba(0,0,0,0.42);
+  --k-shadow-sm: 0 6px 16px rgba(0,0,0,0.34);
+  --k-ring: #FF2E8859;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(255,255,255,0.06);
+  --k-code-bg: #060A14;
+  --k-upper: none;
+  --k-track: normal;
+}

@@ -1,0 +1,33 @@
+/* Diner 50s — diner-50s (HeySVGs UI theme)
+   Live demo: styles/diner-50s.html · Agent brief: docs/styles/diner-50s.md
+   Signature: Bebas Neue / Space Grotesk / Space Mono · buttons: brutal · pattern: stripes
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="diner-50s" data-btn="brutal" data-pattern="stripes" data-type="bebas-neue" on <body>. */
+[data-style="diner-50s"] {
+  --k-bg: #FFF4E0;
+  --k-surface: #FFFFFF;
+  --k-ink: #2B1A12;
+  --k-accent: #E63946;
+  --k-accent-2: #F4A261;
+  --k-radius: 20px;
+  --k-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --k-body: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7c6d60;
+  --k-accent-3: #2A9D8F;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #2B1A12;
+  --k-field-bg: #fffbf4;
+  --k-line: #ddd1bf;
+  --k-border-w: 1px;
+  --k-radius-sm: 14px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #d5c8b733;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #E6394659;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

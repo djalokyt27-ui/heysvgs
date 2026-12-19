@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-truck-title hp-icon-truck-desc" data-hackpack="2.0.0" data-asset="icons/truck" data-svg="hp-icon-truck" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-truck-title">Truck — Hackpack icon</title>
+  <desc id="hp-icon-truck-desc">A delivery truck with a cab, cargo box, and two wheels. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-truck-cargo" data-layer="cargo"><path d="M3 6h11v10H3z"/></g><g id="hp-icon-truck-cab" data-layer="cab"><path d="M14 9h4l3 3.5V16h-7V9Z"/></g><g id="hp-icon-truck-wheels" data-layer="wheels"><circle cx="7" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="spike-cactus-title spike-cactus-desc" data-hackpack="2.0.0" data-asset="creatures/spike-cactus">
+  <title id="spike-cactus-title">Spike cactus — Hackpack creature</title>
+  <desc id="spike-cactus-desc">A smiling potted cactus with two arms, tiny spines, a pink flower on top, and a clay pot. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="spike-cactus-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-mint, #9AF0C3)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="spike-cactus-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="spike-cactus-arms" data-layer="arms">
+        <path d="M72 142H54c-10 0-18 8-18 18v6c0 12 10 20 22 20h14" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M168 130h16c10 0 18 8 18 18v2c0 12-10 20-20 20h-14" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="spike-cactus-body" data-layer="body">
+        <rect x="76" y="72" width="88" height="124" rx="44" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <path d="M102 80v100M138 80v100" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linecap="round" opacity=".35"/>
+      </g>
+      <g id="spike-cactus-pot" data-layer="pot">
+        <path d="M68 188h104l-12 28H80Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="62" y="176" width="116" height="20" rx="8" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+      </g>
+      <g id="spike-cactus-flower" data-layer="flower">
+        <circle cx="120" cy="56" r="10" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+        <circle cx="120" cy="38" r="10" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+        <circle cx="102" cy="52" r="10" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+        <circle cx="138" cy="52" r="10" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+      </g>
+      <g id="spike-cactus-face" data-layer="face">
+        <g><ellipse cx="102" cy="128" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="104.38" cy="125.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="138" cy="128" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="140.38" cy="125.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="84" cy="146" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="156" cy="146" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M108 146c8 8 16 8 24 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="spike-cactus-spines" data-layer="spines" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2" stroke-linecap="round">
+        <path d="M76 100l-8-4M76 120l-8 2M164 102l8-4M164 122l8 2M40 152l-6-2M200 142l6-2"/>
+      </g>
+      <g id="spike-cactus-sparkles" data-layer="sparkles"><path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(196 70) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(42 92) rotate(12)"/></g>
+</svg>

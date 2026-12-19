@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-usb-title hp-icon-usb-desc" data-hackpack="2.0.0" data-asset="icons/usb" data-svg="hp-icon-usb" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-usb-title">USB — Hackpack icon</title>
+  <desc id="hp-icon-usb-desc">A USB plug and cable with a branching connector and square base. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-usb-cable" data-layer="cable"><path d="M12 21V5M12 5l-2.5 2.5M12 5l2.5 2.5M12 16l-4-2.5V10M12 13l4-2.5V7"/></g><g id="hp-icon-usb-ends" data-layer="ends"><circle cx="12" cy="3.5" r="1.5"/><rect x="10.3" y="18.5" width="3.4" height="2.5" rx=".6"/></g>
+</svg>

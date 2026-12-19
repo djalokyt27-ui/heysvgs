@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-music-title hp-icon-music-desc" data-hackpack="2.0.0" data-asset="icons/music" data-svg="hp-icon-music" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-music-title">Music — Hackpack icon</title>
+  <desc id="hp-icon-music-desc">A pair of joined music notes for playlists and soundtracks. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-music-notes" data-layer="notes"><path d="M9 18V5l10-2v13"/><ellipse cx="6.5" cy="18" rx="2.5" ry="2"/><ellipse cx="16.5" cy="16" rx="2.5" ry="2"/></g>
+</svg>

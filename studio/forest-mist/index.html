@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOREST MIST — Slow-Travel Cabin Retreat</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-fog-grey-green selection:text-pine-green">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Full-Bleed Hero with Floating Navigation & Glass Booking Bar -->
+    <header class="relative w-full min-h-[840px] flex flex-col justify-between overflow-hidden bg-pine-green">
+      <!-- Background Old-Growth Photograph -->
+      <img src="./assets/img-1.jpg" alt="Misty old-growth Douglas fir and western red cedar forest in the Pacific Northwest" class="absolute inset-0 w-full h-full object-cover object-center">
+      <!-- Soft Dark Gradient Overlay (stronger at top nav & bottom for headline & glass bar contrast) -->
+      <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-b from-pine-green/80 via-pine-green/20 to-pine-green/90"></div>
+
+      <!-- Top Site Navigation -->
+      <nav aria-label="Primary navigation" class="relative z-20 w-full max-w-[1440px] mx-auto px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between">
+        <a href="#" class="font-headline text-headline-md tracking-wider text-warm-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fog-grey-green rounded-sm">
+          <span data-design-text-token="headline-md">FOREST MIST</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#cabins" class="font-body text-label-lg text-warm-cream hover:text-fog-grey-green transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Cabins</span>
+          </a>
+          <a href="#slow-days" class="font-body text-label-lg text-warm-cream hover:text-fog-grey-green transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Slow days</span>
+          </a>
+          <a href="#trail-map" class="font-body text-label-lg text-warm-cream hover:text-fog-grey-green transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Trail map</span>
+          </a>
+          <a href="#seasonal-notes" class="font-body text-label-lg text-warm-cream hover:text-fog-grey-green transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Journal</span>
+          </a>
+        </div>
+
+        <a href="#cabins" class="inline-flex items-center justify-center rounded-full border border-warm-cream/40 bg-pine-green/35 backdrop-blur-sm px-gutter-lg py-gutter-sm font-body text-label-lg text-warm-cream transition-colors duration-state-change hover:bg-warm-cream/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fog-grey-green">
+          <span data-design-text-token="label-lg">Stay with us</span>
+        </a>
+      </nav>
+
+      <!-- Centered Hero Headline & Floating Glass Booking Bar -->
+      <div class="relative z-20 w-full max-w-[1440px] mx-auto px-page-margin pb-section-sm pt-section-lg flex flex-col items-center gap-gutter-xl">
+        <div class="flex flex-col items-center text-center gap-gutter-md max-w-3xl">
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-fog-grey-green">47.8021° N · Olympic Peninsula · Temperate Rainforest</span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-warm-cream text-balance">Disappear into the green for a while</h1>
+        </div>
+
+        <!-- Floating Glass Booking Bar -->
+        <form id="booking-bar" action="#cabins" class="w-full max-w-4xl rounded-xl md:rounded-full bg-warm-cream/20 backdrop-blur-md border border-warm-cream/30 p-gutter-sm shadow-[0_24px_48px_-12px_rgba(18,38,30,0.45)]">
+          <div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1fr_auto] items-center gap-gutter-sm">
+
+            <!-- Check-in -->
+            <label class="flex items-center gap-gutter-md px-gutter-lg py-gutter-sm rounded-full hover:bg-warm-cream/10 transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[20px] text-fog-grey-green" aria-hidden="true">calendar_today</span>
+              <span class="flex flex-col min-w-0">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider text-fog-grey-green">Check-in</span>
+                <input type="text" name="checkin" value="Oct 16, 2026" aria-label="Check-in date" class="w-full border-none bg-transparent p-0 font-body text-body-md text-warm-cream placeholder:text-fog-grey-green/70 focus:ring-0 focus:outline-none tabular-nums">
+              </span>
+            </label>
+
+            <!-- Check-out -->
+            <label class="flex items-center gap-gutter-md px-gutter-lg py-gutter-sm rounded-full md:border-l md:border-warm-cream/20 hover:bg-warm-cream/10 transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[20px] text-fog-grey-green" aria-hidden="true">calendar_today</span>
+              <span class="flex flex-col min-w-0">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider text-fog-grey-green">Check-out</span>
+                <input type="text" name="checkout" value="Oct 19, 2026" aria-label="Check-out date" class="w-full border-none bg-transparent p-0 font-body text-body-md text-warm-cream placeholder:text-fog-grey-green/70 focus:ring-0 focus:outline-none tabular-nums">
+              </span>
+            </label>
+
+            <!-- Guests -->
+            <label class="flex items-center gap-gutter-md px-gutter-lg py-gutter-sm rounded-full md:border-l md:border-warm-cream/20 hover:bg-warm-cream/10 transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[20px] text-fog-grey-green" aria-hidden="true">group</span>
+              <span class="flex flex-col min-w-0">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider text-fog-grey-green">Guests</span>
+                <select name="guests" aria-label="Number of guests" class="w-full border-none bg-transparent p-0 pr-gutter-md font-body text-body-md text-warm-cream focus:ring-0 focus:outline-none cursor-pointer">
+                  <option value="2" class="bg-pine-green text-warm-cream">2 adults</option>
+                  <option value="1" class="bg-pine-green text-warm-cream">1 adult</option>
+                  <option value="3" class="bg-pine-green text-warm-cream">3 guests</option>
+                  <option value="4" class="bg-pine-green text-warm-cream">4 guests</option>
+                </select>
+              </span>
+            </label>
+
+            <!-- Find a cabin CTA -->
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fog-grey-green focus-visible:ring-offset-2 focus-visible:ring-offset-pine-green whitespace-nowrap">
+              <span data-design-text-token="label-lg">Find a cabin</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Three Cabins Section -->
+      <section id="cabins" class="w-full max-w-[1440px] mx-auto px-page-margin py-section-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-section-sm">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-bark-brown">The Sanctuary</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Three cabins tucked among old-growth cedar
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Each shelter sits a quarter-mile apart along moss-covered ridges, designed for quiet reading, woodsmoke, and unhurried mornings.
+          </p>
+        </div>
+
+        <!-- 3-Column Cabin Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-stretch">
+
+          <!-- Cabin 1: Fern Hollow -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md bg-light-surface-container-low rounded-xl p-gutter-md shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-fog-grey-green">
+                <img src="./assets/img-2.jpg" alt="Fern Hollow cabin nestled among lush Pacific Northwest sword ferns" class="w-full h-full object-cover">
+              </div>
+              <header class="flex items-center justify-between px-gutter-xs">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Fern Hollow</h3>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-bark-brown tabular-nums">$340 / night</span>
+              </header>
+              <div class="px-gutter-xs">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Low-slung cedar sanctuary beside a seasonal creek, framed by sword ferns and mist.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Amenity Icons -->
+            <footer class="px-gutter-xs pt-gutter-md pb-gutter-xs border-t border-light-outline-variant/60 flex flex-wrap items-center gap-gutter-lg">
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">fireplace</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Wood stove</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">hot_tub</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Cedar soak</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">group</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">2 guests</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Cabin 2: Cedar Still -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md bg-light-surface-container-low rounded-xl p-gutter-md shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-fog-grey-green">
+                <img src="./assets/img-3.jpg" alt="Cedar Still cabin with wide timber porch overlooking misty evergreen ridge" class="w-full h-full object-cover">
+              </div>
+              <header class="flex items-center justify-between px-gutter-xs">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Cedar Still</h3>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-bark-brown tabular-nums">$420 / night</span>
+              </header>
+              <div class="px-gutter-xs">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Hand-milled western red cedar with floor-to-ceiling glass and a wide east-facing porch.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Amenity Icons -->
+            <footer class="px-gutter-xs pt-gutter-md pb-gutter-xs border-t border-light-outline-variant/60 flex flex-wrap items-center gap-gutter-lg">
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">deck</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Covered porch</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">local_cafe</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Pour-over bar</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">group</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">4 guests</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Cabin 3: Moss Loft -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md bg-light-surface-container-low rounded-xl p-gutter-md shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-fog-grey-green">
+                <img src="./assets/img-4.jpg" alt="Moss Loft elevated timber cabin surrounded by moss-draped maples" class="w-full h-full object-cover">
+              </div>
+              <header class="flex items-center justify-between px-gutter-xs">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Moss Loft</h3>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-bark-brown tabular-nums">$380 / night</span>
+              </header>
+              <div class="px-gutter-xs">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Elevated timber loft suspended among moss-draped maples with a cedar stargazing skylight.
+                </p>
+              </div>
+            </div>
+
+            <!-- Small Amenity Icons -->
+            <footer class="px-gutter-xs pt-gutter-md pb-gutter-xs border-t border-light-outline-variant/60 flex flex-wrap items-center gap-gutter-lg">
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">bedtime</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Skylight loft</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">menu_book</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Field library</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-moss" aria-hidden="true">park</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm">Canopy deck</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Slow Days Section -->
+      <section id="slow-days" class="w-full bg-fog-grey-green/50 py-section-lg border-y border-light-outline-variant/40">
+        <div class="w-full max-w-[1440px] mx-auto px-page-margin">
+
+          <!-- Section Header -->
+          <div class="flex flex-col gap-gutter-sm max-w-xl mb-section-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-bark-brown">Rhythm of the Woods</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Slow days
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              There is no itinerary here. Wake when the fog lifts off the ridge, walk the fern paths before noon, and let the evening settle around the stove.
+            </p>
+          </div>
+
+          <!-- Two-Column Editorial Spread: Photo Collage (Left) + Trail Map, Seasonal Notes & Guest Quote (Right) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Column: Editorial Photo Collage (7 cols) -->
+            <div class="lg:col-span-7 grid grid-cols-12 gap-gutter-lg items-start">
+              <div class="col-span-7 rounded-xl overflow-hidden shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] bg-light-surface">
+                <img src="./assets/img-5.jpg" alt="Handmade ceramic mug of morning coffee on a cedar deck overlooking misty pines" class="w-full aspect-[3/4] object-cover">
+              </div>
+              <div class="col-span-5 flex flex-col gap-gutter-lg pt-gutter-xl">
+                <div class="rounded-xl overflow-hidden shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] bg-light-surface">
+                  <img src="./assets/img-6.jpg" alt="Moss-lined footpath winding through old-growth ferns" class="w-full aspect-[4/3] object-cover">
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] bg-light-surface">
+                  <img src="./assets/img-7.jpg" alt="Quiet cabin reading nook with linen armchair and cast-iron wood stove" class="w-full aspect-square object-cover">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Trail Map Line Drawing + Seasonal Notes + Guest Quote (5 cols) -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-xl">
+
+              <!-- Trail Map Line Drawing Card -->
+              <div id="trail-map" class="rounded-xl bg-light-surface p-gutter-lg shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-bark-brown">Private Trail Map</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant tabular-nums">3.4 mi loop</span>
+                </div>
+
+                <!-- Custom Topographic Trail Line Drawing (SVG) -->
+                <div class="w-full rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant/50">
+                  <svg viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto" role="img" aria-label="Hand-drawn topographic trail map showing Fern Hollow, Cedar Still, Moss Loft, and Hoh Ridge Loop">
+                    <!-- Topographic contour lines -->
+                    <path d="M18 165 C80 140, 130 185, 200 155 C270 125, 330 160, 402 135" stroke="#C2C8C3" stroke-width="1" stroke-dasharray="3 4"></path>
+                    <path d="M14 115 C95 85, 165 130, 235 95 C305 60, 355 95, 406 75" stroke="#C2C8C3" stroke-width="1" stroke-dasharray="3 4"></path>
+                    <path d="M24 62 C105 38, 185 72, 260 44 C320 22, 368 48, 398 36" stroke="#C2C8C3" stroke-width="1" stroke-dasharray="3 4"></path>
+
+                    <!-- Creek line -->
+                    <path d="M25 202 C95 190, 135 168, 195 178 C260 190, 315 152, 395 165" stroke="#7C9A6D" stroke-width="1.5" stroke-linecap="round"></path>
+
+                    <!-- Main Walking Trail (bark brown dashed path) -->
+                    <path d="M72 152 C102 122, 138 110, 178 118 C218 126, 245 84, 286 78 C328 72, 352 104, 334 134 C312 168, 224 146, 178 118" stroke="#5B4632" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"></path>
+
+                    <!-- Cabin & Landmark Nodes -->
+                    <circle cx="72" cy="152" r="5" fill="#12261E"></circle>
+                    <circle cx="178" cy="118" r="5" fill="#12261E"></circle>
+                    <circle cx="286" cy="78" r="5" fill="#12261E"></circle>
+                    <circle cx="334" cy="134" r="4" fill="#7C9A6D"></circle>
+
+                    <!-- Map Labels -->
+                    <text x="52" y="174" fill="#12261E" font-family="Lato, sans-serif" font-size="11" font-weight="600">Fern Hollow</text>
+                    <text x="150" y="103" fill="#12261E" font-family="Lato, sans-serif" font-size="11" font-weight="600">Cedar Still</text>
+                    <text x="262" y="64" fill="#12261E" font-family="Lato, sans-serif" font-size="11" font-weight="600">Moss Loft</text>
+                    <text x="292" y="152" fill="#5B4632" font-family="Lato, sans-serif" font-size="10">Ridge Overlook</text>
+                    <text x="26" y="195" fill="#7C9A6D" font-family="Lato, sans-serif" font-size="9">Alder Creek</text>
+
+                    <!-- Compass Rose -->
+                    <g transform="translate(382, 28)">
+                      <circle cx="0" cy="0" r="11" stroke="#5B4632" stroke-width="1"></circle>
+                      <path d="M0 -8 L0 8 M-8 0 L8 0" stroke="#5B4632" stroke-width="1"></path>
+                      <text x="-3.5" y="-13" fill="#5B4632" font-family="Lato, sans-serif" font-size="8" font-weight="700">N</text>
+                    </g>
+                  </svg>
+                </div>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  42 acres of private rainforest paths connect all three cabins to Alder Creek and the upper ridge.
+                </p>
+              </div>
+
+              <!-- Seasonal Notes -->
+              <div id="seasonal-notes" class="rounded-xl bg-light-surface p-gutter-lg shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] flex flex-col gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-bark-brown">Seasonal Notes</span>
+
+                <div class="flex flex-col divide-y divide-light-outline-variant/60">
+                  <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Chanterelle flush</span>
+                    <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant tabular-nums">Oct – Nov</span>
+                  </div>
+                  <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Low valley mist</span>
+                    <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant tabular-nums">06:15 – 10:30</span>
+                  </div>
+                  <div class="pt-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Alder firewood stacked</span>
+                    <span data-design-text-token="label-sm" class="font-body text-label-sm text-bark-brown">Ready on porch</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Guest Quote -->
+              <blockquote class="rounded-xl bg-light-surface p-gutter-lg shadow-[0_16px_40px_-12px_rgba(18,38,30,0.08)] flex flex-col gap-gutter-md">
+                <p data-design-text-token="headline-md" class="font-headline italic text-headline-md text-light-on-surface text-pretty">
+                  “We arrived with three books and two laptops, and spent four days simply watching rain move across the canopy.”
+                </p>
+                <footer class="flex items-center justify-between">
+                  <cite data-design-text-token="label-lg" class="not-italic font-body text-label-lg text-bark-brown">Hannah &amp; Julian</cite>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Stayed at Cedar Still</span>
+                </footer>
+              </blockquote>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="w-full bg-pine-green text-warm-cream py-section-sm">
+      <div class="w-full max-w-[1440px] mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-wider text-warm-cream">FOREST MIST</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-fog-grey-green">Hoh River Valley · Washington State</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-xl">
+          <a href="#cabins" class="font-body text-label-lg text-fog-grey-green hover:text-warm-cream transition-colors duration-state-change">Cabins</a>
+          <a href="#slow-days" class="font-body text-label-lg text-fog-grey-green hover:text-warm-cream transition-colors duration-state-change">Slow days</a>
+          <a href="#trail-map" class="font-body text-label-lg text-fog-grey-green hover:text-warm-cream transition-colors duration-state-change">Trail map</a>
+          <a href="#seasonal-notes" class="font-body text-label-lg text-fog-grey-green hover:text-warm-cream transition-colors duration-state-change">Seasonal notes</a>
+        </div>
+
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-fog-grey-green/80">Unhurried stays · Est. 2024</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

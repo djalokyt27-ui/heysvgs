@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-trash-title hp-icon-trash-desc" data-hackpack="2.0.0" data-asset="icons/trash" data-svg="hp-icon-trash" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-trash-title">Trash — Hackpack icon</title>
+  <desc id="hp-icon-trash-desc">A lidded bin with two vertical slats for deleting items. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-trash-lid" data-layer="lid"><path d="M4 7h16"/><path d="M9 7V4.5h6V7"/></g>
+      <g id="hp-icon-trash-bin" data-layer="bin">
+        <path d="m6.5 7 .8 12.2a2 2 0 0 0 2 1.8h5.4a2 2 0 0 0 2-1.8L17.5 7"/>
+        <path d="M10 11v6"/><path d="M14 11v6"/>
+      </g>
+</svg>

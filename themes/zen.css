@@ -1,0 +1,33 @@
+/* Zen Garden — zen (HeySVGs UI theme)
+   Live demo: styles/zen.html · Agent brief: docs/styles/zen.md
+   Signature: Cormorant Garamond / Manrope / JetBrains Mono · buttons: hairline · pattern: grid
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="zen" data-btn="hairline" data-pattern="grid" data-type="cormorant-garamond" on <body>. */
+[data-style="zen"] {
+  --k-bg: #F4F1EA;
+  --k-surface: #FAF8F2;
+  --k-ink: #2F332C;
+  --k-accent: #5F7F5A;
+  --k-accent-2: #B08968;
+  --k-radius: 10px;
+  --k-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --k-body: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6E7468;
+  --k-accent-3: #8A9A8B;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FAF8F2;
+  --k-card-fg: #2F332C;
+  --k-field-bg: #f8f6ef;
+  --k-line: #d4d3cc;
+  --k-border-w: 1px;
+  --k-radius-sm: 4px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 1px 2px rgba(47,51,44,0.05);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #5F7F5A59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

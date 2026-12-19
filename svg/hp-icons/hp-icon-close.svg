@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-close-title hp-icon-close-desc" data-hackpack="2.0.0" data-asset="icons/close" data-svg="hp-icon-close" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-close-title">Close — Hackpack icon</title>
+  <desc id="hp-icon-close-desc">A simple diagonal cross for closing panels and dialogs. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-close-cross" data-layer="cross">
+        <path d="M6 6l12 12"/>
+        <path d="M18 6 6 18"/>
+      </g>
+</svg>

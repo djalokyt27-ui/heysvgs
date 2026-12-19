@@ -1,0 +1,33 @@
+/* Rose gold — rose-gold (HeySVGs UI theme)
+   Live demo: styles/rose-gold.html · Agent brief: docs/styles/rose-gold.md
+   Signature: Playfair Display / Libre Franklin / Space Mono · buttons: underline · pattern: paper
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="rose-gold" data-btn="underline" data-pattern="paper" data-type="playfair-display" on <body>. */
+[data-style="rose-gold"] {
+  --k-bg: #FFF3F0;
+  --k-surface: #FFFFFF;
+  --k-ink: #341018;
+  --k-accent: #BE123C;
+  --k-accent-2: #C08A52;
+  --k-radius: 18px;
+  --k-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --k-body: 'Libre Franklin', 'DM Sans', system-ui, sans-serif;
+  --k-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #7E4A55;
+  --k-accent-3: #F472B6;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #341018;
+  --k-field-bg: #fffbfa;
+  --k-line: #dfcfcd;
+  --k-border-w: 1px;
+  --k-radius-sm: 12px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 16px 36px rgba(190,18,60,0.12);
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #BE123C59;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

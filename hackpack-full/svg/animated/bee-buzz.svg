@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="bee-buzz-title bee-buzz-desc" data-hackpack="2.0.0" data-asset="animated/bee-buzz">
+  <title id="bee-buzz-title">Bee buzz — Hackpack animated SVG</title>
+  <desc id="bee-buzz-desc">A chubby yellow bee zipping side to side with fluttering wings and a wobbling flight path. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="bee-buzz-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-yellow, #FFD84D)" opacity=".55"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      
+      <g id="bee-buzz-dashes" data-layer="dashes" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 12" opacity=".4">
+        <path d="M28 92c20-22 42-22 62-4"><animate attributeName="stroke-dashoffset" values="0;-28" dur=".7s" repeatCount="indefinite"/></path>
+        <path d="M110 68c26-12 46-4 58 16"><animate attributeName="stroke-dashoffset" values="0;-28" dur=".7s" repeatCount="indefinite"/></path>
+      </g>
+      <g id="bee-buzz-bee" data-layer="bee">
+        <animateTransform attributeName="transform" type="translate" values="-24 8;24 -12;-24 8" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+        <g id="bee-buzz-wings" data-layer="wings">
+          <ellipse cx="104" cy="66" rx="24" ry="17" fill="var(--hp-sky, #8FD3FF)" opacity=".85" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" transform="rotate(-24 104 66)">
+            <animate attributeName="ry" values="17;6;17" dur=".26s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="128" cy="70" rx="22" ry="15" fill="var(--hp-sky, #8FD3FF)" opacity=".85" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" transform="rotate(22 128 70)">
+            <animate attributeName="ry" values="15;5;15" dur=".26s" begin=".05s" repeatCount="indefinite"/>
+          </ellipse>
+        </g>
+        <g id="bee-buzz-stinger" data-layer="stinger"><path d="M144 112l20 4-16 12Z" fill="var(--hp-ink, #1A1724)"/></g>
+        <g id="bee-buzz-body" data-layer="body">
+          <ellipse cx="96" cy="110" rx="54" ry="44" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+          <path d="M122 72c10 22 10 56-2 76M142 82c6 16 4 44-4 60" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="12"/>
+        </g>
+        <g id="bee-buzz-antennae" data-layer="antennae" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round">
+          <path d="M76 70c-6-14-2-24 6-28"/><path d="M96 68c2-14 8-22 16-24"/>
+          <circle cx="83" cy="40" r="5" fill="var(--hp-pink, #FF9ECF)"/><circle cx="113" cy="42" r="5" fill="var(--hp-pink, #FF9ECF)"/>
+        </g>
+        <g id="bee-buzz-face" data-layer="face">
+          <g><g><ellipse cx="74" cy="104" rx="7" ry="8.049999999999999" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.82;0.86;0.9;1" dur="3.4s" repeatCount="indefinite"/></ellipse><circle cx="76.38" cy="101.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g></g><g><g><ellipse cx="108" cy="104" rx="7" ry="8.049999999999999" fill="var(--hp-ink, #1A1724)"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.82;0.86;0.9;1" dur="3.4s" repeatCount="indefinite"/></ellipse><circle cx="110.38" cy="101.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g></g>
+          <ellipse cx="60" cy="118" rx="9" ry="5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="122" cy="118" rx="9" ry="5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+          <path d="M82 120c6 8 14 8 20 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g id="bee-buzz-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(162 46) rotate(0)"/><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" begin="0s" repeatCount="indefinite"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(34 132) rotate(12)"/><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin=".6s" repeatCount="indefinite"/></g>
+</svg>

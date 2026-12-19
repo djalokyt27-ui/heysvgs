@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="coins-title coins-desc" data-hackpack="2.0.0" data-asset="icons/coins">
+  <title id="coins-title">Coins — Hackpack icon</title>
+  <desc id="coins-desc">A stack of two coins with a third coin leaning beside them. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="coins-stack" data-layer="stack"><ellipse cx="8.5" cy="7" rx="5.5" ry="2.75"/><path d="M3 7v4c0 1.5 2.5 2.75 5.5 2.75S14 12.5 14 11V7"/><path d="M3 11v4c0 1.5 2.5 2.75 5.5 2.75 1 0 2-.1 2.9-.3"/></g><g id="coins-single" data-layer="single"><ellipse cx="16" cy="10.5" rx="5" ry="2.5"/><path d="M11 10.5v4c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5v-4"/></g>
+</svg>

@@ -1,0 +1,33 @@
+/* Windows Fluent — windows-fluent (HeySVGs UI theme)
+   Live demo: styles/windows-fluent.html · Agent brief: docs/styles/windows-fluent.md
+   Signature: Bricolage Grotesque / DM Sans / JetBrains Mono · buttons: soft · pattern: none
+   Use with styles/kit.css + kit.js + site.css + designs.css + signatures.css: set data-style="windows-fluent" data-btn="soft" data-pattern="none" data-type="bricolage-grotesque" on <body>. */
+[data-style="windows-fluent"] {
+  --k-bg: #F3F3F3;
+  --k-surface: #FFFFFF;
+  --k-ink: #1B1B1B;
+  --k-accent: #0067C0;
+  --k-accent-2: #4CC2FF;
+  --k-radius: 8px;
+  --k-display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+  --k-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --k-muted: #6d6d6d;
+  --k-accent-3: #F7630C;
+  --k-on-accent: #FFFFFF;
+  --k-card-bg: #FFFFFF;
+  --k-card-fg: #1B1B1B;
+  --k-field-bg: #fbfbfb;
+  --k-line: #d0d0d0;
+  --k-border-w: 1px;
+  --k-radius-sm: 2px;
+  --k-radius-pill: 999px;
+  --k-shadow: 0 18px 42px #c8c8c833;
+  --k-shadow-sm: 0 5px 14px rgba(15,23,42,0.08);
+  --k-ring: #0067C059;
+  --k-bg-image: none;
+  --k-demo-bg: rgba(15,23,42,0.045);
+  --k-code-bg: #14111C;
+  --k-upper: none;
+  --k-track: normal;
+}

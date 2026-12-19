@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-labelledby="hp-ill-idea-lab-title hp-ill-idea-lab-desc" data-hackpack="2.0.0" data-asset="illustrations/idea-lab" data-svg="hp-ill-idea-lab" data-category="hp-illustrations" data-collection="hackpack" data-motion="none">
+  <title id="hp-ill-idea-lab-title">Idea lab — Hackpack illustration</title>
+  <desc id="hp-ill-idea-lab-desc">A bright lightbulb shines in the center, surrounded by colorful sticky notes, sparkles, and glowing rays. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs><clipPath id="hp-ill-idea-lab-frame"><rect x="6" y="8" width="308" height="204" rx="26"/></clipPath></defs>
+  <rect id="hp-ill-idea-lab-backdrop" data-layer="backdrop" x="6" y="8" width="308" height="204" rx="26" fill="#FFF6D8"/>
+      <g id="hp-ill-idea-lab-scene" data-layer="scene" clip-path="url(#hp-ill-idea-lab-frame)">
+        <g id="hp-ill-idea-lab-background" data-layer="background">
+          <circle cx="160" cy="98" r="90" fill="var(--hp-yellow, #FFD84D)" opacity=".42"/>
+          <circle cx="160" cy="98" r="68" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2" stroke-dasharray="3 9" opacity=".25"/>
+          <circle cx="160" cy="98" r="50" fill="var(--hp-surface, #FFFDF7)" opacity=".45"/>
+        </g>
+        <g id="hp-ill-idea-lab-rays" data-layer="rays" fill="none" stroke="var(--hp-accent-2, #FF7A45)" stroke-width="4.5" stroke-linecap="round">
+          <path d="M160 30V18"/>
+          <path d="M102 46 91 35"/><path d="M218 46 229 35"/>
+          <path d="M74 98H58"/><path d="M246 98H262"/>
+          <path d="M88 142 76 153"/><path d="M232 142 244 153"/>
+        </g>
+        <g id="hp-ill-idea-lab-sticky-top-left" data-layer="sticky-top-left" transform="rotate(-8 62 62)">
+          <rect x="31" y="35" width="62" height="56" rx="5" fill="var(--hp-pink, #FF9ECF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <rect x="50" y="29" width="24" height="11" rx="3" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2" transform="rotate(3 62 34)"/>
+          <path d="M42 56h36M42 65h28M42 74h33" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-idea-lab-sticky-top-right" data-layer="sticky-top-right" transform="rotate(7 256 56)">
+          <rect x="228" y="31" width="58" height="52" rx="5" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <path d="M248 58l5 5 10-12" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M240 72h34" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-idea-lab-sticky-bottom-left" data-layer="sticky-bottom-left" transform="rotate(6 56 176)">
+          <rect x="27" y="152" width="58" height="46" rx="5" fill="var(--hp-accent-3, #D7FF3F)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <path d="M37 166h24M37 175h34M37 184h18" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-idea-lab-sticky-bottom-right" data-layer="sticky-bottom-right" transform="rotate(-7 262 172)">
+          <rect x="236" y="148" width="54" height="48" rx="5" fill="var(--hp-sky, #8FD3FF)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+          <circle cx="254" cy="166" r="5" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.2"/>
+          <path d="M263 166h17M247 178h28M247 186h18" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+        <g id="hp-ill-idea-lab-lightbulb" data-layer="lightbulb">
+          <path d="M160 42 C126 42 104 66 104 96 C104 116 116 128 128 138 C134 143 136 150 136 158 H184 C184 150 186 143 192 138 C204 128 216 116 216 96 C216 66 194 42 160 42 Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.4"/>
+          <path d="M160 42 C132 42 112 61 106 84 C120 66 139 56 160 56 Z" fill="var(--hp-yellow, #FFD84D)" opacity=".7"/>
+          <path d="M128 82 C135 67 146 60 160 58" fill="none" stroke="var(--hp-surface, #FFFDF7)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+          <g id="hp-ill-idea-lab-filament" data-layer="filament" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M146 158 V136 L160 112 L174 136 V158" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <circle cx="160" cy="132" r="10" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="2.8"/>
+            <path d="M155 132h10M160 127v10" stroke="var(--hp-surface, #FFFDF7)" stroke-width="2.2"/>
+          </g>
+          <g id="hp-ill-idea-lab-base" data-layer="base">
+            <rect x="136" y="158" width="48" height="20" rx="6" fill="var(--hp-accent, #6C4DFF)" stroke="var(--hp-ink, #1A1724)" stroke-width="3.2"/>
+            <path d="M138 166h44" stroke="var(--hp-ink, #1A1724)" stroke-width="2.4" opacity=".55"/>
+            <path d="M146 178 C148 187 154 191 160 191 C166 191 172 187 174 178 Z" fill="var(--hp-ink, #1A1724)"/>
+          </g>
+        </g>
+        <g id="hp-ill-idea-lab-decorations" data-layer="decorations">
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(98 78) rotate(10)"/>
+          <path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-2, #FF7A45)" transform="translate(222 82) rotate(-6)"/>
+          <path d="M0 -7 L1.82 -1.82 L7 0 L1.82 1.82 L0 7 L-1.82 1.82 L-7 0 L-1.82 -1.82 Z" fill="var(--hp-accent, #6C4DFF)" transform="translate(160 20) rotate(0)"/>
+          <path d="M90 112v10M85 117h10" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M232 118v10M227 123h10" stroke="var(--hp-ink, #1A1724)" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M82 190 C90 184 98 184 104 190" fill="none" stroke="var(--hp-accent, #6C4DFF)" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="300" cy="28" r="4" fill="var(--hp-accent-2, #FF7A45)"/>
+        </g>
+      </g>
+      <rect id="hp-ill-idea-lab-frame-outline" data-layer="frame-outline" x="6" y="8" width="308" height="204" rx="26" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5"/>
+</svg>

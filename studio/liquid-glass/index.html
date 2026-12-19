@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIQUID GLASS — Spatial AI Workspace &amp; Creative OS</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Iridescent Aurora Background Field */
+    .aurora-canvas {
+      background-color: #FAF8FF;
+      background-image:
+        radial-gradient(ellipse 68% 58% at 14% 16%, #E6DDFF 0%, rgba(230, 221, 255, 0) 65%),
+        radial-gradient(ellipse 62% 55% at 84% 18%, #D6EEFF 0%, rgba(214, 238, 255, 0) 62%),
+        radial-gradient(ellipse 58% 52% at 78% 78%, #FFE4D6 0%, rgba(255, 228, 214, 0) 64%),
+        radial-gradient(ellipse 64% 58% at 20% 84%, #D2F5E9 0%, rgba(210, 245, 233, 0) 64%),
+        radial-gradient(ellipse 48% 42% at 52% 48%, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0) 70%);
+    }
+
+    /* Translucent Frosted Glass Panes with 1px White Hairline Borders & Specular Highlights */
+    .glass-pane {
+      background: rgba(255, 255, 255, 0.54);
+      backdrop-filter: blur(28px) saturate(165%);
+      -webkit-backdrop-filter: blur(28px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.88);
+      box-shadow:
+        inset 0 1px 1.5px rgba(255, 255, 255, 0.96),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.35),
+        0 24px 48px -14px rgba(25, 27, 35, 0.08);
+    }
+
+    .glass-pane-elevated {
+      background: rgba(255, 255, 255, 0.68);
+      backdrop-filter: blur(36px) saturate(175%);
+      -webkit-backdrop-filter: blur(36px) saturate(175%);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow:
+        inset 0 1.5px 2px rgba(255, 255, 255, 1),
+        0 28px 56px -14px rgba(25, 27, 35, 0.11);
+    }
+
+    .glass-dock {
+      background: rgba(255, 255, 255, 0.64);
+      backdrop-filter: blur(28px) saturate(170%);
+      -webkit-backdrop-filter: blur(28px) saturate(170%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.98),
+        0 16px 36px -10px rgba(25, 27, 35, 0.08);
+    }
+
+    .glossy-primary {
+      background: linear-gradient(180deg, #1E64E8 0%, #004AC6 100%);
+      box-shadow:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.45),
+        0 14px 28px -8px rgba(0, 74, 198, 0.36);
+    }
+
+    .glossy-glass {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.58) 100%);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow:
+        inset 0 1px 1.5px rgba(255, 255, 255, 1),
+        0 12px 24px -8px rgba(25, 27, 35, 0.08);
+    }
+
+    .glass-input-shell {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(28px) saturate(165%);
+      -webkit-backdrop-filter: blur(28px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.94);
+      box-shadow:
+        inset 0 1.5px 2px rgba(255, 255, 255, 1),
+        0 18px 36px -12px rgba(25, 27, 35, 0.09);
+    }
+
+    /* 3D Iridescent Glass Orb */
+    .spatial-orb {
+      background:
+        radial-gradient(circle at 30% 26%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.15) 28%, rgba(255, 255, 255, 0) 50%),
+        radial-gradient(circle at 72% 76%, rgba(210, 245, 233, 0.92) 0%, rgba(214, 238, 255, 0) 55%),
+        radial-gradient(circle at 24% 72%, rgba(255, 228, 214, 0.85) 0%, rgba(230, 221, 255, 0) 60%),
+        linear-gradient(135deg, #D6EEFF 0%, #E6DDFF 48%, #D2F5E9 100%);
+      box-shadow:
+        inset -10px -14px 24px rgba(100, 125, 205, 0.22),
+        inset 8px 10px 18px rgba(255, 255, 255, 0.95),
+        0 20px 36px -10px rgba(73, 92, 149, 0.24);
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="aurora-canvas min-h-[1024px] text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Subtle Film Noise Texture Overlay -->
+  <svg aria-hidden="true" class="pointer-events-none fixed inset-0 w-full h-full opacity-[0.035] z-0">
+    <filter id="aurora-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#aurora-grain)"></rect>
+  </svg>
+
+  <!-- Main 1440px Spatial Stage -->
+  <div class="relative z-10 max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin pt-gutter-lg pb-section flex flex-col gap-gutter-xl">
+
+    <!-- Top Center Floating Pill Navigation Dock -->
+    <header class="flex justify-center w-full">
+      <nav aria-label="Primary navigation" class="glass-dock rounded-full px-gutter-md py-2 flex items-center gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm pl-1 pr-2">
+          <span class="w-7 h-7 rounded-full spatial-orb inline-flex items-center justify-center border border-white/90" aria-hidden="true"></span>
+          <span class="font-headline text-label-lg tracking-tight text-light-on-surface" data-design-text-token="label-lg">LIQUID GLASS</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-xs">
+          <a href="#canvases" class="px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-white/60 transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Canvases</span>
+          </a>
+          <a href="#engine" class="px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-white/60 transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Engine</span>
+          </a>
+          <a href="#studio" class="px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-white/60 transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Studio</span>
+          </a>
+          <a href="#pricing" class="px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-white/60 transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Pricing</span>
+          </a>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="glossy-primary inline-flex items-center justify-center px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+          <span data-design-text-token="label-md">Enter OS</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section: Left Copy + Command Bar / Right Overlapping Frosted Glass Windows -->
+    <main class="flex flex-col gap-section pt-gutter-md">
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+        <!-- Left Hero Column (6 cols) -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start glass-pane rounded-full px-3.5 py-1.5">
+            <span class="material-symbols-outlined text-light-primary text-[16px]" aria-hidden="true">blur_on</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Spatial AI OS 2.4</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">Your whole studio, floating in one place.</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Compose 3D scenes, spatial audio stems, and team sprints across translucent glass panes with zero window clutter.</p>
+
+          <!-- Live Glass Command-Bar Input -->
+          <form id="command-bar-form" class="flex flex-col gap-gutter-sm max-w-xl">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="glass-input-shell flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full w-full focus-within:ring-2 focus-within:ring-light-primary">
+              <span aria-hidden="true" class="material-symbols-outlined text-light-primary text-[20px]">auto_awesome</span>
+              <input id="command-input" type="text" placeholder="Ask Liquid Glass to arrange a scene, stem, or sprint..." class="w-full bg-transparent border-none p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+              <button type="submit" aria-label="Run command" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-high text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-[18px]">arrow_upward</span>
+              </button>
+            </label>
+            <div class="flex items-center justify-between px-gutter-md">
+              <span id="command-status" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ready in spatial canvas · 120 Hz</span>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Press ⌘K anywhere</span>
+            </div>
+          </form>
+
+          <!-- Two Glossy Buttons -->
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="glossy-primary inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+              <span data-design-text-token="label-lg">Launch Studio</span>
+            </button>
+
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="glossy-glass inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full text-light-on-surface font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_circle</span>
+              <span data-design-text-token="label-lg">Watch Spatial Film</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Hero Column: Stack of Overlapping Frosted Glass Windows (6 cols) -->
+        <div class="lg:col-span-6 relative min-h-[540px] flex items-center justify-center">
+          <!-- Ambient soft halo behind the glass stack -->
+          <div aria-hidden="true" class="absolute inset-8 rounded-xl bg-gradient-to-tr from-aurora-lavender/60 via-white/40 to-aurora-mint/60 blur-2xl pointer-events-none"></div>
+
+          <!-- Spatial Stack Grid/Layering (desktop overlapping, clean no-text-occlusion offsets) -->
+          <div class="relative w-full max-w-[600px] h-[540px]">
+
+            <!-- Window 1 (Back-Left): 3D Orb Window -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane rounded-xl p-gutter-lg w-[300px] absolute top-0 left-0 z-10 flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <div class="flex flex-col">
+                  <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Lumina Core</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Refractive shader</p>
+                </div>
+                <span class="font-label text-label-md text-light-primary bg-white/80 px-2.5 py-1 rounded-full border border-white" data-design-text-token="label-md">Live</span>
+              </header>
+
+              <div class="flex items-center justify-center py-4">
+                <div class="w-36 h-36 rounded-full spatial-orb relative flex items-center justify-center">
+                  <div class="w-20 h-20 rounded-full border border-white/70 bg-white/20 backdrop-blur-sm"></div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-1 border-t border-white/60">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">IOR 1.48</span>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">120 fps</span>
+              </div>
+            </article>
+
+            <!-- Window 2 (Top-Right, overlapping right edge of Orb window): Miniature Calendar -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane-elevated rounded-xl p-gutter-lg w-[280px] absolute top-6 right-0 z-20 flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">December</h2>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">2026</span>
+              </header>
+
+              <div class="grid grid-cols-7 gap-1 text-center">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">M</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">T</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">W</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">T</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">F</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">S</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">S</span>
+
+                <span class="font-body text-body-sm text-light-on-surface-variant py-1 tabular-nums" data-design-text-token="body-sm">14</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant py-1 tabular-nums" data-design-text-token="body-sm">15</span>
+                <span class="font-label text-label-md bg-light-primary text-light-on-primary rounded-full py-1 tabular-nums" data-design-text-token="label-md">16</span>
+                <span class="font-body text-body-sm text-light-on-surface py-1 tabular-nums" data-design-text-token="body-sm">17</span>
+                <span class="font-body text-body-sm text-light-on-surface py-1 tabular-nums" data-design-text-token="body-sm">18</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant py-1 tabular-nums" data-design-text-token="body-sm">19</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant py-1 tabular-nums" data-design-text-token="body-sm">20</span>
+              </div>
+
+              <div class="flex items-center justify-between bg-white/70 rounded-md px-3 py-2 border border-white">
+                <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Spatial Review</span>
+                <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">2:00 PM</span>
+              </div>
+            </article>
+
+            <!-- Window 3 (Bottom-Left, overlapping lower edge of Orb window): Waveform Card -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane-elevated rounded-xl p-gutter-lg w-[330px] absolute bottom-8 left-4 z-30 flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <div class="flex items-center gap-gutter-sm">
+                  <button id="waveform-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Play spatial audio stem" class="glossy-primary w-9 h-9 rounded-full inline-flex items-center justify-center text-light-on-primary shrink-0">
+                    <span id="waveform-icon" class="material-symbols-outlined text-[18px]">play_arrow</span>
+                  </button>
+                  <div class="flex flex-col">
+                    <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Ambient Stem 04</h2>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Binaural mix</p>
+                  </div>
+                </div>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">01:42</span>
+              </header>
+
+              <!-- Crisp SVG Waveform -->
+              <svg viewBox="0 0 280 48" class="w-full h-12" aria-label="Audio waveform visualization" role="img">
+                <rect x="4" y="18" width="5" height="12" rx="2.5" fill="#004AC6"></rect>
+                <rect x="15" y="10" width="5" height="28" rx="2.5" fill="#004AC6"></rect>
+                <rect x="26" y="14" width="5" height="20" rx="2.5" fill="#004AC6"></rect>
+                <rect x="37" y="6" width="5" height="36" rx="2.5" fill="#004AC6"></rect>
+                <rect x="48" y="16" width="5" height="16" rx="2.5" fill="#004AC6"></rect>
+                <rect x="59" y="8" width="5" height="32" rx="2.5" fill="#004AC6"></rect>
+                <rect x="70" y="12" width="5" height="24" rx="2.5" fill="#004AC6"></rect>
+                <rect x="81" y="4" width="5" height="40" rx="2.5" fill="#004AC6"></rect>
+                <rect x="92" y="14" width="5" height="20" rx="2.5" fill="#004AC6"></rect>
+                <rect x="103" y="10" width="5" height="28" rx="2.5" fill="#004AC6"></rect>
+                <rect x="114" y="16" width="5" height="16" rx="2.5" fill="#495C95" opacity="0.65"></rect>
+                <rect x="125" y="8" width="5" height="32" rx="2.5" fill="#495C95" opacity="0.55"></rect>
+                <rect x="136" y="14" width="5" height="20" rx="2.5" fill="#495C95" opacity="0.45"></rect>
+                <rect x="147" y="18" width="5" height="12" rx="2.5" fill="#495C95" opacity="0.45"></rect>
+                <rect x="158" y="11" width="5" height="26" rx="2.5" fill="#495C95" opacity="0.45"></rect>
+                <rect x="169" y="6" width="5" height="36" rx="2.5" fill="#495C95" opacity="0.4"></rect>
+                <rect x="180" y="14" width="5" height="20" rx="2.5" fill="#495C95" opacity="0.4"></rect>
+                <rect x="191" y="17" width="5" height="14" rx="2.5" fill="#495C95" opacity="0.35"></rect>
+                <rect x="202" y="12" width="5" height="24" rx="2.5" fill="#495C95" opacity="0.35"></rect>
+                <rect x="213" y="16" width="5" height="16" rx="2.5" fill="#495C95" opacity="0.3"></rect>
+                <rect x="224" y="19" width="5" height="10" rx="2.5" fill="#495C95" opacity="0.3"></rect>
+                <rect x="235" y="14" width="5" height="20" rx="2.5" fill="#495C95" opacity="0.25"></rect>
+                <rect x="246" y="18" width="5" height="12" rx="2.5" fill="#495C95" opacity="0.25"></rect>
+                <rect x="257" y="20" width="5" height="8" rx="2.5" fill="#495C95" opacity="0.25"></rect>
+                <rect x="268" y="21" width="5" height="6" rx="2.5" fill="#495C95" opacity="0.2"></rect>
+              </svg>
+            </article>
+
+            <!-- Window 4 (Bottom-Right, overlapping Calendar & Waveform edges): Floating Avatar Cluster -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane-elevated rounded-xl px-gutter-lg py-gutter-md w-[250px] absolute bottom-0 right-2 z-40 flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Live Studio</span>
+                <span class="font-body text-body-sm text-light-primary" data-design-text-token="body-sm">4 active</span>
+              </div>
+
+              <div class="flex items-center justify-between">
+                <div class="flex items-center -space-x-2.5">
+                  <span class="w-10 h-10 rounded-full bg-aurora-lavender border-2 border-white inline-flex items-center justify-center font-label text-label-md text-light-on-surface shadow-sm" data-design-text-token="label-md">AK</span>
+                  <span class="w-10 h-10 rounded-full bg-aurora-ice border-2 border-white inline-flex items-center justify-center font-label text-label-md text-light-on-surface shadow-sm" data-design-text-token="label-md">ML</span>
+                  <span class="w-10 h-10 rounded-full bg-aurora-peach border-2 border-white inline-flex items-center justify-center font-label text-label-md text-light-on-surface shadow-sm" data-design-text-token="label-md">SR</span>
+                  <span class="w-10 h-10 rounded-full bg-aurora-mint border-2 border-white inline-flex items-center justify-center font-label text-label-md text-light-on-surface shadow-sm" data-design-text-token="label-md">+6</span>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">near_me</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Below: Bento Grid of Glass Capsules -->
+      <section id="canvases" aria-label="Workspace capabilities" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+        <!-- Capsule 1: Focus mode -->
+        <article data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" id="focus-mode-card" role="button" tabindex="0" class="glass-pane rounded-xl p-gutter-lg h-full flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 cursor-pointer">
+          <header class="flex items-center justify-between">
+            <span class="w-10 h-10 rounded-md bg-white/80 border border-white inline-flex items-center justify-center text-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+            </span>
+            <span id="focus-pill" class="font-label text-label-md px-3 py-1 rounded-full bg-light-primary text-light-on-primary" data-design-text-token="label-md">On</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Focus mode</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Dims peripheral windows and anchors your active canvas in pure daylight.</p>
+          </div>
+        </article>
+
+        <!-- Capsule 2: Instant render -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane rounded-xl p-gutter-lg h-full flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between">
+            <span class="w-10 h-10 rounded-md bg-white/80 border border-white inline-flex items-center justify-center text-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+            </span>
+            <span class="font-label text-label-md px-3 py-1 rounded-full bg-white/80 border border-white text-light-on-surface tabular-nums" data-design-text-token="label-md">0.8 ms</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Instant render</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Real-time neural raytracing previews glass refractions at 120 frames per second.</p>
+          </div>
+        </article>
+
+        <!-- Capsule 3: Spatial canvases -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane rounded-xl p-gutter-lg h-full flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between">
+            <span class="w-10 h-10 rounded-md bg-white/80 border border-white inline-flex items-center justify-center text-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">layers</span>
+            </span>
+            <span class="font-label text-label-md px-3 py-1 rounded-full bg-white/80 border border-white text-light-on-surface tabular-nums" data-design-text-token="label-md">3D Depth</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Spatial canvases</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Arrange 3D scenes, audio stems, and briefs on one infinite translucent plane.</p>
+          </div>
+        </article>
+
+        <!-- Capsule 4: Metric ring -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="glass-pane rounded-xl p-gutter-lg h-full flex items-center gap-gutter-lg">
+          <div class="relative w-24 h-24 shrink-0 flex items-center justify-center">
+            <svg viewBox="0 0 100 100" class="w-full h-full -rotate-90" aria-label="99.4 percent frame fidelity" role="img">
+              <defs>
+                <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#004AC6"></stop>
+                  <stop offset="100%" stop-color="#495C95"></stop>
+                </linearGradient>
+              </defs>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="9"></circle>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="url(#ring-grad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="12"></circle>
+            </svg>
+            <span class="absolute font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">99.4%</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Frame fidelity</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Optical clarity across layered depth blur.</p>
+          </div>
+        </article>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('command-bar-form');
+      var input = document.getElementById('command-input');
+      var status = document.getElementById('command-status');
+      if (form && input && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var val = input.value.trim();
+          if (val) {
+            status.textContent = 'Composing: "' + val + '"';
+            input.value = '';
+          }
+        });
+      }
+
+      var waveBtn = document.getElementById('waveform-toggle');
+      var waveIcon = document.getElementById('waveform-icon');
+      var playing = false;
+      if (waveBtn && waveIcon) {
+        waveBtn.addEventListener('click', function () {
+          playing = !playing;
+          waveIcon.textContent = playing ? 'pause' : 'play_arrow';
+        });
+      }
+
+      var focusCard = document.getElementById('focus-mode-card');
+      var focusPill = document.getElementById('focus-pill');
+      var focused = true;
+      if (focusCard && focusPill) {
+        focusCard.addEventListener('click', function () {
+          focused = !focused;
+          focusPill.textContent = focused ? 'On' : 'Off';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

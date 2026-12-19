@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="hp-anim-loader-x-12-title hp-anim-loader-x-12-desc" data-hackpack="2.0.0" data-asset="animated/loader-x-12" data-svg="hp-anim-loader-x-12" data-category="hp-animated" data-collection="hackpack" data-motion="smil">
+  <title id="hp-anim-loader-x-12-title">Radar sweep — Hackpack animated SVG</title>
+  <desc id="hp-anim-loader-x-12-desc">An animated radar sweep loader that loops forever without JavaScript. Editable vector with named layers. Colors use CSS custom properties with fallbacks. Animated vector with named layers. Motion uses SMIL animate elements, so it plays in img tags and inline with no JavaScript. Pause it with svg.pauseAnimations() for reduced motion.</desc>
+  <defs></defs>
+  <g id="hp-anim-loader-x-12-backdrop" data-layer="backdrop"><rect x="10" y="10" width="180" height="180" rx="44" fill="var(--hp-pink, #FF9ECF)" opacity=".22"/><rect x="19" y="19" width="162" height="162" rx="36" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".28"/></g>
+      <g id="hp-anim-loader-x-12-radar" data-layer="radar">
+        <circle cx="100" cy="100" r="60" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4"/>
+        <g><animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="2s" repeatCount="indefinite"/>
+          <path d="M100 100 L160 100 A60 60 0 0 0 100 40 Z" fill="var(--hp-accent, #6C4DFF)" opacity=".55"/></g>
+        <circle cx="100" cy="100" r="6" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="3"/>
+      </g>
+</svg>

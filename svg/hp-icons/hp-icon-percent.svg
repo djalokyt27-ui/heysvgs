@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-percent-title hp-icon-percent-desc" data-hackpack="2.0.0" data-asset="icons/percent" data-svg="hp-icon-percent" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-percent-title">Percent — Hackpack icon</title>
+  <desc id="hp-icon-percent-desc">A bold percent sign with two circles and a diagonal slash. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-percent-percent" data-layer="percent"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></g>
+</svg>

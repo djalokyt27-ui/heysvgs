@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="boba-buddy-title boba-buddy-desc" data-hackpack="2.0.0" data-asset="creatures/boba-buddy">
+  <title id="boba-buddy-title">Boba buddy — Hackpack creature</title>
+  <desc id="boba-buddy-desc">A bubble tea cup with a domed lid, a fat straw, dark pearls at the bottom, and a cute face. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="boba-buddy-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-lilac, #CFC5FF)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="boba-buddy-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="boba-buddy-straw" data-layer="straw">
+        <path d="M142 30 126 92" stroke="var(--hp-ink, #1A1724)" stroke-width="20" stroke-linecap="round"/>
+        <path d="M142 30 126 92" stroke="var(--hp-pink, #FF9ECF)" stroke-width="11" stroke-linecap="round"/>
+      </g>
+      <g id="boba-buddy-lid" data-layer="lid">
+        <path d="M62 86c0-22 26-38 58-38s58 16 58 38Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="56" y="82" width="128" height="18" rx="9" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+      </g>
+      <g id="boba-buddy-cup" data-layer="cup">
+        <path d="M68 100h104l-10 96c-2 12-12 18-24 18H102c-12 0-22-6-24-18Z" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M74 112h92l-6 58c-14 8-66 10-80 0Z" fill="var(--hp-yellow, #FFD84D)" opacity=".75"/>
+      </g>
+      <g id="boba-buddy-pearls" data-layer="pearls" fill="var(--hp-ink, #1A1724)">
+        <circle cx="94" cy="190" r="8"/><circle cx="116" cy="196" r="8"/><circle cx="140" cy="190" r="8"/><circle cx="106" cy="178" r="6.5"/><circle cx="130" cy="178" r="6.5"/>
+      </g>
+      <g id="boba-buddy-face" data-layer="face">
+        <g><ellipse cx="98" cy="134" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="100.38" cy="131.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="142" cy="134" rx="7" ry="7.840000000000001" fill="var(--hp-ink, #1A1724)"/><circle cx="144.38" cy="131.48" r="2.24" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <ellipse cx="80" cy="150" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="160" cy="150" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+        <path d="M108 148c8 8 16 8 24 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="boba-buddy-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(198 80) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(42 116) rotate(12)"/></g>
+</svg>

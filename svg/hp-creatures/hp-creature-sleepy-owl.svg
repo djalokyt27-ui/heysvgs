@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="hp-creature-sleepy-owl-title hp-creature-sleepy-owl-desc" data-hackpack="2.0.0" data-asset="creatures/sleepy-owl" data-svg="hp-creature-sleepy-owl" data-category="hp-creatures" data-collection="hackpack" data-motion="none">
+  <title id="hp-creature-sleepy-owl-title">Sleepy owl — Hackpack creature</title>
+  <desc id="hp-creature-sleepy-owl-desc">A plumper orange owl with big round eyes, ear tufts, layered belly feathers, and small wings. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="hp-creature-sleepy-owl-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-accent-2, #FF7A45)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="hp-creature-sleepy-owl-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="hp-creature-sleepy-owl-tufts" data-layer="tufts">
+        <path d="M66 86 54 48c0-6 6-8 10-4l28 26Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M174 86l12-38c0-6-6-8-10-4l-28 26Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-sleepy-owl-body" data-layer="body">
+        <path d="M120 72c42 0 70 30 66 72-4 40-30 64-66 64s-62-24-66-64c-4-42 24-72 66-72Z" fill="var(--hp-accent-2, #FF7A45)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="120" cy="162" rx="42" ry="42" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <path d="M96 150c6 8 14 8 20 0M124 150c6 8 14 8 20 0M104 170c4 6 10 6 14 0M124 170c4 6 10 6 14 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M58 132c-18 4-24 26-10 40 10 10 22 2 24-14" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M182 132c18 4 24 26 10 40-10 10-22 2-24-14" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <g id="hp-creature-sleepy-owl-face" data-layer="face">
+        <circle cx="94" cy="118" r="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <circle cx="146" cy="118" r="26" fill="var(--hp-surface, #FFFDF7)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5"/>
+        <g><ellipse cx="96" cy="120" rx="9" ry="10.080000000000002" fill="var(--hp-ink, #1A1724)"/><circle cx="99.06" cy="116.76" r="2.88" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="144" cy="120" rx="9" ry="10.080000000000002" fill="var(--hp-ink, #1A1724)"/><circle cx="147.06" cy="116.76" r="2.88" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <path d="M120 128 110 138l10 8 10-8Z" fill="var(--hp-yellow, #FFD84D)" stroke="var(--hp-ink, #1A1724)" stroke-width="4" stroke-linejoin="round"/>
+        <ellipse cx="74" cy="142" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="166" cy="142" rx="10" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+      </g>
+      <g id="hp-creature-sleepy-owl-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-accent-3, #D7FF3F)" transform="translate(200 60) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-lilac, #CFC5FF)" transform="translate(40 100) rotate(12)"/></g>
+</svg>

@@ -1,0 +1,603 @@
+{
+  "name": "Stitch Studio",
+  "description": "Full-page UI designs crafted in Google Stitch and converted into self-contained static pages (compiled Tailwind CSS, local assets, zero runtime dependencies).",
+  "designs": [
+    {
+      "slug": "broadsheet",
+      "name": "Broadsheet",
+      "product": "BROADSHEET",
+      "category": "Editorial & Print",
+      "designFamily": "Editorial Columns",
+      "tagline": "Ink-and-newsprint culture journal with a three-column rail, halftone plate and Most Read ledger.",
+      "fonts": "Playfair Display · Raleway · Source Code Pro",
+      "palette": [
+        "#F3EEE4",
+        "#1D1C16",
+        "#D93A1E",
+        "#B82106",
+        "#615E57",
+        "#E7E2D8"
+      ],
+      "thumb": "studio/broadsheet/thumb.jpg",
+      "url": "studio/broadsheet/index.html",
+      "categoryId": "editorial"
+    },
+    {
+      "slug": "obsidian-neon",
+      "name": "Obsidian Neon",
+      "product": "OBSIDIAN//NEON",
+      "category": "Dark & Neon",
+      "designFamily": "Terminal / Neon Dark",
+      "tagline": "Developer observability command center — split console hero, live traffic graph and monitoring bento.",
+      "fonts": "Archivo · Commissioner · Spline Sans Mono",
+      "palette": [
+        "#07080D",
+        "#22D3EE",
+        "#A3E635",
+        "#F0ABFC",
+        "#E6EDF3",
+        "#1E293B"
+      ],
+      "thumb": "studio/obsidian-neon/thumb.jpg",
+      "url": "studio/obsidian-neon/index.html",
+      "categoryId": "dark-tech"
+    },
+    {
+      "slug": "noir-gold",
+      "name": "Noir Gold",
+      "product": "NOIR GOLD",
+      "category": "Luxury & Fashion",
+      "designFamily": "Lookbook / Luxury",
+      "tagline": "Parisian haute couture maison — velvet black, champagne gold rules and an arched lookbook plate.",
+      "fonts": "Playfair · Alata",
+      "palette": [
+        "#0B0A08",
+        "#D4AF6A",
+        "#F4EFE6",
+        "#8C7A5B",
+        "#1C1A15",
+        "#2A2620"
+      ],
+      "thumb": "studio/noir-gold/thumb.jpg",
+      "url": "studio/noir-gold/index.html",
+      "categoryId": "luxury"
+    },
+    {
+      "slug": "gummy-bears",
+      "name": "Gummy Bears",
+      "product": "GUMMY BEARS",
+      "category": "Playful & Cute",
+      "designFamily": "Playful Stickers",
+      "tagline": "Candy brand and kids' play app — glossy bears in a candy swirl, sticker badges and a flavour picker.",
+      "fonts": "Boogaloo · Capriola · Sono",
+      "palette": [
+        "#FFF6E9",
+        "#FF5DA2",
+        "#FF9F1C",
+        "#5B8DEF",
+        "#8BD450",
+        "#9B6BFF"
+      ],
+      "thumb": "studio/gummy-bears/thumb.jpg",
+      "url": "studio/gummy-bears/index.html",
+      "categoryId": "playful"
+    },
+    {
+      "slug": "liquid-glass",
+      "name": "Liquid Glass",
+      "product": "LIQUID GLASS",
+      "category": "Futurist & 3D",
+      "designFamily": "Glass & Spatial",
+      "tagline": "Spatial AI workspace on iridescent aurora glass — floating dock, command bar and translucent bento capsules.",
+      "fonts": "Plus Jakarta Sans · Radio Canada Big · Source Code Pro",
+      "palette": [
+        "#FAF8FF",
+        "#004AC6",
+        "#E6DDFF",
+        "#D6EEFF",
+        "#FFE4D6",
+        "#D2F5E9"
+      ],
+      "thumb": "studio/liquid-glass/thumb.jpg",
+      "url": "studio/liquid-glass/index.html",
+      "categoryId": "futurist"
+    },
+    {
+      "slug": "pottery-studio",
+      "name": "Kiln & Clay",
+      "product": "KILN & CLAY",
+      "category": "Craft & Tactile",
+      "designFamily": "Paper & Craft",
+      "tagline": "Oaxaca ceramics studio — terracotta paper, a taped deckled note, arched wheel-throwing plate and tagged vessel shelf.",
+      "fonts": "Cormorant · PT Sans · PT Mono",
+      "palette": [
+        "#E8D9C5",
+        "#3B2A20",
+        "#B4552D",
+        "#8A9A7B",
+        "#F5EEE3",
+        "#7D2D06"
+      ],
+      "thumb": "studio/pottery-studio/thumb.jpg",
+      "url": "studio/pottery-studio/index.html",
+      "categoryId": "craft"
+    },
+    {
+      "slug": "color-block",
+      "name": "Color Block",
+      "product": "COLOR BLOCK",
+      "category": "Bold & Graphic",
+      "designFamily": "Bold Poster",
+      "tagline": "Loud Swiss poster grid — giant stacked headline across cobalt, signal red and sunflower blocks.",
+      "fonts": "Space Grotesk · Instrument Sans · Space Mono",
+      "palette": [
+        "#F6F1E6",
+        "#1F3BFF",
+        "#FF3D2E",
+        "#FFC93C",
+        "#111111"
+      ],
+      "thumb": "studio/color-block/thumb.jpg",
+      "url": "studio/color-block/index.html",
+      "categoryId": "bold"
+    },
+    {
+      "slug": "quiet-white",
+      "name": "Atelier Blanc",
+      "product": "ATELIER BLANC",
+      "category": "Minimal & Calm",
+      "designFamily": "Minimal Wide",
+      "tagline": "Kyoto–Copenhagen architecture practice — plaster white, a thin display serif and one tall archway photograph.",
+      "fonts": "Crimson Pro · Lato · Source Code Pro",
+      "palette": [
+        "#FAF8F3",
+        "#1A1A18",
+        "#8C8F86",
+        "#5E5E5B",
+        "#E4E2DD"
+      ],
+      "thumb": "studio/quiet-white/thumb.jpg",
+      "url": "studio/quiet-white/index.html",
+      "categoryId": "minimal"
+    },
+    {
+      "slug": "eight-bit",
+      "name": "Eight Bit Arcade",
+      "product": "EIGHT BIT ARCADE",
+      "category": "Retro & Nostalgia",
+      "designFamily": "Retro Cabinet",
+      "tagline": "Pixel-art arcade cabinet — CRT scanlines, bitmap headline, character select and a high-score hall of fame.",
+      "fonts": "Press Start 2P · Space Mono · Source Code Pro",
+      "palette": [
+        "#1A0B2E",
+        "#39FF14",
+        "#FF2E97",
+        "#00F0FF",
+        "#FFB000",
+        "#F8EDFF"
+      ],
+      "thumb": "studio/eight-bit/thumb.jpg",
+      "url": "studio/eight-bit/index.html",
+      "categoryId": "retro"
+    },
+    {
+      "slug": "forest-mist",
+      "name": "Forest Mist",
+      "product": "FOREST MIST",
+      "category": "Nature & Organic",
+      "designFamily": "Organic Nature",
+      "tagline": "Pacific Northwest cabin retreat — misty old-growth hero, floating glass booking bar and a slow-days journal.",
+      "fonts": "Cormorant Garamond · Lato · Spline Sans Mono",
+      "palette": [
+        "#12261E",
+        "#DCE5DD",
+        "#7C9A6D",
+        "#5B4632",
+        "#F4F1E8"
+      ],
+      "thumb": "studio/forest-mist/thumb.jpg",
+      "url": "studio/forest-mist/index.html",
+      "categoryId": "nature"
+    },
+    {
+      "slug": "pulseboard",
+      "name": "Pulseboard",
+      "product": "PULSEBOARD",
+      "category": "SaaS & Dashboard",
+      "designFamily": "SaaS Bento",
+      "tagline": "Product analytics command center — fixed sidebar shell, KPI cards with sparklines, activation funnel and an events ledger on a crisp indigo-accented white canvas.",
+      "fonts": "Instrument Sans · Source Code Pro",
+      "palette": [
+        "#FFFFFF",
+        "#4F46E5",
+        "#F8FAFC",
+        "#E2E8F0",
+        "#475569",
+        "#0F172A"
+      ],
+      "thumb": "studio/pulseboard/thumb.jpg",
+      "url": "studio/pulseboard/index.html",
+      "categoryId": "saas"
+    },
+    {
+      "slug": "nimbus-os",
+      "name": "Nimbus OS",
+      "product": "NIMBUS OS",
+      "category": "OS & Device",
+      "designFamily": "Desktop OS Window",
+      "tagline": "Calm desktop operating system homepage — frosted-glass desktop with dock and menu bar, feature grid and a soft periwinkle wallpaper.",
+      "fonts": "Instrument Sans · Source Code Pro",
+      "palette": [
+        "#FBF8FF",
+        "#313BB9",
+        "#5F6AE6",
+        "#9CA4FF",
+        "#1B1B23",
+        "#C6C5D6"
+      ],
+      "thumb": "studio/nimbus-os/thumb.jpg",
+      "url": "studio/nimbus-os/index.html",
+      "categoryId": "os-device"
+    },
+    {
+      "slug": "ladle",
+      "name": "Ladle",
+      "product": "LADLE",
+      "category": "Editorial & Print",
+      "designFamily": "Editorial Columns",
+      "tagline": "Soup-season food magazine — serif display headline, steaming bowl hero, recipe card grid and a test-kitchen column on warm cream paper.",
+      "fonts": "Crimson Pro · Lato · Spline Sans Mono",
+      "palette": [
+        "#FFF8F2",
+        "#931A0F",
+        "#576333",
+        "#DAE9AC",
+        "#1F1B13",
+        "#B53324"
+      ],
+      "thumb": "studio/ladle/thumb.jpg",
+      "url": "studio/ladle/index.html",
+      "categoryId": "editorial"
+    },
+    {
+      "slug": "nightwave",
+      "name": "Nightwave",
+      "product": "NIGHTWAVE",
+      "category": "Dark & Neon",
+      "designFamily": "Terminal / Neon Dark",
+      "tagline": "Late-night electronic music streaming — glowing waveform hero, live-now strip, mix cards and a chart list on obsidian black.",
+      "fonts": "Barlow Condensed · Commissioner · Spline Sans Mono",
+      "palette": [
+        "#0D0D16",
+        "#FF2E93",
+        "#00F0FF",
+        "#FFB0C9",
+        "#D3FBFF",
+        "#34343E"
+      ],
+      "thumb": "studio/nightwave/thumb.jpg",
+      "url": "studio/nightwave/index.html",
+      "categoryId": "dark-tech"
+    },
+    {
+      "slug": "maison-eclat",
+      "name": "Maison Éclat",
+      "product": "MAISON ÉCLAT",
+      "category": "Luxury & Fashion",
+      "designFamily": "Lookbook / Luxury",
+      "tagline": "Fine jewelry maison since 1908 — ivory silk hero, collection triptych, atelier story and gold rules around a high-contrast serif.",
+      "fonts": "Playfair Display · Raleway · Source Code Pro",
+      "palette": [
+        "#FCF9F4",
+        "#002419",
+        "#755A21",
+        "#F2EAE0",
+        "#1C1C19",
+        "#DCDAD5"
+      ],
+      "thumb": "studio/maison-eclat/thumb.jpg",
+      "url": "studio/maison-eclat/index.html",
+      "categoryId": "luxury"
+    },
+    {
+      "slug": "pawfect",
+      "name": "Pawfect",
+      "product": "PAWFECT",
+      "category": "Playful & Cute",
+      "designFamily": "Playful Stickers",
+      "tagline": "Joyful pet adoption app — chunky rounded type, adoptable pet cards with heart buttons, paw-rated testimonials and a foster banner in coral, butter and mint.",
+      "fonts": "Fredoka · Capriola · Sono",
+      "palette": [
+        "#FFF8F5",
+        "#FF6B5B",
+        "#FFD166",
+        "#8FD9C0",
+        "#221A14",
+        "#AB2D20"
+      ],
+      "thumb": "studio/pawfect/thumb.jpg",
+      "url": "studio/pawfect/index.html",
+      "categoryId": "playful"
+    },
+    {
+      "slug": "helix",
+      "name": "Helix Robotics",
+      "product": "HELIX",
+      "category": "Futurist & 3D",
+      "designFamily": "Glass & Spatial",
+      "tagline": "AI robotics company on iridescent obsidian glass — chrome arm hero, capability grid, research log and a luminous metrics band.",
+      "fonts": "Space Grotesk · Instrument Sans · Space Mono",
+      "palette": [
+        "#0B0C12",
+        "#D0BCFF",
+        "#4CD7F6",
+        "#A078FF",
+        "#171923",
+        "#E6EDF3"
+      ],
+      "thumb": "studio/helix/thumb.jpg",
+      "url": "studio/helix/index.html",
+      "categoryId": "futurist"
+    },
+    {
+      "slug": "groove",
+      "name": "Groove Records",
+      "product": "GROOVE",
+      "category": "Retro & Nostalgia",
+      "designFamily": "Retro Cabinet",
+      "tagline": "Brooklyn vinyl shop and listening bar since 1974 — spinning record hero, crate-digging album grid, turntable spotlight and DJ-night calendar in 70s amber print.",
+      "fonts": "Fraunces · Varela Round · Source Code Pro",
+      "palette": [
+        "#FBF5E8",
+        "#A53400",
+        "#FDAE39",
+        "#845400",
+        "#2A1810",
+        "#DFE6BD"
+      ],
+      "thumb": "studio/groove/thumb.jpg",
+      "url": "studio/groove/index.html",
+      "categoryId": "retro"
+    },
+    {
+      "slug": "fern-fog",
+      "name": "Fern & Fog",
+      "product": "FERN & FOG",
+      "category": "Nature & Organic",
+      "designFamily": "Organic Nature",
+      "tagline": "Pacific Northwest botanical skincare — sage hero with ferns, best-seller grid, ingredient glossary and a founder letter on warm oatmeal.",
+      "fonts": "Gelasio · Lato · Red Hat Mono",
+      "palette": [
+        "#FEF9F0",
+        "#2F4B35",
+        "#F5DFC5",
+        "#6B5C48",
+        "#1D1C16",
+        "#6E341C"
+      ],
+      "thumb": "studio/fern-fog/thumb.jpg",
+      "url": "studio/fern-fog/index.html",
+      "categoryId": "nature"
+    },
+    {
+      "slug": "riptide",
+      "name": "Riptide Skate",
+      "product": "RIPTIDE",
+      "category": "Bold & Graphic",
+      "designFamily": "Bold Poster",
+      "tagline": "Venice Beach skate brand zine — giant condensed type, sticker collage hero, deck drop grid and a video premiere banner in black, orange and acid green.",
+      "fonts": "Archivo · Commissioner · Spline Sans Mono",
+      "palette": [
+        "#F2EFE9",
+        "#0A0A0A",
+        "#FF4D00",
+        "#B6FF00",
+        "#354E00",
+        "#1C1B1B"
+      ],
+      "thumb": "studio/riptide/thumb.jpg",
+      "url": "studio/riptide/index.html",
+      "categoryId": "bold"
+    },
+    {
+      "slug": "margins",
+      "name": "Margins",
+      "product": "MARGINS",
+      "category": "Minimal & Calm",
+      "designFamily": "Minimal Wide",
+      "tagline": "Independent bookshop and reading room — hairline rules, a high-contrast serif, staff-pick shelf and a members card in near-white quiet.",
+      "fonts": "Playfair Display · Alata · Source Code Pro",
+      "palette": [
+        "#FDF8F6",
+        "#511014",
+        "#7E5352",
+        "#FFC7C5",
+        "#1C1B1A",
+        "#002F23"
+      ],
+      "thumb": "studio/margins/thumb.jpg",
+      "url": "studio/margins/index.html",
+      "categoryId": "minimal"
+    },
+    {
+      "slug": "tanner-thread",
+      "name": "Tanner & Thread",
+      "product": "TANNER & THREAD",
+      "category": "Craft & Tactile",
+      "designFamily": "Paper & Craft",
+      "tagline": "Leather goods workshop — cognac hides, brass-stamped wordmark, cut-stitch-edge process strip and an atelier story on warm cream.",
+      "fonts": "PT Serif Caption · PT Sans · PT Mono",
+      "palette": [
+        "#FFF8F6",
+        "#5E2908",
+        "#7B3F1D",
+        "#FFD4BD",
+        "#211A17",
+        "#4B3400"
+      ],
+      "thumb": "studio/tanner-thread/thumb.jpg",
+      "url": "studio/tanner-thread/index.html",
+      "categoryId": "craft"
+    },
+    {
+      "slug": "tempo",
+      "name": "Tempo",
+      "product": "TEMPO",
+      "category": "OS & Device",
+      "designFamily": "Mobile OS App",
+      "tagline": "Smartwatch fitness companion — midnight navy stage, activity rings, watch-face gallery and training plans in electric lime and coral.",
+      "fonts": "Sofia Sans Condensed · Alata · Source Code Pro",
+      "palette": [
+        "#0D1322",
+        "#C6FF00",
+        "#FF5A5F",
+        "#080E1D",
+        "#E6EDF3",
+        "#151F00"
+      ],
+      "thumb": "studio/tempo/thumb.jpg",
+      "url": "studio/tempo/index.html",
+      "categoryId": "os-device"
+    },
+    {
+      "slug": "quill",
+      "name": "Quill",
+      "product": "QUILL",
+      "category": "SaaS & Dashboard",
+      "designFamily": "SaaS Bento",
+      "tagline": "AI writing assistant for teams — editor screenshot with suggestion bubble, feature bento and pricing teasers in violet on warm paper.",
+      "fonts": "Red Hat Text · Instrument Sans · Source Code Pro",
+      "palette": [
+        "#FAF8F5",
+        "#6D28D9",
+        "#EFE7F9",
+        "#5B4B7A",
+        "#1D1A24",
+        "#E9DFF4"
+      ],
+      "thumb": "studio/quill/thumb.jpg",
+      "url": "studio/quill/index.html",
+      "categoryId": "saas"
+    },
+    {
+      "slug": "pip-byte",
+      "name": "Pip & Byte",
+      "product": "PIP & BYTE",
+      "category": "Playful & Cute",
+      "designFamily": "Playful Stickers",
+      "tagline": "Coding game for kids — mascot heroes, level-path cards, sticker learning grid and a family pricing card in sunny yellow, sky and bubblegum.",
+      "fonts": "Boogaloo · Capriola · Source Code Pro",
+      "palette": [
+        "#F5FAFF",
+        "#38BDF8",
+        "#FDD73B",
+        "#FF8FB0",
+        "#171C20",
+        "#AC2A5D"
+      ],
+      "thumb": "studio/pip-byte/thumb.jpg",
+      "url": "studio/pip-byte/index.html",
+      "categoryId": "playful"
+    },
+    {
+      "slug": "orbit-lounge",
+      "name": "Orbit Lounge",
+      "product": "ORBIT LOUNGE",
+      "category": "Retro & Nostalgia",
+      "designFamily": "Retro Cabinet",
+      "tagline": "1960s space-age cocktail bar — atomic starburst hero, martini menu, vinyl lineup and booth reservations in navy, burnt orange and cream.",
+      "fonts": "Pacifico · Truculenta · Xanh Mono",
+      "palette": [
+        "#F7EFE0",
+        "#0F1A33",
+        "#A63B00",
+        "#FFDBCE",
+        "#0B132B",
+        "#1A2847"
+      ],
+      "thumb": "studio/orbit-lounge/thumb.jpg",
+      "url": "studio/orbit-lounge/index.html",
+      "categoryId": "retro"
+    },
+    {
+      "slug": "blackglass",
+      "name": "Blackglass",
+      "product": "BLACKGLASS",
+      "category": "Dark & Neon",
+      "designFamily": "Terminal / Neon Dark",
+      "tagline": "Cybersecurity operations platform — glowing telemetry globe, live threat feed, product bento and a metrics band in acid green on graphite.",
+      "fonts": "Wix Madefor Display · Ubuntu · Spline Sans Mono",
+      "palette": [
+        "#0B0D10",
+        "#39FF14",
+        "#7BD1FA",
+        "#041A00",
+        "#E6EDF3",
+        "#003547"
+      ],
+      "thumb": "studio/blackglass/thumb.jpg",
+      "url": "studio/blackglass/index.html",
+      "categoryId": "dark-tech"
+    },
+    {
+      "slug": "trailhead",
+      "name": "Trailhead",
+      "product": "TRAILHEAD",
+      "category": "Nature & Organic",
+      "designFamily": "Organic Nature",
+      "tagline": "National park trip guide — layered mountain hero, featured park cards, trail finder filters and ranger field notes in olive and sandstone.",
+      "fonts": "Crimson Pro · Lato · Source Code Pro",
+      "palette": [
+        "#FEF9EF",
+        "#19311F",
+        "#914C26",
+        "#F7D9C8",
+        "#1D1C16",
+        "#384717"
+      ],
+      "thumb": "studio/trailhead/thumb.jpg",
+      "url": "studio/trailhead/index.html",
+      "categoryId": "nature"
+    },
+    {
+      "slug": "museo",
+      "name": "Museo",
+      "product": "MUSEO",
+      "category": "Editorial & Print",
+      "designFamily": "Editorial Columns",
+      "tagline": "Contemporary art museum — asymmetric artwork hero, exhibition cards and a visit panel in gallery white and warm stone with one striking red.",
+      "fonts": "Playfair Display · Poppins · Source Code Pro",
+      "palette": [
+        "#FFFFFF",
+        "#A1000C",
+        "#F7F3EC",
+        "#E6E2DB",
+        "#31302C",
+        "#C81E1E"
+      ],
+      "thumb": "studio/museo/thumb.jpg",
+      "url": "studio/museo/index.html",
+      "categoryId": "editorial"
+    },
+    {
+      "slug": "voltage",
+      "name": "Voltage",
+      "product": "VOLTAGE",
+      "category": "Bold & Graphic",
+      "designFamily": "Bold Poster",
+      "tagline": "Energy drink brand blast — splashing can hero, flavour lineup, caffeine stats and a marquee ticker in electric yellow, black and hot pink.",
+      "fonts": "Anton · Lexend · Chivo Mono",
+      "palette": [
+        "#0D0D0F",
+        "#F5E600",
+        "#FF1E7A",
+        "#FFFDF1",
+        "#171718",
+        "#8A8400"
+      ],
+      "thumb": "studio/voltage/thumb.jpg",
+      "url": "studio/voltage/index.html",
+      "categoryId": "bold"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="hp-icon-paw-title hp-icon-paw-desc" data-hackpack="2.0.0" data-asset="icons/paw" data-svg="hp-icon-paw" data-category="hp-icons" data-collection="hackpack" data-motion="none">
+  <title id="hp-icon-paw-title">Paw — Hackpack icon</title>
+  <desc id="hp-icon-paw-desc">A cute paw print with one large pad and four toe beans. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="hp-icon-paw-pad" data-layer="pad"><path d="M7 16.5c0-2.6 2.2-4.5 5-4.5s5 1.9 5 4.5c0 2.2-1.6 3.4-3.2 3.2-.8-.1-1.2-.5-1.8-.5s-1 .4-1.8.5C8.6 19.9 7 18.7 7 16.5Z"/></g><g id="hp-icon-paw-toes" data-layer="toes"><ellipse cx="5.5" cy="11" rx="1.9" ry="2.3"/><ellipse cx="9.6" cy="7.2" rx="1.9" ry="2.3"/><ellipse cx="14.4" cy="7.2" rx="1.9" ry="2.3"/><ellipse cx="18.5" cy="11" rx="1.9" ry="2.3"/></g>
+</svg>

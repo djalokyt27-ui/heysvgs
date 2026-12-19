@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="bubble-frog-title bubble-frog-desc" data-hackpack="2.0.0" data-asset="creatures/bubble-frog">
+  <title id="bubble-frog-title">Bubble frog — Hackpack creature</title>
+  <desc id="bubble-frog-desc">A wide mint-green frog with eye bumps on top, rosy cheeks, and a big happy grin. Editable vector with named layers. Colors use CSS custom properties with fallbacks.</desc>
+  <defs></defs>
+  <g id="bubble-frog-backdrop" data-layer="backdrop"><circle cx="120" cy="120" r="106" fill="var(--hp-mint, #9AF0C3)" opacity=".5"/><circle cx="120" cy="120" r="96" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="2.5" stroke-dasharray="3 11" opacity=".3" transform="rotate(-18 120 120)"/></g>
+      <g id="bubble-frog-shadow" data-layer="shadow"><ellipse cx="120" cy="218" rx="66" ry="10" fill="var(--hp-ink, #1A1724)" opacity=".13"/></g>
+      
+      <g id="bubble-frog-body" data-layer="body">
+        <ellipse cx="120" cy="158" rx="82" ry="56" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <ellipse cx="120" cy="180" rx="46" ry="26" fill="var(--hp-surface, #FFFDF7)" opacity=".7"/>
+        <path d="M56 198c-4 8 4 14 14 10M184 198c4 8-4 14-14 10" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="bubble-frog-eye-bumps" data-layer="eye-bumps">
+        <circle cx="76" cy="88" r="27" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <circle cx="164" cy="88" r="27" fill="var(--hp-mint, #9AF0C3)" stroke="var(--hp-ink, #1A1724)" stroke-width="5"/>
+        <circle cx="76" cy="88" r="16" fill="var(--hp-surface, #FFFDF7)"/>
+        <circle cx="164" cy="88" r="16" fill="var(--hp-surface, #FFFDF7)"/>
+      </g>
+      <g id="bubble-frog-face" data-layer="face">
+        <g><ellipse cx="78" cy="90" rx="7.5" ry="8.4" fill="var(--hp-ink, #1A1724)"/><circle cx="80.55" cy="87.3" r="2.4" fill="var(--hp-surface, #FFFDF7)"/></g><g><ellipse cx="162" cy="90" rx="7.5" ry="8.4" fill="var(--hp-ink, #1A1724)"/><circle cx="164.55" cy="87.3" r="2.4" fill="var(--hp-surface, #FFFDF7)"/></g>
+        <path d="M80 148c14 20 66 20 80 0" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M108 162c4 4 8 6 12 6s8-2 12-6" fill="none" stroke="var(--hp-ink, #1A1724)" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="92" cy="132" r="2.2" fill="var(--hp-ink, #1A1724)"/><circle cx="148" cy="132" r="2.2" fill="var(--hp-ink, #1A1724)"/>
+        <ellipse cx="70" cy="132" rx="11" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/><ellipse cx="170" cy="132" rx="11" ry="5.5" fill="var(--hp-pink, #FF9ECF)" opacity=".85"/>
+      </g>
+      <g id="bubble-frog-sparkles" data-layer="sparkles"><path d="M0 -8 L2.08 -2.08 L8 0 L2.08 2.08 L0 8 L-2.08 2.08 L-8 0 L-2.08 -2.08 Z" fill="var(--hp-yellow, #FFD84D)" transform="translate(200 64) rotate(0)"/><path d="M0 -6 L1.56 -1.56 L6 0 L1.56 1.56 L0 6 L-1.56 1.56 L-6 0 L-1.56 -1.56 Z" fill="var(--hp-pink, #FF9ECF)" transform="translate(40 118) rotate(12)"/></g>
+</svg>

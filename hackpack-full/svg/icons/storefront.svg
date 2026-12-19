@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="storefront-title storefront-desc" data-hackpack="2.0.0" data-asset="icons/storefront">
+  <title id="storefront-title">Storefront — Hackpack icon</title>
+  <desc id="storefront-desc">A small shop front with a striped awning, door, and window. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="storefront-awning" data-layer="awning"><path d="M3 9.5 4.5 4h15L21 9.5"/><path d="M3 9.5a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></g><g id="storefront-walls" data-layer="walls"><path d="M5 12v8h14v-8M10 20v-5h4v5"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="server-title server-desc" data-hackpack="2.0.0" data-asset="icons/server">
+  <title id="server-title">Server — Hackpack icon</title>
+  <desc id="server-desc">Two stacked server racks with status lights on each unit. 24 by 24 stroke icon. Stroke follows currentColor so it can be recolored with CSS color.</desc>
+  <g id="server-racks" data-layer="racks"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/></g><g id="server-lights" data-layer="lights"><path d="M7 7.5h.01M7 16.5h.01M11 7.5h5M11 16.5h5"/></g>
+</svg>
