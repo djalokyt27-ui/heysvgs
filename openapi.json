@@ -84,7 +84,7 @@
     "/studio/studio.json": {
       "get": {
         "operationId": "listStudioDesigns",
-        "summary": "Stitch Studio index: 10 full-page Google Stitch designs with category, design family, fonts, palette, page + thumbnail URLs",
+        "summary": "Stitch Studio index: full-page Google Stitch designs with category, design family, fonts, palette, imagery direction, page + thumbnail URLs",
         "responses": {
           "200": {
             "description": "Stitch Studio designs",

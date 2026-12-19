@@ -193,7 +193,7 @@ const TOOL_DEFS = [
   },
   {
     name: 'get_studio_design',
-    description: 'Get one of the 10 Stitch Studio full-page UI designs crafted in Google Stitch and converted to self-contained responsive pages (broadsheet, obsidian-neon, noir-gold, gummy-bears, liquid-glass, pottery-studio, color-block, quiet-white, eight-bit, forest-mist): metadata, category, design family, tagline, fonts, palette, live page URL and thumbnail URL. Set includeHtml:true to receive the full standalone HTML source and CSS.',
+    description: 'Get a Stitch Studio full-page UI design crafted in Google Stitch and converted to a self-contained responsive page (see search_assets type studio for slugs): metadata, category, design family, tagline, fonts, palette, imagery direction, live page URL and thumbnail URL. Set includeHtml:true to receive the full standalone HTML source and CSS.',
     inputSchema: { type: 'object', properties: { slug: { type: 'string', description: 'Studio design slug, e.g. broadsheet, noir-gold, liquid-glass, eight-bit, forest-mist.' }, includeHtml: { type: 'boolean', default: false, description: 'Include the complete standalone HTML page source.' } }, required: ['slug'], additionalProperties: false },
     annotations: { title: 'Get Stitch Studio design', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
   },
@@ -432,7 +432,7 @@ export function createMcpHandler({ catalog, loadText, loadBase64 }) {
       endpoints: catalog.endpoints || {}, mcp: catalog.mcp || { tools: TOOL_DEFS.map((t) => t.name), prompts: PROMPT_DEFS.map((p) => p.name) },
       tips: [
         'Call search_assets with a query or category to discover ids, then get_svg / get_ui_theme / get_studio_design / get_block / get_3d_model.',
-        'search_assets({ type: "studio" }) lists the 10 Stitch Studio full-page designs; get_studio_design({ slug }) returns the live page URL and optional HTML source.',
+        'search_assets({ type: "studio" }) lists the Stitch Studio full-page designs; get_studio_design({ slug }) returns the live page URL, imagery direction and optional HTML source.',
         'search_assets({ type: "blocks" }) lists the 18 copy-paste hackathon page blocks; get_block({ id, style }) returns HTML + CSS themed to any of the 150 UI styles.',
         `${(catalog.webFonts && catalog.webFonts.count) || (catalog.counts || {}).webFonts || '3,600+'} web-font families are searchable with search_fonts({ query, source?, category?, license?, variable? }); get_font({ id, context, text }) returns source links, real webfont CSS URLs, an embed snippet and an agent hand-off prompt. Live tester: /fonts.html`,
         'Use customize_svg to apply brand colours or a palette before embedding an SVG.',
@@ -553,7 +553,7 @@ export function createMcpHandler({ catalog, loadText, loadBase64 }) {
         const x = studioBySlug.get(String(args.slug).toLowerCase());
         if (!x) throw new Error(`Unknown Stitch Studio design "${args.slug}". Available: ${studio.map((s) => s.slug).join(', ')}`);
         const out = {
-          slug: x.slug, number: x.number, name: x.name, product: x.product, category: x.category, categoryLabel: x.categoryLabel, designFamily: x.designFamily, tagline: x.tagline, fonts: x.fonts, palette: x.palette,
+          slug: x.slug, number: x.number, name: x.name, product: x.product, category: x.category, categoryLabel: x.categoryLabel, designFamily: x.designFamily, tagline: x.tagline, fonts: x.fonts, palette: x.palette, imagePrompt: x.imagePrompt || '',
           page: '/' + x.url, html: '/' + x.url, thumb: '/' + x.thumb, source: x.source || 'Google Stitch', bytes: x.bytes,
           usage: 'Open the page URL for the live responsive site (self-contained HTML + compiled style.css + local fonts/images). Set includeHtml:true for the standalone HTML source; asset URLs are relative to /studio/' + x.slug + '/.',
         };

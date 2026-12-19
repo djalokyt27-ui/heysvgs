@@ -617,6 +617,7 @@
       ],
       "thumb": "studio/halo-home/thumb.jpg",
       "url": "studio/halo-home/index.html",
+      "imagePrompt": "Warm lifestyle photography of a sunlit living room shown inside a phone frame; soft terracotta and sage surfaces; rounded product shots with gentle shadows, no harsh contrast.",
       "categoryId": "os-device"
     },
     {
@@ -637,6 +638,7 @@
       ],
       "thumb": "studio/foundry/thumb.jpg",
       "url": "studio/foundry/index.html",
+      "imagePrompt": "Macro letterpress photography - ink on cream paper, close-ups of metal type and print texture with a vermillion spot colour; grainy, tactile, editorial.",
       "categoryId": "editorial"
     },
     {
@@ -657,6 +659,7 @@
       ],
       "thumb": "studio/velour/thumb.jpg",
       "url": "studio/velour/index.html",
+      "imagePrompt": "Moody perfume still life: an amber glass bottle on plum velvet, champagne highlights, soft directional light; romantic and editorial.",
       "categoryId": "luxury"
     },
     {
@@ -677,6 +680,7 @@
       ],
       "thumb": "studio/sprout/thumb.jpg",
       "url": "studio/sprout/index.html",
+      "imagePrompt": "Friendly flat illustration of potted houseplants with doodle accents in leaf green, cream and terracotta; sunny, hand-drawn, never photorealistic.",
       "categoryId": "playful"
     },
     {
@@ -697,6 +701,7 @@
       ],
       "thumb": "studio/vantablack/thumb.jpg",
       "url": "studio/vantablack/index.html",
+      "imagePrompt": "High-contrast esports photography - dark arena frames, player portraits with red rim light, glitch textures; sharp and aggressive.",
       "categoryId": "dark-tech"
     },
     {
@@ -717,6 +722,7 @@
       ],
       "thumb": "studio/stratos/thumb.jpg",
       "url": "studio/stratos/index.html",
+      "imagePrompt": "Cinematic space imagery: the earth's curvature at night, star fields and a small spacecraft silhouette; deep blues with a warm horizon glow.",
       "categoryId": "futurist"
     },
     {
@@ -737,6 +743,7 @@
       ],
       "thumb": "studio/still/thumb.jpg",
       "url": "studio/still/index.html",
+      "imagePrompt": "Serene minimal imagery - dawn light, pale sage gradients and a soft breathing circle; airy and quiet, nothing busy.",
       "categoryId": "minimal"
     },
     {
@@ -757,6 +764,7 @@
       ],
       "thumb": "studio/rewind/thumb.jpg",
       "url": "studio/rewind/index.html",
+      "imagePrompt": "VHS-era nostalgia - stacked tape covers, neon signage glow and purple carpet, slightly grainy with playful 80s colour.",
       "categoryId": "retro"
     },
     {
@@ -777,6 +785,7 @@
       ],
       "thumb": "studio/wildgrain/thumb.jpg",
       "url": "studio/wildgrain/index.html",
+      "imagePrompt": "Rustic bakery photography - floured boards, scored sourdough loaves and warm window light; wheat and cream tones with hand-drawn wheat accents.",
       "categoryId": "nature"
     },
     {
@@ -797,6 +806,7 @@
       ],
       "thumb": "studio/forge-flame/thumb.jpg",
       "url": "studio/forge-flame/index.html",
+      "imagePrompt": "Dramatic workshop photography - glowing steel, sparks in the dark and a hammer on the anvil; ember orange against charcoal, high contrast.",
       "categoryId": "craft"
     },
     {
@@ -817,6 +827,7 @@
       ],
       "thumb": "studio/kaboom/thumb.jpg",
       "url": "studio/kaboom/index.html",
+      "imagePrompt": "Pop-art product photography with fruit splashes and halftone dots; saturated pink, tangerine and electric blue with thick outlines and comic energy.",
       "categoryId": "bold"
     }
   ]
