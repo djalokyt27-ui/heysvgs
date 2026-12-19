@@ -20,7 +20,8 @@
       ],
       "thumb": "studio/broadsheet/thumb.jpg",
       "url": "studio/broadsheet/index.html",
-      "categoryId": "editorial"
+      "categoryId": "editorial",
+      "imagePrompt": "Newsprint editorial photography - halftone portraits, ink-on-paper texture and a red spot colour; grainy, print-first."
     },
     {
       "slug": "obsidian-neon",
@@ -40,7 +41,8 @@
       ],
       "thumb": "studio/obsidian-neon/thumb.jpg",
       "url": "studio/obsidian-neon/index.html",
-      "categoryId": "dark-tech"
+      "categoryId": "dark-tech",
+      "imagePrompt": "Dark developer-console imagery - glowing traffic graphs, terminal frames and neon cyan on near-black."
     },
     {
       "slug": "noir-gold",
@@ -60,7 +62,8 @@
       ],
       "thumb": "studio/noir-gold/thumb.jpg",
       "url": "studio/noir-gold/index.html",
-      "categoryId": "luxury"
+      "categoryId": "luxury",
+      "imagePrompt": "High-fashion black-and-gold photography - velvet shadows, champagne highlights and an arched lookbook plate."
     },
     {
       "slug": "gummy-bears",
@@ -80,7 +83,8 @@
       ],
       "thumb": "studio/gummy-bears/thumb.jpg",
       "url": "studio/gummy-bears/index.html",
-      "categoryId": "playful"
+      "categoryId": "playful",
+      "imagePrompt": "Glossy candy photography and playful sticker illustration - rainbow gummies, soft shadows and candy-pastel colour."
     },
     {
       "slug": "liquid-glass",
@@ -100,7 +104,8 @@
       ],
       "thumb": "studio/liquid-glass/thumb.jpg",
       "url": "studio/liquid-glass/index.html",
-      "categoryId": "futurist"
+      "categoryId": "futurist",
+      "imagePrompt": "Iridescent glass 3D renders and aurora gradients - translucent panels, soft refraction, pastel light."
     },
     {
       "slug": "pottery-studio",
@@ -120,7 +125,8 @@
       ],
       "thumb": "studio/pottery-studio/thumb.jpg",
       "url": "studio/pottery-studio/index.html",
-      "categoryId": "craft"
+      "categoryId": "craft",
+      "imagePrompt": "Warm ceramics photography - terracotta vessels on paper, deckled edges and natural window light."
     },
     {
       "slug": "color-block",
@@ -139,7 +145,8 @@
       ],
       "thumb": "studio/color-block/thumb.jpg",
       "url": "studio/color-block/index.html",
-      "categoryId": "bold"
+      "categoryId": "bold",
+      "imagePrompt": "Flat bold graphic shapes - solid cobalt, red and sunflower blocks with poster typography, no photography."
     },
     {
       "slug": "quiet-white",
@@ -158,7 +165,8 @@
       ],
       "thumb": "studio/quiet-white/thumb.jpg",
       "url": "studio/quiet-white/index.html",
-      "categoryId": "minimal"
+      "categoryId": "minimal",
+      "imagePrompt": "Architectural photography in soft neutrals - a tall archway, plaster white, minimal shadows."
     },
     {
       "slug": "eight-bit",
@@ -178,7 +186,8 @@
       ],
       "thumb": "studio/eight-bit/thumb.jpg",
       "url": "studio/eight-bit/index.html",
-      "categoryId": "retro"
+      "categoryId": "retro",
+      "imagePrompt": "Pixel-art illustrations and CRT textures - 8-bit characters, scanlines and neon arcade colour."
     },
     {
       "slug": "forest-mist",
@@ -197,7 +206,8 @@
       ],
       "thumb": "studio/forest-mist/thumb.jpg",
       "url": "studio/forest-mist/index.html",
-      "categoryId": "nature"
+      "categoryId": "nature",
+      "imagePrompt": "Misty old-growth photography - soft green fog, layered firs and moody natural light."
     },
     {
       "slug": "pulseboard",
@@ -217,7 +227,8 @@
       ],
       "thumb": "studio/pulseboard/thumb.jpg",
       "url": "studio/pulseboard/index.html",
-      "categoryId": "saas"
+      "categoryId": "saas",
+      "imagePrompt": "Clean product-UI imagery - crisp white dashboards, indigo charts and tabular data, no decoration."
     },
     {
       "slug": "nimbus-os",
@@ -237,7 +248,8 @@
       ],
       "thumb": "studio/nimbus-os/thumb.jpg",
       "url": "studio/nimbus-os/index.html",
-      "categoryId": "os-device"
+      "categoryId": "os-device",
+      "imagePrompt": "Frosted-glass desktop renders - a soft periwinkle wallpaper, translucent dock and window chrome."
     },
     {
       "slug": "ladle",
@@ -257,7 +269,8 @@
       ],
       "thumb": "studio/ladle/thumb.jpg",
       "url": "studio/ladle/index.html",
-      "categoryId": "editorial"
+      "categoryId": "editorial",
+      "imagePrompt": "Warm food photography - a steaming bowl on linen, rustic kitchen props and film-like grain."
     },
     {
       "slug": "nightwave",
@@ -277,7 +290,8 @@
       ],
       "thumb": "studio/nightwave/thumb.jpg",
       "url": "studio/nightwave/index.html",
-      "categoryId": "dark-tech"
+      "categoryId": "dark-tech",
+      "imagePrompt": "Moody nightlife imagery - glowing waveforms, neon magenta and cyan on obsidian, atmospheric haze."
     },
     {
       "slug": "maison-eclat",
@@ -297,7 +311,8 @@
       ],
       "thumb": "studio/maison-eclat/thumb.jpg",
       "url": "studio/maison-eclat/index.html",
-      "categoryId": "luxury"
+      "categoryId": "luxury",
+      "imagePrompt": "Luxury jewelry still life - a gold ring on silk, ivory and champagne tones, soft studio light."
     },
     {
       "slug": "pawfect",
@@ -317,7 +332,8 @@
       ],
       "thumb": "studio/pawfect/thumb.jpg",
       "url": "studio/pawfect/index.html",
-      "categoryId": "playful"
+      "categoryId": "playful",
+      "imagePrompt": "Joyful pet photography - happy dogs and cats, warm cream backdrops and sticker accents."
     },
     {
       "slug": "helix",
@@ -337,7 +353,8 @@
       ],
       "thumb": "studio/helix/thumb.jpg",
       "url": "studio/helix/index.html",
-      "categoryId": "futurist"
+      "categoryId": "futurist",
+      "imagePrompt": "Iridescent 3D robotics renders - a chrome arm on obsidian glass, violet-cyan gradients and luminous edges."
     },
     {
       "slug": "groove",
@@ -357,7 +374,8 @@
       ],
       "thumb": "studio/groove/thumb.jpg",
       "url": "studio/groove/index.html",
-      "categoryId": "retro"
+      "categoryId": "retro",
+      "imagePrompt": "Analog record-store photography - vinyl crates, warm amber light and 70s print texture."
     },
     {
       "slug": "fern-fog",
@@ -377,7 +395,8 @@
       ],
       "thumb": "studio/fern-fog/thumb.jpg",
       "url": "studio/fern-fog/index.html",
-      "categoryId": "nature"
+      "categoryId": "nature",
+      "imagePrompt": "Botanical skincare photography - ferns, jars and moss greens with oatmeal light and organic shadows."
     },
     {
       "slug": "riptide",
@@ -397,7 +416,8 @@
       ],
       "thumb": "studio/riptide/thumb.jpg",
       "url": "studio/riptide/index.html",
-      "categoryId": "bold"
+      "categoryId": "bold",
+      "imagePrompt": "Raw skate photography - action shots, concrete textures and cut-out stickers with zine energy."
     },
     {
       "slug": "margins",
@@ -417,7 +437,8 @@
       ],
       "thumb": "studio/margins/thumb.jpg",
       "url": "studio/margins/index.html",
-      "categoryId": "minimal"
+      "categoryId": "minimal",
+      "imagePrompt": "Quiet bookshop photography - shelves, paper and natural light; near-white and charcoal, hairline restraint."
     },
     {
       "slug": "tanner-thread",
@@ -437,7 +458,8 @@
       ],
       "thumb": "studio/tanner-thread/thumb.jpg",
       "url": "studio/tanner-thread/index.html",
-      "categoryId": "craft"
+      "categoryId": "craft",
+      "imagePrompt": "Workshop leather photography - cognac hides, brass tools and stitching detail under warm light."
     },
     {
       "slug": "tempo",
@@ -457,7 +479,8 @@
       ],
       "thumb": "studio/tempo/thumb.jpg",
       "url": "studio/tempo/index.html",
-      "categoryId": "os-device"
+      "categoryId": "os-device",
+      "imagePrompt": "Sport tech imagery - a smartwatch UI with activity rings, midnight navy with lime and coral data accents."
     },
     {
       "slug": "quill",
@@ -477,7 +500,8 @@
       ],
       "thumb": "studio/quill/thumb.jpg",
       "url": "studio/quill/index.html",
-      "categoryId": "saas"
+      "categoryId": "saas",
+      "imagePrompt": "Clean product photography and UI renders - a document editor, lavender surfaces and violet accents."
     },
     {
       "slug": "pip-byte",
@@ -497,7 +521,8 @@
       ],
       "thumb": "studio/pip-byte/thumb.jpg",
       "url": "studio/pip-byte/index.html",
-      "categoryId": "playful"
+      "categoryId": "playful",
+      "imagePrompt": "Bright cartoon illustration - kid-friendly mascots, chunky shapes and candy colour, never realistic."
     },
     {
       "slug": "orbit-lounge",
@@ -517,7 +542,8 @@
       ],
       "thumb": "studio/orbit-lounge/thumb.jpg",
       "url": "studio/orbit-lounge/index.html",
-      "categoryId": "retro"
+      "categoryId": "retro",
+      "imagePrompt": "Mid-century illustration - atomic starbursts, martini glasses and boomerang shapes in navy and burnt orange."
     },
     {
       "slug": "blackglass",
@@ -537,7 +563,8 @@
       ],
       "thumb": "studio/blackglass/thumb.jpg",
       "url": "studio/blackglass/index.html",
-      "categoryId": "dark-tech"
+      "categoryId": "dark-tech",
+      "imagePrompt": "Cyber-security imagery - a glowing globe network, terminal panes and acid green on graphite."
     },
     {
       "slug": "trailhead",
@@ -557,7 +584,8 @@
       ],
       "thumb": "studio/trailhead/thumb.jpg",
       "url": "studio/trailhead/index.html",
-      "categoryId": "nature"
+      "categoryId": "nature",
+      "imagePrompt": "Outdoor landscape photography - layered mountains, mist and warm sunrise; earthy film tones."
     },
     {
       "slug": "museo",
@@ -577,7 +605,8 @@
       ],
       "thumb": "studio/museo/thumb.jpg",
       "url": "studio/museo/index.html",
-      "categoryId": "editorial"
+      "categoryId": "editorial",
+      "imagePrompt": "Museum photography - monochrome artwork crops, gallery light and a single red accent."
     },
     {
       "slug": "voltage",
@@ -597,7 +626,8 @@
       ],
       "thumb": "studio/voltage/thumb.jpg",
       "url": "studio/voltage/index.html",
-      "categoryId": "bold"
+      "categoryId": "bold",
+      "imagePrompt": "High-energy product photography - a can splashing through citrus, bold shadows and electric yellow."
     },
     {
       "slug": "halo-home",
