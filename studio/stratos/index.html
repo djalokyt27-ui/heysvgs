@@ -1,0 +1,434 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STRATOS — See the earth from above</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-space-black text-star-white font-body min-h-[1024px] antialiased selection:bg-aurora-teal/30 selection:text-star-white" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-dark-outline-variant/60 bg-space-black/90">
+    <div class="max-w-7xl mx-auto px-6 md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-teal rounded-sm">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-star-white shrink-0">
+          <path d="M3 16.5C7.5 11.5 16.5 11.5 21 16.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+          <circle cx="15.5" cy="9" r="1.5" fill="#64E8CE"></circle>
+        </svg>
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-star-white">STRATOS</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#journey" data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Journey</a>
+        <a href="#cabin" data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Cabin</a>
+        <a href="#flight-specs" data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Flight Specs</a>
+        <a href="#training" data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Training</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-secondary -->
+        <a href="#waitlist" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-dark-outline-variant bg-midnight-blue/60 text-star-white px-5 py-2 font-body font-medium transition-colors duration-state-change ease-state-change hover:border-dark-primary hover:bg-midnight-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-teal">
+          <span data-design-text-token="label-lg" class="text-label-lg whitespace-nowrap">Reserve your seat</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[760px] flex items-end border-b border-dark-outline-variant/60 overflow-hidden bg-space-black">
+      <img src="./assets/img-1.png" alt="Curved Earth horizon with thin blue-teal atmospheric limb and a small spacecraft silhouette in deep space" class="absolute inset-0 w-full h-full object-cover object-center opacity-90">
+      <!-- Subtle Aurora & Space Scrim for Legibility -->
+      <div class="absolute inset-0 bg-gradient-to-t from-space-black via-space-black/45 to-midnight-blue/30" aria-hidden="true"></div>
+      <div class="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-tr from-aurora-teal/10 via-aurora-blue/5 to-transparent pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Thin Technical Horizon Coordinate Overlay -->
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-page-margin pt-32 pb-16 md:pb-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-2 h-2 rounded-full bg-aurora-teal shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal tabular-nums">SUBORBITAL VEHICLE MK-IV · APOGEE 105 KM</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-star-white text-balance">See the earth from above</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">Six passengers ascend past the Kármán line into silent, weightless darkness—witnessing the unbroken curvature of Earth framed by a thin atmospheric aurora.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-2">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#waitlist" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-star-white text-space-black px-gutter-xl py-3.5 font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-dark-primary hover:text-dark-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-teal">
+                <span data-design-text-token="label-lg" class="text-label-lg whitespace-nowrap">Reserve your seat</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+
+              <div class="flex flex-col gap-gutter-xs border-l border-dark-outline-variant pl-gutter-md">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-star-white tabular-nums">FROM $250,000 PER SEAT</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Includes 3-day Mojave flight preparation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 lg:justify-self-end flex flex-col gap-gutter-sm border-t lg:border-t-0 lg:border-l border-dark-outline-variant/80 pt-gutter-md lg:pt-0 lg:pl-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant">LAUNCH SITE</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-star-white tabular-nums">32°59&#39;25&#34;N 106°58&#39;11&#34;W</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Spaceport America, New Mexico</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey Timeline (4 Steps) -->
+    <section id="journey" class="py-20 md:py-section border-b border-dark-outline-variant/60 bg-space-black">
+      <div class="max-w-7xl mx-auto px-6 md:px-page-margin flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal">MISSION ARCHITECTURE</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-star-white text-balance">Four phases from runway to orbital silence</h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">Every flight follows a repeatable, civilian-certified profile engineered for calm ascent, extended weightlessness, and a winged glide landing.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Step 1: Training -->
+          <article class="border-t border-dark-outline-variant pt-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-primary tabular-nums">PHASE 01 · T-72H</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">explore</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-star-white">Training</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">Three days of calm cabin familiarization, suit pressurization checks, and G-profile orientation with your flight crew.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant tabular-nums">MOJAVE FLIGHT CENTER</span>
+          </article>
+
+          <!-- Step 2: Launch -->
+          <article class="border-t border-dark-outline-variant pt-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-primary tabular-nums">PHASE 02 · T+00:00</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">rocket_launch</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-star-white">Launch</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">Carrier release at 15 km followed by a 65-second hybrid rocket burn, accelerating to Mach 3.2 into deepening cobalt sky.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant tabular-nums">PEAK 3.2G ASCENT</span>
+          </article>
+
+          <!-- Step 3: Orbit -->
+          <article class="border-t border-aurora-teal/70 pt-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal tabular-nums">PHASE 03 · T+12:00</span>
+                <span class="material-symbols-outlined text-title-md text-aurora-teal" aria-hidden="true">public</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-star-white">Orbit</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">Main engine cutoff at apogee. Unbuckle for uninterrupted weightlessness beside panoramic viewports overlooking Earth.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-aurora-teal tabular-nums">105 KM APOGEE</span>
+          </article>
+
+          <!-- Step 4: Return -->
+          <article class="border-t border-dark-outline-variant pt-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-primary tabular-nums">PHASE 04 · T+90:00</span>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">flight_land</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-star-white">Return</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">Feathered atmospheric re-entry transitions into an unpowered winged glide back to the Spaceport America runway.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant tabular-nums">RUNWAY TOUCHDOWN</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cabin Experience Gallery (3 Images) -->
+    <section id="cabin" class="py-20 md:py-section border-b border-dark-outline-variant/60 bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-6 md:px-page-margin flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal">THE CABIN EXPERIENCE</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-star-white text-balance">Architecture sculpted for weightless stillness</h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">Six custom-molded carbon seats, optical fused-silica viewports, and zero harsh cabin glare so your eyes adapt to starlight.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Gallery Item 1 -->
+          <article class="rounded-md border border-dark-outline-variant bg-space-black overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] overflow-hidden bg-midnight-blue">
+              <img src="./assets/img-2.png" alt="Minimalist spacecraft cabin interior with large panoramic curved window overlooking Earth&#39;s horizon" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">01 // PANORAMIC VIEWPORTS</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-star-white">Unobstructed Earth Horizon</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">Fourteen multi-layer fused-silica windows surround the cabin with zero structural mullions in your line of sight.</p>
+            </div>
+          </article>
+
+          <!-- Gallery Item 2 -->
+          <article class="rounded-md border border-dark-outline-variant bg-space-black overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] overflow-hidden bg-midnight-blue">
+              <img src="./assets/img-3.png" alt="Passengers in tailored dark navy flight suits floating in zero gravity inside the STRATOS cabin" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">02 // MICROGRAVITY ZONE</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-star-white">Dedicated Float Volume</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">Seats recline flat into the cabin bulkhead at apogee, opening a soft-lined central volume for six flyers.</p>
+            </div>
+          </article>
+
+          <!-- Gallery Item 3 -->
+          <article class="rounded-md border border-dark-outline-variant bg-space-black overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] overflow-hidden bg-midnight-blue">
+              <img src="./assets/img-4.png" alt="Matte black carbon-fiber seat armrest with subtle warm star-white and teal telemetry display" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">03 // PERSONAL TELEMETRY</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-star-white">Quiet Cabin Instrumentation</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">Seat-side OLED readouts track live altitude, Mach velocity, and cabin pressure without distracting reflections.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flight Card with Specs (105 km, 90 min, 6 seats) -->
+    <section id="flight-specs" class="py-20 md:py-section border-b border-dark-outline-variant/60 bg-space-black">
+      <div class="max-w-7xl mx-auto px-6 md:px-page-margin">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative rounded-md border border-dark-outline-variant bg-midnight-blue/50 p-gutter-xl md:p-12 flex flex-col gap-gutter-xl overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-aurora-teal/70 to-transparent" aria-hidden="true"></div>
+
+          <header class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal">FLIGHT SPECIFICATION // STRATOS MK-IV</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-star-white">Engineered to the edge of space</h2>
+            </div>
+            <div class="lg:col-span-5 lg:text-right">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant tabular-nums">NEXT WINDOW: Q2 2027</span>
+            </div>
+          </header>
+
+          <!-- 3 Core Specs Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg border-y border-dark-outline-variant py-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant">ALTITUDE</span>
+              <div class="flex items-baseline gap-gutter-sm">
+                <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-star-white tabular-nums">105 km</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Above the internationally recognized Kármán line</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs md:border-l md:border-dark-outline-variant md:pl-gutter-lg">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant">DURATION</span>
+              <div class="flex items-baseline gap-gutter-sm">
+                <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-star-white tabular-nums">90 min</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Takeoff to runway touchdown at Spaceport America</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs md:border-l md:border-dark-outline-variant md:pl-gutter-lg">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant">SEATS</span>
+              <div class="flex items-baseline gap-gutter-sm">
+                <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-star-white tabular-nums">6</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Private passenger seats plus two veteran test pilots</p>
+            </div>
+          </div>
+
+          <footer class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+              Full mission telemetry, high-resolution cabin footage, and bespoke flight suit are included with every manifest seat.
+            </p>
+            <!-- COMPONENT: button-primary -->
+            <a href="#waitlist" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-star-white text-space-black px-gutter-lg py-3 font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-dark-primary hover:text-dark-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-teal shrink-0">
+              <span data-design-text-token="label-lg" class="text-label-lg whitespace-nowrap">Reserve your seat</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Astronaut Training Feature -->
+    <section id="training" class="py-20 md:py-section border-b border-dark-outline-variant/60 bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-6 md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7">
+            <div class="rounded-md border border-dark-outline-variant overflow-hidden bg-midnight-blue">
+              <img src="./assets/img-5.png" alt="Minimalist dark aerospace simulator and astronaut training bay at STRATOS Mojave Flight Center" class="w-full aspect-[16/9] object-cover">
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal">ASTRONAUT PREPARATION</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-star-white text-balance">Prepared with aerospace precision</h2>
+            </div>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Every passenger completes a tailored three-day residency at our Mojave Flight Center alongside former orbital commanders—building comfort with ascent forces and weightless movement before launch morning.
+            </p>
+
+            <ul class="flex flex-col gap-gutter-md border-t border-dark-outline-variant pt-gutter-lg">
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-title-md text-aurora-teal mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-star-white">Full-motion flight simulator</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Rehearse launch acoustics, engine cutoff, and re-entry attitude.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-title-md text-aurora-teal mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-star-white">Custom pressurized flight suit</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">3D-scanned tailoring for unrestricted reach in microgravity.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-title-md text-aurora-teal mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-star-white">Medical &amp; physiological clearance</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Non-invasive flight physical guided by aerospace physicians.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- First Flyer Testimonial -->
+    <section class="py-20 md:py-section border-b border-dark-outline-variant/60 bg-space-black">
+      <div class="max-w-5xl mx-auto px-6 md:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+          <div class="md:col-span-4 flex justify-start md:justify-center">
+            <div class="w-40 h-40 md:w-48 md:h-48 rounded-md border border-dark-outline-variant overflow-hidden bg-midnight-blue shrink-0">
+              <img src="./assets/img-6.png" alt="Portrait of Dr. Nadia Lindholm, first civilian flyer on STRATOS Flight ST-01" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <div class="md:col-span-8 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal">FIRST FLYER DISPATCH // FLIGHT ST-01</span>
+            <blockquote class="font-headline text-headline-lg-mobile md:text-headline-md text-star-white text-pretty">
+              “When the engine cuts out at one hundred five kilometers, the cabin goes completely silent. Seeing that razor-thin blue line wrap around the planet changes your sense of scale forever.”
+            </blockquote>
+            <div class="flex flex-col gap-gutter-xs border-l border-dark-outline-variant pl-gutter-md">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-star-white">Dr. Nadia Lindholm</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant tabular-nums">SEAT 04 · STRATOS INAUGURAL CIVILIAN FLIGHT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist Form -->
+    <section id="waitlist" class="relative py-20 md:py-section bg-midnight-blue/35 overflow-hidden">
+      <div class="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-aurora-teal/5 to-transparent pointer-events-none" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-3xl mx-auto px-6 md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm text-left md:text-center md:items-center">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-aurora-teal">2027–2028 MANIFEST</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-star-white text-balance">Request a seat on the flight manifest</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+            Manifest allocations are reviewed in order of receipt. Join the waitlist to receive launch window schedules and private briefing dates.
+          </p>
+        </div>
+
+        <form id="waitlist-form" class="rounded-md border border-dark-outline-variant bg-space-black/90 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant">Full name</span>
+              <input id="waitlist-name" type="text" required placeholder="Elena Vance" aria-describedby="waitlist-name-hint" class="w-full rounded-DEFAULT border border-dark-outline-variant bg-dark-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-star-white placeholder:text-dark-outline focus:border-aurora-teal focus:outline-none focus:ring-1 focus:ring-aurora-teal">
+              <span id="waitlist-name-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">As shown on your passport</span>
+            </label>
+
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant">Email address</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-dark-outline text-title-md pointer-events-none" aria-hidden="true">mail</span>
+                <input id="waitlist-email" type="email" required placeholder="elena@orbital.io" inputmode="email" class="w-full rounded-DEFAULT border border-dark-outline-variant bg-dark-surface-container-lowest pl-10 pr-gutter-md py-3 font-body text-body-md text-star-white placeholder:text-dark-outline focus:border-aurora-teal focus:outline-none focus:ring-1 focus:ring-aurora-teal">
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Manifest updates only, never shared</span>
+            </label>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-sm border-t border-dark-outline-variant">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant tabular-nums">DEPOSIT REFUNDABLE · FROM $250,000</span>
+            <!-- COMPONENT: button-primary -->
+            <button id="waitlist-submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-star-white text-space-black px-gutter-xl py-3 font-body font-medium transition-colors duration-state-change ease-state-change hover:bg-dark-primary hover:text-dark-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-teal">
+              <span data-design-text-token="label-lg" class="text-label-lg whitespace-nowrap">Join the waitlist</span>
+            </button>
+          </div>
+
+          <div id="waitlist-confirmation" hidden class="rounded-DEFAULT border border-aurora-teal/40 bg-midnight-blue/60 px-gutter-md py-gutter-sm flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-aurora-teal shrink-0" aria-hidden="true">verified</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-star-white">Your manifest inquiry has been logged. A STRATOS flight advisor will contact you with 2027 window availability.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-dark-outline-variant bg-space-black py-12">
+    <div class="max-w-7xl mx-auto px-6 md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-star-white">
+            <path d="M3 16.5C7.5 11.5 16.5 11.5 21 16.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+            <circle cx="15.5" cy="9" r="1.5" fill="#64E8CE"></circle>
+          </svg>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-star-white">STRATOS AEROSPACE</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant tabular-nums">32°59&#39;N 106°58&#39;W · SPACEPORT AMERICA, NM</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="#journey" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Journey</a>
+        <a href="#cabin" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Cabin</a>
+        <a href="#flight-specs" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Specifications</a>
+        <a href="#training" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Training</a>
+        <a href="#waitlist" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-star-white transition-colors duration-state-change">Waitlist</a>
+      </div>
+
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">© 2026 STRATOS Orbital Inc.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('waitlist-form');
+      var confirmation = document.getElementById('waitlist-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          confirmation.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

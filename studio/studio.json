@@ -598,6 +598,186 @@
       "thumb": "studio/voltage/thumb.jpg",
       "url": "studio/voltage/index.html",
       "categoryId": "bold"
+    },
+    {
+      "slug": "halo-home",
+      "name": "Halo Home",
+      "product": "HALO HOME",
+      "category": "OS & Device",
+      "designFamily": "Mobile OS App",
+      "tagline": "Smart home control app for iPhone — warm room dashboard with a climate dial, scenes, energy insights and privacy-first toggles in terracotta and sage.",
+      "fonts": "Plus Jakarta Sans · Open Sans · Sometype Mono",
+      "palette": [
+        "#FFF8F4",
+        "#92462F",
+        "#4A6550",
+        "#C9E7CD",
+        "#201B14",
+        "#B05D45"
+      ],
+      "thumb": "studio/halo-home/thumb.jpg",
+      "url": "studio/halo-home/index.html",
+      "categoryId": "os-device"
+    },
+    {
+      "slug": "foundry",
+      "name": "Foundry",
+      "product": "FOUNDRY",
+      "category": "Editorial & Print",
+      "designFamily": "Editorial Columns",
+      "tagline": "Quarterly design journal on type and craft — monumental serif wordmark, feature rows, a drop-cap excerpt and a backlist archive on newsprint cream.",
+      "fonts": "Playfair Display · Poppins · Source Code Pro",
+      "palette": [
+        "#FDF9F1",
+        "#000000",
+        "#B02D1C",
+        "#FFEDEA",
+        "#1C1C17",
+        "#1D1B19"
+      ],
+      "thumb": "studio/foundry/thumb.jpg",
+      "url": "studio/foundry/index.html",
+      "categoryId": "editorial"
+    },
+    {
+      "slug": "velour",
+      "name": "Velour",
+      "product": "VELOUR",
+      "category": "Luxury & Fashion",
+      "designFamily": "Lookbook / Luxury",
+      "tagline": "Modern perfume maison — velvet bottle hero, fragrance-family swatches, a notes pyramid and a discovery set in plum and champagne.",
+      "fonts": "Cormorant · Lato · Red Hat Mono",
+      "palette": [
+        "#FFF7FA",
+        "#6D5C36",
+        "#7E5257",
+        "#FFC6CB",
+        "#221822",
+        "#E6CFA0"
+      ],
+      "thumb": "studio/velour/thumb.jpg",
+      "url": "studio/velour/index.html",
+      "categoryId": "luxury"
+    },
+    {
+      "slug": "sprout",
+      "name": "Sprout",
+      "product": "SPROUT",
+      "category": "Playful & Cute",
+      "designFamily": "Playful Stickers",
+      "tagline": "Friendly plant care app — doodled houseplant hero, watering reminders, a light meter and a plant-parent community card in leaf green and terracotta.",
+      "fonts": "Nunito · Commissioner · Source Code Pro",
+      "palette": [
+        "#FCF9F2",
+        "#0A6131",
+        "#A23E1F",
+        "#FE835D",
+        "#1C1C18",
+        "#2D7A47"
+      ],
+      "thumb": "studio/sprout/thumb.jpg",
+      "url": "studio/sprout/index.html",
+      "categoryId": "playful"
+    },
+    {
+      "slug": "vantablack",
+      "name": "Vantablack",
+      "product": "VANTABLACK",
+      "category": "Dark & Neon",
+      "designFamily": "Terminal / Neon Dark",
+      "tagline": "Esports organization in near-black — glitched condensed hero, roster cards, match schedule with live badges and a trophy strip in electric red and volt.",
+      "fonts": "Barlow Condensed · Commissioner · Source Code Pro",
+      "palette": [
+        "#09090B",
+        "#E5002B",
+        "#E8FF00",
+        "#141418",
+        "#FFDAD9",
+        "#3B000B"
+      ],
+      "thumb": "studio/vantablack/thumb.jpg",
+      "url": "studio/vantablack/index.html",
+      "categoryId": "dark-tech"
+    },
+    {
+      "slug": "stratos",
+      "name": "Stratos",
+      "product": "STRATOS",
+      "category": "Futurist & 3D",
+      "designFamily": "Glass & Spatial",
+      "tagline": "Space tourism company — cinematic earth-horizon hero, journey timeline, cabin gallery and a six-seat flight card with technical mono labels.",
+      "fonts": "Schibsted Grotesk · Commissioner · Spline Sans Mono",
+      "palette": [
+        "#FAF9FE",
+        "#002555",
+        "#545E75",
+        "#D8E2FE",
+        "#1A1B1F",
+        "#1B3B6F"
+      ],
+      "thumb": "studio/stratos/thumb.jpg",
+      "url": "studio/stratos/index.html",
+      "categoryId": "futurist"
+    },
+    {
+      "slug": "still",
+      "name": "Still",
+      "product": "STILL",
+      "category": "Minimal & Calm",
+      "designFamily": "Minimal Wide",
+      "tagline": "Meditation and focus app — breathing-circle hero, a session library, a ring breathing exercise and a streak calendar in warm off-white and sage.",
+      "fonts": "Crimson Pro · Lato · Source Code Pro",
+      "palette": [
+        "#FBF9F5",
+        "#2D4438",
+        "#4D6356",
+        "#CDE6D4",
+        "#1B1C1A",
+        "#573827"
+      ],
+      "thumb": "studio/still/thumb.jpg",
+      "url": "studio/still/index.html",
+      "categoryId": "minimal"
+    },
+    {
+      "slug": "rewind",
+      "name": "Rewind Video",
+      "product": "REWIND",
+      "category": "Retro & Nostalgia",
+      "designFamily": "Retro Cabinet",
+      "tagline": "Video rental shop revival — VHS marquee hero, staff-pick tape cards, a no-late-fees card and movie-night calendar on deep purple carpet.",
+      "fonts": "Ultra · Overpass · Red Hat Mono",
+      "palette": [
+        "#120827",
+        "#C39BFF",
+        "#FDE400",
+        "#B889FF",
+        "#F4EFFF",
+        "#410083"
+      ],
+      "thumb": "studio/rewind/thumb.jpg",
+      "url": "studio/rewind/index.html",
+      "categoryId": "retro"
+    },
+    {
+      "slug": "wildgrain",
+      "name": "Wildgrain",
+      "product": "WILDGRAIN",
+      "category": "Nature & Organic",
+      "designFamily": "Organic Nature",
+      "tagline": "Small-batch sourdough bakery — floured loaf hero, bread menu with illustrations, starter story and a baking schedule on warm wheat paper.",
+      "fonts": "Crimson Pro · Recursive · Spline Sans Mono",
+      "palette": [
+        "#FFF8F5",
+        "#5F340F",
+        "#735946",
+        "#FDD9C1",
+        "#201B17",
+        "#195E69"
+      ],
+      "thumb": "studio/wildgrain/thumb.jpg",
+      "url": "studio/wildgrain/index.html",
+      "categoryId": "nature"
     }
   ]
 }

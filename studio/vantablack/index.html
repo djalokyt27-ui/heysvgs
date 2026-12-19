@@ -1,0 +1,572 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VANTABLACK — We Play In The Dark</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Sharp angular chamfered cuts */
+    .cut-corner {
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    }
+    .cut-card {
+      clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+    }
+    .cut-banner {
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%, 0 100%);
+    }
+
+    /* Subtle scanline & glitch grid texture */
+    .scanline-overlay {
+      background-image: repeating-linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.03) 0px,
+        rgba(255, 255, 255, 0.03) 1px,
+        transparent 1px,
+        transparent 4px
+      );
+    }
+    .glitch-bars {
+      background-image: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 30, 56, 0.14) 18%,
+        transparent 19%,
+        transparent 62%,
+        rgba(232, 255, 0, 0.12) 63%,
+        transparent 64%
+      );
+    }
+    .glitch-text {
+      text-shadow: 3px 0 0 rgba(255, 30, 56, 0.65), -2px 0 0 rgba(232, 255, 0, 0.45);
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-background text-on-background overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+          <!-- VANTABLACK Geometric Logo Mark -->
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+            <polygon points="2,4 11,4 16,20 21,4 30,4 19,28 13,28" fill="#F4F4F6"></polygon>
+            <polygon points="14,4 18,4 16,12" fill="#E5002B"></polygon>
+            <polygon points="22,24 30,24 28,28 20,28" fill="#E8FF00"></polygon>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface">VANTABLACK</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#roster" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Roster</a>
+          <a href="#schedule" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Schedule</a>
+          <a href="#trophies" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Trophies</a>
+          <a href="#merch" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-secondary hover:text-on-surface transition-colors duration-state-change">Drop 04</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden sm:flex items-center gap-gutter-xs px-gutter-sm py-1 bg-surface-container border border-outline-variant">
+            <span class="w-1.5 h-1.5 rounded-full bg-electric-red animate-pulse" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface tabular-nums">VB 1 : 0 APEX</span>
+          </div>
+          <a href="#schedule" data-component-id="button-nav-live" data-component-type="button" data-component-variant="primary" class="cut-corner inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-2 font-label uppercase transition-colors duration-state-change hover:bg-electric-red">
+            <span data-design-text-token="label-md" class="font-mono text-label-md uppercase">Stream</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section class="relative bg-surface-dim border-b border-outline-variant overflow-hidden">
+        <!-- Background Arena Artwork + Scrim -->
+        <div class="absolute inset-0">
+          <img src="./assets/img-1.png" alt="VANTABLACK dark esports arena stage" class="w-full h-full object-cover object-center opacity-55">
+          <div class="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/40"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/60"></div>
+          <div class="absolute inset-0 scanline-overlay pointer-events-none"></div>
+          <div class="absolute inset-0 glitch-bars pointer-events-none opacity-60"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <!-- Left Hero Column -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <!-- Team Logo Mark + Org Tag -->
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 bg-surface-container border border-outline flex items-center justify-center cut-corner">
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <polygon points="2,4 11,4 16,20 21,4 30,4 19,28 13,28" fill="#F4F4F6"></polygon>
+                  <polygon points="14,4 18,4 16,12" fill="#E5002B"></polygon>
+                  <polygon points="22,24 30,24 28,28 20,28" fill="#E8FF00"></polygon>
+                </svg>
+              </div>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-secondary tracking-widest">VANTABLACK // EST. 2022</span>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface-variant">TIER-1 TACTICAL DIVISION</span>
+              </div>
+            </div>
+
+            <!-- Giant Condensed Uppercase Headline -->
+            <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile sm:text-display-lg md:text-display-xl uppercase text-on-surface glitch-text text-balance">
+              We play in the dark
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Built for high-pressure LAN stages and relentless late-round execution. Four-time international champions competing across Valorant and Counter-Strike.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <button id="heroWatchLiveBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="cut-corner inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-4 font-label uppercase transition-transform duration-state-change ease-state-change hover:bg-electric-red active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+                <span class="w-2.5 h-2.5 rounded-full bg-on-primary animate-pulse" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" class="text-label-lg uppercase">Watch live</span>
+              </button>
+
+              <a href="#roster" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container text-on-surface border border-outline px-gutter-lg py-4 font-label uppercase transition-colors duration-state-change hover:border-secondary hover:text-secondary">
+                <span data-design-text-token="label-lg" class="text-label-lg uppercase">Meet the roster</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Hero Column: Roster Teaser & Live Telemetry Panel -->
+          <aside class="lg:col-span-4 bg-surface-container-low/95 border border-outline-variant cut-card p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+              <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-secondary">ACTIVE SQUAD // 04</span>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface-variant tabular-nums">WR 78.4%</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <a href="#roster" class="bg-surface-container border border-outline-variant p-gutter-sm flex items-center justify-between hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">KURO</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">#01</span>
+              </a>
+              <a href="#roster" class="bg-surface-container border border-outline-variant p-gutter-sm flex items-center justify-between hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">VEX</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">#07</span>
+              </a>
+              <a href="#roster" class="bg-surface-container border border-outline-variant p-gutter-sm flex items-center justify-between hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">NYX</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">#14</span>
+              </a>
+              <a href="#roster" class="bg-surface-container border border-outline-variant p-gutter-sm flex items-center justify-between hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">ZERO</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">#99</span>
+              </a>
+            </div>
+
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">NEXT MAP: ASCENT</span>
+              <span data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 px-gutter-sm py-0.5 bg-primary text-on-primary font-mono text-label-sm uppercase">LIVE NOW</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ROSTER GRID SECTION -->
+      <section id="roster" class="py-16 md:py-20 border-b border-outline-variant bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-secondary">01 // STARTING LINEUP</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface">THE ROSTER</h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+              Four specialists locked for the 2026 Championship circuit.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Player 1: KURO -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cut-card bg-surface-container-low border border-outline-variant flex flex-col h-full overflow-hidden group hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="./assets/img-2.png" alt="KURO — Duelist and In-Game Leader" class="w-full h-full object-cover object-top transition-transform duration-surface-enter group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+                <span data-design-text-token="mono-lg" class="absolute top-3 left-3 px-gutter-sm py-0.5 bg-surface/90 border border-outline-variant font-mono text-mono-lg text-secondary tabular-nums">#01</span>
+              </div>
+              <header class="p-gutter-md flex items-baseline justify-between border-t border-outline-variant">
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-md uppercase text-on-surface">KURO</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase">KR // CAPTAIN</span>
+              </header>
+              <div class="px-gutter-md pb-gutter-md mt-auto flex items-center justify-between pt-gutter-xs border-t border-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant">DUELIST // IGL</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">1.38 K/D</span>
+              </div>
+            </article>
+
+            <!-- Player 2: VEX -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cut-card bg-surface-container-low border border-outline-variant flex flex-col h-full overflow-hidden group hover:border-secondary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="./assets/img-3.png" alt="VEX — Controller" class="w-full h-full object-cover object-top transition-transform duration-surface-enter group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+                <span data-design-text-token="mono-lg" class="absolute top-3 left-3 px-gutter-sm py-0.5 bg-surface/90 border border-outline-variant font-mono text-mono-lg text-secondary tabular-nums">#07</span>
+              </div>
+              <header class="p-gutter-md flex items-baseline justify-between border-t border-outline-variant">
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-md uppercase text-on-surface">VEX</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase">DE // CLUTCH</span>
+              </header>
+              <div class="px-gutter-md pb-gutter-md mt-auto flex items-center justify-between pt-gutter-xs border-t border-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant">CONTROLLER</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">79% KAST</span>
+              </div>
+            </article>
+
+            <!-- Player 3: NYX -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cut-card bg-surface-container-low border border-outline-variant flex flex-col h-full overflow-hidden group hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="./assets/img-4.png" alt="NYX — Initiator" class="w-full h-full object-cover object-top transition-transform duration-surface-enter group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+                <span data-design-text-token="mono-lg" class="absolute top-3 left-3 px-gutter-sm py-0.5 bg-surface/90 border border-outline-variant font-mono text-mono-lg text-secondary tabular-nums">#14</span>
+              </div>
+              <header class="p-gutter-md flex items-baseline justify-between border-t border-outline-variant">
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-md uppercase text-on-surface">NYX</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase">SE // RECON</span>
+              </header>
+              <div class="px-gutter-md pb-gutter-md mt-auto flex items-center justify-between pt-gutter-xs border-t border-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant">INITIATOR</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">1.26 K/D</span>
+              </div>
+            </article>
+
+            <!-- Player 4: ZERO -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cut-card bg-surface-container-low border border-outline-variant flex flex-col h-full overflow-hidden group hover:border-secondary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+                <img src="./assets/img-5.png" alt="ZERO — Sentinel" class="w-full h-full object-cover object-top transition-transform duration-surface-enter group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+                <span data-design-text-token="mono-lg" class="absolute top-3 left-3 px-gutter-sm py-0.5 bg-surface/90 border border-outline-variant font-mono text-mono-lg text-secondary tabular-nums">#99</span>
+              </div>
+              <header class="p-gutter-md flex items-baseline justify-between border-t border-outline-variant">
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-md uppercase text-on-surface">ZERO</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase">US // ANCHOR</span>
+              </header>
+              <div class="px-gutter-md pb-gutter-md mt-auto flex items-center justify-between pt-gutter-xs border-t border-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant">SENTINEL</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">31% HS</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOURNAMENT SCHEDULE SECTION -->
+      <section id="schedule" class="py-16 md:py-20 border-b border-outline-variant bg-background">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-secondary">02 // MATCH TELEMETRY</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface">TOURNAMENT SCHEDULE</h2>
+            </div>
+
+            <!-- Interactive Filter Pills -->
+            <div class="flex items-center gap-gutter-sm" role="group" aria-label="Filter matches">
+              <button type="button" data-filter="all" class="schedule-filter px-gutter-md py-2 bg-secondary text-on-secondary font-mono text-label-md uppercase">ALL</button>
+              <button type="button" data-filter="live" class="schedule-filter px-gutter-md py-2 bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-mono text-label-md uppercase">LIVE</button>
+              <button type="button" data-filter="upcoming" class="schedule-filter px-gutter-md py-2 bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-mono text-label-md uppercase">UPCOMING</button>
+            </div>
+          </div>
+
+          <div id="scheduleList" class="flex flex-col gap-gutter-md">
+            <!-- Match 1: LIVE -->
+            <article data-match-status="live" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-primary p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-component-id="badge-live" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-gutter-sm py-0.5 bg-primary text-on-primary font-mono uppercase">
+                    <span class="w-1.5 h-1.5 rounded-full bg-on-primary animate-pulse" aria-hidden="true"></span>
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase">LIVE</span>
+                  </span>
+                  <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-secondary">VCT CHAMPIONS // UPPER BRACKET</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">VANTABLACK vs APEX ZERO</h3>
+              </header>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg">
+                <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">1 : 0</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">BO3 // MAP 2 LIVE</span>
+              </div>
+
+              <footer>
+                <button type="button" class="watch-stream-btn cut-corner inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3 font-label uppercase hover:bg-electric-red transition-colors duration-state-change">
+                  <span class="w-2 h-2 rounded-full bg-on-primary animate-pulse" aria-hidden="true"></span>
+                  <span data-design-text-token="label-lg" class="text-label-lg uppercase">Watch Stream</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Match 2: UPCOMING -->
+            <article data-match-status="upcoming" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md hover:border-outline transition-colors duration-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-0.5 bg-surface-container border border-outline-variant text-on-surface-variant font-mono uppercase">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase">UPCOMING</span>
+                  </span>
+                  <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant">ESL PRO LEAGUE // QUARTERFINAL</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">VANTABLACK vs KRONOS GG</h3>
+              </header>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums">DEC 21 // 19:00 UTC</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">BO3</span>
+              </div>
+
+              <footer>
+                <button type="button" class="remind-btn inline-flex items-center gap-gutter-sm bg-surface-container border border-outline px-gutter-lg py-3 font-label text-on-surface uppercase hover:border-secondary hover:text-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg uppercase">Set Reminder</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Match 3: UPCOMING -->
+            <article data-match-status="upcoming" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md hover:border-outline transition-colors duration-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-0.5 bg-surface-container border border-outline-variant text-on-surface-variant font-mono uppercase">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase">UPCOMING</span>
+                  </span>
+                  <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant">WINTER INVITATIONAL // GRAND FINAL</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">VANTABLACK vs NOVA PRIME</h3>
+              </header>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums">DEC 26 // 21:00 UTC</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">BO5</span>
+              </div>
+
+              <footer>
+                <button type="button" class="remind-btn inline-flex items-center gap-gutter-sm bg-surface-container border border-outline px-gutter-lg py-3 font-label text-on-surface uppercase hover:border-secondary hover:text-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg uppercase">Set Reminder</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TROPHY CASE STRIP -->
+      <section id="trophies" class="py-12 bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-secondary">03 // CHAMPIONSHIP HARDWARE</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-on-surface-variant tabular-nums">TOTAL PRIZE: $2,450,000</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <div class="bg-surface-container border border-outline-variant p-gutter-md flex items-center gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-headline-lg text-secondary shrink-0" aria-hidden="true">emoji_events</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">2026 // 1ST PLACE</span>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">MASTERS TOKYO</span>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant p-gutter-md flex items-center gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-headline-lg text-secondary shrink-0" aria-hidden="true">emoji_events</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">2025 // 1ST PLACE</span>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">CHAMPIONS BERLIN</span>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant p-gutter-md flex items-center gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-headline-lg text-secondary shrink-0" aria-hidden="true">military_tech</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">2025 // 1ST PLACE</span>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">EMEA INVITATIONAL</span>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant p-gutter-md flex items-center gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-headline-lg text-secondary shrink-0" aria-hidden="true">workspace_premium</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">2024 // 1ST PLACE</span>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">APEX MAJOR SEOUL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MERCH DROP BANNER -->
+      <section id="merch" class="py-16 md:py-20 bg-background border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+          <div class="cut-banner bg-surface-container-low border border-outline grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+            <div class="lg:col-span-7 p-gutter-xl md:p-12 flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-component-id="badge-volt" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-0.5 bg-secondary text-on-secondary font-mono uppercase">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase">DROP 04 // LIMITED</span>
+                  </span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">042 / 500 UNITS LEFT</span>
+                </div>
+
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface text-balance">
+                  NOCTURNE HEAVYWEIGHT CAPSULE
+                </h2>
+
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                  520GSM brushed French terry with reflective volt-yellow schematics and serialized electric-red woven tags. Engineered for arena warmth.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="cut-corner inline-flex items-center justify-center gap-gutter-sm bg-secondary text-on-secondary px-gutter-xl py-4 font-label uppercase transition-transform duration-state-change hover:opacity-90 active:scale-95">
+                  <span data-design-text-token="label-lg" class="text-label-lg uppercase">Shop Drop 04 — $145</span>
+                </button>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase">SHIPS WORLDWIDE // 48H DISPATCH</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 relative min-h-[280px] bg-surface-container">
+              <img src="./assets/img-6.png" alt="VANTABLACK Drop 04 Heavyweight Hoodie" class="w-full h-full object-cover object-center">
+              <div class="absolute inset-0 bg-gradient-to-r from-surface-container-low/70 via-transparent to-transparent lg:block hidden"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPONSOR LOGO ROW -->
+      <section class="py-12 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-lg">
+          <span data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant text-center tracking-widest">OFFICIAL PERFORMANCE PARTNERS</span>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md items-center">
+            <div class="h-16 bg-surface-container-low border border-outline-variant flex items-center justify-center px-gutter-md">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors">HYPERCORE</span>
+            </div>
+            <div class="h-16 bg-surface-container-low border border-outline-variant flex items-center justify-center px-gutter-md">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors">KINETIC LABS</span>
+            </div>
+            <div class="h-16 bg-surface-container-low border border-outline-variant flex items-center justify-center px-gutter-md">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors">OBSIDIAN AUDIO</span>
+            </div>
+            <div class="h-16 bg-surface-container-low border border-outline-variant flex items-center justify-center px-gutter-md">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors">PULSE ENERGY</span>
+            </div>
+            <div class="h-16 bg-surface-container-low border border-outline-variant flex items-center justify-center px-gutter-md">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors">NEXUS FIBER</span>
+            </div>
+            <div class="h-16 bg-surface-container-low border border-outline-variant flex items-center justify-center px-gutter-md">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors">STRIKE GEAR</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-surface-dim py-12 border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="2,4 11,4 16,20 21,4 30,4 19,28 13,28" fill="#F4F4F6"></polygon>
+              <polygon points="14,4 18,4 16,12" fill="#E5002B"></polygon>
+              <polygon points="22,24 30,24 28,28 20,28" fill="#E8FF00"></polygon>
+            </svg>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-on-surface">VANTABLACK</span>
+          </div>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">
+            © 2026 VANTABLACK ESPORTS. ALL RIGHTS RESERVED.
+          </p>
+        </div>
+
+        <nav aria-label="Social links" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#top" data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant hover:text-secondary transition-colors">X / Twitter</a>
+          <a href="#top" data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant hover:text-secondary transition-colors">Twitch</a>
+          <a href="#top" data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant hover:text-secondary transition-colors">YouTube</a>
+          <a href="#top" data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant hover:text-secondary transition-colors">Discord</a>
+          <a href="#top" data-design-text-token="label-md" class="font-mono text-label-md uppercase text-on-surface-variant hover:text-secondary transition-colors">Instagram</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Live Stream Toast / Modal Overlay -->
+  <div id="liveStreamBanner" hidden class="fixed bottom-4 right-4 z-50 bg-surface-container border border-primary p-gutter-md max-w-sm shadow-none cut-card">
+    <div class="flex items-start justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">STREAM CONNECTED</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">VANTABLACK vs APEX ZERO — Map 2 (Ascent) is live on Main Stage.</p>
+      </div>
+      <button id="closeStreamBanner" type="button" aria-label="Close stream notification" class="text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const filterButtons = document.querySelectorAll('.schedule-filter');
+      const matchCards = document.querySelectorAll('#scheduleList article');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-secondary', 'text-on-secondary');
+            b.classList.add('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          });
+          btn.classList.remove('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          btn.classList.add('bg-secondary', 'text-on-secondary');
+
+          matchCards.forEach((card) => {
+            const status = card.getAttribute('data-match-status');
+            if (filter === 'all' || status === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      const streamBanner = document.getElementById('liveStreamBanner');
+      const closeBanner = document.getElementById('closeStreamBanner');
+      const heroWatchBtn = document.getElementById('heroWatchLiveBtn');
+      const streamBtns = document.querySelectorAll('.watch-stream-btn');
+
+      function openStream() {
+        streamBanner.removeAttribute('hidden');
+      }
+      if (heroWatchBtn) heroWatchBtn.addEventListener('click', openStream);
+      streamBtns.forEach((b) => b.addEventListener('click', openStream));
+      if (closeBanner) {
+        closeBanner.addEventListener('click', () => {
+          streamBanner.setAttribute('hidden', '');
+        });
+      }
+
+      document.querySelectorAll('.remind-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const span = btn.querySelector('span');
+          if (span) span.textContent = 'REMINDER SET';
+          btn.classList.add('border-secondary', 'text-secondary');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

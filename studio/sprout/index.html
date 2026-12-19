@@ -1,0 +1,598 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPROUT — Keep every leaf happy</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b-2 border-light-outline-variant/60">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-full">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">eco</span>
+          </span>
+          <span class="font-display text-headline-md text-light-on-surface tracking-tight" data-design-text-token="headline-md">SPROUT</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#features" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="#popular-plants" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Popular plants</a>
+          <a href="#community" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Community</a>
+          <a href="#pricing" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Pricing</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="#pricing" class="hidden sm:inline-block font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Sign in</a>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;pricing&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label rounded-full px-gutter-md sm:px-gutter-lg py-gutter-sm border-b-4 border-dark-on-primary hover:bg-light-primary-container active:translate-y-0.5 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer shrink-0">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Start growing</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden py-gutter-xl lg:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Copy, Chunky CTA, & Bright Illustration -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg relative">
+            <!-- Hand-drawn doodle accent -->
+            <div class="flex items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label">
+                <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">wb_sunny</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">For every sunny windowsill</span>
+              </span>
+            </div>
+
+            <div class="relative">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Keep every leaf happy</h1>
+
+              <!-- Hand-drawn squiggle doodle under headline -->
+              <svg class="w-48 h-4 text-light-secondary mt-gutter-xs" viewBox="0 0 200 16" fill="none" aria-hidden="true">
+                <path d="M4 10C28 3 52 14 76 8C100 2 124 13 148 7C172 1 186 10 196 6" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </div>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Friendly watering reminders, instant light checks, and gentle plant care tips so your home jungle thrives without the guesswork.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;phone-mockup&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label rounded-full px-gutter-xl py-gutter-md border-b-4 border-dark-on-primary hover:bg-light-primary-container active:translate-y-0.5 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Start growing</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#popular-plants" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-secondary font-label rounded-full px-gutter-lg py-gutter-md border-2 border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                <span class="material-symbols-outlined" aria-hidden="true">potted_plant</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Browse plants</span>
+              </a>
+            </div>
+
+            <!-- Bright illustration of houseplants in pots with a smiling sun -->
+            <div class="relative mt-gutter-sm rounded-xl overflow-hidden border-2 border-light-outline-variant bg-light-surface-container-low">
+              <img src="./assets/img-1.png" alt="Bright illustration of houseplants in terracotta pots with a smiling golden sun" class="w-full h-64 md:h-72 object-cover">
+              <!-- Hand-drawn doodle leaf badge -->
+              <div class="absolute bottom-gutter-md left-gutter-md bg-light-surface-container-lowest/95 border-2 border-light-outline-variant rounded-full px-gutter-md py-gutter-xs flex items-center gap-gutter-xs">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-leaf-bright"></span>
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">120,000+ thriving plants tracked daily</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Phone Mockup showing Plant List with Watering Reminders -->
+          <div id="phone-mockup" class="lg:col-span-5 flex flex-col items-center relative">
+            <!-- Hand-drawn curved arrow doodle -->
+            <div class="hidden lg:flex items-center gap-gutter-xs self-start mb-gutter-sm text-light-secondary">
+              <svg class="w-8 h-8" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M6 10C14 8 24 14 26 28M26 28L20 23M26 28L31 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Tap a drop to water!</span>
+            </div>
+
+            <!-- Phone Frame -->
+            <div class="w-full max-w-[350px] bg-light-inverse-surface rounded-xl p-gutter-sm border-4 border-light-on-surface">
+              <div class="bg-light-surface rounded-lg overflow-hidden flex flex-col">
+                <!-- Phone Status & App Header -->
+                <div class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center justify-between">
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Good morning, Maya</span>
+                    <h2 class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">My Windowsill</h2>
+                  </div>
+                  <span id="due-counter" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-sun-gold text-light-on-surface font-label tabular-nums">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">2 due</span>
+                  </span>
+                </div>
+
+                <!-- Plant List with Watering Reminders -->
+                <div class="p-gutter-md flex flex-col gap-gutter-sm bg-light-surface-container-low">
+
+                  <!-- Plant Row 1 (Due today) -->
+                  <div class="plant-row bg-light-surface-container-lowest border-2 border-light-secondary/40 rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm" data-watered="false">
+                    <div class="flex items-center gap-gutter-sm min-w-0">
+                      <img src="./assets/img-2.png" alt="Monstera Deliciosa" class="w-12 h-12 rounded-sm object-cover shrink-0">
+                      <div class="flex flex-col min-w-0">
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Monstera</span>
+                        <span class="status-text font-body text-body-sm text-light-secondary" data-design-text-token="body-sm">Water today · 250 ml</span>
+                      </div>
+                    </div>
+                    <button type="button" onclick="toggleWater(this)" aria-label="Mark Monstera as watered" class="water-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary text-light-on-secondary hover:bg-terracotta transition-colors duration-state-change shrink-0 cursor-pointer">
+                      <span class="material-symbols-outlined">water_drop</span>
+                    </button>
+                  </div>
+
+                  <!-- Plant Row 2 (Due today) -->
+                  <div class="plant-row bg-light-surface-container-lowest border-2 border-light-secondary/40 rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm" data-watered="false">
+                    <div class="flex items-center gap-gutter-sm min-w-0">
+                      <img src="./assets/img-3.png" alt="Fiddle Leaf Fig" class="w-12 h-12 rounded-sm object-cover shrink-0">
+                      <div class="flex flex-col min-w-0">
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Fiddle Leaf Fig</span>
+                        <span class="status-text font-body text-body-sm text-light-secondary" data-design-text-token="body-sm">Mist leaves · 2h</span>
+                      </div>
+                    </div>
+                    <button type="button" onclick="toggleWater(this)" aria-label="Mark Fiddle Leaf Fig as watered" class="water-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary text-light-on-secondary hover:bg-terracotta transition-colors duration-state-change shrink-0 cursor-pointer">
+                      <span class="material-symbols-outlined">water_drop</span>
+                    </button>
+                  </div>
+
+                  <!-- Plant Row 3 (Happy) -->
+                  <div class="plant-row bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm" data-watered="true">
+                    <div class="flex items-center gap-gutter-sm min-w-0">
+                      <img src="./assets/img-4.png" alt="Golden Pothos" class="w-12 h-12 rounded-sm object-cover shrink-0">
+                      <div class="flex flex-col min-w-0">
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Golden Pothos</span>
+                        <span class="status-text font-body text-body-sm text-light-primary" data-design-text-token="body-sm">Happy · Next in 4d</span>
+                      </div>
+                    </div>
+                    <button type="button" onclick="toggleWater(this)" aria-label="Golden Pothos watered" class="water-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-variant text-light-primary transition-colors duration-state-change shrink-0 cursor-pointer">
+                      <span class="material-symbols-outlined">check</span>
+                    </button>
+                  </div>
+
+                  <!-- Plant Row 4 (Happy) -->
+                  <div class="plant-row bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm" data-watered="true">
+                    <div class="flex items-center gap-gutter-sm min-w-0">
+                      <img src="./assets/img-inline.png" alt="Snake Plant" class="w-12 h-12 rounded-sm object-cover shrink-0">
+                      <div class="flex flex-col min-w-0">
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Snake Plant</span>
+                        <span class="status-text font-body text-body-sm text-light-primary" data-design-text-token="body-sm">Happy · Next in 11d</span>
+                      </div>
+                    </div>
+                    <button type="button" onclick="toggleWater(this)" aria-label="Snake Plant watered" class="water-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-variant text-light-primary transition-colors duration-state-change shrink-0 cursor-pointer">
+                      <span class="material-symbols-outlined">check</span>
+                    </button>
+                  </div>
+
+                </div>
+
+                <!-- Phone Bottom Bar -->
+                <div class="bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-lg py-gutter-sm flex items-center justify-around text-light-on-surface-variant">
+                  <span class="flex flex-col items-center text-light-primary">
+                    <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">potted_plant</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Plants</span>
+                  </span>
+                  <span class="flex flex-col items-center">
+                    <span class="material-symbols-outlined">wb_sunny</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Light</span>
+                  </span>
+                  <span class="flex flex-col items-center">
+                    <span class="material-symbols-outlined">healing</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Doctor</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Plant Care Feature Grid -->
+      <section id="features" class="py-section bg-light-surface-container-low border-y-2 border-light-outline-variant/50">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Everything a plant parent needs</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">Gentle tools built around real homes, changing seasons, and busy mornings.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Feature 1: Watering Schedule -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-md bg-light-surface-variant text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">water_drop</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Watering schedule</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Adaptive calendars that slow down in winter and adjust for terracotta or ceramic pots.</p>
+            </article>
+
+            <!-- Feature 2: Light Meter -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-md bg-sun-gold text-light-on-surface flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">wb_sunny</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Light meter</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Point your phone camera at any corner to find out if it is bright indirect or cozy shade.</p>
+            </article>
+
+            <!-- Feature 3: Plant Doctor -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-md bg-light-secondary text-light-on-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">healing</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Plant doctor</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Snap a photo of a crispy tip or yellow leaf for a calm, step-by-step recovery plan.</p>
+            </article>
+
+            <!-- Feature 4: Reminders -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-md bg-light-surface-variant text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">notifications_active</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Reminders</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cheerful morning nudges grouped into one quick check-in, never noisy spam.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Plants Strip with Care Difficulty Dots -->
+      <section id="popular-plants" class="py-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Popular windowsill companions</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">Pick your next leafy roommate with clear care difficulty ratings.</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm text-light-on-surface-variant">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Care dots:</span>
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+              </span>
+              <span class="font-body text-body-sm" data-design-text-token="body-sm">Easy to Tricky</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Plant 1: Monstera Deliciosa -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#pricing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md hover:border-light-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <img src="./assets/img-2.png" alt="Monstera Deliciosa in a terracotta pot" class="w-full h-48 object-cover rounded-md bg-light-surface-container-low">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Monstera Deliciosa</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bright indirect light</p>
+              </header>
+              <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant/60 flex items-center justify-between">
+                <div class="flex items-center gap-gutter-xs" aria-label="Care difficulty: 2 out of 3">
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant ml-gutter-xs" data-design-text-token="label-sm">Medium</span>
+                </div>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Every 7d</span>
+              </div>
+            </a>
+
+            <!-- Plant 2: Snake Plant -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#pricing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md hover:border-light-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <img src="./assets/img-5.png" alt="Snake Plant in a cream ceramic pot" class="w-full h-48 object-cover rounded-md bg-light-surface-container-low">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Snake Plant</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Low to bright light</p>
+              </header>
+              <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant/60 flex items-center justify-between">
+                <div class="flex items-center gap-gutter-xs" aria-label="Care difficulty: 1 out of 3">
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant ml-gutter-xs" data-design-text-token="label-sm">Easy</span>
+                </div>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Every 14d</span>
+              </div>
+            </a>
+
+            <!-- Plant 3: Fiddle Leaf Fig -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#pricing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md hover:border-light-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <img src="./assets/img-3.png" alt="Fiddle Leaf Fig in a warm terracotta pot" class="w-full h-48 object-cover rounded-md bg-light-surface-container-low">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Fiddle Leaf Fig</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Warm filtered sun</p>
+              </header>
+              <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant/60 flex items-center justify-between">
+                <div class="flex items-center gap-gutter-xs" aria-label="Care difficulty: 3 out of 3">
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant ml-gutter-xs" data-design-text-token="label-sm">Tricky</span>
+                </div>
+                <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">Every 6d</span>
+              </div>
+            </a>
+
+            <!-- Plant 4: Golden Pothos -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#pricing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md hover:border-light-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <img src="./assets/img-4.png" alt="Golden Pothos trailing in a cream pot" class="w-full h-48 object-cover rounded-md bg-light-surface-container-low">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Golden Pothos</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Happy almost anywhere</p>
+              </header>
+              <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant/60 flex items-center justify-between">
+                <div class="flex items-center gap-gutter-xs" aria-label="Care difficulty: 1 out of 3">
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant ml-gutter-xs" data-design-text-token="label-sm">Easy</span>
+                </div>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Every 8d</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Community Spotlight & Tip of the Day -->
+      <section id="community" class="py-section bg-light-surface-container-low border-y-2 border-light-outline-variant/50">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Plant Parent of the Week Community Card -->
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl flex flex-col sm:flex-row gap-gutter-lg items-center">
+            <img src="./assets/img-6.png" alt="Maya Lin holding a potted Boston fern in her sunlit apartment" class="w-40 h-40 sm:w-48 sm:h-48 rounded-lg object-cover shrink-0 border-2 border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label">
+                  <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">award_star</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Plant parent of the week</span>
+                </span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Maya Lin · Portland, OR</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">&#34;I used to overwater my ferns every Sunday out of habit. SPROUT taught me to check the soil first—now all 24 of my plants have new spring growth.&#34;</p>
+              <div class="flex items-center gap-gutter-lg pt-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">24 plants</span>
+                <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">92-day streak</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tip of the Day Card -->
+          <article class="lg:col-span-5 bg-sun-gold/25 border-2 border-sun-gold rounded-xl p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-md relative overflow-hidden">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-tertiary font-label border border-sun-gold">
+                <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">lightbulb</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Tip of the day</span>
+              </span>
+              <!-- Hand-drawn sun doodle -->
+              <svg class="w-10 h-10 text-light-tertiary" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="2.5"></circle>
+                <path d="M20 4V8M20 32V36M4 20H8M32 20H36M9 9L12 12M28 28L31 31M31 9L28 12M12 28L9 31" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              </svg>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">Do the two-inch soil check</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Before pouring, press a finger two inches into the potting mix. If it still feels cool and damp, give your plant another couple of days.</p>
+            </div>
+
+            <div class="pt-gutter-xs">
+              <button type="button" onclick="toggleSaveTip(this)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface font-label rounded-full px-gutter-md py-gutter-sm border-2 border-light-outline-variant hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">bookmark_border</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Save tip</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="py-section">
+        <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Simple plans for every home</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">Start free with your first five plants, or unlock unlimited jungle care anytime.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Free Plan -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Windowsill Free</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Great for getting started</p>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <span class="font-display text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">$0</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">/ forever</span>
+                  </div>
+                </header>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-light-primary">check_circle</span>
+                    <span data-design-text-token="body-md">Track up to 5 houseplants</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-light-primary">check_circle</span>
+                    <span data-design-text-token="body-md">Custom watering &amp; misting reminders</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-light-primary">check_circle</span>
+                    <span data-design-text-token="body-md">Daily care tips &amp; community spotlight</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" class="w-full inline-flex items-center justify-center bg-light-surface-variant text-light-primary font-label rounded-full px-gutter-lg py-gutter-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Start free</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Pro Plan -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-light-primary rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg relative">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Most popular</span>
+                  </span>
+                </div>
+                <header class="flex items-center justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Indoor Jungle Pro</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Unlimited plants &amp; diagnostics</p>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <span class="font-display text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">$4</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">/ month</span>
+                  </div>
+                </header>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-light-primary">check_circle</span>
+                    <span data-design-text-token="body-md">Unlimited plants &amp; room collections</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-light-primary">check_circle</span>
+                    <span data-design-text-token="body-md">Camera light meter &amp; sun mapping</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-light-primary">check_circle</span>
+                    <span data-design-text-token="body-md">Instant Plant Doctor leaf checkups</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label rounded-full px-gutter-xl py-gutter-md border-b-4 border-dark-on-primary hover:bg-light-primary-container active:translate-y-0.5 transition-transform duration-state-change ease-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Try 14 days free</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t-2 border-light-outline-variant/60 py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">eco</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">SPROUT</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Made for happy windowsills everywhere.</span>
+          </div>
+        </div>
+
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center justify-center gap-gutter-lg">
+          <a href="#features" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Features</a>
+          <a href="#popular-plants" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Plant library</a>
+          <a href="#community" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Community</a>
+          <a href="#pricing" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Pricing</a>
+          <a href="#top" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Privacy</a>
+        </nav>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 SPROUT Botanical</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleWater(btn) {
+      const row = btn.closest('.plant-row');
+      const statusText = row.querySelector('.status-text');
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isWatered = row.getAttribute('data-watered') === 'true';
+
+      if (isWatered) {
+        row.setAttribute('data-watered', 'false');
+        row.classList.remove('border-light-outline-variant');
+        row.classList.add('border-light-secondary/40');
+        btn.classList.remove('bg-light-surface-variant', 'text-light-primary');
+        btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+        icon.textContent = 'water_drop';
+        statusText.textContent = 'Water today';
+        statusText.classList.remove('text-light-primary');
+        statusText.classList.add('text-light-secondary');
+      } else {
+        row.setAttribute('data-watered', 'true');
+        row.classList.remove('border-light-secondary/40');
+        row.classList.add('border-light-outline-variant');
+        btn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+        btn.classList.add('bg-light-surface-variant', 'text-light-primary');
+        icon.textContent = 'check';
+        statusText.textContent = 'Watered just now!';
+        statusText.classList.remove('text-light-secondary');
+        statusText.classList.add('text-light-primary');
+      }
+
+      const dueCount = document.querySelectorAll('.plant-row[data-watered="false"]').length;
+      const badge = document.getElementById('due-counter').querySelector('span');
+      badge.textContent = dueCount === 0 ? 'All happy!' : dueCount + ' due';
+    }
+
+    function toggleSaveTip(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const label = btn.querySelector('span:last-child');
+      const saved = btn.getAttribute('data-saved') === 'true';
+      if (saved) {
+        btn.setAttribute('data-saved', 'false');
+        icon.textContent = 'bookmark_border';
+        label.textContent = 'Save tip';
+      } else {
+        btn.setAttribute('data-saved', 'true');
+        icon.textContent = 'bookmark';
+        label.textContent = 'Saved!';
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,616 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STILL — A quieter mind, one breath at a time</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes gentle-breathe {
+      0%, 100% {
+        transform: scale(0.94);
+        opacity: 0.78;
+      }
+      50% {
+        transform: scale(1.06);
+        opacity: 0.96;
+      }
+    }
+
+    @keyframes ring-pulse {
+      0%, 100% {
+        transform: scale(0.98);
+        opacity: 0.45;
+      }
+      50% {
+        transform: scale(1.04);
+        opacity: 0.85;
+      }
+    }
+
+    .animate-breathe {
+      animation: gentle-breathe 8000ms ease-in-out infinite;
+    }
+
+    .animate-ring-soft {
+      animation: ring-pulse 8000ms ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-breathe,
+      .animate-ring-soft {
+        animation: none;
+      }
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary rounded-sm">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg tracking-widest text-light-on-surface" data-design-text-token="title-lg">STILL</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#sessions" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Sessions</a>
+          <a href="#breathing" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Breathing</a>
+          <a href="#science" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Science</a>
+          <a href="#pricing" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Pricing</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="#pricing" class="hidden sm:inline-flex font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sign in</a>
+          <!-- COMPONENT: button-primary (compact nav) -->
+          <a href="#breathing" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Begin a session</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden bg-gradient-to-b from-dawn-blush/55 via-light-surface to-light-surface pt-section-sm pb-section md:pt-section md:pb-section">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-page-margin flex flex-col items-center text-center gap-gutter-xl">
+
+          <!-- Soft Breathing Circle Gradient -->
+          <div class="relative w-56 h-56 md:w-64 md:h-64 flex items-center justify-center" aria-hidden="true">
+            <div class="absolute inset-0 rounded-full border border-light-outline-variant/60 animate-ring-soft"></div>
+            <div class="absolute inset-4 rounded-full border border-light-outline-variant/80"></div>
+            <div class="w-40 h-40 md:w-44 md:h-44 rounded-full bg-gradient-to-br from-dawn-peach via-sage-mist to-sage-glow animate-breathe"></div>
+            <span class="relative font-mono text-mono-md text-light-primary tracking-wider" data-design-text-token="mono-md">inhale · exhale</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-gutter-md max-w-2xl">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              A quieter mind, one breath at a time
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Guided stillness for morning clarity, deep work, and unhurried rest.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+            <!-- COMPONENT: button-primary -->
+            <a href="#breathing" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Begin a session</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Session Library Grid -->
+      <section id="sessions" class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-light-outline-variant/60">
+        <div class="flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider" data-design-text-token="label-sm">Session library</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Four quiet practices for the arc of your day
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-md">
+              No streaks forced, no cluttered feeds. Pick a room and press play.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Morning calm -->
+            <button type="button" data-session="Morning calm" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="session-card text-left h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">wb_twilight</span>
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">
+                    <span data-design-text-token="mono-md">10 min</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Morning calm</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Soft breath awareness to settle your attention before the day begins.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+                <span>Listen</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+
+            <!-- Deep focus -->
+            <button type="button" data-session="Deep focus" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="session-card text-left h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">center_focus_strong</span>
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">
+                    <span data-design-text-token="mono-md">25 min</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Deep focus</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Single-tasking acoustic resonance tuned to sustain unhurried concentration.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+                <span>Listen</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+
+            <!-- Sleep wind-down -->
+            <button type="button" data-session="Sleep wind-down" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="session-card text-left h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">bedtime</span>
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">
+                    <span data-design-text-token="mono-md">18 min</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sleep wind-down</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Slowed cadence and warm low-frequency drift to ease into deep rest.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+                <span>Listen</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+
+            <!-- Body scan -->
+            <button type="button" data-session="Body scan" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="session-card text-left h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">self_improvement</span>
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs font-mono text-mono-md tabular-nums">
+                    <span data-design-text-token="mono-md">15 min</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Body scan</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Gentle head-to-toe release to notice and soften held tension.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+                <span>Listen</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Breathing Exercise Card with Ring Diagram -->
+      <section id="breathing" class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin pb-section-sm md:pb-section">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl border border-light-outline-variant bg-gradient-to-br from-light-surface-container-lowest via-light-surface-container-low to-sage-mist/40 p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider" data-design-text-token="label-sm">Interactive breathwork</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                4–7–8 Resonant Breathing
+              </h2>
+            </div>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Follow the ring for three unhurried cycles. Lengthening the exhale signals your nervous system to downshift within ninety seconds.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Inhale · 4s</span>
+              <span class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Hold · 7s</span>
+              <span class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Exhale · 8s</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <button id="breath-toggle" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span id="breath-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">air</span>
+                <span id="breath-toggle-label" data-design-text-token="label-lg">Start breathing</span>
+              </button>
+              <span id="breath-cycle-status" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">Ready · 3 cycles</span>
+            </div>
+          </div>
+
+          <!-- Ring Diagram -->
+          <div class="lg:col-span-5 flex items-center justify-center">
+            <div class="relative w-64 h-64 flex items-center justify-center">
+              <svg viewBox="0 0 240 240" class="w-full h-full" role="img" aria-label="Breathing ring diagram showing inhale, hold, and exhale phases">
+                <!-- Outer hairline track -->
+                <circle cx="120" cy="120" r="102" fill="none" stroke="#C2C8C2" stroke-width="1"></circle>
+                <!-- Inner dashed guide ring -->
+                <circle cx="120" cy="120" r="82" fill="none" stroke="#C2C8C2" stroke-width="1" stroke-dasharray="4 6"></circle>
+                <!-- Soft sage mist core -->
+                <circle id="breath-core" cx="120" cy="120" r="56" fill="#DCE7DF" opacity="0.7" style="transform-box: fill-box; transform-origin: center; transition: transform 1000ms ease-in-out;"></circle>
+                <!-- Progress arc -->
+                <circle id="breath-arc" cx="120" cy="120" r="102" fill="none" stroke="#2D4438" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="640.88" stroke-dashoffset="480" transform="rotate(-90 120 120)" style="transition: stroke-dashoffset 400ms linear;"></circle>
+                <!-- Phase node markers -->
+                <circle cx="120" cy="18" r="4" fill="#2D4438"></circle>
+                <circle cx="218" cy="148" r="3.5" fill="#4D6356"></circle>
+                <circle cx="32" cy="172" r="3.5" fill="#4D6356"></circle>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none px-gutter-lg">
+                <span id="breath-phase-text" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Inhale</span>
+                <span id="breath-count-text" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">4 sec</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Science-Backed Stats Strip -->
+      <section id="science" class="border-y border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-sm">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl md:gap-0 md:divide-x md:divide-light-outline-variant">
+            <div class="md:pr-gutter-xl flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile md:text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">32%</span>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Lower perceived daily stress after 14 days of 10-minute morning practice.
+              </p>
+            </div>
+
+            <div class="md:px-gutter-xl flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile md:text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">19 min</span>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Faster sleep onset observed in participants using evening wind-down audio.
+              </p>
+            </div>
+
+            <div class="md:pl-gutter-xl flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile md:text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">4.2×</span>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Longer uninterrupted deep-work intervals during guided focus sessions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial in Large Serif Type -->
+      <section class="max-w-4xl mx-auto px-gutter-lg md:px-page-margin py-section text-center">
+        <figure class="flex flex-col items-center gap-gutter-lg">
+          <blockquote class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+            “STILL is the only app on my phone that doesn’t ask for my attention. Ten minutes every morning feels like opening a window in a quiet room.”
+          </blockquote>
+          <figcaption class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Maya Lin-Keller · Architectural photographer · 184-day practice
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Streak Calendar Snippet -->
+      <section class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin pb-section">
+        <article class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider" data-design-text-token="label-sm">Gentle rhythm</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Consistency without pressure
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Missed days never reset your progress to zero. STILL marks the quiet days you showed up and leaves space for the rest.
+            </p>
+            <div class="flex items-baseline gap-gutter-sm pt-gutter-xs">
+              <span class="font-display text-display-md-mobile md:text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">14</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">days of calm this month</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">December</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">14 / 19 days</span>
+            </div>
+
+            <div class="grid grid-cols-7 gap-gutter-sm text-center" aria-label="28-day practice calendar">
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">M</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">T</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">W</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">T</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">F</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">S</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs" data-design-text-token="label-sm">S</span>
+
+              <!-- Week 1 -->
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">1</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">2</div>
+              <div class="h-10 rounded-full border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">3</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">4</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">5</div>
+              <div class="h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">6</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">7</div>
+
+              <!-- Week 2 -->
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">8</div>
+              <div class="h-10 rounded-full border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">9</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">10</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">11</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">12</div>
+              <div class="h-10 rounded-full border border-light-outline-variant text-light-on-surface-variant flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">13</div>
+              <div class="h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">14</div>
+
+              <!-- Week 3 -->
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">15</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">16</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">17</div>
+              <div class="h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">18</div>
+              <div class="h-10 rounded-full border-2 border-light-primary bg-light-surface-container-lowest text-light-primary flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">19</div>
+              <div class="h-10 rounded-full border border-light-outline-variant/50 text-light-on-surface-variant flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">20</div>
+              <div class="h-10 rounded-full border border-light-outline-variant/50 text-light-on-surface-variant flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">21</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="max-w-5xl mx-auto px-gutter-lg md:px-page-margin pb-section">
+        <div class="flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider" data-design-text-token="label-sm">Membership</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Simple, transparent pricing
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Begin with 14 days of open access. Cancel in two clicks, anytime.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch max-w-3xl mx-auto w-full">
+            <!-- Monthly Plan -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quiet Monthly</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Flexible month-to-month access</p>
+                </header>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-display text-display-md-mobile md:text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">$9</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check</span>
+                    <span>Full guided session library</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check</span>
+                    <span>Acoustic focus soundscapes</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check</span>
+                    <span>Offline listening on iOS &amp; Web</span>
+                  </li>
+                </ul>
+              </div>
+              <footer class="pt-gutter-md">
+                <button type="button" class="w-full inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-gutter-lg py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Choose Monthly</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Yearly Plan -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg border border-light-primary bg-light-surface-container-low p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quiet Yearly</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">A full year of unhurried practice</p>
+                  </div>
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs font-label text-label-sm">
+                    <span data-design-text-token="label-sm">Save 37%</span>
+                  </span>
+                </header>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-display text-display-md-mobile md:text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">$68</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ year</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check</span>
+                    <span>Everything in Quiet Monthly</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check</span>
+                    <span>Gentle rhythm calendar &amp; reflections</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">check</span>
+                    <span>One companion pass for a friend</span>
+                  </li>
+                </ul>
+              </div>
+              <footer class="pt-gutter-md">
+                <button type="button" class="w-full inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Start 14-day trial</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary" aria-hidden="true"></span>
+              <span class="font-headline text-title-lg tracking-widest text-light-on-surface" data-design-text-token="title-lg">STILL</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">
+              A quieter mind, one breath at a time.
+            </p>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Practice</span>
+              <a href="#sessions" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Morning calm</a>
+              <a href="#sessions" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Deep focus</a>
+              <a href="#sessions" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Sleep wind-down</a>
+              <a href="#sessions" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Body scan</a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Method</span>
+              <a href="#breathing" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">4–7–8 Breathing</a>
+              <a href="#science" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Clinical research</a>
+              <a href="#pricing" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Membership</a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Company</span>
+              <a href="#top" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Journal</a>
+              <a href="#top" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Privacy</a>
+              <a href="#top" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Terms</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-light-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 STILL Labs. Crafted for unhurried minds.</span>
+          <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">v2.4 · Zero notifications</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('breath-toggle');
+      const toggleLabel = document.getElementById('breath-toggle-label');
+      const toggleIcon = document.getElementById('breath-toggle-icon');
+      const phaseText = document.getElementById('breath-phase-text');
+      const countText = document.getElementById('breath-count-text');
+      const cycleStatus = document.getElementById('breath-cycle-status');
+      const arc = document.getElementById('breath-arc');
+      const core = document.getElementById('breath-core');
+
+      const phases = [
+        { name: 'Inhale', seconds: 4, scale: 1.18, offset: 480 },
+        { name: 'Hold', seconds: 7, scale: 1.18, offset: 260 },
+        { name: 'Exhale', seconds: 8, scale: 0.92, offset: 0 }
+      ];
+
+      let running = false;
+      let timer = null;
+      let phaseIndex = 0;
+      let remaining = phases[0].seconds;
+      let cycle = 1;
+
+      function renderPhase() {
+        const p = phases[phaseIndex];
+        phaseText.textContent = p.name;
+        countText.textContent = remaining + ' sec';
+        cycleStatus.textContent = running ? 'Cycle ' + cycle + ' of 3' : 'Ready · 3 cycles';
+        core.style.transform = 'scale(' + p.scale + ')';
+        arc.style.strokeDashoffset = String(p.offset);
+      }
+
+      function tick() {
+        remaining -= 1;
+        if (remaining <= 0) {
+          phaseIndex += 1;
+          if (phaseIndex >= phases.length) {
+            phaseIndex = 0;
+            cycle += 1;
+            if (cycle > 3) {
+              stopBreathing();
+              cycleStatus.textContent = 'Complete · 3 cycles';
+              return;
+            }
+          }
+          remaining = phases[phaseIndex].seconds;
+        }
+        renderPhase();
+      }
+
+      function stopBreathing() {
+        running = false;
+        clearInterval(timer);
+        timer = null;
+        phaseIndex = 0;
+        remaining = phases[0].seconds;
+        cycle = 1;
+        toggleLabel.textContent = 'Start breathing';
+        toggleIcon.textContent = 'air';
+        core.style.transform = 'scale(1)';
+        arc.style.strokeDashoffset = '480';
+        phaseText.textContent = 'Inhale';
+        countText.textContent = '4 sec';
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          if (running) {
+            stopBreathing();
+            cycleStatus.textContent = 'Paused · 3 cycles';
+          } else {
+            running = true;
+            cycle = 1;
+            phaseIndex = 0;
+            remaining = phases[0].seconds;
+            toggleLabel.textContent = 'Pause breath';
+            toggleIcon.textContent = 'pause';
+            renderPhase();
+            timer = setInterval(tick, 1000);
+          }
+        });
+      }
+
+      document.querySelectorAll('.session-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          document.querySelectorAll('.session-card').forEach(function (c) {
+            c.classList.remove('border-light-primary', 'bg-light-surface-container-low');
+            c.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest');
+          });
+          card.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest');
+          card.classList.add('border-light-primary', 'bg-light-surface-container-low');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

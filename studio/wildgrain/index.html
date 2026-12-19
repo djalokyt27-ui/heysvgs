@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WILDGRAIN — Small-Batch Sourdough Bakery</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .paper-texture {
+      background-image:
+        radial-gradient(rgba(95, 52, 15, 0.035) 1px, transparent 0),
+        radial-gradient(rgba(132, 116, 106, 0.03) 1px, transparent 0);
+      background-size: 24px 24px, 16px 16px;
+      background-position: 0 0, 8px 8px;
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased paper-texture">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="#top" class="inline-flex items-center gap-2.5 text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <!-- Hand-drawn wheat stalk brand mark -->
+          <svg width="24" height="28" viewBox="0 0 24 28" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+            <path d="M12 26V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M12 21C9 20 7 17.5 7 15C9.5 15.5 11.5 17.5 12 21Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            <path d="M12 21C15 20 17 17.5 17 15C14.5 15.5 12.5 17.5 12 21Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            <path d="M12 15.5C9 14.5 7 12 7 9.5C9.5 10 11.5 12 12 15.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            <path d="M12 15.5C15 14.5 17 12 17 9.5C14.5 10 12.5 12 12 15.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            <path d="M12 10C9.5 9 8 6.8 8 4.5C10.2 5 11.5 7 12 10Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            <path d="M12 10C14.5 9 16 6.8 16 4.5C13.8 5 12.5 7 12 10Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            <path d="M12 6L12 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-lg tracking-wide text-light-on-surface" data-design-text-token="title-lg">WILDGRAIN</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="#menu" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Bread menu</a>
+          <a href="#starter" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our starter</a>
+          <a href="#schedule" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Bake schedule</a>
+          <a href="#wholesale" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Wholesale</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: button-primary -->
+          <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Order a loaf</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="max-w-6xl mx-auto px-6 py-12 md:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-light-secondary-container text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">bakery_dining</span>
+              <span data-design-text-token="label-sm">Baked fresh daily</span>
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Bread with a memory</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Small-batch sourdough fermented for thirty-six hours with stone-milled regional grain, sea salt, and our twelve-year mother culture.</p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-with-icon -->
+              <button id="hero-order-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                <span data-design-text-token="label-lg">Order a loaf</span>
+              </button>
+
+              <a href="#schedule" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Today&#39;s oven times</span>
+              </a>
+            </div>
+
+            <div id="order-toast" hidden role="status" class="w-full max-w-md bg-light-secondary-container border border-light-outline-variant rounded-md px-4 py-3 flex items-center gap-3">
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+              <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Pre-orders open at 6:30 AM for same-day counter pickup.</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 relative">
+            <div class="bg-light-surface-container-lowest p-3 rounded-xl border border-light-outline-variant">
+              <img src="./assets/img-1.png" alt="Overhead view of a scored artisanal sourdough boule loaf on a flour-dusted wooden board" class="w-full aspect-[4/3] object-cover rounded-lg">
+            </div>
+            <!-- Hand-drawn wheat stalk accent -->
+            <div class="hidden sm:flex items-center gap-2 mt-4 justify-end text-light-on-surface-variant">
+              <svg width="42" height="16" viewBox="0 0 42 16" fill="none" aria-hidden="true" class="text-light-primary">
+                <path d="M2 8H36" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
+                <path d="M10 8C11.5 5 14 4 17 4.5C15.5 7 13 8 10 8Z" stroke="currentColor" stroke-width="1.2"></path>
+                <path d="M10 8C11.5 11 14 12 17 11.5C15.5 9 13 8 10 8Z" stroke="currentColor" stroke-width="1.2"></path>
+                <path d="M19 8C20.5 5 23 4 26 4.5C24.5 7 22 8 19 8Z" stroke="currentColor" stroke-width="1.2"></path>
+                <path d="M19 8C20.5 11 23 12 26 11.5C24.5 9 22 8 19 8Z" stroke="currentColor" stroke-width="1.2"></path>
+                <path d="M28 8C29.5 5.5 32 4.5 34.5 5C33 7.2 30.8 8 28 8Z" stroke="currentColor" stroke-width="1.2"></path>
+                <path d="M28 8C29.5 10.5 32 11.5 34.5 11C33 8.8 30.8 8 28 8Z" stroke="currentColor" stroke-width="1.2"></path>
+              </svg>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Hand-scored &amp; hearth-baked at 475°F</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bread Menu List -->
+      <section id="menu" class="bg-light-surface-container-low border-y border-light-outline-variant py-16">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">From the hearth</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">Three daily loaves shaped by hand, naturally leavened, and pulled from the deck oven each morning.</p>
+            </div>
+            <svg width="64" height="20" viewBox="0 0 64 20" fill="none" aria-hidden="true" class="text-light-primary shrink-0 hidden md:block">
+              <path d="M4 10H56" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+              <path d="M16 10C18 6 22 4.5 26 5.5C24 8.5 20 10 16 10Z" stroke="currentColor" stroke-width="1.3"></path>
+              <path d="M16 10C18 14 22 15.5 26 14.5C24 11.5 20 10 16 10Z" stroke="currentColor" stroke-width="1.3"></path>
+              <path d="M29 10C31 6 35 4.5 39 5.5C37 8.5 33 10 29 10Z" stroke="currentColor" stroke-width="1.3"></path>
+              <path d="M29 10C31 14 35 15.5 39 14.5C37 11.5 33 10 29 10Z" stroke="currentColor" stroke-width="1.3"></path>
+              <path d="M42 10C44 6.5 48 5 51.5 6C49.5 8.8 46 10 42 10Z" stroke="currentColor" stroke-width="1.3"></path>
+              <path d="M42 10C44 13.5 48 15 51.5 14C49.5 11.2 46 10 42 10Z" stroke="currentColor" stroke-width="1.3"></path>
+            </svg>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Country Loaf -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-5">
+              <div class="bg-light-surface-container-low rounded-md p-4 flex items-center justify-center border border-light-outline-variant">
+                <img src="./assets/img-2.png" alt="Hand-drawn ink illustration of a round Country Loaf" class="w-36 h-36 object-contain rounded-sm">
+              </div>
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Country Loaf</h3>
+                <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$9</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Red Fife and bolted white flour with a blistered mahogany crust and open, custardy crumb. 900g boule.</p>
+            </article>
+
+            <!-- Seeded Rye -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-5">
+              <div class="bg-light-surface-container-low rounded-md p-4 flex items-center justify-center border border-light-outline-variant">
+                <img src="./assets/img-3.png" alt="Hand-drawn ink illustration of an oval Seeded Rye loaf" class="w-36 h-36 object-contain rounded-sm">
+              </div>
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Seeded Rye</h3>
+                <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$10</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Whole-grain dark rye folded with toasted sunflower, flax, sesame, and cracked fennel seed. 850g batard.</p>
+            </article>
+
+            <!-- Olive Fougasse -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-5">
+              <div class="bg-light-surface-container-low rounded-md p-4 flex items-center justify-center border border-light-outline-variant">
+                <img src="./assets/img-4.png" alt="Hand-drawn ink illustration of a leaf-shaped Olive Fougasse" class="w-36 h-36 object-contain rounded-sm">
+              </div>
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Olive Fougasse</h3>
+                <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$8</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Hand-slashed Provence leaf bread studded with Castelvetrano olives, rosemary, and flaky sea salt. 500g.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Starter Story Section -->
+      <section id="starter" class="max-w-6xl mx-auto px-6 py-16 md:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 max-w-sm w-full">
+              <img src="./assets/img-5.png" alt="Hand-drawn ink illustration of a glass jar filled with bubbling sourdough starter and a linen cloth lid" class="w-full aspect-[3/4] object-contain rounded-lg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-5">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-primary" data-design-text-token="label-sm">Born 2014 · Mother Culture</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Twelve years in a single glass jar</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Every loaf at WILDGRAIN begins with Vera, our wild levain started in an orchard kitchen twelve autumns ago. Fed twice a day with organic stone-ground rye and cool spring water, she gives our crumb its gentle tang and keeps every loaf tender for days.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              We never use commercial yeast or dough conditioners—only flour, water, salt, and patience. Bring a clean jar on Sunday mornings and we will gladly spoon you a bit to start your own counter tradition.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Baking Schedule Table & Wholesale Card -->
+      <section id="schedule" class="bg-light-surface-container-low border-y border-light-outline-variant py-16">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Baking Schedule Table -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Baking schedule</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Loaves hit the cooling racks warm from the stone deck at the hours below.</p>
+            </div>
+
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-lg">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant bg-light-surface-container">
+                    <th scope="col" class="py-4 px-5 font-label text-label-lg text-light-on-surface">
+                      <span data-design-text-token="label-lg">Loaf</span>
+                    </th>
+                    <th scope="col" class="py-4 px-5 font-label text-label-lg text-light-on-surface">
+                      <span data-design-text-token="label-lg">Days baked</span>
+                    </th>
+                    <th scope="col" class="py-4 px-5 font-label text-label-lg text-light-on-surface">
+                      <span data-design-text-token="label-lg">Out of oven</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface">
+                      <span data-design-text-token="body-md">Country Loaf</span>
+                    </td>
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">
+                      <span data-design-text-token="body-md">Wednesday – Sunday</span>
+                    </td>
+                    <td class="py-4 px-5 font-mono text-mono-sm text-light-primary tabular-nums">
+                      <span data-design-text-token="mono-sm">7:00 AM</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface">
+                      <span data-design-text-token="body-md">Seeded Rye</span>
+                    </td>
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">
+                      <span data-design-text-token="body-md">Wednesday, Friday, Saturday</span>
+                    </td>
+                    <td class="py-4 px-5 font-mono text-mono-sm text-light-primary tabular-nums">
+                      <span data-design-text-token="mono-sm">8:30 AM</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface">
+                      <span data-design-text-token="body-md">Olive Fougasse</span>
+                    </td>
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">
+                      <span data-design-text-token="body-md">Thursday – Sunday</span>
+                    </td>
+                    <td class="py-4 px-5 font-mono text-mono-sm text-light-primary tabular-nums">
+                      <span data-design-text-token="mono-sm">10:00 AM</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface">
+                      <span data-design-text-token="body-md">Cinnamon Morning Buns</span>
+                    </td>
+                    <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">
+                      <span data-design-text-token="body-md">Saturday &amp; Sunday</span>
+                    </td>
+                    <td class="py-4 px-5 font-mono text-mono-sm text-light-primary tabular-nums">
+                      <span data-design-text-token="mono-sm">7:30 AM</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Wholesale Card for Cafes -->
+          <div id="wholesale" class="lg:col-span-5">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-8 flex flex-col gap-5">
+              <header class="flex flex-col gap-2">
+                <div class="inline-flex items-center gap-2 text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+                  <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">Cafe &amp; Kitchen Partners</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Wholesale for cafes</h3>
+              </header>
+              <div class="flex flex-col gap-3">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  We deliver warm country loaves, Pullman sourdough for toast programs, and olive oil focaccia sheets to neighborhood coffee bars before 6:30 AM.
+                </p>
+                <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">check</span>
+                    <span>Low minimums starting at 6 loaves</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">check</span>
+                    <span>Sliced or whole-loaf options</span>
+                  </li>
+                </ul>
+              </div>
+              <footer class="pt-2">
+                <button id="wholesale-btn" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Request wholesale</span>
+                </button>
+                <p id="wholesale-note" hidden class="mt-3 font-body text-body-md text-light-primary" data-design-text-token="body-md">Sample box requests are answered within one business day at wholesale@wildgrain.bakery.</p>
+              </footer>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Newsletter Signup Section -->
+      <section class="max-w-4xl mx-auto px-6 py-16 md:py-20">
+        <div class="bg-light-secondary-container border border-light-outline-variant rounded-xl p-8 md:p-12 flex flex-col items-center text-center gap-6">
+          <svg width="48" height="20" viewBox="0 0 48 20" fill="none" aria-hidden="true" class="text-light-primary">
+            <path d="M4 10H42" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M14 10C15.5 6.5 18.5 5.5 21.5 6.2C20 8.8 17 10 14 10Z" stroke="currentColor" stroke-width="1.3"></path>
+            <path d="M14 10C15.5 13.5 18.5 14.5 21.5 13.8C20 11.2 17 10 14 10Z" stroke="currentColor" stroke-width="1.3"></path>
+            <path d="M26 10C27.5 6.5 30.5 5.5 33.5 6.2C32 8.8 29 10 26 10Z" stroke="currentColor" stroke-width="1.3"></path>
+            <path d="M26 10C27.5 13.5 30.5 14.5 33.5 13.8C32 11.2 29 10 26 10Z" stroke="currentColor" stroke-width="1.3"></path>
+          </svg>
+          <div class="flex flex-col gap-2 max-w-lg">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Notes from the flour room</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">One Thursday letter a week with weekend grain specials, seasonal fruit galettes, and holiday pre-order windows.</p>
+          </div>
+
+          <form id="newsletter-form" class="w-full max-w-md flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 relative flex items-center">
+              <span class="sr-only">Email address</span>
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-4 text-light-on-surface-variant text-title-md">mail</span>
+              <input id="newsletter-email" type="email" required placeholder="you@neighborhood.com" inputmode="email" class="w-full pl-11 pr-4 py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <button type="submit" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+              <span data-design-text-token="label-lg">Join the loaf list</span>
+            </button>
+          </form>
+          <p id="newsletter-status" hidden role="status" class="font-body text-body-md text-light-primary" data-design-text-token="body-md">You&#39;re on the list—watch for Thursday&#39;s bake note.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Bakery Hours -->
+    <footer class="bg-light-surface-container border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2 text-light-primary">
+            <svg width="20" height="24" viewBox="0 0 24 28" fill="none" aria-hidden="true" class="text-light-primary">
+              <path d="M12 26V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 21C9 20 7 17.5 7 15C9.5 15.5 11.5 17.5 12 21Z" stroke="currentColor" stroke-width="1.4"></path>
+              <path d="M12 21C15 20 17 17.5 17 15C14.5 15.5 12.5 17.5 12 21Z" stroke="currentColor" stroke-width="1.4"></path>
+              <path d="M12 15.5C9 14.5 7 12 7 9.5C9.5 10 11.5 12 12 15.5Z" stroke="currentColor" stroke-width="1.4"></path>
+              <path d="M12 15.5C15 14.5 17 12 17 9.5C14.5 10 12.5 12 12 15.5Z" stroke="currentColor" stroke-width="1.4"></path>
+            </svg>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">WILDGRAIN</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-sm" data-design-text-token="body-md">
+            418 Alder Street, Mill District · Small-batch sourdough baked on stone decks with regional organic grain.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Bakery Hours</h3>
+          <dl class="flex flex-col gap-1.5 font-body text-body-md text-light-on-surface-variant">
+            <div class="flex justify-between gap-4">
+              <dt>Wednesday – Friday</dt>
+              <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums">7:00 AM – 3:00 PM</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt>Saturday – Sunday</dt>
+              <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums">7:30 AM – 2:00 PM</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt>Monday – Tuesday</dt>
+              <dd class="text-light-on-surface-variant">Resting &amp; starter feed</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Visit &amp; Contact</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">hello@wildgrain.bakery</p>
+          <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">(503) 555-0194</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var orderBtn = document.getElementById('hero-order-btn');
+      var orderToast = document.getElementById('order-toast');
+      if (orderBtn && orderToast) {
+        orderBtn.addEventListener('click', function () {
+          orderToast.hidden = !orderToast.hidden;
+        });
+      }
+
+      var wholesaleBtn = document.getElementById('wholesale-btn');
+      var wholesaleNote = document.getElementById('wholesale-note');
+      if (wholesaleBtn && wholesaleNote) {
+        wholesaleBtn.addEventListener('click', function () {
+          wholesaleNote.hidden = false;
+        });
+      }
+
+      var newsletterForm = document.getElementById('newsletter-form');
+      var newsletterEmail = document.getElementById('newsletter-email');
+      var newsletterStatus = document.getElementById('newsletter-status');
+      if (newsletterForm && newsletterStatus) {
+        newsletterForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (newsletterEmail && newsletterEmail.value.trim()) {
+            newsletterStatus.hidden = false;
+            newsletterEmail.value = '';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,768 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HALO HOME — Your home, in one calm glance</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased selection:bg-terracotta-tint selection:text-light-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 border-b border-light-outline-variant/50 bg-light-surface/95">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-gutter-md px-page-margin py-gutter-md">
+      <a href="#" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta-tint text-light-primary">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2.5"></circle>
+            <circle cx="12" cy="12" r="3" fill="currentColor"></circle>
+          </svg>
+        </span>
+        <span class="font-headline text-title-lg tracking-tight text-light-on-surface" data-design-text-token="title-lg">HALO HOME</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#features" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Features</a>
+        <a href="#rooms" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Rooms</a>
+        <a href="#energy" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Energy</a>
+        <a href="#compatibility" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Devices</a>
+        <a href="#pricing" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Pricing</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-primary -->
+        <a href="#pricing" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-5 py-2.5 text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Get the app</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex flex-col gap-section pb-section">
+
+    <!-- Hero Section -->
+    <section class="mx-auto w-full max-w-6xl px-page-margin pt-gutter-xl md:pt-12">
+      <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+
+        <!-- Hero Copy & App Store CTAs -->
+        <div class="flex flex-col items-start gap-gutter-lg lg:col-span-6">
+          <div class="inline-flex items-center gap-2 rounded-full bg-sage-tint px-3.5 py-1.5 text-light-secondary">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">nest_eco_leaf</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Designed for iPhone &amp; iOS 18</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Your home, in one calm glance
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Adjust room temperatures, dim evening lights, and lower the blinds from a single sunlit dashboard. No cluttered menus, no noisy alerts—just a home that feels settled.
+          </p>
+
+          <!-- App Store Buttons -->
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#pricing" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-3 rounded-full bg-light-inverse-surface px-6 py-3.5 text-light-inverse-on-surface shadow-md transition-colors duration-state-change ease-state-change hover:bg-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">phone_iphone</span>
+              <span class="flex flex-col items-start leading-none">
+                <span class="font-label text-label-sm opacity-80" data-design-text-token="label-sm">Download on the</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">App Store</span>
+              </span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#rooms" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-6 py-3.5 text-light-on-surface shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">tablet_mac</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">iPad &amp; Mac app</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs text-light-on-surface-variant">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">4.9 on App Store</span>
+            </div>
+            <span class="text-light-outline-variant" aria-hidden="true">·</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Works with Matter &amp; HomeKit</span>
+          </div>
+        </div>
+
+        <!-- Hero Right: iPhone Mockup -->
+        <div class="flex justify-center lg:col-span-6 lg:justify-end">
+          <div class="relative w-full max-w-sm rounded-2xl border-8 border-light-inverse-surface bg-light-surface-container-low p-4 shadow-[0_24px_48px_-12px_rgba(32,27,20,0.18)]">
+            <!-- Dynamic Island & Status Bar -->
+            <div class="flex items-center justify-between px-2 pb-4">
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">9:41</span>
+              <div class="h-5 w-24 rounded-full bg-light-inverse-surface" aria-hidden="true"></div>
+              <div class="flex items-center gap-1 text-light-on-surface" aria-hidden="true">
+                <span class="material-symbols-outlined text-label-md">signal_cellular_alt</span>
+                <span class="material-symbols-outlined text-label-md">wifi</span>
+                <span class="material-symbols-outlined text-label-md">battery_full</span>
+              </div>
+            </div>
+
+            <!-- Phone App Header -->
+            <div class="flex items-center justify-between px-1 pb-4">
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Good evening</span>
+                <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Maya&#39;s Home</span>
+              </div>
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm">
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">wb_twilight</span>
+              </span>
+            </div>
+
+            <!-- Room Cards Row -->
+            <div class="grid grid-cols-3 gap-2 pb-4" role="tablist" aria-label="Rooms">
+              <button type="button" role="tab" aria-selected="true" data-room="Living room" data-temp="21" class="room-tab flex flex-col items-start gap-1 rounded-lg bg-terracotta-tint p-3 text-left ring-1 ring-light-primary/30 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">weekend</span>
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Living room</span>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">21°</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-room="Bedroom" data-temp="19" class="room-tab flex flex-col items-start gap-1 rounded-lg bg-light-surface-container-lowest p-3 text-left shadow-sm transition-colors duration-state-change hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">bed</span>
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Bedroom</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">19°</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-room="Kitchen" data-temp="20" class="room-tab flex flex-col items-start gap-1 rounded-lg bg-light-surface-container-lowest p-3 text-left shadow-sm transition-colors duration-state-change hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">countertops</span>
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Kitchen</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">20°</span>
+              </button>
+            </div>
+
+            <!-- Big Temperature Dial Card -->
+            <div class="rounded-xl bg-light-surface-container-lowest p-5 shadow-sm mb-3">
+              <div class="flex items-center justify-between pb-2">
+                <span id="dial-room-label" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Living room</span>
+                <span class="inline-flex items-center gap-1 rounded-full bg-sage-tint px-2.5 py-0.5 text-light-secondary">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Warming</span>
+                </span>
+              </div>
+
+              <div class="relative mx-auto my-2 flex h-44 w-44 items-center justify-center">
+                <svg class="h-44 w-44 -rotate-90" viewBox="0 0 160 160" aria-hidden="true">
+                  <circle cx="80" cy="80" r="66" fill="none" stroke="#F2E6DB" stroke-width="12" stroke-linecap="round"></circle>
+                  <circle id="dial-arc" cx="80" cy="80" r="66" fill="none" stroke="#D2795E" stroke-width="12" stroke-linecap="round" stroke-dasharray="414.69" stroke-dashoffset="124"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Target</span>
+                  <span id="dial-temp-value" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">21°</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Humidity 44%</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-center gap-6 pt-1">
+                <button id="temp-down" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Decrease temperature" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">remove</span>
+                </button>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">16° – 26°</span>
+                <button id="temp-up" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Increase temperature" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Toggles for Lights and Blinds -->
+            <div class="grid grid-cols-2 gap-3 pb-3">
+              <!-- Lights Toggle -->
+              <div class="flex flex-col justify-between gap-3 rounded-lg bg-light-surface-container-lowest p-3.5 shadow-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-terracotta-tint text-light-primary">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">lightbulb</span>
+                  </span>
+                  <button type="button" role="switch" aria-checked="true" aria-label="Toggle living room lights" data-toggle-kind="lights" class="phone-toggle relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-light-primary p-0.5 transition-colors duration-state-change ease-state-change">
+                    <span class="toggle-thumb inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-primary shadow-sm transition-transform duration-state-change ease-state-change"></span>
+                  </button>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Lights</span>
+                  <span class="toggle-status font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Warm 75%</span>
+                </div>
+              </div>
+
+              <!-- Blinds Toggle -->
+              <div class="flex flex-col justify-between gap-3 rounded-lg bg-light-surface-container-lowest p-3.5 shadow-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-sage-tint text-light-secondary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">blinds</span>
+                  </span>
+                  <button type="button" role="switch" aria-checked="true" aria-label="Toggle living room blinds" data-toggle-kind="blinds" class="phone-toggle relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-light-secondary p-0.5 transition-colors duration-state-change ease-state-change">
+                    <span class="toggle-thumb inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-secondary shadow-sm transition-transform duration-state-change ease-state-change"></span>
+                  </button>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Blinds</span>
+                  <span class="toggle-status font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Open 60%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone Bottom Tab Bar -->
+            <div class="flex items-center justify-around rounded-lg bg-light-surface-container-lowest px-2 py-2.5 shadow-sm">
+              <div class="flex flex-col items-center gap-0.5 text-light-primary">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+              </div>
+              <div class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Scenes</span>
+              </div>
+              <div class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Energy</span>
+              </div>
+              <div class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Settings</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Feature Grid (Scenes, Automations, Energy Insights, Privacy) -->
+    <section id="features" class="mx-auto w-full max-w-6xl px-page-margin">
+      <div class="flex flex-col gap-gutter-sm pb-gutter-xl max-w-2xl">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Thoughtful controls for everyday rituals
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Built around how you actually live—quiet mornings, effortless evenings, and full transparency over every watt and sensor.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-gutter-lg sm:grid-cols-2 lg:grid-cols-4 items-stretch">
+        <!-- Feature 1: Scenes -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-6 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)] flex flex-col gap-4">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-terracotta-tint text-light-primary">
+            <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+          </span>
+          <header class="flex flex-col gap-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Scenes</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">One-tap atmosphere</p>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Set Morning Calm, Reading, or Goodnight across lights, blinds, and speakers in a single tap.
+          </p>
+        </article>
+
+        <!-- Feature 2: Automations -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-6 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)] flex flex-col gap-4">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-sage-tint text-light-secondary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">schedule</span>
+          </span>
+          <header class="flex flex-col gap-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Automations</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Quietly adaptive</p>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Routines follow sunrise, sunset, and when the last person leaves—without brittle if-then rules.
+          </p>
+        </article>
+
+        <!-- Feature 3: Energy Insights -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-6 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)] flex flex-col gap-4">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-terracotta-tint text-light-primary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">bolt</span>
+          </span>
+          <header class="flex flex-col gap-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Energy insights</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Clear daily balance</p>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            See which rooms draw the most warmth and catch standby waste with calm weekly summaries.
+          </p>
+        </article>
+
+        <!-- Feature 4: Privacy -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-6 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)] flex flex-col gap-4">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-sage-tint text-light-secondary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">verified_user</span>
+          </span>
+          <header class="flex flex-col gap-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Privacy</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Local-first by design</p>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Schedules run directly on your home hub and iCloud Private Relay—never sold or shared with ad networks.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Rooms Strip with Icons -->
+    <section id="rooms" class="mx-auto w-full max-w-6xl px-page-margin">
+      <div class="rounded-xl bg-light-surface-container-low p-6 md:p-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pb-gutter-lg">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Every room at a glance</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jump straight to any space with live temperature and device status.</p>
+          </div>
+          <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">6 rooms · 18 devices online</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-6">
+          <div class="flex flex-col gap-2 rounded-lg bg-light-surface-container-lowest p-4 shadow-sm">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-terracotta-tint text-light-primary">
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">weekend</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Living room</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">21° · 5 on</span>
+          </div>
+
+          <div class="flex flex-col gap-2 rounded-lg bg-light-surface-container-lowest p-4 shadow-sm">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-sage-tint text-light-secondary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bed</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bedroom</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">19° · 2 on</span>
+          </div>
+
+          <div class="flex flex-col gap-2 rounded-lg bg-light-surface-container-lowest p-4 shadow-sm">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-terracotta-tint text-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">countertops</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kitchen</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">20° · 4 on</span>
+          </div>
+
+          <div class="flex flex-col gap-2 rounded-lg bg-light-surface-container-lowest p-4 shadow-sm">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-sage-tint text-light-secondary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">desk</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Study</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">20° · 3 on</span>
+          </div>
+
+          <div class="flex flex-col gap-2 rounded-lg bg-light-surface-container-lowest p-4 shadow-sm">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-terracotta-tint text-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">crib</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Nursery</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">21° · 2 on</span>
+          </div>
+
+          <div class="flex flex-col gap-2 rounded-lg bg-light-surface-container-lowest p-4 shadow-sm">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-sage-tint text-light-secondary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">yard</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Patio</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">15° · 2 on</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Energy Usage Chart Card -->
+    <section id="energy" class="mx-auto w-full max-w-6xl px-page-margin">
+      <div class="rounded-xl bg-light-surface-container-lowest p-6 md:p-10 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)]">
+        <div class="grid grid-cols-1 gap-gutter-xl lg:grid-cols-12 items-center">
+          <div class="flex flex-col gap-gutter-md lg:col-span-5">
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-sage-tint px-3 py-1 text-light-secondary">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">eco</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Weekly energy insights</span>
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              18% less energy without feeling a degree colder
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              HALO HOME pairs gentle blind schedules with room-by-room heating curves, trimming peak afternoon draw automatically.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+              <div class="rounded-lg bg-light-surface-container-low p-4">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Today&#39;s usage</span>
+                <p class="font-headline text-headline-sm text-light-on-surface tabular-nums pt-1" data-design-text-token="headline-sm">12.4 kWh</p>
+              </div>
+              <div class="rounded-lg bg-sage-tint/60 p-4">
+                <span class="font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Saved this week</span>
+                <p class="font-headline text-headline-sm text-light-secondary tabular-nums pt-1" data-design-text-token="headline-sm">19.6 kWh</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-lg bg-light-surface-container-low p-6">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-4">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Daily consumption (kWh)</span>
+                <div class="flex flex-wrap items-center gap-4">
+                  <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant">
+                    <span class="h-2.5 w-2.5 rounded-full bg-light-secondary"></span>
+                    <span>Climate &amp; blinds</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant">
+                    <span class="h-2.5 w-2.5 rounded-full bg-terracotta-warm"></span>
+                    <span>Lighting</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Clean SVG Bar Chart -->
+              <svg viewBox="0 0 520 220" class="w-full h-auto" role="img" aria-label="Weekly energy usage chart from Monday to Sunday">
+                <!-- Horizontal Grid Lines -->
+                <line x1="36" y1="30" x2="504" y2="30" stroke="#DAC1BA" stroke-dasharray="4 4" stroke-width="1"></line>
+                <line x1="36" y1="80" x2="504" y2="80" stroke="#DAC1BA" stroke-dasharray="4 4" stroke-width="1"></line>
+                <line x1="36" y1="130" x2="504" y2="130" stroke="#DAC1BA" stroke-dasharray="4 4" stroke-width="1"></line>
+                <line x1="36" y1="180" x2="504" y2="180" stroke="#DAC1BA" stroke-width="1"></line>
+
+                <!-- Y-axis labels -->
+                <text x="8" y="34" fill="#54433E" font-size="11" font-family="Sometype Mono, monospace">20</text>
+                <text x="8" y="84" fill="#54433E" font-size="11" font-family="Sometype Mono, monospace">15</text>
+                <text x="8" y="134" fill="#54433E" font-size="11" font-family="Sometype Mono, monospace">10</text>
+                <text x="14" y="184" fill="#54433E" font-size="11" font-family="Sometype Mono, monospace">0</text>
+
+                <!-- Bars: Mon to Sun -->
+                <!-- Mon: 15.2 -->
+                <rect x="54" y="72" width="32" height="108" rx="8" fill="#7B9880"></rect>
+                <rect x="54" y="48" width="32" height="22" rx="6" fill="#D2795E"></rect>
+                <text x="70" y="202" text-anchor="middle" fill="#54433E" font-size="12" font-family="Open Sans, sans-serif">Mon</text>
+
+                <!-- Tue: 14.0 -->
+                <rect x="120" y="82" width="32" height="98" rx="8" fill="#7B9880"></rect>
+                <rect x="120" y="60" width="32" height="20" rx="6" fill="#D2795E"></rect>
+                <text x="136" y="202" text-anchor="middle" fill="#54433E" font-size="12" font-family="Open Sans, sans-serif">Tue</text>
+
+                <!-- Wed: 13.5 -->
+                <rect x="186" y="88" width="32" height="92" rx="8" fill="#7B9880"></rect>
+                <rect x="186" y="66" width="32" height="20" rx="6" fill="#D2795E"></rect>
+                <text x="202" y="202" text-anchor="middle" fill="#54433E" font-size="12" font-family="Open Sans, sans-serif">Wed</text>
+
+                <!-- Thu (Today): 12.4 -->
+                <rect x="252" y="96" width="32" height="84" rx="8" fill="#4A6550"></rect>
+                <rect x="252" y="76" width="32" height="18" rx="6" fill="#92462F"></rect>
+                <text x="268" y="202" text-anchor="middle" fill="#201B14" font-weight="600" font-size="12" font-family="Open Sans, sans-serif">Thu</text>
+
+                <!-- Fri: 11.8 -->
+                <rect x="318" y="102" width="32" height="78" rx="8" fill="#7B9880"></rect>
+                <rect x="318" y="82" width="32" height="18" rx="6" fill="#D2795E"></rect>
+                <text x="334" y="202" text-anchor="middle" fill="#54433E" font-size="12" font-family="Open Sans, sans-serif">Fri</text>
+
+                <!-- Sat: 13.1 -->
+                <rect x="384" y="90" width="32" height="90" rx="8" fill="#7B9880"></rect>
+                <rect x="384" y="68" width="32" height="20" rx="6" fill="#D2795E"></rect>
+                <text x="400" y="202" text-anchor="middle" fill="#54433E" font-size="12" font-family="Open Sans, sans-serif">Sat</text>
+
+                <!-- Sun: 11.2 -->
+                <rect x="450" y="108" width="32" height="72" rx="8" fill="#7B9880"></rect>
+                <rect x="450" y="90" width="32" height="16" rx="6" fill="#D2795E"></rect>
+                <text x="466" y="202" text-anchor="middle" fill="#54433E" font-size="12" font-family="Open Sans, sans-serif">Sun</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Device Compatibility Logos Row -->
+    <section id="compatibility" class="mx-auto w-full max-w-6xl px-page-margin">
+      <div class="flex flex-col items-center gap-gutter-lg text-center">
+        <p class="font-label text-label-md text-light-on-surface-variant text-balance" data-design-text-token="label-md">
+          Works seamlessly with the devices already in your home
+        </p>
+        <div class="grid w-full grid-cols-2 gap-gutter-md sm:grid-cols-3 lg:grid-cols-6 items-center">
+          <div class="flex items-center justify-center gap-2 rounded-lg bg-light-surface-container-lowest px-4 py-4 shadow-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">hub</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Matter</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 rounded-lg bg-light-surface-container-lowest px-4 py-4 shadow-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">home_iot_device</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">HomeKit</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 rounded-lg bg-light-surface-container-lowest px-4 py-4 shadow-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">lan</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Thread</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 rounded-lg bg-light-surface-container-lowest px-4 py-4 shadow-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">light_mode</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Philips Hue</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 rounded-lg bg-light-surface-container-lowest px-4 py-4 shadow-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">speaker</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Sonos</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 rounded-lg bg-light-surface-container-lowest px-4 py-4 shadow-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">blinds</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Lutron</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="mx-auto w-full max-w-4xl px-page-margin">
+      <figure class="rounded-xl bg-light-surface-container-low p-8 md:p-12 text-center flex flex-col items-center gap-gutter-md">
+        <div class="flex items-center gap-1 text-light-primary" aria-label="5 out of 5 stars">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+        </div>
+        <blockquote class="font-headline text-headline-sm text-light-on-surface max-w-2xl text-balance" data-design-text-token="headline-sm">
+          “HALO HOME replaced four separate manufacturer apps. Lowering the living room blinds and setting the evening warmth now takes one calm tap before bed.”
+        </blockquote>
+        <figcaption class="flex items-center gap-3 pt-gutter-xs">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-terracotta-tint font-title text-title-md text-light-primary" aria-hidden="true">CL</span>
+          <div class="flex flex-col items-start">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Clara Lindqvist</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Residential architect · Copenhagen</span>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="mx-auto w-full max-w-5xl px-page-margin">
+      <div class="flex flex-col items-center gap-gutter-sm pb-gutter-xl text-center">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Simple pricing for every home
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+          Start free with core room controls, or unlock whole-home automations and 12-month energy insights.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-gutter-lg md:grid-cols-2 items-stretch">
+        <!-- Plan 1: Home Free -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest p-8 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)] flex flex-col justify-between gap-8">
+          <div class="flex flex-col gap-4">
+            <header class="flex items-start justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Home</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">For apartments and starter setups</p>
+              </div>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">Free</span>
+            </header>
+
+            <ul class="flex flex-col gap-3 pt-2">
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                <span>Up to 3 rooms and 10 devices</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                <span>Live temperature dial &amp; room toggles</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                <span>7-day energy usage summary</span>
+              </li>
+            </ul>
+          </div>
+
+          <footer>
+            <button type="button" class="w-full inline-flex items-center justify-center rounded-full bg-light-surface-container-low border border-light-outline-variant px-6 py-3 text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Download Free</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Plan 2: HALO Plus -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest p-8 ring-2 ring-light-primary/30 shadow-[0_12px_32px_-8px_rgba(32,27,20,0.08)] flex flex-col justify-between gap-8">
+          <div class="flex flex-col gap-4">
+            <header class="flex flex-wrap items-start justify-between gap-4">
+              <div class="flex flex-col gap-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">HALO Plus</h3>
+                  <span class="rounded-full bg-sage-tint px-2.5 py-0.5 font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Popular</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Whole-home calm &amp; energy savings</p>
+              </div>
+              <div class="flex shrink-0 items-baseline gap-1">
+                <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">$4.99</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">/mo</span>
+              </div>
+            </header>
+
+            <ul class="flex flex-col gap-3 pt-2">
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span>Unlimited rooms, scenes, and devices</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span>Sunrise &amp; presence automations</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span>12-month energy insights &amp; Family Sharing (6)</span>
+              </li>
+            </ul>
+          </div>
+
+          <footer>
+            <button type="button" class="w-full inline-flex items-center justify-center rounded-full bg-light-primary px-6 py-3 text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Start 14-day free trial</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-light-outline-variant/60 bg-light-surface-container-low">
+    <div class="mx-auto max-w-6xl px-page-margin py-12">
+      <div class="grid grid-cols-1 gap-gutter-xl md:grid-cols-12">
+        <div class="flex flex-col gap-3 md:col-span-5">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-terracotta-tint text-light-primary">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2.5"></circle>
+                <circle cx="12" cy="12" r="3" fill="currentColor"></circle>
+              </svg>
+            </span>
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">HALO HOME</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs" data-design-text-token="body-sm">
+            Calm, local-first smart home control crafted for iPhone, iPad, and Mac.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg md:col-span-7">
+          <div class="flex flex-col gap-2">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Product</span>
+            <a href="#features" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Features</a>
+            <a href="#rooms" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Rooms</a>
+            <a href="#energy" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Energy</a>
+            <a href="#pricing" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Pricing</a>
+          </div>
+          <div class="flex flex-col gap-2">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Support</span>
+            <a href="#compatibility" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Compatibility</a>
+            <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Setup Guide</a>
+            <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Matter Hub</a>
+          </div>
+          <div class="flex flex-col gap-2">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Privacy</span>
+            <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Local-First Pledge</a>
+            <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Security</a>
+            <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Terms</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-gutter-md border-t border-light-outline-variant/50 pt-6">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 HALO HOME Inc. All rights reserved.</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Designed in Copenhagen &amp; San Francisco</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Phone Mockup Script -->
+  <script>
+    (function () {
+      var tempValue = 21;
+      var minTemp = 16;
+      var maxTemp = 26;
+      var tempEl = document.getElementById('dial-temp-value');
+      var roomLabelEl = document.getElementById('dial-room-label');
+      var dialArc = document.getElementById('dial-arc');
+      var circumference = 414.69;
+
+      function updateDial() {
+        if (tempEl) tempEl.textContent = tempValue + '°';
+        if (dialArc) {
+          var ratio = (tempValue - minTemp) / (maxTemp - minTemp);
+          var offset = circumference * (1 - (0.25 + ratio * 0.65));
+          dialArc.setAttribute('stroke-dashoffset', String(Math.round(offset)));
+        }
+      }
+
+      var downBtn = document.getElementById('temp-down');
+      var upBtn = document.getElementById('temp-up');
+      if (downBtn) {
+        downBtn.addEventListener('click', function () {
+          if (tempValue > minTemp) {
+            tempValue -= 1;
+            updateDial();
+          }
+        });
+      }
+      if (upBtn) {
+        upBtn.addEventListener('click', function () {
+          if (tempValue < maxTemp) {
+            tempValue += 1;
+            updateDial();
+          }
+        });
+      }
+
+      var roomTabs = document.querySelectorAll('.room-tab');
+      roomTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          roomTabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-terracotta-tint', 'ring-1', 'ring-light-primary/30');
+            t.classList.add('bg-light-surface-container-lowest', 'shadow-sm');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.remove('bg-light-surface-container-lowest', 'shadow-sm');
+          tab.classList.add('bg-terracotta-tint', 'ring-1', 'ring-light-primary/30');
+
+          var roomName = tab.getAttribute('data-room');
+          var roomTemp = parseInt(tab.getAttribute('data-temp') || '21', 10);
+          if (roomLabelEl && roomName) roomLabelEl.textContent = roomName;
+          tempValue = roomTemp;
+          updateDial();
+        });
+      });
+
+      var toggles = document.querySelectorAll('.phone-toggle');
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var isOn = btn.getAttribute('aria-checked') === 'true';
+          var next = !isOn;
+          btn.setAttribute('aria-checked', String(next));
+          var thumb = btn.querySelector('.toggle-thumb');
+          var card = btn.closest('.rounded-lg');
+          var statusEl = card ? card.querySelector('.toggle-status') : null;
+          var kind = btn.getAttribute('data-toggle-kind');
+
+          if (next) {
+            btn.classList.remove('bg-light-surface-container-highest');
+            btn.classList.add(kind === 'lights' ? 'bg-light-primary' : 'bg-light-secondary');
+            if (thumb) {
+              thumb.classList.remove('translate-x-0', 'bg-light-surface-container-lowest');
+              thumb.classList.add('translate-x-5', kind === 'lights' ? 'bg-light-on-primary' : 'bg-light-on-secondary');
+            }
+            if (statusEl) statusEl.textContent = kind === 'lights' ? 'Warm 75%' : 'Open 60%';
+          } else {
+            btn.classList.remove('bg-light-primary', 'bg-light-secondary');
+            btn.classList.add('bg-light-surface-container-highest');
+            if (thumb) {
+              thumb.classList.remove('translate-x-5', 'bg-light-on-primary', 'bg-light-on-secondary');
+              thumb.classList.add('translate-x-0', 'bg-light-surface-container-lowest');
+            }
+            if (statusEl) statusEl.textContent = kind === 'lights' ? 'Off' : 'Closed';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,562 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REWIND — Movies the Way You Remember Them</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Subtle 80s VHS CRT scanline overlay */
+    .vhs-scanlines {
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0px,
+        rgba(255, 255, 255, 0) 2px,
+        rgba(0, 0, 0, 0.22) 3px,
+        rgba(0, 0, 0, 0.22) 4px
+      );
+    }
+
+    /* Subtle deep purple arcade carpet texture */
+    .carpet-pattern {
+      background-image:
+        radial-gradient(rgba(253, 228, 0, 0.06) 1.5px, transparent 1.5px),
+        radial-gradient(rgba(253, 39, 131, 0.07) 1.5px, transparent 1.5px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+
+    /* Neon marquee glow */
+    .neon-marquee {
+      box-shadow:
+        0 0 18px rgba(253, 39, 131, 0.45),
+        inset 0 0 12px rgba(253, 228, 0, 0.18);
+    }
+    .neon-text-pink {
+      text-shadow: 0 0 12px rgba(253, 39, 131, 0.8), 0 0 24px rgba(253, 39, 131, 0.45);
+    }
+    .neon-text-yellow {
+      text-shadow: 0 0 12px rgba(253, 228, 0, 0.75);
+    }
+    .chrome-shelf-bar {
+      background: linear-gradient(180deg, #EDE0FF 0%, #D8DEE9 45%, #7C6F94 55%, #D8DEE9 100%);
+    }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary selection:text-on-secondary">
+  <div class="min-h-[1024px] flex flex-col carpet-pattern relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Subtle global VHS scanlines -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 z-50 vhs-scanlines opacity-35"></div>
+
+    <!-- Top Chrome & Neon Navigation -->
+    <header class="sticky top-0 z-40 bg-surface-container-low border-b-2 border-chrome">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm group">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-tertiary-container text-on-tertiary-container border-2 border-chrome">
+            <span class="material-symbols-outlined" aria-hidden="true">fast_rewind</span>
+          </span>
+          <span class="font-display text-headline-md text-secondary tracking-wide neon-text-yellow" data-design-text-token="headline-md">REWIND</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#staff-picks" class="font-label text-label-lg text-on-surface hover:text-secondary uppercase transition-colors duration-state-change" data-design-text-token="label-lg">Staff Picks</a>
+          <a href="#new-releases" class="font-label text-label-lg text-on-surface hover:text-secondary uppercase transition-colors duration-state-change" data-design-text-token="label-lg">New Releases</a>
+          <a href="#membership" class="font-label text-label-lg text-on-surface hover:text-secondary uppercase transition-colors duration-state-change" data-design-text-token="label-lg">Membership</a>
+          <a href="#events" class="font-label text-label-lg text-on-surface hover:text-secondary uppercase transition-colors duration-state-change" data-design-text-token="label-lg">Movie Nights</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="#membership" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-secondary text-on-secondary font-label text-label-lg uppercase tracking-wider px-gutter-md py-gutter-sm rounded border-2 border-chrome hover:bg-tertiary-container hover:text-on-tertiary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Join Club</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-section pb-section">
+      <!-- HERO: Wall of VHS Covers + Glowing Marquee -->
+      <section class="relative border-b-4 border-chrome overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="./assets/img-1.png" alt="A wall of vintage VHS tape covers on chrome wire racks inside REWIND video shop" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-surface opacity-75"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface-container-low/70 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-section flex flex-col items-start gap-gutter-lg">
+          <!-- Glowing 'Be kind, rewind' Marquee -->
+          <div class="inline-flex items-center gap-gutter-md bg-surface-container-lowest border-2 border-tertiary-container rounded-md px-gutter-lg py-gutter-sm neon-marquee">
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">bolt</span>
+            <span class="font-label text-label-lg text-tertiary uppercase tracking-widest neon-text-pink" data-design-text-token="label-lg">
+              NOW OPEN · BE KIND, REWIND
+            </span>
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary" aria-hidden="true"></span>
+          </div>
+
+          <div class="max-w-3xl flex flex-col gap-gutter-md">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Movies the way you remember them
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+              Four thousand hand-curated VHS tapes on deep purple carpet, neon aisles, and zero algorithms. Grab a plastic club card and take home something weird tonight.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-stretch gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#membership" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-secondary text-on-secondary font-label text-label-lg uppercase tracking-wider px-gutter-xl py-gutter-md rounded border-2 border-chrome hover:bg-tertiary-container hover:text-on-tertiary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined" aria-hidden="true">confirmation_number</span>
+              <span data-design-text-token="label-lg">Get Your Membership Card</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#staff-picks" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container-highest text-chrome font-label text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-md rounded border-2 border-chrome hover:bg-chrome hover:text-on-chrome transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Browse Staff Picks</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 1: Staff Picks as VHS-Tape Cards with Genre Stickers -->
+      <section id="staff-picks" class="max-w-7xl w-full mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">AISLE 01 · CLERK FAVORITES</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Staff Picks</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Hand-labeled VHS sleeves pulled straight from behind the counter by tonight’s clerks.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- VHS Card 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border-2 border-chrome rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change">
+            <!-- Top VHS Cassette Spine Strip -->
+            <div class="bg-surface-container-highest px-gutter-md py-gutter-xs border-b border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">VHS-084 · HI-FI</span>
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary" aria-hidden="true"></span>
+            </div>
+
+            <!-- Cover + Angled Genre Sticker -->
+            <div class="relative aspect-[2/3] bg-surface-container-lowest overflow-hidden">
+              <img src="./assets/img-2.png" alt="Starlight Grid 1986 VHS cover" class="w-full h-full object-cover">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 -rotate-3 inline-flex items-center bg-tertiary-container text-on-tertiary-container font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border-2 border-chrome">
+                <span data-design-text-token="label-sm">Cult Sci-Fi</span>
+              </span>
+              <span data-component-id="badge-status-yellow" data-component-type="badge" data-component-variant="status" role="status" class="absolute bottom-3 right-3 rotate-2 inline-flex items-center bg-secondary text-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border border-chrome">
+                <span data-design-text-token="label-sm">Maya&#39;s Pick</span>
+              </span>
+            </div>
+
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Starlight Grid (1986)</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  &#34;Pure synthwave bliss. Watch with the bass turned up past midnight.&#34;
+                </p>
+              </div>
+              <button type="button" onclick="showToast(&#39;Reserved Starlight Grid (VHS-084) at the front counter!&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container-highest text-chrome font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Hold Tape</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- VHS Card 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border-2 border-chrome rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change">
+            <div class="bg-surface-container-highest px-gutter-md py-gutter-xs border-b border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">VHS-119 · STEREO</span>
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary" aria-hidden="true"></span>
+            </div>
+
+            <div class="relative aspect-[2/3] bg-surface-container-lowest overflow-hidden">
+              <img src="./assets/img-3.png" alt="Drive-In Phantom 1984 VHS cover" class="w-full h-full object-cover">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 rotate-2 inline-flex items-center bg-tertiary-container text-on-tertiary-container font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border-2 border-chrome">
+                <span data-design-text-token="label-sm">Midnight Horror</span>
+              </span>
+              <span data-component-id="badge-status-yellow" data-component-type="badge" data-component-variant="status" role="status" class="absolute bottom-3 right-3 -rotate-2 inline-flex items-center bg-secondary text-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border border-chrome">
+                <span data-design-text-token="label-sm">Devon&#39;s Pick</span>
+              </span>
+            </div>
+
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Drive-In Phantom (1984)</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  &#34;Practical fog effects, killer synth score, and zero CGI nonsense.&#34;
+                </p>
+              </div>
+              <button type="button" onclick="showToast(&#39;Reserved Drive-In Phantom (VHS-119) at the front counter!&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container-highest text-chrome font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Hold Tape</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- VHS Card 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border-2 border-chrome rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change">
+            <div class="bg-surface-container-highest px-gutter-md py-gutter-xs border-b border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">VHS-203 · HI-FI</span>
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary" aria-hidden="true"></span>
+            </div>
+
+            <div class="relative aspect-[2/3] bg-surface-container-lowest overflow-hidden">
+              <img src="./assets/img-4.png" alt="Turbo Sunset 1988 VHS cover" class="w-full h-full object-cover">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 -rotate-2 inline-flex items-center bg-tertiary-container text-on-tertiary-container font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border-2 border-chrome">
+                <span data-design-text-token="label-sm">Turbo Action</span>
+              </span>
+              <span data-component-id="badge-status-yellow" data-component-type="badge" data-component-variant="status" role="status" class="absolute bottom-3 right-3 rotate-3 inline-flex items-center bg-secondary text-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border border-chrome">
+                <span data-design-text-token="label-sm">Sam&#39;s Pick</span>
+              </span>
+            </div>
+
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Turbo Sunset (1988)</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  &#34;Ninety minutes of chrome muscle cars, sax solos, and neon stunts.&#34;
+                </p>
+              </div>
+              <button type="button" onclick="showToast(&#39;Reserved Turbo Sunset (VHS-203) at the front counter!&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container-highest text-chrome font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Hold Tape</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- VHS Card 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border-2 border-chrome rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change">
+            <div class="bg-surface-container-highest px-gutter-md py-gutter-xs border-b border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">VHS-311 · MONO</span>
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary" aria-hidden="true"></span>
+            </div>
+
+            <div class="relative aspect-[2/3] bg-surface-container-lowest overflow-hidden">
+              <img src="./assets/img-5.png" alt="Arcade Weekend 1985 VHS cover" class="w-full h-full object-cover">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 rotate-3 inline-flex items-center bg-tertiary-container text-on-tertiary-container font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border-2 border-chrome">
+                <span data-design-text-token="label-sm">Teen Comedy</span>
+              </span>
+              <span data-component-id="badge-status-yellow" data-component-type="badge" data-component-variant="status" role="status" class="absolute bottom-3 right-3 -rotate-3 inline-flex items-center bg-secondary text-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm border border-chrome">
+                <span data-design-text-token="label-sm">Leo&#39;s Pick</span>
+              </span>
+            </div>
+
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Arcade Weekend (1985)</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  &#34;Roller rinks, high-score rivalries, and the best pizza montage ever.&#34;
+                </p>
+              </div>
+              <button type="button" onclick="showToast(&#39;Reserved Arcade Weekend (VHS-311) at the front counter!&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container-highest text-chrome font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Hold Tape</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: New Releases Shelf -->
+      <section id="new-releases" class="max-w-7xl w-full mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-tertiary uppercase tracking-widest" data-design-text-token="label-sm">JUST UNBOXED · THIS WEEK</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">New Releases Shelf</h2>
+          </div>
+          <span class="font-label text-label-sm text-secondary uppercase tabular-nums" data-design-text-token="label-sm">4 COPIES PER TITLE · 3-DAY RENTAL</span>
+        </div>
+
+        <!-- Chrome-trimmed Shelf Container -->
+        <div class="bg-surface-container-low border-2 border-chrome rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <!-- Shelf Item 1 -->
+            <a href="#new-releases" onclick="showToast(&#39;Neon Overdrive (1989) held on the New Releases rack!&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border-2 border-outline-variant hover:border-secondary rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">NEW-01</span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-secondary" data-design-text-token="label-sm">
+                  <span class="inline-block w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+                  3 IN
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Neon Overdrive</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">1989 · 102 MIN · Action</p>
+              </div>
+            </a>
+
+            <!-- Shelf Item 2 -->
+            <a href="#new-releases" onclick="showToast(&#39;Mall Rats of 89 held on the New Releases rack!&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border-2 border-outline-variant hover:border-secondary rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">NEW-02</span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-secondary" data-design-text-token="label-sm">
+                  <span class="inline-block w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+                  2 IN
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Mall Rats of &#39;89</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">1989 · 96 MIN · Comedy</p>
+              </div>
+            </a>
+
+            <!-- Shelf Item 3 -->
+            <a href="#new-releases" onclick="showToast(&#39;Laser Dojo (1987) held on the New Releases rack!&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border-2 border-outline-variant hover:border-secondary rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">NEW-03</span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-secondary" data-design-text-token="label-sm">
+                  <span class="inline-block w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+                  4 IN
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Laser Dojo</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">1987 · 91 MIN · Martial Arts</p>
+              </div>
+            </a>
+
+            <!-- Shelf Item 4 -->
+            <a href="#new-releases" onclick="showToast(&#39;Saturday Matinee (1983) held on the New Releases rack!&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border-2 border-outline-variant hover:border-secondary rounded p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">NEW-04</span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-tertiary" data-design-text-token="label-sm">
+                  <span class="inline-block w-2 h-2 rounded-full bg-tertiary" aria-hidden="true"></span>
+                  1 LEFT
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface group-hover:text-secondary" data-design-text-token="title-lg">Saturday Matinee</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">1983 · 114 MIN · Mystery</p>
+              </div>
+            </a>
+          </div>
+          <!-- Chrome physical shelf rail -->
+          <div aria-hidden="true" class="h-3 w-full rounded-sm chrome-shelf-bar"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Late Fees Joke Card ('No late fees. Ever.') -->
+      <section class="max-w-7xl w-full mx-auto px-page-margin">
+        <div class="bg-surface-container-high border-4 border-secondary rounded-lg p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl neon-marquee">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-tertiary uppercase tracking-widest" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined" aria-hidden="true">sentiment_very_satisfied</span>
+              REWIND HOUSE POLICY
+            </span>
+            <h2 class="font-display text-headline-lg-mobile md:text-display-lg-mobile text-secondary neon-text-yellow" data-design-text-token="display-lg-mobile">
+              No late fees. Ever.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface text-pretty" data-design-text-token="body-lg">
+              Keep it an extra Tuesday. Fall asleep before the credits roll. We’re just thrilled you remembered to hit rewind before dropping it in the midnight slot.
+            </p>
+          </div>
+          <div class="bg-tertiary-container text-on-tertiary-container border-2 border-chrome rounded-md px-gutter-lg py-gutter-md rotate-2 shrink-0 flex flex-col items-center">
+            <span class="font-headline text-headline-md" data-design-text-token="headline-md">$0.00</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">GUILT-FREE RETURNS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Membership Tiers Strip -->
+      <section id="membership" class="max-w-7xl w-full mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">LAMINATED CLUB CARDS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Membership Tiers</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Pick your monthly pass. Every tier includes a numbered chrome-foil club card and zero late fees.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Tier 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border-2 border-chrome rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">TIER 01</span>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Matinee</h3>
+              <p class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">$9 / MONTH</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                1 tape out at a time, 5-day rental window, and free rewinding at the counter.
+              </p>
+            </div>
+            <button type="button" onclick="showToast(&#39;Matinee Club Card selected!&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center bg-surface-container-highest text-chrome font-label text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-sm rounded border-2 border-chrome hover:bg-chrome hover:text-on-chrome transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Choose Matinee</span>
+            </button>
+          </article>
+
+          <!-- Tier 2 (Featured) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-high border-4 border-secondary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full neon-marquee">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-tertiary uppercase" data-design-text-token="label-sm">MOST POPULAR</span>
+                <span class="bg-tertiary-container text-on-tertiary-container font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Best Value</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-secondary" data-design-text-token="headline-md">Double Feature</h3>
+              <p class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">$18 / MONTH</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                2 tapes out at a time, priority holds on New Releases, and free Friday popcorn.
+              </p>
+            </div>
+            <button type="button" onclick="showToast(&#39;Double Feature Club Card selected!&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center bg-secondary text-on-secondary font-label text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-sm rounded border-2 border-chrome hover:bg-tertiary-container hover:text-on-tertiary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Choose Double Feature</span>
+            </button>
+          </article>
+
+          <!-- Tier 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border-2 border-chrome rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">TIER 03</span>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Director&#39;s Cut</h3>
+              <p class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">$29 / MONTH</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                4 tapes out at once, reserved front-row beanbags for Movie Nights, and custom vault requests.
+              </p>
+            </div>
+            <button type="button" onclick="showToast(&#39;Director\&#39;s Cut Club Card selected!&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center bg-surface-container-highest text-chrome font-label text-label-lg uppercase tracking-wider px-gutter-lg py-gutter-sm rounded border-2 border-chrome hover:bg-chrome hover:text-on-chrome transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Choose Director&#39;s Cut</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Events Calendar for Movie Nights -->
+      <section id="events" class="max-w-7xl w-full mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b-2 border-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-tertiary uppercase tracking-widest" data-design-text-token="label-sm">BACK ROOM CRT WALL</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Movie Nights Calendar</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Pull up a folding chair or beanbag after hours. Free soda for members.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <!-- Event 1 -->
+          <div class="bg-surface-container border-2 border-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="bg-tertiary-container text-on-tertiary-container border-2 border-chrome rounded-sm px-gutter-md py-gutter-sm text-center shrink-0">
+                <div class="font-label text-label-sm uppercase" data-design-text-token="label-sm">FRI</div>
+                <div class="font-headline text-headline-md tabular-nums" data-design-text-token="headline-md">19</div>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Synthwave Double Bill</h3>
+                <p class="font-label text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">9:00 PM · CRT LOUNGE</p>
+              </div>
+            </div>
+            <button type="button" onclick="showToast(&#39;RSVP confirmed for Synthwave Double Bill!&#39;)" class="shrink-0 bg-surface-container-highest text-chrome font-label text-label-sm uppercase px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">RSVP</span>
+            </button>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="bg-surface-container border-2 border-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="bg-secondary text-on-secondary border-2 border-chrome rounded-sm px-gutter-md py-gutter-sm text-center shrink-0">
+                <div class="font-label text-label-sm uppercase" data-design-text-token="label-sm">SAT</div>
+                <div class="font-headline text-headline-md tabular-nums" data-design-text-token="headline-md">20</div>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Midnight Monster Mash</h3>
+                <p class="font-label text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">11:30 PM · 16MM + VHS</p>
+              </div>
+            </div>
+            <button type="button" onclick="showToast(&#39;RSVP confirmed for Midnight Monster Mash!&#39;)" class="shrink-0 bg-surface-container-highest text-chrome font-label text-label-sm uppercase px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">RSVP</span>
+            </button>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="bg-surface-container border-2 border-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="bg-chrome text-on-chrome border-2 border-outline rounded-sm px-gutter-md py-gutter-sm text-center shrink-0">
+                <div class="font-label text-label-sm uppercase" data-design-text-token="label-sm">TUE</div>
+                <div class="font-headline text-headline-md tabular-nums" data-design-text-token="headline-md">23</div>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Mystery VHS Grab-Bag</h3>
+                <p class="font-label text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">7:30 PM · BLIND SCREENING</p>
+              </div>
+            </div>
+            <button type="button" onclick="showToast(&#39;RSVP confirmed for Mystery VHS Grab-Bag!&#39;)" class="shrink-0 bg-surface-container-highest text-chrome font-label text-label-sm uppercase px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">RSVP</span>
+            </button>
+          </div>
+
+          <!-- Event 4 -->
+          <div class="bg-surface-container border-2 border-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="bg-tertiary-container text-on-tertiary-container border-2 border-chrome rounded-sm px-gutter-md py-gutter-sm text-center shrink-0">
+                <div class="font-label text-label-sm uppercase" data-design-text-token="label-sm">FRI</div>
+                <div class="font-headline text-headline-md tabular-nums" data-design-text-token="headline-md">26</div>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">80s Action Marathon</h3>
+                <p class="font-label text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">8:00 PM · 3 TAPES BACK-TO-BACK</p>
+              </div>
+            </div>
+            <button type="button" onclick="showToast(&#39;RSVP confirmed for 80s Action Marathon!&#39;)" class="shrink-0 bg-surface-container-highest text-chrome font-label text-label-sm uppercase px-gutter-md py-gutter-sm rounded border border-chrome hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">RSVP</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t-4 border-chrome">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-md text-secondary neon-text-yellow" data-design-text-token="headline-md">REWIND</span>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            412 Arcade Blvd · Open Daily Noon to Midnight. 24-hour chrome night drop slot out front.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-tertiary uppercase" data-design-text-token="label-sm">AISLES</span>
+          <a href="#staff-picks" class="font-body text-body-md text-on-surface hover:text-secondary" data-design-text-token="body-md">Staff Picks</a>
+          <a href="#new-releases" class="font-body text-body-md text-on-surface hover:text-secondary" data-design-text-token="body-md">New Releases</a>
+          <a href="#membership" class="font-body text-body-md text-on-surface hover:text-secondary" data-design-text-token="body-md">Membership Tiers</a>
+          <a href="#events" class="font-body text-body-md text-on-surface hover:text-secondary" data-design-text-token="body-md">Movie Nights</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-tertiary uppercase" data-design-text-token="label-sm">SHOP DESK</span>
+          <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">(555) 867-5309</span>
+          <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">hello@rewindvideoclub.com</span>
+          <span class="font-label text-label-sm text-secondary uppercase pt-gutter-sm" data-design-text-token="label-sm">BE KIND · REWIND</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Retro Confirmation Toast -->
+    <div id="rewind-toast" role="status" hidden class="fixed bottom-6 right-6 z-50 bg-secondary text-on-secondary border-2 border-chrome rounded-md px-gutter-lg py-gutter-md flex items-center gap-gutter-sm shadow-lg">
+      <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+      <span id="rewind-toast-msg" class="font-label text-label-sm uppercase" data-design-text-token="label-sm"></span>
+    </div>
+  </div>
+
+  <script>
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('rewind-toast');
+      const text = document.getElementById('rewind-toast-msg');
+      if (!toast || !text) return;
+      text.textContent = msg;
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.hidden = true;
+      }, 2800);
+    }
+  </script>
+
+
+</body></html>

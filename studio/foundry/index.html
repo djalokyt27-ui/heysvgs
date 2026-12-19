@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOUNDRY — Issue 12: The Type Issue</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fonts.css">
+  
+  
+  
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-secondary selection:text-light-on-secondary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Editorial Masthead Bar -->
+    <header class="w-full border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="mono-sm">
+          Foundry Quarterly
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#features" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="#excerpt" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Excerpt</a>
+          <a href="#contributors" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Contributors</a>
+          <a href="#print-shop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Print Shop</a>
+          <a href="#archive" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Archive</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="#print-shop" class="font-mono text-mono-sm uppercase tracking-wider text-light-secondary border-b border-light-secondary pb-0.5 hover:text-light-on-surface hover:border-light-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">
+            Subscribe
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-section">
+        <!-- Kicker & Issue Number Row -->
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-md pb-gutter-md border-b border-light-on-surface">
+          <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary" data-design-text-token="mono-sm">
+            Issue 12 - The Type Issue
+          </span>
+          <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+            Winter 2026 · Vol. III
+          </span>
+        </div>
+
+        <!-- Monumental Serif Wordmark + Issue Number -->
+        <div class="py-gutter-lg md:py-gutter-xl flex flex-col md:flex-row md:items-baseline md:justify-between gap-gutter-md border-b border-light-outline-variant">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-on-surface uppercase tracking-tight leading-none">FOUNDRY</h1>
+          <div class="flex items-baseline gap-gutter-sm shrink-0">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="mono-sm">No.</span>
+            <span class="font-display text-display-lg-mobile md:text-display-lg text-light-secondary tabular-nums leading-none" data-design-text-token="display-lg">12</span>
+          </div>
+        </div>
+
+        <!-- Asymmetric Hero Grid: Letterpress Cover + Thin Rule Issue Details -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl pt-gutter-lg items-start">
+          <!-- Left 4 columns: Issue details & editorial note -->
+          <div class="lg:col-span-4 flex flex-col justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <p class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+                A quarterly journal of typography, punchcutting, ink, and the enduring craft of the printed page.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Issue 12 examines the physical discipline behind contemporary letterforms—from hand-cut steel punches in Haarlem to the geometry of Japanese metal type.
+              </p>
+            </div>
+
+            <!-- Thin rule with issue details -->
+            <div class="border-t border-light-on-surface pt-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-baseline justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant" data-design-text-token="mono-sm">Edition</span>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">164 Pages · Smyth-Sewn</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant" data-design-text-token="mono-sm">Paper Stock</span>
+                <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">120gsm Munken Polar</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant" data-design-text-token="mono-sm">Presswork</span>
+                <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">Basel &amp; Portland</span>
+              </div>
+              <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+                <a href="#excerpt" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center bg-transparent text-light-on-surface px-gutter-lg py-3 border border-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-on-surface hover:text-light-surface">
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Read Excerpt</span>
+                </a>
+                <a href="#print-shop" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm text-light-secondary border-b border-light-secondary pb-1 transition-colors duration-state-change ease-state-change hover:text-light-on-surface hover:border-light-on-surface">
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Order Print Copy</span>
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 8 columns: Cover image of a letterpress print -->
+          <figure class="lg:col-span-8 flex flex-col gap-gutter-xs">
+            <div class="w-full aspect-[4/3] bg-light-surface-container border border-light-outline-variant overflow-hidden">
+              <img src="./assets/img-1.png" alt="Overhead view of antique metal letterpress movable type blocks locked in a galley tray with fresh black ink and a vermillion proof mark on cream cotton paper" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex items-baseline justify-between gap-gutter-md pt-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Fig. 01 — Galley proof in 24pt Didone metal type, pressroom specimen.</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">Cover Plate</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- FEATURES SECTION: EDITORIAL ROWS -->
+      <section id="features" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section border-t border-light-on-surface">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg mb-gutter-xl">
+          <div class="lg:col-span-4">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary block mb-gutter-xs" data-design-text-token="mono-sm">Index · Issue 12</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Featured Essays</h2>
+          </div>
+          <div class="lg:col-span-8 flex items-end justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Four long-form investigations into metal punchcutting, paper grain, non-Latin grids, and wood-type ephemera.
+            </p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline shrink-0" data-design-text-token="mono-sm">04 Articles</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col border-t border-light-outline-variant">
+          <!-- Feature Row 1 -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-light-outline-variant items-center transition-colors duration-state-change hover:bg-light-surface-container-low px-gutter-sm -mx-gutter-sm">
+            <div class="lg:col-span-1">
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">01</span>
+            </div>
+            <div class="lg:col-span-5">
+              <h3 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change text-balance" data-design-text-token="headline-md">
+                Lead into Light: Punchcutting in an Algorithmic Age
+              </h3>
+            </div>
+            <div class="lg:col-span-4">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Inside a two-person workshop in Haarlem where steel punches are still cut by hand under a jeweler’s loupe.
+              </p>
+            </div>
+            <div class="lg:col-span-2 flex lg:flex-col lg:items-end justify-between gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Elena Vance</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14 min read</span>
+            </div>
+          </article>
+
+          <!-- Feature Row 2 -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-light-outline-variant items-center transition-colors duration-state-change hover:bg-light-surface-container-low px-gutter-sm -mx-gutter-sm">
+            <div class="lg:col-span-1">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">02</span>
+            </div>
+            <div class="lg:col-span-5">
+              <h3 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change text-balance" data-design-text-token="headline-md">
+                The Quiet Authority of Uncoated Cotton Rag
+              </h3>
+            </div>
+            <div class="lg:col-span-4">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Why fiber length, cold-pressed sizing, and grain direction govern how ink settles into paper.
+              </p>
+            </div>
+            <div class="lg:col-span-2 flex lg:flex-col lg:items-end justify-between gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Marcus Thorne</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">9 min read</span>
+            </div>
+          </article>
+
+          <!-- Feature Row 3 -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-light-outline-variant items-center transition-colors duration-state-change hover:bg-light-surface-container-low px-gutter-sm -mx-gutter-sm">
+            <div class="lg:col-span-1">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">03</span>
+            </div>
+            <div class="lg:col-span-5">
+              <h3 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change text-balance" data-design-text-token="headline-md">
+                Kanji Proportions &amp; The 1000-Unit Em Square
+              </h3>
+            </div>
+            <div class="lg:col-span-4">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Balancing optical weight across four thousand ideographs without losing calligraphic tension.
+              </p>
+            </div>
+            <div class="lg:col-span-2 flex lg:flex-col lg:items-end justify-between gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Kenji Takahashi</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">18 min read</span>
+            </div>
+          </article>
+
+          <!-- Feature Row 4 -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-md py-gutter-lg border-b border-light-outline-variant items-center transition-colors duration-state-change hover:bg-light-surface-container-low px-gutter-sm -mx-gutter-sm">
+            <div class="lg:col-span-1">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">04</span>
+            </div>
+            <div class="lg:col-span-5">
+              <h3 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change text-balance" data-design-text-token="headline-md">
+                Vernacular Wood Type of the American Broadside
+              </h3>
+            </div>
+            <div class="lg:col-span-4">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Tracing end-grain maple specimens from nineteenth-century railroad posters to modern presses.
+              </p>
+            </div>
+            <div class="lg:col-span-2 flex lg:flex-col lg:items-end justify-between gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Clara Lindqvist</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">11 min read</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXCERPT SPREAD WITH DROP CAP -->
+      <section id="excerpt" class="w-full bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex items-baseline justify-between gap-gutter-md pb-gutter-md mb-gutter-xl border-b border-light-outline-variant">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary" data-design-text-token="mono-sm">Excerpt Spread · Pages 42–43</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">From &#34;Lead into Light&#34;</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Left Page: Pull Quote -->
+            <div class="lg:col-span-5 lg:pr-gutter-xl lg:border-r lg:border-light-outline-variant flex flex-col gap-gutter-lg">
+              <blockquote class="font-display italic text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                “A typeface is not a drawing of letters; it is a system of proportional silences.”
+              </blockquote>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Elena Vance</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Haarlem Type Workshop, Autumn 2026</span>
+              </div>
+              <div class="pt-gutter-sm">
+                <a href="#print-shop" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm text-light-on-surface border-b border-light-on-surface pb-1 transition-colors duration-state-change ease-state-change hover:text-light-secondary hover:border-light-secondary">
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Continue in Print</span>
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Page: Body Text with Drop Cap -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg max-w-prose">
+              <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+                <span class="float-left font-display text-display-lg text-light-secondary mr-gutter-md leading-none pt-1 select-none" aria-hidden="true">B</span>efore a letterpress form ever meets dampened cotton rag, the compositor measures space in points and picas—an invisible architecture of lead furniture, brass hairlines, and wooden quoins. What the reader perceives as effortless rhythm is, in truth, the result of a thousand tiny tensions resolved in metal.
+              </p>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                At twelve-point scale, the eye does not inspect the curve of a terminal or the bevel of a serif; it reads the white counters trapped between them. Cut a counter too wide and the line fractures into isolated glyphs; cut it too narrow and the ink bridges under impression, turning crisp prose into a dark, unreadable smudge.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTRIBUTORS LIST WITH SMALL PORTRAITS -->
+      <section id="contributors" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary" data-design-text-token="mono-sm">Issue 12 Roster</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Contributors</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Type designers, master printers, and archivists writing from workshops across four continents.
+            </p>
+          </div>
+
+          <div class="lg:col-span-9 grid grid-cols-1 sm:grid-cols-2 gap-x-gutter-xl gap-y-gutter-lg border-t border-light-outline-variant pt-gutter-lg lg:border-t-0 lg:pt-0">
+            <!-- Contributor 1 -->
+            <div class="flex items-center gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+              <div class="w-16 h-16 shrink-0 bg-light-surface-container border border-light-outline-variant overflow-hidden">
+                <img src="./assets/img-2.png" alt="Portrait of Elena Vance" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Elena Vance</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Type Designer &amp; Punchcutter</p>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Haarlem, NL</span>
+              </div>
+            </div>
+
+            <!-- Contributor 2 -->
+            <div class="flex items-center gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+              <div class="w-16 h-16 shrink-0 bg-light-surface-container border border-light-outline-variant overflow-hidden">
+                <img src="./assets/img-3.png" alt="Portrait of Marcus Thorne" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Marcus Thorne</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Master Letterpress Printer</p>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Portland, US</span>
+              </div>
+            </div>
+
+            <!-- Contributor 3 -->
+            <div class="flex items-center gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+              <div class="w-16 h-16 shrink-0 bg-light-surface-container border border-light-outline-variant overflow-hidden">
+                <img src="./assets/img-4.png" alt="Portrait of Kenji Takahashi" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kenji Takahashi</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Editorial Designer &amp; Archivist</p>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Kyoto, JP</span>
+              </div>
+            </div>
+
+            <!-- Contributor 4 -->
+            <div class="flex items-center gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+              <div class="w-16 h-16 shrink-0 bg-light-surface-container border border-light-outline-variant overflow-hidden">
+                <img src="./assets/img-5.png" alt="Portrait of Clara Lindqvist" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Clara Lindqvist</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bookbinder &amp; Paper Historian</p>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Basel, CH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRINT SHOP CALLOUT WITH SUBSCRIPTION FORM -->
+      <section id="print-shop" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section border-t border-light-on-surface">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Left 7 cols: Subscription Form -->
+          <div class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg pr-0 lg:pr-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary" data-design-text-token="mono-sm">Print Shop · Quarterly Dispatch</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                Receive every issue in print.
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Four Smyth-sewn volumes a year, printed on uncoated Munken Polar stock and mailed flat in archival board. Includes full digital archive access.
+              </p>
+            </div>
+
+            <form id="subscribe-form" class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant" novalidate>
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-end gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs flex-1">
+                  <span class="font-label text-label-sm text-light-on-surface uppercase tracking-wider" data-design-text-token="label-sm">Email address</span>
+                  <input id="subscribe-email" type="email" required placeholder="reader@foundryjournal.org" inputmode="email" aria-describedby="subscribe-hint" class="w-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-on-surface focus:ring-0 transition-colors duration-state-change ease-state-change">
+                </label>
+
+                <!-- COMPONENT: button-secondary -->
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="submit" class="inline-flex items-center justify-center bg-light-secondary text-light-on-secondary px-gutter-xl py-3 border border-light-secondary transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Subscribe to Print</span>
+                </button>
+              </div>
+              <p id="subscribe-hint" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">
+                $68 / year (4 issues). Worldwide shipping included. Cancel anytime.
+              </p>
+              <p id="subscribe-feedback" hidden role="status" class="font-body text-body-md text-light-secondary" data-design-text-token="body-md"></p>
+            </form>
+          </div>
+
+          <!-- Right 5 cols: Single Issue Print Shop Card -->
+          <div class="lg:col-span-5 flex">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-lg bg-light-surface-container border border-light-outline-variant p-gutter-xl w-full">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-baseline justify-between gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-widest" data-design-text-token="mono-sm">Single Volume</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$22.00</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface pt-gutter-xs" data-design-text-token="headline-md">Issue 12 — The Type Issue</h3>
+              </header>
+              <div class="flex flex-col gap-gutter-sm">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Includes a tipped-in 24pt Didone letterpress specimen sheet pulled on our Vandercook cylinder press.
+                </p>
+                <div class="flex items-baseline justify-between border-t border-light-outline-variant pt-gutter-sm">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Print Run</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">1,500 Numbered Copies</span>
+                </div>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-3 border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-secondary hover:border-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Order Issue 12</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ARCHIVE STRIP OF PAST COVERS -->
+      <section id="archive" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section border-t border-light-outline-variant">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary block mb-gutter-xs" data-design-text-token="mono-sm">Backlist</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Past Issues</h2>
+          </div>
+          <a href="#archive" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm text-light-on-surface border-b border-light-on-surface pb-1 transition-colors duration-state-change ease-state-change hover:text-light-secondary hover:border-light-secondary">
+            <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Browse Full Archive</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Archive Cover 11 -->
+          <a href="#issue-11" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-sm bg-light-surface border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-on-surface h-full">
+            <header class="flex items-baseline justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change tabular-nums" data-design-text-token="title-lg">No. 11</h3>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Autumn 2026</p>
+            </header>
+            <div class="w-full aspect-[3/4] bg-light-surface-container border border-light-outline-variant overflow-hidden">
+              <img src="./assets/img-6.png" alt="FOUNDRY Issue 11 cover featuring geometric grid and black ink typography" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">The Grid &amp; Measure Issue</p>
+            </div>
+          </a>
+
+          <!-- Archive Cover 10 -->
+          <a href="#issue-10" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-sm bg-light-surface border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-on-surface h-full">
+            <header class="flex items-baseline justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change tabular-nums" data-design-text-token="title-lg">No. 10</h3>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Summer 2026</p>
+            </header>
+            <div class="w-full aspect-[3/4] bg-light-surface-container border border-light-outline-variant overflow-hidden">
+              <img src="./assets/img-7.png" alt="FOUNDRY Issue 10 cover featuring a vermillion red ink circle and hairline rules" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">The Ink &amp; Impression Issue</p>
+            </div>
+          </a>
+
+          <!-- Archive Cover 09 -->
+          <a href="#issue-09" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-sm bg-light-surface border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-on-surface h-full">
+            <header class="flex items-baseline justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change tabular-nums" data-design-text-token="title-lg">No. 09</h3>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Spring 2026</p>
+            </header>
+            <div class="w-full aspect-[3/4] bg-light-surface-container border border-light-outline-variant overflow-hidden">
+              <img src="./assets/img-8.png" alt="FOUNDRY Issue 09 cover showing exposed Smyth-sewn binding and linen thread" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">The Binding &amp; Thread Issue</p>
+            </div>
+          </a>
+
+          <!-- Archive Cover 08 -->
+          <a href="#issue-08" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-sm bg-light-surface border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-on-surface h-full">
+            <header class="flex items-baseline justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change tabular-nums" data-design-text-token="title-lg">No. 08</h3>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Winter 2025</p>
+            </header>
+            <div class="w-full aspect-[3/4] bg-light-surface-container border border-light-outline-variant overflow-hidden">
+              <img src="./assets/img-9.png" alt="FOUNDRY Issue 08 cover featuring blind-debossed serif capital letters on ivory stock" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">The Paper &amp; Grain Issue</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER / COLOPHON -->
+    <footer class="w-full border-t border-light-on-surface bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-tight" data-design-text-token="headline-lg">FOUNDRY</span>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-md">
+              An independent quarterly journal exploring typography, letterpress craft, and the material culture of print.
+            </p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface mb-gutter-xs" data-design-text-token="mono-sm">Journal</span>
+            <a href="#features" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Issue 12</a>
+            <a href="#excerpt" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Excerpts</a>
+            <a href="#contributors" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Contributors</a>
+            <a href="#archive" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Archive</a>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface mb-gutter-xs" data-design-text-token="mono-sm">Print Shop</span>
+            <a href="#print-shop" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Subscriptions</a>
+            <a href="#print-shop" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Single Issues</a>
+            <a href="#print-shop" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Specimens</a>
+            <a href="#print-shop" class="font-body text-body-md text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="body-md">Stockists</a>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface mb-gutter-xs" data-design-text-token="mono-sm">Colophon</span>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Set in Playfair, Poppins, and Source Code Pro. Published quarterly in Basel and Portland.
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">© 2026 FOUNDRY Press. ISSN 2814-9042.</span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Printed on 100% cotton &amp; FSC-certified rag.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('subscribe-form');
+      var emailInput = document.getElementById('subscribe-email');
+      var feedback = document.getElementById('subscribe-feedback');
+      if (!form || !emailInput || !feedback) return;
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var value = emailInput.value.trim();
+        if (!value || value.indexOf('@') === -1) {
+          emailInput.setAttribute('aria-invalid', 'true');
+          feedback.textContent = 'Please enter a valid email address for print dispatch.';
+          feedback.hidden = false;
+          return;
+        }
+        emailInput.removeAttribute('aria-invalid');
+        feedback.textContent = 'Confirmed — Issue 12 subscription details sent to ' + value + '.';
+        feedback.hidden = false;
+        emailInput.value = '';
+      });
+    })();
+  </script>
+
+
+</body></html>

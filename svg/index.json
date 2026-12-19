@@ -1,7 +1,7 @@
 {
   "name": "HeySVGs",
   "version": "3.6.0",
-  "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,405 animated/editable SVGs, 150 UI themes, 30 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
+  "description": "HeySVGs v3.6.0 — a unified, agent-ready design resource library: 3,405 animated/editable SVGs, 150 UI themes, 39 Stitch Studio full-page UI designs, 18 theme-aware hackathon page blocks, 22 ComfyUI-generated textured 3D models (GLB), 19 bundled fonts, 3,643 web-font families to preview (Google Fonts, Fontsource, Fontshare, Font Library) and guides — exposed through a unified JSON API and a Model Context Protocol (MCP) server.",
   "generator": "node tools/build.mjs",
   "usage": "See README.md, AGENTS.md, docs/MCP.md and llms.txt. SVGs are themed with CSS custom properties (--svg-* / --hp-*); UI themes with --k-*; 3D models are GLB files; agents can use the MCP server (runtime/mcp-server.mjs or POST /mcp).",
   "counts": {
@@ -124439,8 +124439,8 @@
   ],
   "zip": {
     "file": "heysvgs-pack.zip",
-    "bytes": 8835262,
-    "files": 4210
+    "bytes": 8937702,
+    "files": 4237
   },
   "resourceTypes": [
     {
